@@ -24,6 +24,7 @@
 - Node 26.14.0, Yarn 4.19.0 and both type packages are current. Docusaurus 3.10.2 and TypeScript 7.0.2 remain the latest stable direct releases in the registry check. `yarn install --immutable`, `yarn typecheck`, `yarn build` and the SEO contract pass.
 - The build rejects a generated JavaScript bundle containing this machine's absolute site path; a planted path was rejected. Internal `docs/features/**/00-*.md` plans are excluded from the public build and sitemap. No source maps or machine path prefixes were found in the output.
 - Yarn still reports peer metadata warnings inside Docusaurus and Algolia's transitive graph. `yarn explain peer-requirements` names no missing direct Trizlink peer. Recheck on the next Docusaurus or Algolia release; do not suppress package or source errors to hide them.
+- A recursive audit found 72 high/critical advisory entries in the previous lockfile. `yarn up -R '*'` refreshed compatible transitive versions and reduced that count to 27 (24 high, 3 critical). The remaining four packages are upstream constrained: `serialize-javascript` 6 through `copy-webpack-plugin` 11, `tinypool` 1 through Docusaurus 3.10.2, `websocket-driver` 0.7 through SockJS 0.3, and `tar` 7 through `node-gyp` 13 (optional `fsevents` on macOS). The available fixed releases cross the versions their consumers declare. Recheck at the next upstream release; do not force unsupported majors into those consumers. These packages run in build or development tooling, not the static Pages runtime.
 
 ## 2026-11-16 — Node 26.13.1 fleet pass
 
