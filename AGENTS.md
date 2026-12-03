@@ -1,6 +1,6 @@
 # AGENTS.md — trizlink-docs
 
-**Last Updated:** 2026-10-31
+**Last Updated:** 2026-12-03
 **Mirror of `CLAUDE.md`** — identical except this header. Update one, update the other.
 
 | Context Budget Last Verified | 2026-10-21 — root and docs ancestor chain is under 32 KiB. Re-check due 2026-11-20. This maintenance pass changed no approved page copy. |
@@ -23,7 +23,7 @@ file carries only what is true of *this* repo.
 | Repo | `trizlink-docs` (PUBLIC — never commit secrets) · branch `main` |
 | Type | Docusaurus 3 documentation site (classic preset + Mermaid) + a local `discovery-feed` plugin emitting `feed.xml` |
 | Package manager | yarn (NEVER npm/pnpm) |
-| Node | 26.13.1 LTS (`.nvmrc`, `engines >=26.13.1`) · packages: `docs/PACKAGES.md` (excluded from the site) |
+| Node | 26.14.0 (`.nvmrc`, `engines >=26.14.0`) · Yarn 4.19.0 · packages: `docs/PACKAGES.md` (excluded from the site) |
 | Author | Ahsan Mahmood ([aoneahsan@gmail.com](mailto:aoneahsan@gmail.com)) |
 | Live URL | https://docs.trizlink.com — **GitHub Pages only** (`server: GitHub.com`; `DONE-002` removed the Firebase offer) |
 | Product (app) | https://trizlink.com · Android: https://play.google.com/store/apps/details?id=com.trizlink.app (Play serves the rebuild since 2.15.0, owner-confirmed 2026-10-28) |
@@ -34,12 +34,13 @@ file carries only what is true of *this* repo.
 | Gitignore Last Verified | 2026-06-24 |
 
 <!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
+<!-- fleet:dependency-currency-2026-12 v1 --> Node 26.14.0, Yarn 4.19.0, TypeScript 7.0.2; type packages refreshed and local-path build gate verified — 2026-12-03
 
 ## Critical rules
 
 | Rule | Detail |
 |---|---|
-| Public repo — no secrets | NEVER commit `.env`, API keys, or anything from the private `trizlink` app. `docs/MANUAL-TASKS.md` and `docs/DONE-TASKS.md` are excluded from the build (`docusaurus.config.ts` → `docs.exclude`) |
+| Public repo — no secrets | NEVER commit `.env`, API keys, or anything from the private `trizlink` app. `docs/MANUAL-TASKS.md`, `docs/DONE-TASKS.md` and internal feature plans are excluded from the build (`docusaurus.config.ts` → `docs.exclude`) |
 | Yarn only | Never `npm install`/`pnpm add`. Only `yarn.lock`. |
 | No dev server in agent runs | Verify with `yarn typecheck` + `yarn build`; `yarn start`/`yarn serve` are the owner's. |
 | Single source of truth | Every product fact reflects the rebuilt app's source. No invented features, endpoints or limits. Read `../trizlink/src` before documenting. |

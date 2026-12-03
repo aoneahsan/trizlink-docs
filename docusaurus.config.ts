@@ -170,7 +170,7 @@ const config: Config = {
 
   markdown: {
     mermaid: true,
-    hooks: { onBrokenMarkdownLinks: 'warn' },
+    hooks: { onBrokenMarkdownLinks: 'throw' },
   },
   themes: ['@docusaurus/theme-mermaid'],
 
@@ -197,6 +197,8 @@ const config: Config = {
             'MANUAL-TASKS.md',
             'DONE-TASKS.md',
             'PACKAGES.md',
+            // Internal feature plans are task records, not public documentation.
+            'features/**/00-*.md',
             // docs/search-consoles/ is the fleet's fixed-path record of search-console work, never a page.
             'search-consoles/**',
           ],

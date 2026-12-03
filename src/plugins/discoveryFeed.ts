@@ -1,5 +1,5 @@
-import { writeFile } from 'node:fs/promises';
-import { join } from 'node:path';
+import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { join, sep } from 'node:path';
 
 import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent } from '@docusaurus/plugin-content-docs';
@@ -40,7 +40,7 @@ type DiscoveryFeedOptions = {
 };
 
 export default function discoveryFeed(
-  _context: LoadContext,
+  context: LoadContext,
   rawOptions: unknown,
 ): Plugin {
   const options = discoveryFeedOptions(rawOptions);
@@ -61,6 +61,7 @@ export default function discoveryFeed(
       actions.setGlobalData(data);
     },
     async postBuild({ outDir, siteConfig }) {
+      await assertNoLocalPaths(outDir, context.siteDir);
       const siteUrl = new URL(siteConfig.baseUrl, siteConfig.url).toString();
       await writeFile(
         join(outDir, 'feed.xml'),
@@ -73,6 +74,17 @@ export default function discoveryFeed(
       );
     },
   };
+}
+
+async function assertNoLocalPaths(outDir: string, siteDir: string): Promise<void> {
+  const jsDir = join(outDir, 'assets', 'js');
+  const forms = [siteDir.split(sep).join('/'), siteDir.split(sep).join('\\\\')];
+  for (const file of (await readdir(jsDir)).filter((name) => name.endsWith('.js'))) {
+    const source = await readFile(join(jsDir, file), 'utf8');
+    if (forms.some((form) => source.includes(form))) {
+      throw new Error(`discovery-feed: ${file} contains the local site path`);
+    }
+  }
 }
 
 function discoveryFeedOptions(value: unknown): DiscoveryFeedOptions {

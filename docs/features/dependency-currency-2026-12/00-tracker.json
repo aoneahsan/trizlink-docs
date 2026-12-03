@@ -1,0 +1,17 @@
+{
+  "task": "trizlink-docs-dependency-currency-2026-12",
+  "status": "complete",
+  "createdAt": "2026-12-03",
+  "lastUpdated": "2026-12-03",
+  "plan": "00-plan.md",
+  "phases": [
+    { "id": "inventory", "status": "complete" },
+    { "id": "upgrade", "status": "complete" },
+    { "id": "verification", "status": "complete" }
+  ],
+  "runHistory": [
+    { "date": "2026-12-03", "phase": "inventory", "summary": "Node 26.13.1/Yarn 4.18.1; Docusaurus 3.10.2 and TypeScript 7.0.2 already latest stable. Registry proposes only @types/node and @types/react patch updates. Existing discoveryFeed postBuild can carry the missing local-path guard." },
+    { "date": "2026-12-03", "phase": "upgrade", "summary": "Node 26.14.0/Yarn 4.19.0 and type patches installed. Immutable install, TypeScript, Docusaurus build and SEO contract pass. Internal feature plan excluded from sitemap; planted machine path rejected by new postBuild gate." },
+    { "date": "2026-12-03", "phase": "verification", "summary": "Agent360 transport closed, so configured Chrome for Testing with CHROME_WS_BROWSER and the ahsan-automation profile rendered local home, short links, feed and sitemap at 1440/390. Each had a visible h1, no horizontal overflow and no console errors; screenshots inspected. Pages release is recorded in the fleet tracker." }
+  ]
+}

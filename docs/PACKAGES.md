@@ -1,6 +1,6 @@
 # Packages — trizlink-docs
 
-**Last Updated:** 2026-11-16 (Node 26.13.1 fleet pass). Internal record: excluded from the site by `exclude` in
+**Last Updated:** 2026-12-03. Internal record: excluded from the site by `exclude` in
 `docusaurus.config.ts`.
 
 | Package | Range | Kind |
@@ -15,9 +15,15 @@
 | `react-dom` | ^19.3.1 | dependencies |
 | `@docusaurus/module-type-aliases` | ^3.10.2 | devDependencies |
 | `@docusaurus/types` | ^3.10.2 | devDependencies |
-| `@types/node` | ^26.6.6 | devDependencies |
-| `@types/react` | ^19.3.0 | devDependencies |
+| `@types/node` | ^26.6.11 | devDependencies |
+| `@types/react` | ^19.3.3 | devDependencies |
 | `typescript` | ~7.0.2 | devDependencies |
+
+## 2026-12-03 — dependency currency
+
+- Node 26.14.0, Yarn 4.19.0 and both type packages are current. Docusaurus 3.10.2 and TypeScript 7.0.2 remain the latest stable direct releases in the registry check. `yarn install --immutable`, `yarn typecheck`, `yarn build` and the SEO contract pass.
+- The build rejects a generated JavaScript bundle containing this machine's absolute site path; a planted path was rejected. Internal `docs/features/**/00-*.md` plans are excluded from the public build and sitemap. No source maps or machine path prefixes were found in the output.
+- Yarn still reports peer metadata warnings inside Docusaurus and Algolia's transitive graph. `yarn explain peer-requirements` names no missing direct Trizlink peer. Recheck on the next Docusaurus or Algolia release; do not suppress package or source errors to hide them.
 
 ## 2026-11-16 — Node 26.13.1 fleet pass
 
