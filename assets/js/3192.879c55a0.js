@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunktrizlink_docs)?globalThis.webpackChunktrizlink_docs:globalThis.webpackChunktrizlink_docs=[]).push([[3192],{3192(i,r,c){c.d(r,{createArchitectureServices:()=>s.S});var s=c(4549);c(184)}}]);

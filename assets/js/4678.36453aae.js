@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunktrizlink_docs)?globalThis.webpackChunktrizlink_docs:globalThis.webpackChunktrizlink_docs=[]).push([[4678],{4678(i,r,s){s.d(r,{createPieServices:()=>a.f});var a=s(8701);s(184)}}]);
