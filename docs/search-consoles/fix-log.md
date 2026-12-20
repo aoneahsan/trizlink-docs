@@ -5,12 +5,13 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 
 ## Moving guides checked again, and footer link contrast · 2026-12-20 · commit: see `git log -- docs/search-consoles/fix-log.md`
 
-Status: source-fixed, pending deploy. `yarn typecheck` passes; no build was run in this pass.
+Status: live since 2026-12-20, commit `640069d`, gh-pages `19089161`. Seen at 1440 and 390; live pages match the build; IndexNow 200.
+`yarn typecheck` passes; no build was run in this pass.
 
 | Box | SA | What was wrong (evidence) | Root fix (file) | Contract | Live proof |
 |---|---|---|---|---|---|
-| Content · rival facts 43 days old | n/a | All 37 guides under `/compare` carried facts read on 2026-11-07 | 29 guides re-read on each vendor's own page and dated 20 December 2026 (`docs/compare/*.md`). Changed: Dub ($90 and $300 a month, were not readable), Komi (Pro $16 a month on annual billing), Mixpost (hosted plans from $29 a month), Hootsuite (new Essentials at $69 a user), Buffer (Start Page being retired), Pillar (monthly prices added). Eight guides keep 7 November 2026 and say why above their tables: TinyURL, BL.INK, Switchy, Taplink, Lnk.Bio, Bio.link, Hopp, Zoho Social | none added | pending deploy |
-| Accessibility · footer link contrast | n/a | Footer links and the copyright line were `rgb(99, 102, 241)` on the footer slate `#303846`, 2.6:1, in both themes | `src/css/custom.css`: `.footer--dark` sets `--ifm-footer-link-color: #a5b4fc` (5.9:1) and `--ifm-footer-link-hover-color: #c7d2fe` (7.9:1), lighter steps of the same indigo | none added | pending deploy |
+| Content · rival facts 43 days old | n/a | All 37 guides under `/compare` carried facts read on 2026-11-07 | 29 guides re-read on each vendor's own page and dated 20 December 2026 (`docs/compare/*.md`). Changed: Dub ($90 and $300 a month, were not readable), Komi (Pro $16 a month on annual billing), Mixpost (hosted plans from $29 a month), Hootsuite (new Essentials at $69 a user), Buffer (Start Page being retired), Pillar (monthly prices added). Eight guides keep 7 November 2026 and say why above their tables: TinyURL, BL.INK, Switchy, Taplink, Lnk.Bio, Bio.link, Hopp, Zoho Social | none added | live 2026-12-20 |
+| Accessibility · footer link contrast | n/a | Footer links and the copyright line were `rgb(99, 102, 241)` on the footer slate `#303846`, 2.6:1, in both themes | `src/css/custom.css`: `.footer--dark` sets `--ifm-footer-link-color: #a5b4fc` (5.9:1) and `--ifm-footer-link-hover-color: #c7d2fe` (7.9:1), lighter steps of the same indigo | none added | live 2026-12-20 |
 
 Retest: open any page, read the computed colour of `.footer__link-item`, expect `rgb(165, 180, 252)`; open `/compare/dub/` and expect "as of 20 December 2026" and "$90 a month".
 
