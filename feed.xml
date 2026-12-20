@@ -5,15 +5,31 @@
     <link>https://docs.trizlink.com/</link>
     <description><![CDATA[How Trizlink works, from the code: short links, bio pages, QR codes, click analytics that store no visitor IP address, and what is not switched on.]]></description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:16:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:41:04 GMT</lastBuildDate>
     <atom:link href="https://docs.trizlink.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Changelog</title>
       <link>https://docs.trizlink.com/about/changelog</link>
       <guid isPermaLink="true">https://docs.trizlink.com/about/changelog</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 16:41:04 GMT</pubDate>
       <category>About</category>
       <description><![CDATA[Every notable change to Trizlink and to these docs, newest first. Version 2.13.0 rebuilt the product on a new database and left the old data behind.]]></description>
+    </item>
+    <item>
+      <title>Short links</title>
+      <link>https://docs.trizlink.com/features/short-links</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/short-links</guid>
+      <pubDate>Sun, 20 Dec 2026 16:41:04 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[A Trizlink short link keeps its address while you change where it goes. Passwords, expiry dates, click limits, country and device rules and A/B splits.]]></description>
+    </item>
+    <item>
+      <title>Tracking and UTM</title>
+      <link>https://docs.trizlink.com/features/tracking-and-utm</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/tracking-and-utm</guid>
+      <pubDate>Sun, 20 Dec 2026 16:41:04 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Add tracking pixels to Trizlink links, save UTM templates, get webhooks on ten events and record conversions without storing a single visitor address.]]></description>
     </item>
     <item>
       <title>Trizlink for developers</title>
@@ -120,14 +136,6 @@
       <description><![CDATA[Invite someone to Trizlink and earn points and a dated badge when they join, plus a month of a paid plan at the threshold. How each step is counted.]]></description>
     </item>
     <item>
-      <title>Short links</title>
-      <link>https://docs.trizlink.com/features/short-links</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/short-links</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[A Trizlink short link keeps its address while you change where it goes. Passwords, expiry dates, click limits, country and device rules and A/B splits.]]></description>
-    </item>
-    <item>
       <title>Social publishing</title>
       <link>https://docs.trizlink.com/features/social-media</link>
       <guid isPermaLink="true">https://docs.trizlink.com/features/social-media</guid>
@@ -142,14 +150,6 @@
       <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
       <category>Features</category>
       <description><![CDATA[One panel, nine appearance axes, applied before the first paint from a single registry. Preferences are held on the device rather than synced to your account.]]></description>
-    </item>
-    <item>
-      <title>Tracking and UTM</title>
-      <link>https://docs.trizlink.com/features/tracking-and-utm</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/tracking-and-utm</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Add tracking pixels to Trizlink links, save UTM templates, get webhooks on ten events and record conversions without storing a single visitor address.]]></description>
     </item>
     <item>
       <title>Utility tools</title>

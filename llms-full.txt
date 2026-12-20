@@ -103,7 +103,7 @@ Found a page that is wrong? Every guide has an edit link at the bottom, and the 
 ## How they got here
 
 - 22 June 2026 The first pages of these docs were written.
-- 4 September 2026 Every page was written again for the rebuilt Trizlink, which had gone live four days earlier.
+- 4 September 2026 Every page was written again for the rebuilt Trizlink.
 - 7 November 2026 The guides for moving from other tools arrived, with prices and the day each was read.
 - 20 November 2026 The Developers section opened: access keys, webhooks, calendar feeds and AI assistants.
 
@@ -174,7 +174,7 @@ the Play Store release notes are the product's own record; this page is the vers
 
 ## 2.13.0 — the rebuild
 
-Released 2026-08-31. The current version.
+The rebuilt Trizlink. Everything on this site describes it.
 
 ### Your Trizlink data was reset
 
@@ -2922,6 +2922,16 @@ One developer started all of these. His page says why Trizlink exists and how th
 
 ---
 
+# Trizlink features, one page each
+
+Source: https://docs.trizlink.com/features/
+
+## 📄️ Use Trizlink on your phone
+
+Use Trizlink on a phone: what the four tabs at the bottom open, where the full workspace menu is, and how to make a new link from the Dashboard or Links.
+
+---
+
 # AI assistance
 
 Source: https://docs.trizlink.com/features/ai-features-byok/
@@ -4636,7 +4646,7 @@ Site and author accounts | The X accounts associated with the page and its autho
 When you leave an X-specific title, description or image blank, the short-link response uses the general
 field, while the platform still decides which of the supplied tags appear in its own preview. For an eligible
 public link, the redirect depends on the fields present. A short link
-with neither a pixel nor saved Social card content returns a 301 redirect to its destination; a platform may
+with neither a pixel nor saved Social card content returns a 302 redirect to its destination; a platform may
 follow it and fetch that destination's tags. A pixel link with blank Social fields returns a 200 HTML
 redirect page with pixel markup and no Social tags. A platform may follow that page too, but fetching the
 destination's tags depends on the platform. Trizlink copies no destination tags. If neither image field is
@@ -4799,13 +4809,12 @@ More: Tracking and UTM .
 Three different answers, and the difference is deliberate.
 
 Situation | Status | Why |
-An ordinary link | 301 | A short link's destination is its identity, so the redirect is permanent and caches happily |
+An ordinary link | 302 , never stored | You can change where the link goes, so a browser has to ask again each time |
 Password, expiry, or sign-in required | 302 | The answer changes the moment somebody types the password or the owner extends the expiry, so it must not be cached |
 The link carries an active tracking pixel | 200 with an interstitial | The pixel's tags have to render on a page, which means a real response rather than a redirect |
 
-The 302 is the one worth understanding. If a password screen were served as a permanent redirect, a visitor
-whose browser cached it would keep being sent to the password page after you removed the password. Refusals
-are temporary by nature, so they are answered temporarily.
+A permanent redirect would be wrong for both 302 rows. A browser that had stored one would keep going to the old
+destination after you changed it, or to the password page after you removed the password.
 
 Every one of those outcomes is recorded, including the refusals. See Analytics .
 
@@ -5248,10 +5257,10 @@ and double every conversion.
 This is the consequence nobody expects, so it gets its own section.
 
 A link carrying an active pixel stops being a redirect. Without one, following a short link returns a
-301 and the browser moves on. With one, it returns a 200 and a short interstitial page, because a tag has
+302 and the browser moves on. With one, it returns a 200 and a short interstitial page, because a tag has
 to render somewhere and a redirect renders nothing.
 
-That is a real trade. The pixel works; the visit costs an extra page load and stops being a permanent
+That is a real trade. The pixel works; the visit costs an extra page load and stops being a plain
 redirect a browser can cache. Attach pixels to the links you are actually measuring, not to everything.
 
 The three redirect behaviours side by side are on the short links page .
