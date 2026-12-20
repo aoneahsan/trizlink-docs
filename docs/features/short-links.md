@@ -112,13 +112,12 @@ Three different answers, and the difference is deliberate.
 
 | Situation | Status | Why |
 |---|---|---|
-| An ordinary link | **301** | A short link's destination is its identity, so the redirect is permanent and caches happily |
+| An ordinary link | **302**, never stored | You can change where the link goes, so a browser has to ask again each time |
 | Password, expiry, or sign-in required | **302** | The answer changes the moment somebody types the password or the owner extends the expiry, so it must not be cached |
 | The link carries an active tracking pixel | **200** with an interstitial | The pixel's tags have to render on a page, which means a real response rather than a redirect |
 
-The 302 is the one worth understanding. If a password screen were served as a permanent redirect, a visitor
-whose browser cached it would keep being sent to the password page after you removed the password. Refusals
-are temporary by nature, so they are answered temporarily.
+A permanent redirect would be wrong for both 302 rows. A browser that had stored one would keep going to the old
+destination after you changed it, or to the password page after you removed the password.
 
 Every one of those outcomes is recorded, including the refusals. See [Analytics](./analytics.md).
 

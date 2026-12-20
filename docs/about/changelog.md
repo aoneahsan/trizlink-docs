@@ -22,7 +22,7 @@ the Play Store release notes are the product's own record; this page is the vers
 
 ## 2.13.0 — the rebuild {#v2-13-0}
 
-**Released 2026-08-31.** The current version.
+The rebuilt Trizlink. Everything on this site describes it.
 
 ### Your Trizlink data was reset
 

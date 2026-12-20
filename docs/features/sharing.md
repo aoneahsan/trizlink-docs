@@ -83,7 +83,7 @@ short-link response can carry Open Graph and X tags drawn from these fields:
 When you leave an X-specific title, description or image blank, the short-link response uses the general
 field, while the platform still decides which of the supplied tags appear in its own preview. For an eligible
 public link, the redirect depends on the fields present. A short link
-with neither a pixel nor saved Social card content returns a 301 redirect to its destination; a platform may
+with neither a pixel nor saved Social card content returns a 302 redirect to its destination; a platform may
 follow it and fetch that destination's tags. A pixel link with blank Social fields returns a 200 HTML
 redirect page with pixel markup and no Social tags. A platform may follow that page too, but fetching the
 destination's tags depends on the platform. Trizlink copies no destination tags. If neither image field is

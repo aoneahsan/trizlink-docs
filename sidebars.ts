@@ -20,6 +20,13 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Features',
       collapsed: false,
+      link: {
+        type: 'generated-index',
+        slug: '/features',
+        title: 'Trizlink features, one page each',
+        description:
+          'Every part of Trizlink has its own page: short links, bio pages, QR codes, click analytics, workspaces and AI. Each one also says what that part leaves out.',
+      },
       items: [
         'features/phone-app-view',
         'features/short-links',

@@ -7,7 +7,7 @@ import styles from '../components/ecosystem.module.css';
 
 const DATES = [
   { day: '2026-06-22', shown: '22 June 2026', what: 'The first pages of these docs were written.' },
-  { day: '2026-09-04', shown: '4 September 2026', what: 'Every page was written again for the rebuilt Trizlink, which had gone live four days earlier.' },
+  { day: '2026-09-04', shown: '4 September 2026', what: 'Every page was written again for the rebuilt Trizlink.' },
   { day: '2026-11-07', shown: '7 November 2026', what: 'The guides for moving from other tools arrived, with prices and the day each was read.' },
   { day: '2026-11-20', shown: '20 November 2026', what: 'The Developers section opened: access keys, webhooks, calendar feeds and AI assistants.' },
 ] as const;

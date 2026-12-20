@@ -251,6 +251,9 @@ const config: Config = {
               .map((item) => item.lastmod as string)
               .sort()
               .at(-1);
+            /* The features index is generated, so git has no date for it: it changes when a page it lists does. */
+            const features = items.find((item) => item.url === `${SITE_URL}/features/`);
+            if (features) features.lastmod = items.filter((item) => item.url.startsWith(`${SITE_URL}/features/`) && item.lastmod).map((item) => item.lastmod as string).sort().at(-1);
             const isBlogIndex = (url: string): boolean => url === blogUrl || url === `${blogUrl}/`;
             return items.map((item) => (isBlogIndex(item.url) && !item.lastmod && newest ? { ...item, lastmod: newest } : item));
           },

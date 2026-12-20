@@ -5,7 +5,7 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 
 ## The docs measured against the fleet checklist · 2026-12-20 · commit: see `git log -- docs/search-consoles/fix-log.md`
 
-Status: live proof pending.
+Status: live since 2026-12-20. Every address answers 200, the live checklist leaves one point open (main-thread time on the home page) and IndexNow answered 200.
 The checklist read 85 pages and found 21 open points. `seo/project.seo.json` holds the facts it compares the pages with;
 `seo/finish.mjs` runs inside `yarn build`, before `yarn seo:contract`.
 
@@ -58,3 +58,10 @@ for p in /guides/faq /guides/faq/ /white-label/faq/; do printf '%s %s\n' "$p" "$
 curl -s "$H/guides/faq/" | grep -c '"@type":"FAQPage"'; curl -s "$H/white-label/faq/" | grep -c '"@type":"FAQPage"'
 curl -s "$H/sitemap.xml" | grep -oE '<loc>[^<]*</loc>' | grep -vc '/</loc>'   # 0
 ```
+
+### 2026-12-20 · seo-submit · docs
+
+- IndexNow: 87 addresses, 200
+- Google sitemap: sc-domain:docs.trizlink.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
