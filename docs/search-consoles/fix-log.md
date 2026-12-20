@@ -3,6 +3,23 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## The docs measured against the fleet checklist · 2026-12-20 · commit: see `git log -- docs/search-consoles/fix-log.md`
+
+Status: live proof pending.
+The checklist read 85 pages and found 21 open points. `seo/project.seo.json` holds the facts it compares the pages with;
+`seo/finish.mjs` runs inside `yarn build`, before `yarn seo:contract`.
+
+| What was wrong | What changed | Where |
+|---|---|---|
+| The home page had 490 words, no steps, no questions and no price | Start here, guides, what it costs and five questions, with the one-sentence definition first | `src/pages/index.tsx` |
+| No list of the other Zaions products, and nobody named as the developer | `/ecosystem/`, `/about-developer/`, and a row of products above the footer | `src/pages/`, `src/components/` |
+| 19 search titles too short or too long, 63 descriptions outside 140 to 160 characters | Rewritten. `title_meta` in front matter sets a search title apart from the page heading | `docs/**`, `src/theme/DocItem/Metadata/` |
+| Nine moving guides and the API page were thin | One more useful step in each guide; the API page now has uses, a first call and its limits | `docs/compare/`, `docs/features/api-access.md` |
+| Two FAQ answers said a QR code can't be downloaded. It can, as PNG or SVG | Corrected | `docs/guides/faq.md`, `docs/features/qr-codes.md` |
+| The 404 page allowed indexing; no article data, `llms-full.txt`, touch icon, manifest or `security.txt` | Added at build time | `seo/finish.mjs` |
+
+**Pending:** eight guides still carry 7 November facts, because those sites would not open on 20 December.
+
 ## Moving guides checked again, and footer link contrast · 2026-12-20 · commit: see `git log -- docs/search-consoles/fix-log.md`
 
 Status: live since 2026-12-20, commit `640069d`, gh-pages `19089161`. Seen at 1440 and 390; live pages match the build; IndexNow 200.

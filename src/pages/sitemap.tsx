@@ -15,7 +15,7 @@ export default function SitemapPage(): ReactNode {
   const what = posts > 0 ? 'documentation page and blog post' : 'documentation page';
   const sections = [...new Set(items.map((item) => item.category))].sort();
   return (
-    <Layout title="Sitemap: every page in these docs" description={`Every Trizlink ${what}, grouped by section so you can find one by eye: features, guides, the developer pages and the comparisons. XML at /sitemap.xml.`}>
+    <Layout title="Sitemap: every page in these docs" description={`Every Trizlink ${what}, grouped by section so you can find one by eye: features, guides, developer pages and comparisons. XML at /sitemap.xml.`}>
       <main className="container margin-vert--lg">
         <h1>Sitemap</h1>
         <p>

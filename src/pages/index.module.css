@@ -78,7 +78,7 @@
    claim is answered in the next breath rather than a paragraph later. */
 .heroLede {
   max-width: 44rem;
-  margin: 1.25rem auto 0;
+  margin: 1.25rem auto 1.75rem;
   font-size: 1.05rem;
   line-height: 1.65;
   opacity: 0.92;
@@ -113,7 +113,7 @@
 .steps li::before { content: counter(step) '. '; font-weight: 700; color: var(--ifm-color-primary); }
 .steps p { margin: .35rem 0 0; color: var(--ifm-color-emphasis-800); }
 .guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr)); gap: 0 2.5rem; margin: 0; padding: 0; list-style: none; }
-.guides li { display: grid; gap: .15rem; padding: .9rem 0; border-bottom: 1px solid var(--ifm-color-emphasis-200); }
+.guides li { display: flex; flex-direction: column; gap: .15rem; padding: .9rem 0; border-bottom: 1px solid var(--ifm-color-emphasis-200); }
 .guides a { font-weight: 600; }
 .guides span { color: var(--ifm-color-emphasis-800); }
 .questions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr)); gap: .5rem 2.5rem; }

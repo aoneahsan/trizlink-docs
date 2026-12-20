@@ -22,7 +22,7 @@ const UPDATED = { day: '2026-12-20', shown: '20 December 2026' } as const;
 
 const START: readonly { title: string; to: string; body: string }[] = [
   { title: 'Create your account', to: '/getting-started/create-account', body: 'Sign in with Google. A workspace is made for you, and no card is asked for.' },
-  { title: 'Make your first short link', to: '/getting-started/quick-start', body: 'Paste a long address, pick a short name for it, and copy the result. It takes about five minutes to do the whole tour.' },
+  { title: 'Make your first short link', to: '/getting-started/quick-start', body: 'Paste a long address, pick a short name for it, and copy the result. Allow five minutes.' },
   { title: 'Build a bio page', to: '/features/link-in-bio', body: 'Put the links people ask you for on one page and give that address to your profiles.' },
   { title: 'Read the first clicks', to: '/features/analytics', body: 'See the country, device, referrer and browser behind each visit, and what the numbers cannot tell you.' },
 ];
