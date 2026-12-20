@@ -3,7 +3,7 @@ title: "Moving from Metricool to Trizlink"
 description: "Metricool keeps posting and competitor reports; its paid-tier bio page moves to Trizlink's free one. Metricool's prices, dated."
 sidebar_label: "Metricool"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["metricool alternative", "move from metricool", trizlink]
 ---
 
@@ -24,7 +24,7 @@ Metricool is an analytics-led planner priced by brand, with a free plan and a li
 - **Scheduled posts, brands and connected accounts.**
 - **The approval step on its Advanced plan.**
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 Rows come from Metricool's pricing page as read that day. <a href="https://metricool.com" target="_blank" rel="noopener noreferrer nofollow">Check Metricool on its own site</a>. It did not state short links, team roles, an API, a calendar, AI captions, best-time suggestions or a phone app, so more than half our usual rows are not shown.
 

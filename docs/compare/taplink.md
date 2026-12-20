@@ -3,7 +3,7 @@ title: "Moving from Taplink to Trizlink"
 description: "Rebuild a Taplink page in Trizlink: timed blocks become a countdown, forms and pixels move. Taplink's prices and features, dated."
 sidebar_label: "Taplink"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["taplink alternative", "move from taplink", trizlink]
 ---
 
@@ -24,6 +24,8 @@ Taplink builds link-in-bio pages with a free tier and two yearly plans that add 
 - **Click analytics so far.**
 
 ## The facts, as of 7 November 2026 {#facts}
+
+Taplink's pricing page showed its questions but not its plan prices when we opened it on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
 
 Taplink's pricing page, read that day, is the source for each row. <a href="https://taplink.at" target="_blank" rel="noopener noreferrer nofollow">Check Taplink on its own site</a>. It did not mention short links, scheduled posts, team roles, email collection or a phone app, so those rows are not shown.
 

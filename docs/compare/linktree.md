@@ -3,7 +3,7 @@ title: "Moving from Linktree to Trizlink"
 description: "Rebuild a Linktree as a Trizlink bio page block by block, and what stays behind: sign-ups, sales and history. Linktree's prices, dated."
 sidebar_label: "Linktree"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["linktree alternative", "move from linktree", trizlink]
 ---
 
@@ -23,7 +23,7 @@ Linktree is the link-in-bio page most people have already tapped through, with p
 - **Products and sales.** Selling from the page is Linktree's; Trizlink's bio page has no store.
 - **Views and taps so far.** Your new page counts from its first view.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 Linktree's pricing and home pages, read that day, are the source for each row. Its pricing page notes that the price shown varies by region. <a href="https://linktr.ee" target="_blank" rel="noopener noreferrer nofollow">Check Linktree on its own site</a>. Those pages did not state custom domains, a contact form or a phone app, so those rows are left out.
 

@@ -3,7 +3,7 @@ title: "Moving from Planable to Trizlink"
 description: "Client sign-off stays in Planable. Set up one Trizlink workspace per client for links and bio pages. Planable's prices, dated."
 sidebar_label: "Planable"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["planable alternative", "move from planable", trizlink]
 ---
 
@@ -24,7 +24,7 @@ Planable is a collaboration-first planner priced per workspace and built around 
 - **Scheduled posts, accounts and history.** Nothing carries over.
 - **The analytics add-on and its best-time data.**
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 Rows come from Planable's pricing page as read that day. <a href="https://planable.io" target="_blank" rel="noopener noreferrer nofollow">Check Planable on its own site</a>. It did not state short links, a bio page, AI captions or a phone app, so those rows are not shown.
 

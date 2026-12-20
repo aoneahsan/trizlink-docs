@@ -3,7 +3,7 @@ title: "Moving from BL.INK to Trizlink"
 description: "Product labelling stays on BL.INK; marketing links can move to Trizlink. Which is which, how to import, and BL.INK's quote-only pricing, dated."
 sidebar_label: "BL.INK"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["bl.ink alternative", "move from bl.ink", trizlink]
 ---
 
@@ -24,6 +24,8 @@ BL.INK is an enterprise link and QR code manager, now part of Loftware and sold 
 - **History and domains.** Click history does not import, and a custom domain can be [verified](/features/custom-domains#not-live) here but not served.
 
 ## The facts, as of 7 November 2026 {#facts}
+
+On 20 December 2026 BL.INK's address forwarded to a Loftware product page that would not open for us, so these rows are still the ones read on 7 November 2026. Ask BL.INK or Loftware whether it is still sold under this name.
 
 BL.INK publishes no plan prices, so the price row says quote only, as its page did on that day. <a href="https://www.bl.ink" target="_blank" rel="noopener noreferrer nofollow">Check BL.INK on its own site</a>. Its pages confirmed short links, QR codes and an API. They did not state a bio page, scheduled posts, team roles, a free plan, custom domains, passwords, expiry, bulk import, a UTM builder or a phone app, so those rows are not shown.
 

@@ -3,7 +3,7 @@ title: "Moving from Rebrandly to Trizlink"
 description: "Bring Rebrandly links across with passwords and end dates intact, and rebuild the link gallery as a bio page. Rebrandly's prices, dated."
 sidebar_label: "Rebrandly"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["rebrandly alternative", "move from rebrandly", trizlink]
 ---
 
@@ -23,7 +23,7 @@ Rebrandly is a branded-link platform. It prices by links and QR codes a month, a
 - **QR codes already printed.** They encode Rebrandly addresses and keep working only while those do.
 - **Click history.** It does not import. Counting starts again on each new link.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 The rows come from Rebrandly's pricing page as it read that day, each with its link. <a href="https://www.rebrandly.com" target="_blank" rel="noopener noreferrer nofollow">Check Rebrandly on its own site</a>. That page said nothing about scheduled posts, bulk import, a UTM builder or a phone app, so those rows are not shown.
 

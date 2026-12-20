@@ -3,17 +3,17 @@ title: "Moving from Buffer to Trizlink"
 description: "Buffer keeps posting, because Trizlink's publishing is switched off. Move the Start Page and the links. Buffer's prices, dated."
 sidebar_label: "Buffer"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["buffer alternative", "move from buffer", trizlink]
 ---
 
-Buffer schedules posts and prices them per connected channel, with a free plan for three channels and a Team tier for approvals. It is the better fit if you want to pay for exactly the channels you use and drop one when a client leaves, or if approvals and a community inbox are must-haves today. Trizlink is for someone whose short links and bio page should be products in their own right, with their own reports, at one price for the workspace. [Trizlink and Buffer](https://trizlink.com/compare/buffer) goes further.
+Buffer schedules posts and prices them per connected channel, with a free plan for three channels and a Team tier for approvals. It is the better fit if you want to pay for exactly the channels you use and drop one when a client leaves, or if approvals and a community inbox are must-haves today. Trizlink is for someone whose Buffer Start Page needs a new home before Buffer takes it down, and who wants short links with their own reports beside it, at one price for the workspace. [Trizlink and Buffer](https://trizlink.com/compare/buffer) goes further.
 
 ## Next to Buffer, not instead of it {#steps}
 
 **Buffer keeps posting.** Trizlink's social publishing is built and switched off, so nothing you queue here goes out. [What is not live yet](/features/social-media#not-live) explains why. What moves today is the part of Buffer that was never really about posting.
 
-1. **Rebuild your Start Page as a [bio page](/features/link-in-bio).** On Buffer, a Start Page uses up one of your paid channels. Here it is a page with its own view counts; Free covers 30 of them.
+1. **Rebuild your Start Page as a [bio page](/features/link-in-bio), and do it before February.** Buffer is retiring Start Page: it stopped taking new ones on November 4, 2026, and says it will begin taking down pages that have not been moved on February 2, 2027. Here it is a page with its own view counts; Free covers 30 of them.
 2. **Stop letting Buffer shorten your links.** Make them in Trizlink instead, so each [short link](/features/short-links) records its own clicks, by country, device and referrer.
 3. **[Sign in](/getting-started/create-account) and draft posts in the [composer](/features/social-media#composer)** if you want to try it. Previews show where each network cuts the caption.
 4. **Paste the Trizlink links into the posts you schedule in Buffer.**
@@ -24,9 +24,9 @@ Buffer schedules posts and prices them per connected channel, with a free plan f
 - **Approvals.** Trizlink has no approval step before a post.
 - **TikTok, YouTube and Pinterest.** They cannot be connected here; see [platforms](/features/social-media#platforms).
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
-Buffer's pricing page, read that day, is the source for each row. <a href="https://buffer.com" target="_blank" rel="noopener noreferrer nofollow">Check Buffer on its own site</a>. It did not state best-time suggestions or a phone app, so those two rows are left out.
+Buffer's pricing page, read that day, is the source for each row but one: the link-in-bio row comes from Buffer's own notice that it is retiring Start Page. <a href="https://buffer.com" target="_blank" rel="noopener noreferrer nofollow">Check Buffer on its own site</a>. It did not state best-time suggestions or a phone app, so those two rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -37,7 +37,7 @@ Buffer's pricing page, read that day, is the source for each row. <a href="https
 | Feature | Trizlink | Buffer | Source |
 |---|---|---|---|
 | Short links with click reports | Yes | Yes (Shortens the links you share) | <a href="https://buffer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| A link-in-bio page | Yes | Yes (Start Page counts as a channel) | <a href="https://buffer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A link-in-bio page | Yes | Partly (Start Page is being retired: no new pages since November 4, 2026, and pages not moved come down from February 2, 2027) | <a href="https://buffer.com/resources/retiring-start-page/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://buffer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Team members with roles | Yes | Yes (Unlimited members on Team) | <a href="https://buffer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://buffer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |

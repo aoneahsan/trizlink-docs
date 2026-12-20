@@ -3,7 +3,7 @@ title: "Moving from YOURLS to Trizlink"
 description: "Pull links from your own YOURLS database into a Trizlink CSV, and keep the server up until traffic drops. YOURLS facts, dated."
 sidebar_label: "YOURLS"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["yourls alternative", "move from yourls", trizlink]
 ---
 
@@ -23,7 +23,7 @@ YOURLS is free, open-source software you install on your own server and domain. 
 - **Plugins.** Whatever you wrote for YOURLS has no equivalent here.
 - **Your click log.** It is in your database, and it stays there.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 YOURLS has no price list because it costs nothing; the rows below come from its own site as read that day. <a href="https://yourls.org" target="_blank" rel="noopener noreferrer nofollow">Check YOURLS on its own site</a>. Its pages did not state a bio page, scheduled posts, team roles, QR codes, passwords, expiry, bulk import, a UTM builder or a phone app. Plugins may add some of these, but the rows are left out because the site does not say so.
 

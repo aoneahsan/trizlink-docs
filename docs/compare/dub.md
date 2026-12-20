@@ -3,11 +3,11 @@ title: "Moving from Dub to Trizlink"
 description: "Keep Dub's partner payouts, move the other links through its API and a CSV, and switch your scripts to Trizlink's API. Dub's prices, dated."
 sidebar_label: "Dub"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["dub alternative", "move from dub", trizlink]
 ---
 
-Dub is a developer-first link platform, and its distinguishing part is partner and affiliate payouts tied to the links. A team running an affiliate programme through Dub, or building on its API with years of click retention, has no reason to leave. Trizlink is for the person who wants a free plan with a price visible before any trial ends, and a bio page and social drafts next to the links. [The comparison](https://trizlink.com/compare/dub) covers who each suits.
+Dub is a developer-first link platform, and its distinguishing part is partner and affiliate payouts tied to the links. A team running an affiliate programme through Dub, or building on its API with years of click retention, has no reason to leave. Trizlink is for the person whose links don't need the ninety dollars a month on Dub's pricing page, who would rather start free, and who wants a bio page and social drafts next to the links. [The comparison](https://trizlink.com/compare/dub) covers who each suits.
 
 ## Moving off Dub {#steps}
 
@@ -23,15 +23,15 @@ Dub is a developer-first link platform, and its distinguishing part is partner a
 - **Click history.** Dub's retention is its own; Trizlink keeps [90 days on Free, 365 on Pro, 730 on Team](/features/analytics#ranges), counted from the first click on the new link.
 - **Partner and affiliate data.** It has no place to land here.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 Each row comes from Dub's own pricing page as read that day. <a href="https://dub.co" target="_blank" rel="noopener noreferrer nofollow">Check Dub on its own site</a>. The page did not state a bio page, scheduled posts, a free plan, bulk import, a UTM builder or a phone app, so those rows are omitted.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
-| Business | Quote only |  | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Advanced | Quote only |  | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Enterprise | Quote only |  | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Business | $90 a month | As shown on its pricing page; 10K new links a month | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Advanced | $300 a month | As shown on its pricing page; 50K new links a month | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Enterprise | Quote only | Unlimited new links | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Dub | Source |
 |---|---|---|---|
@@ -43,4 +43,4 @@ Each row comes from Dub's own pricing page as read that day. <a href="https://du
 | Links that expire | Yes | Yes | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Public API | Yes | Yes | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Dub's plans run on trials; Trizlink's are priced on its [pricing section](https://trizlink.com/#pricing).
+Dub's paid plans start with a 14-day trial; Trizlink's free plan and prices are on its [pricing section](https://trizlink.com/#pricing).

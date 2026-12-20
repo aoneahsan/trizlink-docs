@@ -3,11 +3,11 @@ title: "Moving from Hootsuite to Trizlink"
 description: "Hootsuite keeps the inbox, listening and publishing; the link work and the seats that only made links can move. Prices, dated."
 sidebar_label: "Hootsuite"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["hootsuite alternative", "move from hootsuite", trizlink]
 ---
 
-Hootsuite is the large enterprise suite, priced per user, with inbox automation, listening and an AI assistant. A team running customer care from the inbox with automated routing, or tracking conversations across social, news and AI answers, needs what Hootsuite sells. If ninety-nine dollars a user a month is more than the work needs, and the bio page and short links should be first-class rather than a sub-feature, Trizlink is the smaller tool. [Trizlink and Hootsuite](https://trizlink.com/compare/hootsuite).
+Hootsuite is the large enterprise suite, priced per user, with inbox automation, listening and an AI assistant. A team running customer care from the inbox with automated routing, or tracking conversations across social, news and AI answers, needs what Hootsuite sells. If sixty-nine dollars a user a month is more than the work needs, and the bio page and short links should be first-class rather than a sub-feature, Trizlink is the smaller tool. [Trizlink and Hootsuite](https://trizlink.com/compare/hootsuite).
 
 ## Taking the links out of Hootsuite {#steps}
 
@@ -25,12 +25,13 @@ Hootsuite is the large enterprise suite, priced per user, with inbox automation,
 - **Approvals.** Trizlink has none.
 - **TikTok, YouTube and Pinterest.** Not connectable here.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 Each row comes from Hootsuite's plans page as read that day. <a href="https://www.hootsuite.com" target="_blank" rel="noopener noreferrer nofollow">Check Hootsuite on its own site</a>. It did not state a bio page, a free plan, an API, best-time suggestions or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
+| Essentials | $69 a month | Per user, billed annually; up to 5 social accounts | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Standard | $99 a month | Per user, billed annually; up to 10 social accounts | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Professional | $199 a month | Per user, billed annually; unlimited social accounts | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Advanced | $399 a month | Per user, billed annually; review and approve content | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |

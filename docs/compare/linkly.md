@@ -3,7 +3,7 @@ title: "Moving from Linkly to Trizlink"
 description: "Bring Linkly links across and rebuild their country and device rules by hand. Linkly's prices and features, dated."
 sidebar_label: "Linkly"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["linkly alternative", "move from linkly", trizlink]
 ---
 
@@ -23,7 +23,7 @@ Linkly tracks clicks, sells add-on packs for more clicks and links, and has a fl
 - **Linkly addresses and custom domains.** They resolve on Linkly; Trizlink cannot [serve your domain](/features/custom-domains#not-live) yet.
 - **The clicks counted so far.** History does not import.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 The rows come from Linkly's pricing page as it read that day. <a href="https://linklyhq.com" target="_blank" rel="noopener noreferrer nofollow">Check Linkly on its own site</a>. That page did not state a bio page, scheduled posts, team roles, bulk import or a phone app, so those rows are dropped.
 

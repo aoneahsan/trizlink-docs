@@ -3,7 +3,7 @@ title: "Moving from Later to Trizlink"
 description: "Keep posting from Later and move its bio page to Trizlink, with expiring links for offers. Later's prices and features, dated."
 sidebar_label: "Later"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["later alternative", "move from later", trizlink]
 ---
 
@@ -24,7 +24,7 @@ Later is a visual scheduler priced by social sets, with a link-in-bio page and b
 - **Affiliate links Later generated.** Keep them where they are paid out.
 - **Approvals on Growth.** Trizlink has no approval step.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 Rows come from Later's pricing page as read that day. <a href="https://later.com" target="_blank" rel="noopener noreferrer nofollow">Check Later on its own site</a>. It did not state short links, a free plan or an API, so those rows are dropped.
 

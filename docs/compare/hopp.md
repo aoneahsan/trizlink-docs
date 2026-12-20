@@ -3,7 +3,7 @@ title: "Moving from Hopp by Wix to Trizlink"
 description: "Move Hopp's shortener links by CSV first, then rebuild the page. Email marketing stays with Wix. Hopp's prices and features, dated."
 sidebar_label: "Hopp by Wix"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["hopp by wix alternative", "move from hopp by wix", trizlink]
 ---
 
@@ -24,6 +24,8 @@ Hopp is Wix's link-in-bio page, free to start, with forms, email marketing and a
 - **Short links on Hopp's domain, and your own domain.** Old links keep resolving there; Trizlink cannot [serve a custom domain](/features/custom-domains#not-live) yet.
 
 ## The facts, as of 7 November 2026 {#facts}
+
+Hopp's address now forwards to hopp.co, and its pricing page showed no text when we opened it on 20 December 2026, so these rows are still the ones read on 7 November 2026.
 
 Rows are from Hopp's plans page as read that day. <a href="https://www.hopp.bio" target="_blank" rel="noopener noreferrer nofollow">Check Hopp by Wix on its own site</a>. It did not state scheduled posts, team roles or a phone app, so those rows are omitted.
 

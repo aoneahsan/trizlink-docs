@@ -3,7 +3,7 @@ title: "Moving from Cuttly to Trizlink"
 description: "From Cuttly to Trizlink: export, map five roles onto four, keep your UTM tags and rebuild bio pages. Cuttly's prices and features, dated."
 sidebar_label: "Cuttly"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["cuttly alternative", "move from cuttly", trizlink]
 ---
 
@@ -23,7 +23,7 @@ Cuttly is a shortener with link-in-bio pages, team plans and a detailed feature 
 - **TRAI headers and the team chat.** Neither exists here.
 - **Click history.** It stays in Cuttly's reports.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 These rows come from Cuttly's pricing page as it stood that day. <a href="https://cutt.ly" target="_blank" rel="noopener noreferrer nofollow">Check Cuttly on its own site</a>. The page did not say whether Cuttly schedules social posts, puts passwords on links, expires links or has a phone app, so those rows are left out.
 

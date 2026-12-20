@@ -3,7 +3,7 @@ title: "Moving from Zoho Social to Trizlink"
 description: "Run Trizlink beside Zoho Social for links and a bio page, with UTM templates your CRM can rely on. Zoho Social's prices, dated."
 sidebar_label: "Zoho Social"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["zoho social alternative", "move from zoho social", trizlink]
 ---
 
@@ -25,6 +25,8 @@ Zoho Social is Zoho's scheduler, with a free tier, low annual prices and add-on 
 - **Approvals, if you use them.** Trizlink has no approval step.
 
 ## The facts, as of 7 November 2026 {#facts}
+
+Zoho Social's pricing page opened on 20 December 2026 without its plan prices, which a script fills in, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
 
 Each row comes from Zoho Social's pricing page as read that day. <a href="https://www.zoho.com/social/" target="_blank" rel="noopener noreferrer nofollow">Check Zoho Social on its own site</a>. It did not state short links, an API, approvals, a calendar, AI captions or best-time suggestions, so those rows are dropped.
 

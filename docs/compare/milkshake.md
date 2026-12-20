@@ -3,7 +3,7 @@ title: "Moving from Milkshake to Trizlink"
 description: "Turn a Milkshake site into one Trizlink bio page and keep sign-ups inside the product. Milkshake's prices and features, dated."
 sidebar_label: "Milkshake"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["milkshake alternative", "move from milkshake", trizlink]
 ---
 
@@ -23,7 +23,7 @@ Milkshake is a phone-first bio site builder with a free plan and three small mon
 - **Your Milkshake address, and a Pro+ custom domain.** Trizlink pages are on `trizlink.com`, and custom domains [do not serve yet](/features/custom-domains#not-live).
 - **The 30 days of history on Free.** Trizlink starts counting from the first view.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 Each row is from Milkshake's pricing page as it read that day. <a href="https://milkshake.app" target="_blank" rel="noopener noreferrer nofollow">Check Milkshake on its own site</a>. The page did not state short links, scheduled posts or team roles, so those rows are dropped.
 

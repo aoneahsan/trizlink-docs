@@ -3,7 +3,7 @@ title: "Moving from TinyURL to Trizlink"
 description: "Move the TinyURL links you still edit into Trizlink and leave the forgotten ones be. TinyURL's prices, and what its page did not say, dated."
 sidebar_label: "TinyURL"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["tinyurl alternative", "move from tinyurl", trizlink]
 ---
 
@@ -24,6 +24,8 @@ TinyURL is one of the oldest shorteners on the web, with paid tiers for branded 
 - **Old click counts.** New links count from their first click.
 
 ## The facts, as of 7 November 2026 {#facts}
+
+TinyURL's pricing page showed no plan text when we opened it on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
 
 TinyURL's pricing page, read that day, is the source for each row. <a href="https://tinyurl.com" target="_blank" rel="noopener noreferrer nofollow">Check TinyURL on its own site</a>. Most of what we compare was not on that page: nothing about a bio page, scheduled posts, team roles, a free plan, QR codes, passwords on links, an API, a UTM builder or a phone app. Those rows are left out rather than filled with guesses.
 

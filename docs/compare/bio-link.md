@@ -3,7 +3,7 @@ title: "Moving from Bio Link to Trizlink"
 description: "Rebuild a Bio Link page in Trizlink; the AI chat and collected emails stay behind. Bio Link's price and the rows its pages left out, dated."
 sidebar_label: "Bio Link"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["bio link alternative", "move from bio link", trizlink]
 ---
 
@@ -24,6 +24,8 @@ Bio Link is a bio page with one paid plan, and that plan adds an AI chat for vis
 - **Your custom domain.** Custom domains [do not serve here yet](/features/custom-domains#not-live).
 
 ## The facts, as of 7 November 2026 {#facts}
+
+Bio.link's site refused our request on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
 
 These rows come from Bio Link's home page as read that day. <a href="https://bio.link" target="_blank" rel="noopener noreferrer nofollow">Check Bio Link on its own site</a>. It did not state short links, scheduled posts, team roles, a free plan, a contact form or a phone app, so more than half of our usual rows are missing here.
 

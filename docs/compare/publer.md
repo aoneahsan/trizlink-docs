@@ -3,7 +3,7 @@ title: "Moving from Publer to Trizlink"
 description: "Publer keeps posting; rebuild Linkie as a Trizlink bio page you arrange yourself. Publer's prices and features, dated."
 sidebar_label: "Publer"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["publer alternative", "move from publer", trizlink]
 ---
 
@@ -24,7 +24,7 @@ Publer schedules posts priced by social accounts and members, with a free plan a
 - **Approvals for additional members.** Trizlink has none.
 - **Linkie's view history.**
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 Publer's pricing page, read that day, is behind each row. <a href="https://publer.com" target="_blank" rel="noopener noreferrer nofollow">Check Publer on its own site</a>. It did not state short links, an API, a calendar or a phone app, so those rows are left out.
 

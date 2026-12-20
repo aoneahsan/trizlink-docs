@@ -3,7 +3,7 @@ title: "Moving from Carrd to Trizlink"
 description: "When a Carrd site is really a bio page, rebuild it with Trizlink blocks; when it is a website, keep it. Carrd's prices, dated."
 sidebar_label: "Carrd"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["carrd alternative", "move from carrd", trizlink]
 ---
 
@@ -23,7 +23,7 @@ Carrd is a one-page site builder that many people use as a bio page, priced per 
 - **Search visibility.** A Trizlink bio page is [not prerendered](/features/link-in-bio#privacy), so a crawler that skips JavaScript sees little. If search traffic to that page matters, read that section before you switch.
 - **Your mailing-list subscribers.** They are with your provider, not with Carrd or Trizlink.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 These rows come from Carrd's Pro page as read that day. Carrd calls itself a one-page site builder, not a bio product. <a href="https://carrd.co" target="_blank" rel="noopener noreferrer nofollow">Check Carrd on its own site</a>. It did not state short links, scheduled posts, team roles, a free plan or a phone app, so those rows are left out.
 

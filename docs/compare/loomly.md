@@ -3,7 +3,7 @@ title: "Moving from Loomly to Trizlink"
 description: "Loomly keeps calendars and approvals; new links come from Trizlink, with expiry for time-limited posts. Loomly's prices, dated."
 sidebar_label: "Loomly"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["loomly alternative", "move from loomly", trizlink]
 ---
 
@@ -24,7 +24,7 @@ Loomly is a calendar-first planner with approval workflows, link shorteners and 
 - **Every scheduled post and its past performance.**
 - **Links its shorteners already made.**
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 The rows come from Loomly's pricing page as read that day. <a href="https://www.loomly.com" target="_blank" rel="noopener noreferrer nofollow">Check Loomly on its own site</a>. It did not state a bio page, a free plan, an API or a phone app, so those rows are dropped.
 

@@ -3,7 +3,7 @@ title: "Moving from Pillar to Trizlink"
 description: "Pillar keeps the store; Trizlink takes the links page and the contact form. Pillar's prices and the rows its page left out, dated."
 sidebar_label: "Pillar"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["pillar alternative", "move from pillar", trizlink]
 ---
 
@@ -23,15 +23,15 @@ Pillar is a creator storefront and media kit with a free tier and three monthly 
 - **The branded subscriber app.** Trizlink's [Android app](/getting-started/create-account) is for you, not for your audience.
 - **Your Entrepreneur custom domain.** Trizlink [cannot serve one yet](/features/custom-domains#not-live).
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 These rows are from Pillar's pricing page as read that day. <a href="https://pillar.io" target="_blank" rel="noopener noreferrer nofollow">Check Pillar on its own site</a>. It did not state short links, scheduled posts, team roles, email collection, a contact form or page analytics, so most of our usual rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
 | Free | $0 a month | The paid tiers list 'Everything in Free' | <a href="https://pillar.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Creator | $29 a month | The sign-up links carry an annual term; 5% seller fees | <a href="https://pillar.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Entrepreneur | $99 a month | Custom domain store; 0% seller fees | <a href="https://pillar.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Creator | $29 a month | On annual billing; $39 a month on monthly billing; 5% seller fees | <a href="https://pillar.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Entrepreneur | $99 a month | On annual billing; $129 a month on monthly billing; custom domain store; 0% seller fees | <a href="https://pillar.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Professional | $399 a month | A branded mobile app and push notifications | <a href="https://pillar.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Pillar | Source |

@@ -3,11 +3,11 @@ title: "Moving from Mixpost to Trizlink"
 description: "Mixpost stays on your server for posting; hand Trizlink the links and bio page you no longer want to host. Mixpost's prices, dated."
 sidebar_label: "Mixpost"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["mixpost alternative", "move from mixpost", trizlink]
 ---
 
-Mixpost is a self-hosted scheduler, with a free open-source Lite edition and one-time licences for the full version. If the data must stay on your own server and a one-time licence beats a subscription, or you want to white-label a scheduler and sell it on, Mixpost is the honest answer. Trizlink is for someone who does not want to run, update and secure a server, and who wants short links and a bio page beside the social drafts. [Trizlink and Mixpost](https://trizlink.com/compare/mixpost).
+Mixpost is a scheduler you can host yourself, free in its open-source Lite edition or on a one-time licence, or rent hosted from $29 a month. If the data must stay on your own server and a one-time licence beats a subscription, or you want to white-label a scheduler and sell it on, Mixpost is the honest answer. Trizlink is for someone who does not want to run, update and secure a server, and who wants short links and a bio page beside the social drafts. [Trizlink and Mixpost](https://trizlink.com/compare/mixpost).
 
 ## Mixpost stays on your server {#steps}
 
@@ -24,15 +24,16 @@ Mixpost is a self-hosted scheduler, with a free open-source Lite edition and one
 - **White-label setups.** Trizlink offers none.
 - **Scheduled posts and connected accounts.**
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 Rows come from Mixpost's pricing page as read that day. <a href="https://mixpost.app" target="_blank" rel="noopener noreferrer nofollow">Check Mixpost on its own site</a>. It did not state short links, a bio page, best-time suggestions or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
-| Lite | $0 a month | Free and open source, self-hosted; Facebook Pages, Mastodon and X | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Pro | $299 one time | One-time; 1 domain, 1 year of updates; all platforms, approval flow, API | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Enterprise | $1199 one time | One-time; for running it as a SaaS | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Lite | $0 a month | Free and open source, self-hosted | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pro | $299 one time | One-time, self-hosted; 1 domain, 1 year of updates | <a href="https://mixpost.app/self-hosted" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Enterprise | $1199 one time | One-time, self-hosted; for running it as a SaaS, with billing built in | <a href="https://mixpost.app/self-hosted" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Cloud Spark | $29 a month | Hosted by Mixpost; or $249 billed yearly; 1 user, 11 channels. Momentum is $49, Business $79 and Agency $149 a month | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Mixpost | Source |
 |---|---|---|---|
@@ -44,4 +45,4 @@ Rows come from Mixpost's pricing page as read that day. <a href="https://mixpost
 | A content calendar | Yes | Yes | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | AI drafts and captions | Yes | Yes (Pro) | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Trizlink is a hosted subscription; its prices are on the [pricing section](https://trizlink.com/#pricing).
+Trizlink is hosted only, with a free plan; its prices are on the [pricing section](https://trizlink.com/#pricing).

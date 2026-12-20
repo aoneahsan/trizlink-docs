@@ -61,6 +61,17 @@
 }
 
 /* ---------------------------------------------------------------------------
+ * Footer links. The footer is the same slate (#303846) in both themes, and the
+ * brand indigo (#6366f1) reads at 2.6:1 on it. These are lighter steps of that
+ * indigo: #a5b4fc is 5.9:1 on the slate, and the hover step #c7d2fe is 7.9:1.
+ * The copyright line takes the same colour through --ifm-footer-color.
+ * ------------------------------------------------------------------------- */
+.footer--dark {
+  --ifm-footer-link-color: #a5b4fc;
+  --ifm-footer-link-hover-color: #c7d2fe;
+}
+
+/* ---------------------------------------------------------------------------
  * Code block polish
  * ------------------------------------------------------------------------- */
 .theme-code-block {

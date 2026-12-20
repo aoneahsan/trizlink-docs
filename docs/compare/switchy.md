@@ -3,7 +3,7 @@ title: "Moving from Switchy to Trizlink"
 description: "Moving from Switchy starts with your pixels, and the redirect trade-off a pixel brings on Trizlink. Switchy's prices and features, dated."
 sidebar_label: "Switchy"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["switchy alternative", "move from switchy", trizlink]
 ---
 
@@ -24,6 +24,8 @@ Switchy customises links for social sharing and prices by tracked clicks, with r
 - **Click history.** New links start at zero.
 
 ## The facts, as of 7 November 2026 {#facts}
+
+Switchy's pricing page showed no plan text when we opened it on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
 
 Switchy's pricing page that day gave the prices and three of the features below, each linked. <a href="https://www.switchy.io" target="_blank" rel="noopener noreferrer nofollow">Check Switchy on its own site</a>. It said nothing about a bio page, scheduled posts, a free plan, QR codes, passwords, expiry, an API, bulk import, a UTM builder or a phone app, so those rows are not shown.
 

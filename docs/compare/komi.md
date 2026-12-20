@@ -3,11 +3,11 @@ title: "Moving from Komi to Trizlink"
 description: "Products and campaigns stay on Komi; the page, YouTube and Spotify blocks move to Trizlink. Komi's prices and features, dated."
 sidebar_label: "Komi"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 keywords: ["komi alternative", "move from komi", trizlink]
 ---
 
-Komi is a creator mini-site with a free Starter tier and a Pro tier for digital products and email campaigns. If you sell digital products at 0% fees and send campaigns from the same place, or YouTube, Spotify and Shopify embeds are the centre of your page, Komi fits. If you want the paid price on the page rather than behind a trial, with short links and social drafts beside the page, Trizlink fits. [Trizlink and Komi](https://trizlink.com/compare/komi).
+Komi is a creator mini-site with a free Starter tier and a Pro tier for digital products and email campaigns. If you sell digital products at 0% fees and send campaigns from the same place, or YouTube, Spotify and Shopify embeds are the centre of your page, Komi fits. If sixteen dollars a month is more than a bio page should cost you, and you want short links and social drafts beside the page, Trizlink fits. [Trizlink and Komi](https://trizlink.com/compare/komi).
 
 ## Komi to Trizlink {#steps}
 
@@ -23,14 +23,14 @@ Komi is a creator mini-site with a free Starter tier and a Pro tier for digital 
 - **Fan contacts it has collected.**
 - **A Pro custom domain.** Custom domains [cannot serve traffic on Trizlink yet](/features/custom-domains#not-live).
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 20 December 2026 {#facts}
 
 Rows come from Komi's pricing page as read that day. <a href="https://www.komi.io" target="_blank" rel="noopener noreferrer nofollow">Check Komi on its own site</a>. It did not mention short links, scheduled posts, team roles, a contact form or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
 | Starter | $0 a month | Free; unlimited content and affiliate links, fan contacts, analytics | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Pro | Quote only |  | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pro | $16 a month | On annual billing; $20 a month on monthly billing | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Komi | Source |
 |---|---|---|---|
@@ -40,4 +40,4 @@ Rows come from Komi's pricing page as read that day. <a href="https://www.komi.i
 | Collect emails on the page | Yes | Yes (Fan contacts on Starter, campaigns on Pro) | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Trizlink shows its paid prices without a trial, on the [pricing section](https://trizlink.com/#pricing).
+Trizlink starts free; its paid prices are on the [pricing section](https://trizlink.com/#pricing).
