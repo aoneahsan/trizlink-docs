@@ -1,6 +1,7 @@
 ---
 title: "Trizlink Access Keys: Scopes, Roles and Limits"
-description: "Make a workspace access key in Trizlink, choose what it may read, change or delete, see it again within ten minutes of signing in, and stay inside the rate limits."
+title_meta: "Access keys, scopes and limits"
+description: "Make a Trizlink access key for one workspace, choose what it may read, change or delete, see it again after signing in, and stay inside the rate limits."
 slug: /developers/access-keys
 sidebar_position: 2
 keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]

@@ -1,6 +1,6 @@
 ---
 title: "Moving from Dub to Trizlink"
-description: "Keep Dub's partner payouts, move the other links through its API and a CSV, and switch your scripts to Trizlink's API. Dub's prices, dated."
+description: "Keep Dub's partner payouts, move the other links through its API and a CSV, and switch your scripts to Trizlink's API. Dub's prices, with the date read."
 sidebar_label: "Dub"
 last_update:
   date: 2026-12-20

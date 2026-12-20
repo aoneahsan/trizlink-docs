@@ -1,6 +1,6 @@
 ---
 title: Update Trizlink when a release is ready
-description: Understand a normal release notice, an urgent update block and what the Update action means.
+description: "What to do when Trizlink says a new version is out: the normal notice you can put off, the urgent one that blocks the app, and what the Update button does."
 last_update:
   date: 2026-11-02
 keywords: [Trizlink updates, release notice, urgent release, update block]

@@ -354,12 +354,14 @@ const config: Config = {
           title: 'The Trizlink team',
           items: [
             { label: 'About the team', to: '/about/about-the-author' },
+            { label: 'About the developer', to: '/about-developer' },
+            { label: 'More from Zaions', to: '/ecosystem' },
             { label: 'Contact', href: `${APP_URL}/contact` },
             { label: 'support@trizlink.com', href: 'mailto:support@trizlink.com' },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Trizlink. Built with Docusaurus. Trizlink — trizlink.com.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Trizlink. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,

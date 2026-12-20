@@ -1,6 +1,6 @@
 ---
 title: "Moving from Mixpost to Trizlink"
-description: "Mixpost stays on your server for posting; hand Trizlink the links and bio page you no longer want to host. Mixpost's prices, dated."
+description: "Mixpost stays on your server for posting; hand Trizlink the links and bio page you no longer want to host. Mixpost's prices, with the date read."
 sidebar_label: "Mixpost"
 last_update:
   date: 2026-12-20

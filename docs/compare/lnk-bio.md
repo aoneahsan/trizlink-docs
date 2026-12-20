@@ -1,6 +1,6 @@
 ---
 title: "Moving from Lnk.Bio to Trizlink"
-description: "Keep Lnk.Bio for scheduled Instagram and TikTok posts and move the page to Trizlink. Lnk.Bio's prices and features, dated."
+description: "Keep Lnk.Bio for scheduled Instagram and TikTok posts and move the page to Trizlink. Lnk.Bio's prices and features, with sources and the day read."
 sidebar_label: "Lnk.Bio"
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: "Moving from Vista Social to Trizlink"
-description: "Vista Social keeps publishing; the Vista Page becomes a Trizlink bio page. Vista Social's prices and features, dated."
+description: "Vista Social keeps publishing; the Vista Page becomes a Trizlink bio page. Vista Social's prices and features, with sources and the day read."
 sidebar_label: "Vista Social"
 last_update:
   date: 2026-12-20
@@ -17,6 +17,8 @@ Vista Social is a profile-based planner with a link-in-bio page, approval workfl
 2. **[Sign in](/getting-started/create-account)** and invite the second person on the team as an admin or member.
 3. **Draft in the [composer](/features/social-media#composer)** if you want to see each network's preview, then copy the text to Vista Social to post.
 4. **Change your bio link** to the new page.
+
+Check the new page on a phone before you change the address in your bio. Most people who tap that address are holding one, and a block order that looks right on a laptop can push your main link below the first screen.
 
 ## What stays on Vista Social {#stays}
 

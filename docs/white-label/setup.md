@@ -1,6 +1,6 @@
 ---
 title: From payment to a running deployment
-description: "What happens after a Trizlink white-label payment, in order: the licence email and certificate, the setup of domain and branding, and the deployment with its licence file."
+description: "What happens after you pay for a Trizlink white-label licence: the email and certificate, your domain and branding, then deployment with a licence file."
 sidebar_label: Setup
 sidebar_position: 3
 last_update:

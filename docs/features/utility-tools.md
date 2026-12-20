@@ -1,6 +1,7 @@
 ---
 title: Utility tools
-description: A curated directory of 48 free browser tools hosted on ZTools, a separate product. Trizlink's own tools suite was retired in July 2026 and the directory replaced it.
+title_meta: "48 free browser tools"
+description: "A directory of 48 free browser tools on ZTools, a separate product from the same team. Trizlink's own tools were retired in July 2026 in favour of it."
 sidebar_position: 13
 keywords: [free online tools, ztools, pdf tools, image tools, json formatter, qr code generator, tools directory]
 ---

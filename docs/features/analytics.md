@@ -1,6 +1,7 @@
 ---
 title: Analytics
-description: Trizlink records one row per click with country, device, referrer and browser, stores no visitor IP address, and reports refused visits alongside successful ones.
+title_meta: "Click analytics without visitor IPs"
+description: "Trizlink records one row per click with country, device, referrer and browser. It stores no visitor IP address, and it reports the refused visits as well."
 sidebar_position: 4
 keywords: [click analytics, link analytics, referrer breakdown, country breakdown, unique clicks, analytics privacy]
 ---

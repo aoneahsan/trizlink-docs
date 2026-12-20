@@ -1,6 +1,7 @@
 ---
 title: Share a link
-description: Share your referral link from Referrals, copy a short link, and set the preview a social platform may show.
+title_meta: "Share a link and set its preview"
+description: "Copy a Trizlink short link, choose the title and picture a social app shows with it, and find your own referral link. Three kinds of sharing on one page."
 sidebar_position: 16
 last_update:
   date: 2026-10-31

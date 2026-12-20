@@ -1,6 +1,6 @@
 ---
 title: "Moving from Bio Link to Trizlink"
-description: "Rebuild a Bio Link page in Trizlink; the AI chat and collected emails stay behind. Bio Link's price and the rows its pages left out, dated."
+description: "Rebuild a Bio Link page in Trizlink; the AI chat and collected emails stay behind. Bio Link's price and the rows its pages left out, with the date read."
 sidebar_label: "Bio Link"
 last_update:
   date: 2026-12-20
@@ -16,6 +16,8 @@ Bio Link is a bio page with one paid plan, and that plan adds an AI chat for vis
 3. **Build the page.** Link, Heading and Text blocks cover most Bio Link pages. Add an Email collection block if you collected emails there.
 4. **Put a password on a page that should not be public.** A [password](/features/link-in-bio#privacy) is stored only as a hash and checked on the server.
 5. **[Publish](/features/link-in-bio#publishing)** and update your profile.
+
+Bio Link's view counts don't come across. Write down last month's number before you switch, or you'll have nothing to compare the new page with.
 
 ## What stays on Bio Link {#stays}
 

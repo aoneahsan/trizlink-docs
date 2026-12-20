@@ -1,6 +1,6 @@
 ---
 title: "Moving from Hopp by Wix to Trizlink"
-description: "Move Hopp's shortener links by CSV first, then rebuild the page. Email marketing stays with Wix. Hopp's prices and features, dated."
+description: "Move Hopp's shortener links by CSV first, then rebuild the page. Email marketing stays with Wix. Hopp's prices and features, with the date read."
 sidebar_label: "Hopp by Wix"
 last_update:
   date: 2026-12-20

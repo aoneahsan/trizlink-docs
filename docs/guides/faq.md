@@ -1,6 +1,6 @@
 ---
 title: Frequently asked questions
-description: Short answers to what people actually ask about Trizlink — plans, sign-in, custom domains, the missing browser extension, AI metering, the API and what happened to old links.
+description: "Short answers about Trizlink: what Free includes, signing in, custom domains, the missing browser extension, AI limits, the API and where old links went."
 sidebar_position: 1
 keywords:
   - trizlink faq
@@ -94,8 +94,8 @@ protects against forwarding, and requiring sign-in protects against anyone with 
 
 ### Can I download a link's QR code?
 
-**No.** The code is drawn as an SVG in the page; save it through your browser or screenshot it. The only
-control is the error-correction level. See [QR codes](../features/qr-codes.md).
+Yes, as a PNG for print or an SVG that scales to any size. The only control is the error-correction level. See
+[QR codes](../features/qr-codes.md#download).
 
 ### How many bio page templates are there?
 

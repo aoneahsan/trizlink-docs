@@ -1,6 +1,6 @@
 ---
 title: Link organisation
-description: Folders, labels and collections are three different structures in Trizlink, not three names for one. Plus CSV import of up to 5,000 rows, parsed in your browser.
+description: "Folders, labels and collections do three different jobs in Trizlink. When to use each one, and how to import up to 5,000 links from a CSV in your browser."
 sidebar_position: 6
 keywords: [link folders, link labels, link collections, csv import, bulk import links, export links csv, filter links]
 ---

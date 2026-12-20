@@ -1,6 +1,6 @@
 ---
 title: "Moving from Pallyy to Trizlink"
-description: "Pallyy keeps posting and client approvals; each client's bio page moves to its own Trizlink workspace. Pallyy's prices, dated."
+description: "Pallyy keeps posting and client approvals; each client's bio page moves to its own Trizlink workspace. Pallyy's prices, dated, with sources."
 sidebar_label: "Pallyy"
 last_update:
   date: 2026-12-20
@@ -17,6 +17,8 @@ Pallyy schedules by social set, with a free plan, client approvals and link-in-b
 2. **[Sign in](/getting-started/create-account)** and invite the agency's three users.
 3. **Duplicate a finished page** for the next client; the copy is a draft with all its blocks.
 4. **Give each client a viewer seat** so they can read their own click reports.
+
+Tell the client the day you change the address in their bio. Their new report starts at zero that morning, and an agency that says so first avoids a worried message by lunchtime.
 
 ## What stays on Pallyy {#stays}
 

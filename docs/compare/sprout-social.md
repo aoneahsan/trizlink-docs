@@ -1,6 +1,6 @@
 ---
 title: "Moving from Sprout Social to Trizlink"
-description: "Sprout Social keeps publishing and reports; link-making moves to a Trizlink workspace. Sprout's per-seat prices, dated."
+description: "Sprout Social keeps publishing and reports; link-making moves to a Trizlink workspace. Sprout's per-seat prices, with sources and the day read."
 sidebar_label: "Sprout Social"
 last_update:
   date: 2026-12-20
@@ -17,6 +17,8 @@ Sprout Social is a per-seat enterprise platform, with reporting, listening add-o
 2. **[Open a Trizlink workspace](/getting-started/create-account)** and [invite](/features/workspaces-and-teams#inviting) them with the member role.
 3. **Make campaign links and a bio page here.** Clicks are reported by country, device, referrer and browser in [analytics](/features/analytics#breakdowns).
 4. **Let a [webhook](/features/tracking-and-utm#webhooks) tell your own systems when something happens,** if your reporting lives elsewhere.
+
+Start with one campaign that ends on a fixed date. You'll have a finished click report to judge, and nothing to undo if the team prefers Sprout.
 
 ## What stays on Sprout Social {#stays}
 

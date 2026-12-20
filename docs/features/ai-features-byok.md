@@ -1,6 +1,7 @@
 ---
 title: AI assistance
-description: Trizlink's AI runs on our credit at your plan's level, with monthly AI and voice allowances on every plan; your own Anthropic or OpenAI key lifts both, Free included.
+title_meta: "AI suggestions with your own key"
+description: "What Trizlink's AI suggests and what it costs: a monthly allowance on every plan, and your own Anthropic or OpenAI key to lift it, the Free plan included."
 sidebar_position: 11
 keywords: [ai requests, bring your own key, byok, openai key, anthropic key, ai allowance, ai settings]
 last_update:

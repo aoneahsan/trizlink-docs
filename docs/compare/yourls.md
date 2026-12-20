@@ -1,6 +1,6 @@
 ---
 title: "Moving from YOURLS to Trizlink"
-description: "Pull links from your own YOURLS database into a Trizlink CSV, and keep the server up until traffic drops. YOURLS facts, dated."
+description: "Pull links from your own YOURLS database into a Trizlink CSV, and keep the server up until traffic drops. YOURLS facts, dated, with sources."
 sidebar_label: "YOURLS"
 last_update:
   date: 2026-12-20

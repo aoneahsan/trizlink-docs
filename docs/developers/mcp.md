@@ -1,5 +1,6 @@
 ---
 title: "Connect Claude, ChatGPT, Claude Code or Cursor to Trizlink"
+title_meta: "Connect Claude, ChatGPT or Cursor"
 description: "Connect an AI assistant to a Trizlink workspace through MCP: the address, the steps per assistant, what the approval page asks, and how deletes wait for you."
 slug: /developers/assistants
 sidebar_position: 4

@@ -1,6 +1,6 @@
 ---
 title: "Moving from Buffer to Trizlink"
-description: "Buffer keeps posting, because Trizlink's publishing is switched off. Move the Start Page and the links. Buffer's prices, dated."
+description: "Buffer keeps posting, because Trizlink's publishing is switched off. Move the Start Page and the links. Buffer's prices, with the date read."
 sidebar_label: "Buffer"
 last_update:
   date: 2026-12-20

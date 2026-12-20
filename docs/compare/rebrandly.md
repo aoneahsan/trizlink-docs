@@ -1,6 +1,6 @@
 ---
 title: "Moving from Rebrandly to Trizlink"
-description: "Bring Rebrandly links across with passwords and end dates intact, and rebuild the link gallery as a bio page. Rebrandly's prices, dated."
+description: "Bring Rebrandly links across with passwords and end dates intact, and rebuild the link gallery as a bio page. Rebrandly's prices, with the date read."
 sidebar_label: "Rebrandly"
 last_update:
   date: 2026-12-20

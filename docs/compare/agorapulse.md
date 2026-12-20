@@ -1,6 +1,6 @@
 ---
 title: "Moving from Agorapulse to Trizlink"
-description: "Agorapulse keeps the inbox and publishing; the link-in-bio and protected links move to Trizlink. Agorapulse's prices, dated."
+description: "Agorapulse keeps the inbox and publishing; the link-in-bio and protected links move to Trizlink. Agorapulse's prices, each dated and sourced."
 sidebar_label: "Agorapulse"
 last_update:
   date: 2026-12-20

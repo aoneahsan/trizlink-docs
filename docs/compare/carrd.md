@@ -1,6 +1,6 @@
 ---
 title: "Moving from Carrd to Trizlink"
-description: "When a Carrd site is really a bio page, rebuild it with Trizlink blocks; when it is a website, keep it. Carrd's prices, dated."
+description: "When a Carrd site is really a bio page, rebuild it with Trizlink blocks; when it is a website, keep it. Carrd's prices, dated, with sources."
 sidebar_label: "Carrd"
 last_update:
   date: 2026-12-20

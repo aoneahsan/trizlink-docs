@@ -104,3 +104,17 @@
 .also { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1rem; margin: 1.25rem 0 0; position: relative; }
 .also a { color: inherit; text-decoration: underline; min-height: 2.75rem; display: inline-flex; align-items: center; }
 .also span { opacity: .85; }
+
+/* Start here, guides, plans and questions (2026-12-20). */
+.section { padding: 3rem 0 1rem; }
+.sectionTitle { font-size: 1.6rem; margin-bottom: 1.25rem; }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 1.25rem 2rem; margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.steps li { counter-increment: step; padding-top: .9rem; border-top: 3px solid var(--ifm-color-primary); }
+.steps li::before { content: counter(step) '. '; font-weight: 700; color: var(--ifm-color-primary); }
+.steps p { margin: .35rem 0 0; color: var(--ifm-color-emphasis-800); }
+.guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr)); gap: 0 2.5rem; margin: 0; padding: 0; list-style: none; }
+.guides li { display: grid; gap: .15rem; padding: .9rem 0; border-bottom: 1px solid var(--ifm-color-emphasis-200); }
+.guides a { font-weight: 600; }
+.guides span { color: var(--ifm-color-emphasis-800); }
+.questions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr)); gap: .5rem 2.5rem; }
+.questions h3 { font-size: 1.05rem; margin-bottom: .35rem; }

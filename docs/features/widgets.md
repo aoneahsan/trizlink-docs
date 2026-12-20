@@ -1,6 +1,7 @@
 ---
 title: Widgets
-description: Embed a Trizlink link, bio page or collection on any site in four shapes — inline, button, popup or QR — with a snippet generated from the widget rather than stored.
+title_meta: "Put a link or bio page on a site"
+description: "Embed a Trizlink link, bio page or collection on any site as an inline card, a button, a popup or a QR code, using a snippet you copy from the app once."
 sidebar_position: 10
 keywords: [embed widget, iframe embed, embed short link, embed bio page, popup widget, qr widget, embed snippet]
 ---

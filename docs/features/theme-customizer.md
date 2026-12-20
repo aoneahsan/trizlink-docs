@@ -1,5 +1,6 @@
 ---
 title: Theme control
+title_meta: "Change the theme and text size"
 description: One panel, nine appearance axes, applied before the first paint from a single registry. Preferences are held on the device rather than synced to your account.
 sidebar_position: 15
 keywords: [theme control, dark mode, appearance settings, colour palette, ui density, reduced motion]

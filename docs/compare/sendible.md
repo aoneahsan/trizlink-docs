@@ -1,6 +1,6 @@
 ---
 title: "Moving from Sendible to Trizlink"
-description: "Sendible keeps scheduling; each client gets a Trizlink workspace for links and bio pages. Sendible's prices and features, dated."
+description: "Sendible keeps scheduling; each client gets a Trizlink workspace for links and bio pages. Sendible's prices and features, with the date read."
 sidebar_label: "Sendible"
 last_update:
   date: 2026-12-20
@@ -17,6 +17,8 @@ Sendible is an agency scheduler priced by social profiles, with unlimited users 
 2. **[Sign in](/getting-started/create-account) and invite your staff** per workspace. Clients who should only read get the viewer role; there is no client role beyond that.
 3. **Build each client's bio page and campaign links there.**
 4. **Use those links in the posts you schedule in Sendible.**
+
+Try it with one client first. A workspace holds its own links, domains, members and pages, so a trial client touches nobody else's. Free includes five workspaces, which covers one test and the four clients you'd move next; Pro allows 25 and Team 100. If that client's links have run in Trizlink for a month without a question, move the rest.
 
 ## What stays on Sendible {#stays}
 

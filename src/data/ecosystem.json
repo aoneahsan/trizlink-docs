@@ -1,0 +1,197 @@
+{
+  "sourceCommit": "e74207a",
+  "products": [
+    {
+      "id": "rentparty",
+      "name": "Rent Party",
+      "url": "https://rentparty.aoneahsan.com",
+      "main": true,
+      "group": "web",
+      "line": "A property-trading game you can pause: one phone passed around, the computer, or an online room."
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "url": "https://lifewell.aoneahsan.com",
+      "main": true,
+      "group": "web",
+      "line": "A page for each person who matters, a family tree, and the photos and notes that go with them."
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "url": "https://nativeupdate.aoneahsan.com",
+      "main": true,
+      "group": "code",
+      "line": "Sends Capacitor app updates over the air, with store-update and review prompts."
+    },
+    {
+      "id": "aoneahsan-portfolio",
+      "name": "Ahsan Mahmood",
+      "url": "https://aoneahsan.com",
+      "main": true,
+      "group": "web",
+      "line": "The portfolio of the developer behind these products, and how to hire him."
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "url": "https://labflow.aoneahsan.com",
+      "main": true,
+      "group": "web",
+      "line": "Runs a diagnostic lab: patients, orders, samples, results and billing."
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "url": "https://vcpeai.aoneahsan.com",
+      "main": true,
+      "group": "desktop",
+      "line": "A browser extension that adds speed, A–B loop, audio boost and screenshots to any HTML5 video."
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "url": "https://ztools.zaions.com",
+      "main": true,
+      "group": "web",
+      "line": "Formatters, converters, encoders and generators in one place."
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "url": "https://windowsweep.aoneahsan.com",
+      "main": true,
+      "group": "desktop",
+      "line": "Cleans up a Windows PC, and names every path before it touches one."
+    },
+    {
+      "id": "achat",
+      "name": "AchatAI",
+      "url": "https://achat.aoneahsan.com",
+      "main": true,
+      "group": "web",
+      "line": "Messaging for the people you choose, without giving out a phone number."
+    },
+    {
+      "id": "clearhire",
+      "name": "ClearHire",
+      "url": "https://clearhire.aoneahsan.com",
+      "main": true,
+      "group": "web",
+      "line": "A resume builder and career tools, with work history a past employer can confirm."
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "url": "https://netcage.aoneahsan.com",
+      "main": true,
+      "group": "phone",
+      "line": "Cuts Wi-Fi or mobile data for the Android apps you pick, and leaves the rest online."
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "url": "https://habitforge.aoneahsan.com",
+      "main": true,
+      "group": "web",
+      "line": "A habit tracker that draws your consistency as a rope."
+    },
+    {
+      "id": "empora",
+      "name": "Empora",
+      "url": "https://empora.aoneahsan.com",
+      "main": true,
+      "group": "web",
+      "line": "WooCommerce store modules in one WordPress plugin. Switch on the ones you need."
+    },
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "url": "https://callvault.aoneahsan.com",
+      "main": true,
+      "group": "phone",
+      "line": "Records calls on Android, with playback, search and notes."
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "url": "https://pregnancypal.aoneahsan.com",
+      "main": true,
+      "group": "web",
+      "line": "Week-by-week pregnancy tracking, with symptoms, kicks and visits in one log."
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "url": "https://tilawah.aoneahsan.com",
+      "main": true,
+      "group": "web",
+      "line": "Recorded Tajweed and Tafseer lessons, and live one-on-one recitation sessions."
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "url": "https://macleanup.aoneahsan.com",
+      "main": true,
+      "group": "desktop",
+      "line": "Cleans up a Mac section by section, with a dry run that deletes nothing."
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "url": "https://linux-cleanup.aoneahsan.com",
+      "main": true,
+      "group": "desktop",
+      "line": "Shows which Linux caches can go before anything is removed."
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "url": "https://waylock.aoneahsan.com",
+      "main": true,
+      "group": "phone",
+      "line": "An Android route planner that puts your stops in order. In internal testing."
+    },
+    {
+      "id": "capacitor-auth-manager",
+      "name": "Capacitor Auth Manager",
+      "url": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "main": false,
+      "group": "code",
+      "line": "One Google sign-in call for Capacitor apps on the web, Android and iOS."
+    },
+    {
+      "id": "eatthis",
+      "name": "Eat This",
+      "url": "https://eatthis.aoneahsan.com",
+      "main": false,
+      "group": "phone",
+      "line": "Finds food by nutrient, feeling or time of day."
+    },
+    {
+      "id": "smsapp",
+      "name": "SMS App",
+      "url": "https://smsapp.aoneahsan.com",
+      "main": false,
+      "group": "phone",
+      "line": "Sends one text to many Pakistani mobile numbers from your own Android phone."
+    },
+    {
+      "id": "slackvault",
+      "name": "SlackVault",
+      "url": "https://slackvault.aoneahsan.com",
+      "main": false,
+      "group": "web",
+      "line": "Copies the Slack messages your plan still returns into a project your team owns."
+    },
+    {
+      "id": "strata-storage",
+      "name": "Strata Storage",
+      "url": "https://stratastorage.aoneahsan.com",
+      "main": false,
+      "group": "code",
+      "line": "One storage API over localStorage, IndexedDB, cookies and native storage."
+    }
+  ]
+}

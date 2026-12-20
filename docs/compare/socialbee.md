@@ -1,6 +1,6 @@
 ---
 title: "Moving from SocialBee to Trizlink"
-description: "Keep SocialBee's recycling categories and give each evergreen post a Trizlink short link. SocialBee's prices, dated."
+description: "Keep SocialBee's recycling categories and give each evergreen post a Trizlink short link. SocialBee's prices, with sources and the day read."
 sidebar_label: "SocialBee"
 last_update:
   date: 2026-12-20

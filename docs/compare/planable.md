@@ -1,6 +1,6 @@
 ---
 title: "Moving from Planable to Trizlink"
-description: "Client sign-off stays in Planable. Set up one Trizlink workspace per client for links and bio pages. Planable's prices, dated."
+description: "Client sign-off stays in Planable. Set up one Trizlink workspace per client for links and bio pages. Planable's prices, dated, with sources."
 sidebar_label: "Planable"
 last_update:
   date: 2026-12-20

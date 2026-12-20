@@ -1,6 +1,6 @@
 ---
 title: "Moving from Taplink to Trizlink"
-description: "Rebuild a Taplink page in Trizlink: timed blocks become a countdown, forms and pixels move. Taplink's prices and features, dated."
+description: "Rebuild a Taplink page in Trizlink: timed blocks become a countdown, forms and pixels move. Taplink's prices and features, with the date read."
 sidebar_label: "Taplink"
 last_update:
   date: 2026-12-20

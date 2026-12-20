@@ -1,6 +1,6 @@
 ---
 title: "Moving from Linkly to Trizlink"
-description: "Bring Linkly links across and rebuild their country and device rules by hand. Linkly's prices and features, dated."
+description: "Bring Linkly links across and rebuild their country and device rules by hand. Linkly's prices and features, each with its source and the day it was read."
 sidebar_label: "Linkly"
 last_update:
   date: 2026-12-20

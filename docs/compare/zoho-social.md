@@ -1,6 +1,6 @@
 ---
 title: "Moving from Zoho Social to Trizlink"
-description: "Run Trizlink beside Zoho Social for links and a bio page, with UTM templates your CRM can rely on. Zoho Social's prices, dated."
+description: "Run Trizlink beside Zoho Social for links and a bio page, with UTM templates your CRM can rely on. Zoho Social's prices, with the date read."
 sidebar_label: "Zoho Social"
 last_update:
   date: 2026-12-20

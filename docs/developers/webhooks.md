@@ -1,6 +1,7 @@
 ---
 title: "Trizlink Webhooks: Events, Signatures and Retries"
-description: "Trizlink posts to your server when links, bio pages, domains and members change, signed with Standard Webhooks, retried for a day and paused only after five failing days."
+title_meta: "Webhooks: events and signatures"
+description: "Trizlink posts to your server when links, bio pages, domains and members change. Each call is signed, retried for a day and paused after five failing days."
 slug: /developers/webhooks
 sidebar_position: 5
 keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]

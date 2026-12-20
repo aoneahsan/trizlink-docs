@@ -1,6 +1,6 @@
 ---
 title: "Moving from Later to Trizlink"
-description: "Keep posting from Later and move its bio page to Trizlink, with expiring links for offers. Later's prices and features, dated."
+description: "Keep posting from Later and move its bio page to Trizlink, with expiring links for offers. Later's prices and features, dated, with sources."
 sidebar_label: "Later"
 last_update:
   date: 2026-12-20

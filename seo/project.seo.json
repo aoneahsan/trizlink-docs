@@ -1,0 +1,165 @@
+{
+  "id": "trizlink",
+  "name": "Trizlink",
+  "alternateNames": [],
+  "kind": "product",
+  "tagline": "Publish everywhere. Measure it in one place.",
+  "definition": "Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages and click reports in one workspace.",
+  "description": "Trizlink is a link management platform for creators, marketers and small teams: short links, bio pages and click reports in one place. Free on web and Android.",
+  "primaryKeyword": "link management platform",
+  "secondaryKeywords": [
+    "short links",
+    "link in bio",
+    "url shortener",
+    "qr code for a link",
+    "link click tracking",
+    "utm builder"
+  ],
+  "audience": "Creators, marketers and small teams who share links and want to know which ones were clicked.",
+  "category": "BusinessApplication",
+  "platforms": [
+    "Web",
+    "Android"
+  ],
+  "pages": {
+    "pricing": "/#pricing",
+    "features": "/#pillars",
+    "download": "/apps",
+    "about": "/about",
+    "aboutDeveloper": "/about-developer",
+    "ecosystem": "/ecosystem",
+    "changelog": "https://docs.trizlink.com/about/changelog/",
+    "compare": "/compare",
+    "faq": "/#faq"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "1,000 short links, 30 bio pages, 50,000 tracked clicks a month, 90 days of history"
+    },
+    {
+      "name": "Pro",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "the Pro limits on trizlink.com/pricing.md"
+    },
+    {
+      "name": "Team",
+      "price": 8.99,
+      "currency": "USD",
+      "unit": "seat a month, from 3 seats",
+      "includes": "teams and the workspace audit log"
+    }
+  ],
+  "releaseDate": "2026-08-31",
+  "version": "2.19.1",
+  "themeColor": "#0b0f1a",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://zaions.com"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/icon-512.png",
+    "og": "/og/og-home.png",
+    "screenshots": [
+      "/walkthrough/links-1440.webp",
+      "/walkthrough/bio-1440.webp",
+      "/walkthrough/analytics-1440.webp"
+    ]
+  },
+  "alternatives": [
+    {
+      "name": "Bitly",
+      "comparePath": "/compare/bitly",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Linktree",
+      "comparePath": "/compare/linktree",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Buffer",
+      "comparePath": "/compare/buffer",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Short.io",
+      "comparePath": "/compare/short-io",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Rebrandly",
+      "comparePath": "/compare/rebrandly",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Dub",
+      "comparePath": "/compare/dub",
+      "factsCheckedOn": "2026-12-20"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Price",
+      "value": "Free; Pro $9.99 a month; Team $8.99 a seat a month, from 3 seats",
+      "source": "/pricing.md",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "label": "Platforms",
+      "value": "Web and Android",
+      "source": "/apps",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "label": "Social publishing",
+      "value": "built and switched off",
+      "source": "https://docs.trizlink.com/features/social-media/",
+      "checkedOn": "2026-12-20"
+    }
+  ],
+  "related": [
+    "ztools",
+    "native-update",
+    "clearhire"
+  ],
+  "retired": [],
+  "privatePaths": [
+    "/dashboard",
+    "/auth",
+    "/oauth"
+  ],
+  "locales": [
+    "en"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://trizlink.com",
+      "indexNowKey": "c877a0163edd12c76f92e35ee7d3c1d2",
+      "touchIcon": "/icons/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://docs.trizlink.com",
+      "indexNowKey": "5ec21df431ff3d1dbf8dd7052aad9671",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-20"
+}

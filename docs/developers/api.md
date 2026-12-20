@@ -1,6 +1,6 @@
 ---
 title: "The Trizlink API"
-description: "Trizlink's REST API: the base address, the OpenAPI 3.1 file, its resources, workspace scoping and cursor pagination."
+description: "Trizlink's REST API: the base address, a first request, the OpenAPI 3.1 file, what each resource can do, workspace scoping and paging through results."
 slug: /developers/api-reference
 sidebar_position: 3
 keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]

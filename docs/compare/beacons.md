@@ -1,6 +1,6 @@
 ---
 title: "Moving from Beacons to Trizlink"
-description: "Keep the Beacons store and media kit, move the plain links and forms to a Trizlink bio page. Beacons' prices and features, dated."
+description: "Keep the Beacons store and media kit, move the plain links and forms to a Trizlink bio page. Beacons' prices and features, with the date read."
 sidebar_label: "Beacons"
 last_update:
   date: 2026-12-20

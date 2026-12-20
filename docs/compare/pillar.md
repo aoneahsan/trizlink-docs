@@ -1,6 +1,6 @@
 ---
 title: "Moving from Pillar to Trizlink"
-description: "Pillar keeps the store; Trizlink takes the links page and the contact form. Pillar's prices and the rows its page left out, dated."
+description: "Pillar keeps the store; Trizlink takes the links page and the contact form. Pillar's prices and the rows its page left out, with the date read."
 sidebar_label: "Pillar"
 last_update:
   date: 2026-12-20

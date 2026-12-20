@@ -1,6 +1,6 @@
 ---
 title: "Trizlink for developers"
-description: "Use Trizlink from a script, an AI assistant, another app or your calendar: one API, one assistant connection, signed webhooks and two-step sign-in, per workspace, on every plan."
+description: "Use Trizlink from a script, an AI assistant, another app or your calendar: an API, an MCP connection, signed webhooks and two-step sign-in, on every plan."
 slug: /developers
 sidebar_position: 1
 keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]

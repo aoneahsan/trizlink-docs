@@ -1,6 +1,6 @@
 ---
 title: Tracking and UTM
-description: Attach tracking pixels to Trizlink links, save UTM templates, receive webhooks on ten link and workspace events, and record conversions with a beacon that stores no visitor address.
+description: "Add tracking pixels to Trizlink links, save UTM templates, get webhooks on ten events and record conversions without storing a single visitor address."
 sidebar_position: 7
 keywords: [tracking pixel, utm template, campaign tags, webhook events, conversion beacon, meta pixel, google analytics 4]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Moving from Linktree to Trizlink"
-description: "Rebuild a Linktree as a Trizlink bio page block by block, and what stays behind: sign-ups, sales and history. Linktree's prices, dated."
+description: "Rebuild a Linktree as a Trizlink bio page block by block, and what stays behind: sign-ups, sales and history. Linktree's prices, with the date read."
 sidebar_label: "Linktree"
 last_update:
   date: 2026-12-20

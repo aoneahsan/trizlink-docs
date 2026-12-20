@@ -1,6 +1,7 @@
 ---
 title: Changelog
-description: Notable changes to Trizlink and to this documentation site, latest first. Version 2.13.0 rebuilt the product on a new database and did not carry old data across.
+title_meta: "Changelog: what changed in Trizlink"
+description: "Every notable change to Trizlink and to these docs, newest first. Version 2.13.0 rebuilt the product on a new database and left the old data behind."
 sidebar_position: 2
 keywords:
   - trizlink changelog

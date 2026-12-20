@@ -1,6 +1,6 @@
 ---
 title: Publish a Trizlink release
-description: Choose the platform, channel, version and severity that control when people must update Trizlink.
+description: "For Trizlink admins: choose the platform, channel, version and severity of a release, and decide when people are told to update and when they have to."
 last_update:
   date: 2026-10-31
 keywords: [Trizlink releases, publish a release, superadmin, app updates]

@@ -1,5 +1,6 @@
 ---
 title: Quick start
+title_meta: "Quick start: your first short link"
 description: Create your first Trizlink short link, draw its QR code, publish a bio page and read the click breakdowns, with the limits of each step stated as you go.
 sidebar_position: 2
 keywords:

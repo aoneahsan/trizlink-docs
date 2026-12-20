@@ -1,6 +1,6 @@
 ---
 title: "Moving from Milkshake to Trizlink"
-description: "Turn a Milkshake site into one Trizlink bio page and keep sign-ups inside the product. Milkshake's prices and features, dated."
+description: "Turn a Milkshake site into one Trizlink bio page and keep sign-ups inside the product. Milkshake's prices and features, dated, with sources."
 sidebar_label: "Milkshake"
 last_update:
   date: 2026-12-20

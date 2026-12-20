@@ -1,6 +1,6 @@
 ---
 title: "Trizlink Developer Changelog"
-description: "Every change to Trizlink's API, MCP connection, webhooks, calendar feeds and two-step sign-in, newest first."
+description: "What changed for developers, newest first: Trizlink's API, the MCP connection, webhooks, calendar feeds and two-step sign-in, each with its own date."
 slug: /developers/changelog
 sidebar_position: 8
 keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]

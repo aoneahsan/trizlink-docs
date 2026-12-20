@@ -1,6 +1,7 @@
 ---
 title: Bio pages
-description: A Trizlink bio page is one public address holding every link you would otherwise have to choose between, built from fifteen block types on three layouts, with drafts, passwords and view counts.
+title_meta: "Build a link-in-bio page"
+description: "A Trizlink bio page holds all your links at one public address. Fifteen block types, three layouts, drafts, passwords and view counts, explained in order."
 sidebar_position: 2
 keywords: [bio page, link in bio page, landing page builder, page blocks, bio templates, custom slug, published pages]
 ---

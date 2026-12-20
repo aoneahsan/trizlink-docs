@@ -1,6 +1,6 @@
 ---
 title: "Moving from Publer to Trizlink"
-description: "Publer keeps posting; rebuild Linkie as a Trizlink bio page you arrange yourself. Publer's prices and features, dated."
+description: "Publer keeps posting; rebuild Linkie as a Trizlink bio page you arrange yourself. Publer's prices and features, with sources and the day read."
 sidebar_label: "Publer"
 last_update:
   date: 2026-12-20
@@ -17,6 +17,8 @@ Publer schedules posts priced by social accounts and members, with a free plan a
 2. **[Sign in](/getting-started/create-account)** and [publish](/features/link-in-bio#publishing) it.
 3. **Make links for your RSS-driven posts here,** with a password or an expiry date where an offer ends.
 4. **Point your bio at the new page.**
+
+Linkie updates itself, and this page won't. That is the real cost of the move: each time a post deserves a place, someone adds the block by hand. Give that job to whoever writes the post, as their last step. If nobody will do it, keep Linkie and make only your short links here.
 
 ## What stays on Publer {#stays}
 

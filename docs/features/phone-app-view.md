@@ -1,6 +1,6 @@
 ---
 title: Use Trizlink on your phone
-description: Find the four bottom tabs, open the full workspace menu and locate New link on Dashboard or Links.
+description: "Use Trizlink on a phone: what the four tabs at the bottom open, where the full workspace menu is, and how to make a new link from the Dashboard or Links."
 sidebar_position: 0.5
 last_update:
   date: 2026-10-31

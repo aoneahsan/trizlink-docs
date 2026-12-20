@@ -1,6 +1,6 @@
 ---
 title: "Moving from Campsite.bio to Trizlink"
-description: "Move many Campsite.bio profiles: one workspace per client, duplicate a finished page, swap embedded forms. Campsite.bio's prices, dated."
+description: "Move many Campsite.bio profiles: one workspace per client, duplicate a finished page, swap embedded forms. Campsite.bio's prices, with the date read."
 sidebar_label: "Campsite.bio"
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: Create your account
-description: Sign in to Trizlink with your Google account, meet the workspace created for you, and learn how deletion, the 30-day window and the rebuild data reset work before you start.
+description: "Sign in to Trizlink with Google and meet the workspace made for you. Read how deletion and its 30-day window work before you put anything in the account."
 sidebar_position: 1
 keywords:
   - trizlink sign in

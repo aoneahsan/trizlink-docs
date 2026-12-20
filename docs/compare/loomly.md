@@ -1,6 +1,6 @@
 ---
 title: "Moving from Loomly to Trizlink"
-description: "Loomly keeps calendars and approvals; new links come from Trizlink, with expiry for time-limited posts. Loomly's prices, dated."
+description: "Loomly keeps calendars and approvals; new links come from Trizlink, with expiry for time-limited posts. Loomly's prices, with the date read."
 sidebar_label: "Loomly"
 last_update:
   date: 2026-12-20
@@ -17,6 +17,8 @@ Loomly is a calendar-first planner with approval workflows, link shorteners and 
 2. **[Sign in](/getting-started/create-account)** and add the people from your Loomly plan as members, or as viewers if they only read reports.
 3. **Give time-limited posts time-limited links.** A link can [expire on a date](/features/short-links#expiry) and show your own message afterwards.
 4. **Paste the links into the posts on your Loomly calendar.**
+
+Leave the links you've already posted as they are. Swapping them would split one post's clicks across two reports. Only posts still waiting on the calendar need a new link, so start with next week's and work forward.
 
 ## What stays on Loomly {#stays}
 

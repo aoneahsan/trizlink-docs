@@ -1,6 +1,6 @@
 ---
 title: "Moving from T2M to Trizlink"
-description: "Leave T2M's lifetime links alone and move the rest, passwords and expiry included. T2M's prices and features, dated."
+description: "Leave T2M's lifetime links alone and move the rest, passwords and expiry included. T2M's prices and features, with sources and the day read."
 sidebar_label: "T2M"
 last_update:
   date: 2026-12-20

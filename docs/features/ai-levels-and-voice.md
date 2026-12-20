@@ -1,6 +1,6 @@
 ---
 title: AI levels and voice
-description: Every Trizlink plan includes AI at one of three levels, Spark, Pulse or Surge, with monthly AI and voice allowances. Your own Anthropic or OpenAI key lifts both.
+description: "Every Trizlink plan has one of three AI levels, Spark, Pulse or Surge, with a monthly allowance for AI and for voice. Your own AI key lifts both of them."
 sidebar_position: 11.5
 last_update:
   date: 2026-10-22

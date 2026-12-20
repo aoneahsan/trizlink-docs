@@ -1,6 +1,6 @@
 ---
 title: Introduction to Trizlink
-description: Trizlink runs short links, bio pages and social posts out of one workspace, with a single analytics layer across all three. What it does, what it does not, and where the limits are.
+description: "What Trizlink does and where it stops: short links, bio pages and post drafts in one workspace, one set of click reports, and the parts not switched on."
 sidebar_position: 0
 slug: /intro
 keywords:

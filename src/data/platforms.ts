@@ -26,7 +26,8 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get Trizlink',
-  description: 'Every place Trizlink is released: the web app, the Android app on Google Play, and these docs.',
+  headTitle: 'Get Trizlink on the web and Android',
+  description: 'Where to get Trizlink: the web app in any browser, the Android app on Google Play, and these docs. One Google sign-in opens the same workspace in both apps.',
   lead: 'Your links and their numbers on the web and on your phone, with these guides a tab away.',
 } as const;
 

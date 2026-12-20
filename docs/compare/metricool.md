@@ -1,6 +1,6 @@
 ---
 title: "Moving from Metricool to Trizlink"
-description: "Metricool keeps posting and competitor reports; its paid-tier bio page moves to Trizlink's free one. Metricool's prices, dated."
+description: "Metricool keeps posting and competitor reports; its paid-tier bio page moves to Trizlink's free one. Metricool's prices, with the date read."
 sidebar_label: "Metricool"
 last_update:
   date: 2026-12-20
@@ -17,6 +17,8 @@ Metricool is an analytics-led planner priced by brand, with a free plan and a li
 2. **[Sign in](/getting-started/create-account)** and make one [workspace](/features/workspaces-and-teams#what-it-owns) per brand if you manage several.
 3. **Measure links on their own.** Each short link has its own [click report](/features/analytics), kept 90 days on Free, 365 on Pro and 730 on Team.
 4. **Use the new links in posts you still schedule from Metricool.**
+
+Copy last month's bio page numbers out of Metricool before you switch. Trizlink counts from the first visit to the new page and can't import older ones, so that note is the only way to compare the two pages later. A month is enough; a year of it won't change the decision.
 
 ## What stays on Metricool {#stays}
 

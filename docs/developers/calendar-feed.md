@@ -1,6 +1,6 @@
 ---
 title: "Trizlink Calendar Feeds"
-description: "Subscribe Google Calendar, Outlook or Apple Calendar to a Trizlink workspace's scheduled posts and link expiries, read only."
+description: "Add a Trizlink workspace's scheduled posts and link expiry dates to Google Calendar, Outlook or Apple Calendar, read only, from one private address."
 slug: /developers/calendar-feeds
 sidebar_position: 6
 keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]

@@ -1,6 +1,7 @@
 ---
 title: QR codes
-description: Every Trizlink short link can be drawn as a QR code, derived from the address each time rather than stored, with four error-correction levels and optional separate scan counting.
+title_meta: "QR codes for your short links"
+description: "Every Trizlink short link has a QR code you can download as PNG or SVG. How to pick an error-correction level, test a print and count scans on their own."
 sidebar_position: 3
 keywords: [qr code, short link qr, error correction level, scan tracking, printed qr code]
 ---
@@ -101,8 +102,8 @@ Yes. It is derived from the address, so every link already has one whether you h
 
 ### Can I download the QR code as a PNG or SVG file?
 
-Not from a button in the product. Save the rendered image through your browser, or screenshot it. This is a
-real gap rather than a hidden setting.
+Yes, both. PNG is 1,024 pixels square with a white margin, and SVG scales to any size. See
+[Downloading it](#download).
 
 ### Can I change its colours or add my logo?
 

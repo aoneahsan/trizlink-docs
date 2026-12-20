@@ -1,6 +1,6 @@
 ---
 title: "Moving from Cuttly to Trizlink"
-description: "From Cuttly to Trizlink: export, map five roles onto four, keep your UTM tags and rebuild bio pages. Cuttly's prices and features, dated."
+description: "From Cuttly to Trizlink: export, map five roles onto four, keep your UTM tags and rebuild bio pages. Cuttly's prices and features, with the date read."
 sidebar_label: "Cuttly"
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: Social publishing
-description: Compose one post, preview it per network and queue it per account. Trizlink's social publishing is built and currently publishes nothing, and this page says why.
+description: "Write one post, preview it for each network and queue it per account. Trizlink's publishing is built and switched off, and this page explains the reason."
 sidebar_position: 9
 keywords: [social publishing, schedule posts, social composer, connected accounts, post queue, platform limits]
 ---

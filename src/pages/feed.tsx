@@ -15,7 +15,7 @@ export default function FeedPage(): ReactNode {
   // Once the blog has posts they share this list, each dated by the day it was published.
   const what = posts > 0 ? 'documentation page and blog post' : 'documentation page';
   return (
-    <Layout title="Feed" description={`Every Trizlink ${what}, newest change first. Also as RSS at /feed.xml.`}>
+    <Layout title="What changed in these docs" description={`Every Trizlink ${what} with the day it last changed, newest first. Read the list here, or follow /feed.xml in an RSS reader to see each change.`}>
       <main className="container margin-vert--lg">
         <h1>Feed</h1>
         <p>

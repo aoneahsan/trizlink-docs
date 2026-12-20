@@ -1,6 +1,7 @@
 ---
 title: Referrals
-description: Invite someone to Trizlink and earn points and a dated badge on every confirmed referral, plus a month of a paid plan once you reach the threshold, with every number set in the admin panel rather than fixed in the product.
+title_meta: "Invite friends and earn points"
+description: "Invite someone to Trizlink and earn points and a dated badge when they join, plus a month of a paid plan at the threshold. How each step is counted."
 sidebar_position: 18
 keywords: [referral programme, invite a friend, referral link, referral rewards, free pro month]
 ---
