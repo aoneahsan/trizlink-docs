@@ -62,8 +62,8 @@ This is the consequence nobody expects, so it gets its own section.
 `302` and the browser moves on. With one, it returns a `200` and a short interstitial page, because a tag has
 to *render* somewhere and a redirect renders nothing.
 
-That is a real trade. The pixel works; the visit costs an extra page load and stops being a plain
-redirect a browser can cache. Attach pixels to the links you are actually measuring, not to everything.
+That is a real trade. The pixel works; the visit costs an extra page load instead of a
+plain redirect. Attach pixels to the links you are actually measuring, not to everything.
 
 The three redirect behaviours side by side are on the [short links page](./short-links.md#redirect-behaviour).
 
