@@ -65,3 +65,10 @@ curl -s "$H/sitemap.xml" | grep -oE '<loc>[^<]*</loc>' | grep -vc '/</loc>'   # 
 - Google sitemap: sc-domain:docs.trizlink.com, 204
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 88 addresses, 200
+- Google sitemap: sc-domain:docs.trizlink.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
