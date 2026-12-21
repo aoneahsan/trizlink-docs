@@ -16,6 +16,38 @@ Source: https://docs.trizlink.com/
 
 - Read the first clicks See the country, device, referrer and browser behind each visit, and what the numbers cannot tell you.
 
+## Set up your account
+
+Six things to do once, in this order. None of them costs anything, and the first two take a minute between them.
+
+- Sign in with Google Open trizlink.com and press Continue with Google. Trizlink receives your name, email address and avatar from Google. There is no password to make, and the Free plan does not ask for a card.
+
+- Meet My Workspace The database creates My Workspace the moment your account exists. Rename it under Dashboard, then Workspaces. If you work for more than one brand or client, make a workspace for each now, because a link belongs to one workspace and cannot be moved to another later.
+
+- Invite people with the lowest role that works Owner, admin, member or viewer. A viewer reads links and analytics and changes nothing, and that refusal lives in the database rather than in a hidden button. An invitation is a link; whoever accepts it needs a Google account.
+
+- Turn on two-step sign-in Settings, then Security. Scan the code with an authenticator app, type the six digits, and keep the ten recovery codes somewhere that is not your phone. Each one signs you in once.
+
+- Save a UTM template If you run campaigns, save your usual source, medium and campaign tags once. New links pick them up. A tag already written into a destination always wins over the template.
+
+- Add the Android app, if you want it It is optional. It creates and checks links, shows the same numbers, and signs you in through your phone's own browser rather than a screen the app draws.
+
+## Your first task: a link you can print
+
+A short link you can put on a poster is the smallest job that touches every part that matters: the code, the QR, the redirect and the row a visit writes.
+
+- Paste the destination Dashboard, Links, New link. The form has ten sections and only the first is required, so a destination alone makes a complete link.
+
+- Choose a code people can type Leave it blank for six characters with 0, O, 1, l and I removed, or write your own. Codes are unique regardless of case, so a code someone reads aloud cannot be confused with a neighbour.
+
+- Pick the QR error-correction level L, M, Q or H. M is the default. H survives more damage on a scuffed poster and makes the code denser. Download a PNG at 1,024 pixels for print, or an SVG for any size.
+
+- Decide whether scans count separately Switch on Count scans separately and a visit from the printed code is tagged as a scan instead of mixing with every other click on that link.
+
+- Test it from a phone that is not signed in Scan the code and follow it. You should land on the destination, or on the password page first if you set one. An expired link shows its expiry page, which is checked before the password.
+
+- Read the row your test wrote Open the link's analytics and reload. Your visit shows its country, device, referrer and outcome. Analytics are read when the page opens, so nothing appears until you load it again.
+
 ## What each part does
 
 ### Short links
@@ -42,6 +74,36 @@ Links, bio pages and analytics are scoped to a workspace: 5 on Free, 25 on Pro, 
 
 Three suggestion panels, one a read of the numbers already on your screen. Metered at 50 a month on Free. Your own OpenAI or Anthropic key takes the meter off on every plan, Free included, because a request you pay for costs us nothing.
 
+## How the pieces fit together
+
+### Account, workspace, team
+
+Your account signs in and holds the plan. Workspaces hold the work: links, bio pages, domains, pixels, webhooks and the click rows behind every report. A team is a named group of members inside one workspace, on the Team plan, and it owns nothing of its own.
+
+### Short codes and slugs share one set of names
+
+trizlink.com/spring26 can be a short link or a bio page, never both. A name held by one is refused to the other, in both directions, because a bio page that quietly shadowed a live link would answer with the wrong page and no error.
+
+### Folders, labels and collections
+
+A folder holds a link: one folder per link, one level deep. A label cuts across folders, one per link. A collection is a hand-picked list from anywhere, and deleting it deletes only the list.
+
+### Tracked clicks and refused visits
+
+A visit that redirects moves the link's total. A visit stopped by a password, an expiry, a ceiling, a switched-off link or a sign-in still writes a row with that outcome, so you can see where people get stuck. Past your monthly allowance nothing new is recorded, and every link keeps resolving.
+
+### Why a redirect is never cached
+
+An ordinary short link answers with a 302 and tells the browser not to store it. You can change a destination at any time, and a stored permanent redirect would keep sending people to the old one.
+
+### What the browser is not trusted with
+
+The roles the interface shows are a copy for drawing buttons. Every write is checked again on the server against the workspace's own capability table, and click totals are kept by the database from the click rows, so nobody can set one by hand, you included.
+
+### AI levels and your own key
+
+Spark, Pulse and Surge are levels, not model names. Each plan has a monthly allowance for AI requests and another for voice. Your own Anthropic or OpenAI key, added under Settings, lifts both on every plan, Free included.
+
 ## Guides
 
 - Bring your team in Four roles, invitations, and one workspace per client or brand.
@@ -51,13 +113,111 @@ Three suggestion panels, one a read of the numbers already on your screen. Meter
 - Move from another tool Steps for Bitly, Linktree, Buffer and 34 others, with what has to stay behind.
 - See what changed Every release, newest first.
 
+## Where things are in the app
+
+- Links /dashboard/links Create, filter and export as CSV. The importer at /dashboard/links/bulk-import takes up to 5,000 rows and 2 MB per file, parsed in your browser.
+- Bio pages /dashboard/bio Drafts and published pages, each with a preview before you publish.
+- Analytics /dashboard/analytics The overview with its four breakdowns, plus custom dashboards, funnels, reports and traffic alerts.
+- Social /dashboard/social The composer, the queue, the calendar and connected accounts. Publishing is switched off.
+- Developers /dashboard/api-keys Access keys, the API reference, webhooks, tracking pixels and widgets.
+- Workspaces /dashboard/workspaces Each workspace's settings and members, and its audit log on the Team plan.
+- Settings /dashboard/settings Profile, Public profile, Account, Notifications, Security, Preferences and AI. Your plan and the Danger zone sit beside them.
+- Referrals /dashboard/referrals Your referral link, the points it has earned and any plan months, applied or banked.
+
+## Building on Trizlink
+
+### An access key and the API
+
+Make a key inside a workspace and give it Read, Change or Delete. Owners and admins may grant all three; any other member may grant Read only, and the rule is checked again on every call.
+
+### An AI assistant over MCP
+
+Claude, ChatGPT, Claude Code or Cursor can work with a workspace after you approve the connection on a consent page. It carries the same Read, Change and Delete choices as a key.
+
+### Webhooks
+
+Your server is told when something happens. Each delivery is signed under the Standard Webhooks scheme, so a forged one fails verification.
+
+### A calendar feed
+
+Scheduled posts and link expiries, in the calendar app you already use.
+
+The allowances per plan: Free has 5 access keys, 5,000 API requests a day, 3 webhook addresses, 3 assistant connections and 2 calendar feeds. Pro has 25, 50,000, 20, 10 and 10. Team has 50, 100,000, 40, 25 and 20.
+
+## Moving your links from another tool
+
+Most people arrive with links that already live somewhere else. The importer takes the ones that still matter; the ones already printed stay where they are.
+
+- Export from the old tool first Check whether your current plan there can export at all. Some only allow it on a higher tier. Without an export, copy out by hand the links that still get clicked and let the dead ones go.
+
+- Rename the columns to the importer's The long address becomes target_url, a code you chose becomes custom_code, and a name goes in title. Eight columns are read in all, and only target_url is required. Split anything over 5,000 rows or 2 MB into several files.
+
+- Expect a few codes to bounce Codes are unique across all of Trizlink and compared without case, so a code somebody else already holds cannot be yours. The check step lists every refused row by its line number before anything is written.
+
+- Leave printed codes where they point A QR code on a box or a card still points at the old shortener, and nothing on this side can redirect it. Use Trizlink codes for whatever you print next.
+
 ## What is not switched on
 
 Three things are further along in the code than in your hands. There is no browser extension. It is deferred until web and Android are finished, and it is not cancelled. Social publishing is built and switched off, because a wrong post under somebody's name cannot be taken back. And custom domains verify but do not serve — you can add a host and prove you own it today; requests arriving there go nowhere.
 
+## Keeping printed links alive
+
+A printed code cannot be edited once it is on paper, so the link behind it carries the weight. Three habits keep it working.
+
+### Change the destination, never the link
+
+When the page a poster points at moves, edit the link's destination. The code on the poster stays right, because the redirect is asked fresh on every scan.
+
+### End a campaign with an expiry message
+
+Set an expiry date and write the message people see after it: the sale is over, and here is where to go instead. An expired link is kept, so you can extend it if the poster stays up longer than planned.
+
+### Do not delete a link that is still on paper
+
+A deleted link leaves every printed copy pointing at nothing. Switching a link off is the reversible version: the visit is recorded with the outcome inactive, and you can switch it back on.
+
 ## What it costs
 
 Free costs nothing and has no end date. Pro is $9.99 a month. Team is $8.99 a seat a month, from three seats, and adds teams and the workspace audit log. Paying for a year costs ten months. The full table, with every limit, is on the Trizlink pricing section .
+
+## Your data, and taking it out
+
+What leaves with you, what never existed to leave, and how deletion runs.
+
+### Links as a CSV, any time
+
+The Links list exports whatever your current filters match, in the importer's own columns, so a file goes back in exactly as it came out. This works on every plan, Free included.
+
+### Everything on the account
+
+Settings, then Danger zone, exports everything your account holds, including the transcripts and proposals from voice recordings.
+
+### No visitor IP addresses to hand over
+
+A click row keeps a salted hash to tell a returning visitor from a new one, and the salt is a server secret. There is no address column to export, leak or reverse.
+
+### Deletion is scheduled, with 30 days to change your mind
+
+Request it under Danger zone. Nothing is removed during the 30 days, and the page shows what deletion will take, counted from your own data, before you confirm.
+
+## When something looks wrong
+
+Each line names what you see, the usual reason, and the page that explains it in full.
+
+- A new link's analytics page is empty It has no history yet, and the page says so rather than drawing a row of zeroes. Reload after the first visit.
+- The numbers stopped rising Check the month's tracked-click allowance on your plan. Past it, new clicks are not recorded and every link keeps working.
+- Most referrers say Direct Most clients send no referrer. Direct means none arrived, not that people typed the address.
+- The 91-day range is refused History is a plan entitlement: 90 days on Free, 365 on Pro, 730 on Team. Editing the address does not get round it.
+- A slug or a code is refused Short codes, usernames and bio slugs share one set of names. Pick another, or free the one you want first.
+- Visitors see an expiry page The date passed or the click ceiling was reached. The link still exists; extend it or remove the ceiling.
+- A queued post did not go out Publishing is built and switched off. A queued post stays pending until the platform applications are registered.
+- Your own domain answers nothing Adding and verifying a domain works. Serving links from it is not switched on.
+- The bio contact form takes nothing Contact forms and email signups are not taking submissions yet, and they tell visitors so.
+- The audit log is locked It needs the Team plan and a role that may change settings. The message says which of the two is missing.
+- AI says it is resting Our AI credit ran low for a while, and nothing is counted while it rests. A paid plan falls back to a paid key and carries on; Free waits for the time shown.
+- An import row was refused The check step names the line and the value it read. Nothing is repaired by guessing, so fix the row in the file and go back a step.
+- The Android app opened a browser to sign in That is deliberate. You type your Google password into a window Google controls, and a trizlink:// link brings you back to the app.
+- Your server rejects a webhook Verify the signature against the raw body exactly as it arrived, and check your server's clock: a delivery with an old timestamp fails verification.
 
 ## Questions people ask first
 
@@ -83,8 +243,31 @@ No. A click is saved with its country, device, referrer and browser, and without
 
 More answers are in the FAQ .
 
+## Glossary
+
+- Account You, signed in with Google. The plan belongs to the account, not to a workspace.
+- Workspace A tenant that owns links, bio pages, domains, pixels, webhooks and click rows. Rows from one never appear in another.
+- Role Owner, admin, member or viewer, set per workspace. Roles are on every plan.
+- Capability One of seven permissions the server checks, such as canEditLinks or canManageBilling. A role is a bundle of them.
+- Team A named group of members inside a workspace. Part of the Team plan.
+- Seat One person on the Team plan, the owner included. Team starts at three.
+- Short code The part of a short link after trizlink.com/, generated or chosen.
+- Destination Where a short link sends people. Editable at any time without changing the link.
+- Slug The name in a bio page's address, from the same pool of names as short codes.
+- Layout Minimal, Portfolio or Spotlight: the arrangement of a bio page, not its colours.
+- Block One of fifteen kinds of piece a bio page is built from.
+- Folder, label, collection Where a link lives, the tag that cuts across folders, and a hand-picked list from anywhere.
+- UTM template A saved set of campaign tags new links pick up.
+- Pixel A built-in provider's tracking tag, attached per link. A link with one answers with a brief page so the tag can load.
+- Tracked click A visit Trizlink records and reports on. Your plan sets how many a month.
+- Outcome What happened to a visit: redirected, or stopped by a password, an expiry, a ceiling, a switched-off link or a sign-in.
+- Variant One destination in an A/B split. A returning visitor keeps the one they got.
+- Widget An inline block, button, popup or QR code you paste into a site you own.
+- Access key The credential a script of yours uses to call api.trizlink.com/v1.
+- AI level Spark, Pulse or Surge: how much thinking one AI request gets.
+
 Built and maintained by the Trizlink team — Contact · support@trizlink.com
-This page was last updated on 20 December 2026 .
+This page was last updated on 22 December 2026 .
 
 ---
 
@@ -477,12 +660,23 @@ Last updated on Sep 4, 2026
 
 Source: https://docs.trizlink.com/apps/
 
+Your links and their numbers on the web and on your phone, with these guides a tab away.
 Trizlink web app
 
 ## In your browser
 
 Shorten links, build your link-in-bio page and read the click analytics from any computer.
-Open Trizlink
+Open Trizlink Google Play
+
+## On your Android phone
+
+Make a short link from the share sheet and check how it is doing on the move.
+Get it on Google Play Documentation
+
+## These docs
+
+Every feature, the plans, and the answers to the questions people ask first.
+You're reading it
 
 ---
 
@@ -2926,9 +3120,95 @@ One developer started all of these. His page says why Trizlink exists and how th
 
 Source: https://docs.trizlink.com/features/
 
-## 📄️ Use Trizlink on your phone
+Every part of Trizlink has its own page: short links, bio pages, QR codes, click analytics, workspaces and AI. Each one also says what that part leaves out.
+
+## 📄️Use Trizlink on your phone
 
 Use Trizlink on a phone: what the four tabs at the bottom open, where the full workspace menu is, and how to make a new link from the Dashboard or Links.
+
+## 📄️Short links
+
+A Trizlink short link keeps its address while you change where it goes. Passwords, expiry dates, click limits, country and device rules and A/B splits.
+
+## 📄️Bio pages
+
+A Trizlink bio page holds all your links at one public address. Fifteen block types, three layouts, drafts, passwords and view counts, explained in order.
+
+## 📄️QR codes
+
+Every Trizlink short link has a QR code you can download as PNG or SVG. How to pick an error-correction level, test a print and count scans on their own.
+
+## 📄️Analytics
+
+Trizlink records one row per click with country, device, referrer and browser. It stores no visitor IP address, and it reports the refused visits as well.
+
+## 📄️Custom domains
+
+Add a domain you own to Trizlink and prove it with three DNS records. Verification works today; serving short links on a verified domain is not live yet.
+
+## 📄️Link organisation
+
+Folders, labels and collections do three different jobs in Trizlink. When to use each one, and how to import up to 5,000 links from a CSV in your browser.
+
+## 📄️Tracking and UTM
+
+Add tracking pixels to Trizlink links, save UTM templates, get webhooks on ten events and record conversions without storing a single visitor address.
+
+## 📄️Workspaces and teams
+
+A Trizlink workspace is the tenant that owns links, bio pages and analytics. Four roles and seven capabilities on every plan; teams and the audit log on Team.
+
+## 📄️Social publishing
+
+Write one post, preview it for each network and queue it per account. Trizlink's publishing is built and switched off, and this page explains the reason.
+
+## 📄️Widgets
+
+Embed a Trizlink link, bio page or collection on any site as an inline card, a button, a popup or a QR code, using a snippet you copy from the app once.
+
+## 📄️AI assistance
+
+What Trizlink's AI suggests and what it costs: a monthly allowance on every plan, and your own Anthropic or OpenAI key to lift it, the Free plan included.
+
+## 📄️AI levels and voice
+
+Every Trizlink plan has one of three AI levels, Spark, Pulse or Surge, with a monthly allowance for AI and for voice. Your own AI key lifts both of them.
+
+## 📄️Public API
+
+The Trizlink API, assistant connection, webhooks and calendar feeds now live in the Developers section, on every plan, at the same address api.trizlink.com/v1.
+
+## 📄️Utility tools
+
+A directory of 48 free browser tools on ZTools, a separate product from the same team. Trizlink's own tools were retired in July 2026 in favour of it.
+
+## 📄️Browser extension
+
+Trizlink does not offer a browser extension. Here is why, what to use instead to shorten a link quickly, and what would have to be true for one to ship.
+
+## 📄️Theme control
+
+One panel, nine appearance axes, applied before the first paint from a single registry. Preferences are held on the device rather than synced to your account.
+
+## 📄️Share a link
+
+Copy a Trizlink short link, choose the title and picture a social app shows with it, and find your own referral link. Three kinds of sharing on one page.
+
+## 📄️Update Trizlink when a release is ready
+
+What to do when Trizlink says a new version is out: the normal notice you can put off, the urgent one that blocks the app, and what the Update button does.
+
+## 📄️Publish a Trizlink release
+
+For Trizlink admins: choose the platform, channel, version and severity of a release, and decide when people are told to update and when they have to.
+
+## 📄️Page tours and the product walkthrough
+
+Press Tour this page for a short guided tour of the page you are on. The product walkthrough shows how Trizlink works, one real screen per step.
+
+## 📄️Referrals
+
+Invite someone to Trizlink and earn points and a dated badge when they join, plus a month of a paid plan at the threshold. How each step is counted.
 
 ---
 
@@ -6322,7 +6602,7 @@ image generation and no hashtag generator.
 Yes, at https://api.trizlink.com/v1 , on every plan, Free included, with an MCP connection for AI assistants
 beside it. See Developers .
 
-### I have links:write , so why can I not delete a link?
+### I have links:write, so why can I not delete a link?
 
 Because deletion needs links:delete as well, and only a workspace owner or admin can give it. Delete is a
 separate tick from Change and is never implied by write access.
