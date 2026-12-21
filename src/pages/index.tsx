@@ -5,6 +5,9 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 
+import {
+  AppMap, Building, Concepts, FirstTask, Glossary, Moving, PrintedLinks, SetUp, Troubleshooting, YourData,
+} from '@site/src/components/HomeGuide';
 import { OTHER_PLATFORMS, PRIMARY_PLATFORM } from '@site/src/data/platforms';
 import styles from './index.module.css';
 
@@ -18,7 +21,7 @@ const DEFINITION =
   'Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages and click reports in one workspace.';
 
 /** The day the words on this page last changed. */
-const UPDATED = { day: '2026-12-20', shown: '20 December 2026' } as const;
+const UPDATED = { day: '2026-12-22', shown: '22 December 2026' } as const;
 
 const START: readonly { title: string; to: string; body: string }[] = [
   { title: 'Create your account', to: '/getting-started/create-account', body: 'Sign in with Google. A workspace is made for you, and no card is asked for.' },
@@ -254,11 +257,21 @@ export default function Home(): ReactNode {
       <HomepageHeader />
       <main>
         <StartHere />
+        <SetUp />
+        <FirstTask />
         <HomepageFeatures />
+        <Concepts />
         <Guides />
+        <AppMap />
+        <Building />
+        <Moving />
         <LimitBand />
+        <PrintedLinks />
         <Plans />
+        <YourData />
+        <Troubleshooting />
         <Questions />
+        <Glossary />
         <AuthorStrip />
       </main>
     </Layout>
