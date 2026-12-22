@@ -3,7 +3,7 @@ title: "Moving from Publer to Trizlink"
 description: "Publer keeps posting; rebuild Linkie as a Trizlink bio page you arrange yourself. Publer's prices and features, with sources and the day read."
 sidebar_label: "Publer"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["publer alternative", "move from publer", trizlink]
 ---
 
@@ -26,24 +26,24 @@ Linkie updates itself, and this page won't. That is the real cost of the move: e
 - **Approvals for additional members.** Trizlink has none.
 - **Linkie's view history.**
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Publer's pricing page, read that day, is behind each row. <a href="https://publer.com" target="_blank" rel="noopener noreferrer nofollow">Check Publer on its own site</a>. It did not state short links, an API, a calendar or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
-| Free | $0 a month | 3 social accounts, not X | <a href="https://publer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Professional | Quote only |  | <a href="https://publer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Business | Quote only |  | <a href="https://publer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Free | $0 a month | 3 social accounts, not X | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Professional | Quote only | The price is set by sliders the reader could not run; unlimited scheduling and workspaces | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Business | Quote only | Price not readable on the pages we checked; unlimited AI prompts, best times to post | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Publer | Source |
 |---|---|---|---|
-| A link-in-bio page | Yes | Yes (Linkie) | <a href="https://publer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://publer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Team members with roles | Yes | Yes (Additional members are priced) | <a href="https://publer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| A free plan | Yes | Yes | <a href="https://publer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Post approval before publishing | No | Yes (With additional members) | <a href="https://publer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| AI drafts and captions | Yes | Yes | <a href="https://publer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Best time to post | Yes | Yes (Business) | <a href="https://publer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A link-in-bio page | Yes | Yes (Linkie) | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Team members with roles | Yes | Yes (Additional members are priced) | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A free plan | Yes | Yes | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Post approval before publishing | No | Yes (With additional members) | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| AI drafts and captions | Yes | Yes | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Best time to post | Yes | Yes (Business) | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 No slider on Trizlink's side: the [pricing section](https://trizlink.com/#pricing) lists each plan's price.

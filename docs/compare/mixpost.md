@@ -3,7 +3,7 @@ title: "Moving from Mixpost to Trizlink"
 description: "Mixpost stays on your server for posting; hand Trizlink the links and bio page you no longer want to host. Mixpost's prices, with the date read."
 sidebar_label: "Mixpost"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["mixpost alternative", "move from mixpost", trizlink]
 ---
 
@@ -24,7 +24,7 @@ Mixpost is a scheduler you can host yourself, free in its open-source Lite editi
 - **White-label setups.** Trizlink offers none.
 - **Scheduled posts and connected accounts.**
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Rows come from Mixpost's pricing page as read that day. <a href="https://mixpost.app" target="_blank" rel="noopener noreferrer nofollow">Check Mixpost on its own site</a>. It did not state short links, a bio page, best-time suggestions or a phone app, so those rows are left out.
 
@@ -32,7 +32,7 @@ Rows come from Mixpost's pricing page as read that day. <a href="https://mixpost
 |---|---|---|---|
 | Lite | $0 a month | Free and open source, self-hosted | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Pro | $299 one time | One-time, self-hosted; 1 domain, 1 year of updates | <a href="https://mixpost.app/self-hosted" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Enterprise | $1199 one time | One-time, self-hosted; for running it as a SaaS, with billing built in | <a href="https://mixpost.app/self-hosted" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Enterprise | $1,199 one time | One-time, self-hosted; for running it as a SaaS, with billing built in | <a href="https://mixpost.app/self-hosted" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Cloud Spark | $29 a month | Hosted by Mixpost; or $249 billed yearly; 1 user, 11 channels. Momentum is $49, Business $79 and Agency $149 a month | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Mixpost | Source |

@@ -3,7 +3,7 @@ title: "Moving from Short.io to Trizlink"
 description: "Move links off Short.io while its custom domains keep serving the old ones, and set device rules again. Short.io's prices and features, dated."
 sidebar_label: "Short.io"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["short.io alternative", "move from short.io", trizlink]
 ---
 
@@ -23,7 +23,7 @@ Short.io puts custom domains and click reports on every plan, the free one inclu
 - **Short.io "posts".** They are its bio feature; rebuild one as a [bio page](/features/link-in-bio#blocks) if you used it.
 - **Past clicks.** They stay in Short.io's reports.
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Prices and features as Short.io's own pages showed them that day, one source link per row. <a href="https://short.io" target="_blank" rel="noopener noreferrer nofollow">Check Short.io on its own site</a>. Its pages did not mention scheduled posts, a UTM builder or a phone app, so those rows are dropped.
 

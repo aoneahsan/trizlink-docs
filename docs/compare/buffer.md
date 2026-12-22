@@ -3,7 +3,7 @@ title: "Moving from Buffer to Trizlink"
 description: "Buffer keeps posting, because Trizlink's publishing is switched off. Move the Start Page and the links. Buffer's prices, with the date read."
 sidebar_label: "Buffer"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["buffer alternative", "move from buffer", trizlink]
 ---
 
@@ -24,7 +24,7 @@ Buffer schedules posts and prices them per connected channel, with a free plan f
 - **Approvals.** Trizlink has no approval step before a post.
 - **TikTok, YouTube and Pinterest.** They cannot be connected here; see [platforms](/features/social-media#platforms).
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Buffer's pricing page, read that day, is the source for each row but one: the link-in-bio row comes from Buffer's own notice that it is retiring Start Page. <a href="https://buffer.com" target="_blank" rel="noopener noreferrer nofollow">Check Buffer on its own site</a>. It did not state best-time suggestions or a phone app, so those two rows are left out.
 

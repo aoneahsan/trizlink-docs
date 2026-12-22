@@ -3,7 +3,7 @@ title: "Moving from Bio Link to Trizlink"
 description: "Rebuild a Bio Link page in Trizlink; the AI chat and collected emails stay behind. Bio Link's price and the rows its pages left out, with the date read."
 sidebar_label: "Bio Link"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["bio link alternative", "move from bio link", trizlink]
 ---
 
@@ -25,11 +25,9 @@ Bio Link's view counts don't come across. Write down last month's number before 
 - **Emails it collected.** They stay in Bio Link.
 - **Your custom domain.** Custom domains [do not serve here yet](/features/custom-domains#not-live).
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
-Bio.link's site refused our request on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-These rows come from Bio Link's home page as read that day. <a href="https://bio.link" target="_blank" rel="noopener noreferrer nofollow">Check Bio Link on its own site</a>. It did not state short links, scheduled posts, team roles, a free plan, a contact form or a phone app, so more than half of our usual rows are missing here.
+These rows come from Bio Link's home page as read that day; the price was the same as on 7 November. <a href="https://bio.link" target="_blank" rel="noopener noreferrer nofollow">Check Bio Link on its own site</a>. It did not state short links, scheduled posts, team roles, a free plan, a contact form or a phone app, so more than half of our usual rows are missing here.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -40,6 +38,6 @@ These rows come from Bio Link's home page as read that day. <a href="https://bio
 | A link-in-bio page | Yes | Yes | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Collect emails on the page | Yes | Yes | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Page views and tap counts | Yes | Yes (Real-time stats) | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Page views and tap counts | Yes | Yes (Built-in analytics) | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 One plan on Bio Link; Trizlink's free and paid plans are on its [pricing section](https://trizlink.com/#pricing).

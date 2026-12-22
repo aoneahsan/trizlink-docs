@@ -3,7 +3,7 @@ title: "Moving from SocialBee to Trizlink"
 description: "Keep SocialBee's recycling categories and give each evergreen post a Trizlink short link. SocialBee's prices, with sources and the day read."
 sidebar_label: "SocialBee"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["socialbee alternative", "move from socialbee", trizlink]
 ---
 
@@ -24,7 +24,7 @@ SocialBee schedules by content category, with unlimited AI drafting on every pla
 - **Approvals on Accelerate.** There is no approval step in Trizlink.
 - **Connected profiles and history.**
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Rows come from SocialBee's pricing page as read that day. <a href="https://socialbee.com" target="_blank" rel="noopener noreferrer nofollow">Check SocialBee on its own site</a>. It did not mention short links, a bio page, a free plan, an API, a calendar, best-time suggestions or a phone app, so more than half of our usual rows are missing.
 

@@ -4,13 +4,13 @@ description: Step-by-step guides for moving from 37 link shorteners, bio page ho
 sidebar_label: All guides
 slug: /compare
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: [move to trizlink, bitly alternative, linktree alternative, buffer alternative]
 ---
 
 One guide per product you might be leaving: the steps, what does not come with you, and the prices and features from that product's own pages, dated. To decide first, start with [the comparisons on trizlink.com](https://trizlink.com/compare).
 
-We read 29 of the 37 again on 20 December 2026. Eight could not be opened that day and still carry the facts read on 7 November 2026: TinyURL, BL.INK, Switchy, Taplink, Lnk.Bio, Bio.link, Hopp and Zoho Social. Each of those guides says so above its tables.
+We read all 37 again on 22 December 2026, each on its own pages. Two have moved: BL.INK is now sold as Loftware Digital Link, and Hopp lives at hopp.co. Rebrandly raised its prices, and Taplink shows different prices in different countries; both guides say so above their tables.
 
 The steps differ by line, because the work differs. Links can be imported from a CSV. A bio page has no importer, so you rebuild it from blocks. Social publishing is built and switched off, so those guides cover what you can set up beside the tool you keep using.
 

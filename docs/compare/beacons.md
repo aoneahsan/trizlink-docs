@@ -3,7 +3,7 @@ title: "Moving from Beacons to Trizlink"
 description: "Keep the Beacons store and media kit, move the plain links and forms to a Trizlink bio page. Beacons' prices and features, with the date read."
 sidebar_label: "Beacons"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["beacons alternative", "move from beacons", trizlink]
 ---
 
@@ -24,7 +24,7 @@ Beacons is a creator page builder: a link in bio plus a store, email tools, a me
 - **Your registered custom domain.** Trizlink [verifies a domain](/features/custom-domains#not-live) but does not serve one yet, and bio pages are always on `trizlink.com`.
 - **Page analytics to date.** Counting restarts on the new page.
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Rows below are from Beacons' pricing page as read that day. It lists email collection and a contact form but does not mark which plan each starts on. <a href="https://beacons.ai" target="_blank" rel="noopener noreferrer nofollow">Check Beacons on its own site</a>. The page did not state short links, scheduled posts, team roles or a phone app, so those rows are dropped.
 

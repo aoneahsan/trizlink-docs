@@ -3,7 +3,7 @@ title: "Moving from Milkshake to Trizlink"
 description: "Turn a Milkshake site into one Trizlink bio page and keep sign-ups inside the product. Milkshake's prices and features, dated, with sources."
 sidebar_label: "Milkshake"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["milkshake alternative", "move from milkshake", trizlink]
 ---
 
@@ -23,7 +23,7 @@ Milkshake is a phone-first bio site builder with a free plan and three small mon
 - **Your Milkshake address, and a Pro+ custom domain.** Trizlink pages are on `trizlink.com`, and custom domains [do not serve yet](/features/custom-domains#not-live).
 - **The 30 days of history on Free.** Trizlink starts counting from the first view.
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Each row is from Milkshake's pricing page as it read that day. <a href="https://milkshake.app" target="_blank" rel="noopener noreferrer nofollow">Check Milkshake on its own site</a>. The page did not state short links, scheduled posts or team roles, so those rows are dropped.
 
@@ -42,6 +42,6 @@ Each row is from Milkshake's pricing page as it read that day. <a href="https://
 | Collect emails on the page | Yes | Yes (Mailing list to Sheets or Mailchimp on Pro) | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Contact form on the page | Yes | Yes (Pro) | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes (30 days on Free) | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| A phone app | Partly (Android only; no iOS app) | Yes (The page sends you to download the app) | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A phone app | Partly (Android only; no iOS app) | Yes (App Store and Google Play links on its home page) | <a href="https://milkshake.app/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Milkshake's tiers are small; Trizlink's free plan and paid plans are on the [pricing section](https://trizlink.com/#pricing).

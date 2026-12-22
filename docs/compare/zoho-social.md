@@ -3,7 +3,7 @@ title: "Moving from Zoho Social to Trizlink"
 description: "Run Trizlink beside Zoho Social for links and a bio page, with UTM templates your CRM can rely on. Zoho Social's prices, with the date read."
 sidebar_label: "Zoho Social"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["zoho social alternative", "move from zoho social", trizlink]
 ---
 
@@ -15,7 +15,7 @@ Zoho Social is Zoho's scheduler, with a free tier, low annual prices and add-on 
 
 1. **[Sign in to Trizlink](/getting-started/create-account)** with the Google account your team uses.
 2. **Add your teammates to the workspace.** [Roles](/features/workspaces-and-teams#roles) are owner, admin, member and viewer, on every plan.
-3. **Rebuild your Zoho Social bio page** as a [Trizlink bio page](/features/link-in-bio#blocks) if you want it measured beside your links.
+3. **Rebuild any bio page you made in Zoho Social** as a [Trizlink bio page](/features/link-in-bio#blocks), so it is measured beside your links.
 4. **Tag links the way your CRM expects.** Save the tags as [UTM templates](/features/tracking-and-utm#utm), so campaign tags reach your CRM spelled the same way every time.
 
 ## What stays on Zoho Social {#stays}
@@ -24,11 +24,9 @@ Zoho Social is Zoho's scheduler, with a free tier, low annual prices and add-on 
 - **Scheduled posts, brands and history.**
 - **Approvals, if you use them.** Trizlink has no approval step.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
-Zoho Social's pricing page opened on 20 December 2026 without its plan prices, which a script fills in, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-Each row comes from Zoho Social's pricing page as read that day. <a href="https://www.zoho.com/social/" target="_blank" rel="noopener noreferrer nofollow">Check Zoho Social on its own site</a>. It did not state short links, an API, approvals, a calendar, AI captions or best-time suggestions, so those rows are dropped.
+Each row comes from Zoho Social's pricing page as read that day, the Agency figure from its For Agencies tab; no price had moved since 7 November. <a href="https://www.zoho.com/social/" target="_blank" rel="noopener noreferrer nofollow">Check Zoho Social on its own site</a>. It did not state short links, an API, approvals, AI captions or best-time suggestions, so those rows are dropped. Its pages named a link-in-bio page on 7 November and no longer do, so that row is gone too.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -40,10 +38,10 @@ Each row comes from Zoho Social's pricing page as read that day. <a href="https:
 
 | Feature | Trizlink | Zoho Social | Source |
 |---|---|---|---|
-| A link-in-bio page | Yes | Yes | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Team members with roles | Yes | Yes (Members added at US$10 each) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A content calendar | Yes | Yes (Publishing calendar) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Zoho adds members at ten dollars each; Trizlink's plans are on its [pricing section](https://trizlink.com/#pricing).

@@ -3,7 +3,7 @@ title: "Moving from Carrd to Trizlink"
 description: "When a Carrd site is really a bio page, rebuild it with Trizlink blocks; when it is a website, keep it. Carrd's prices, dated, with sources."
 sidebar_label: "Carrd"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["carrd alternative", "move from carrd", trizlink]
 ---
 
@@ -23,22 +23,22 @@ Carrd is a one-page site builder that many people use as a bio page, priced per 
 - **Search visibility.** A Trizlink bio page is [not prerendered](/features/link-in-bio#privacy), so a crawler that skips JavaScript sees little. If search traffic to that page matters, read that section before you switch.
 - **Your mailing-list subscribers.** They are with your provider, not with Carrd or Trizlink.
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 These rows come from Carrd's Pro page as read that day. Carrd calls itself a one-page site builder, not a bio product. <a href="https://carrd.co" target="_blank" rel="noopener noreferrer nofollow">Check Carrd on its own site</a>. It did not state short links, scheduled posts, team roles, a free plan or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
-| Pro Lite | $9 a year | Premium URLs, no branding | <a href="https://carrd.co/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Pro Standard | $19 a year | 10 sites, custom domains, forms, analytics | <a href="https://carrd.co/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Pro Plus | $49 a year | Larger site counts are sold at higher yearly prices | <a href="https://carrd.co/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pro Lite | $9 a year | Premium URLs, no branding | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pro Standard | $19 a year | 10 sites, custom domains, forms, analytics | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pro Plus | $49 a year | Larger site counts are sold at higher yearly prices | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Carrd | Source |
 |---|---|---|---|
-| A link-in-bio page | Yes | Yes (A one-page site, not a bio product by name) | <a href="https://carrd.co/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (From Pro Standard) | <a href="https://carrd.co/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Yes | Yes (Signup forms through a mailing-list provider) | <a href="https://carrd.co/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Yes | Yes (From Pro Standard) | <a href="https://carrd.co/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Page views and tap counts | Yes | Yes (Optional, cookie-free, from Pro Standard) | <a href="https://carrd.co/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A link-in-bio page | Yes | Yes (A one-page site, not a bio product by name) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (From Pro Standard) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Yes | Yes (Signup forms through a mailing-list provider) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Yes | Yes (From Pro Standard) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Page views and tap counts | Yes | Yes (Optional, cookie-free, from Pro Standard) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Carrd bills by the year and by site count; Trizlink's plans are on its [pricing section](https://trizlink.com/#pricing).

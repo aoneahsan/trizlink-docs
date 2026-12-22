@@ -3,7 +3,7 @@ title: "Moving from Cuttly to Trizlink"
 description: "From Cuttly to Trizlink: export, map five roles onto four, keep your UTM tags and rebuild bio pages. Cuttly's prices and features, with the date read."
 sidebar_label: "Cuttly"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["cuttly alternative", "move from cuttly", trizlink]
 ---
 
@@ -23,28 +23,28 @@ Cuttly is a shortener with link-in-bio pages, team plans and a detailed feature 
 - **TRAI headers and the team chat.** Neither exists here.
 - **Click history.** It stays in Cuttly's reports.
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 These rows come from Cuttly's pricing page as it stood that day. <a href="https://cutt.ly" target="_blank" rel="noopener noreferrer nofollow">Check Cuttly on its own site</a>. The page did not say whether Cuttly schedules social posts, puts passwords on links, expires links or has a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
-| Free | $0 a month | 30 short links a month | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Starter | $12 a month | $132 a year on yearly billing; 300 short links a month | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Single | $25 a month | 5,000 short links a month | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Team | $99 a month | 20,000 short links a month | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Team Enterprise | $149 a month | 50,000 short links a month | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Free | $0 a month | 30 short links a month | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Starter | $12 a month | $132 a year on yearly billing; 300 short links a month | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Single | $25 a month | 5,000 short links a month | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Team | $99 a month | 20,000 short links a month | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Team Enterprise | $149 a month | 50,000 short links a month | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Cuttly | Source |
 |---|---|---|---|
-| Short links with click reports | Yes | Yes | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| A link-in-bio page | Yes | Yes (1 page on the lowest plans, up to 20) | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Team members with roles | Yes | Yes (Owner, admin, moderator, user and viewer roles on Team plans) | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| A free plan | Yes | Yes | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| QR codes | Yes | Yes | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Public API | Yes | Yes | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Bulk import from a file | Yes | Yes | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| UTM builder | Yes | Yes | <a href="https://cutt.ly/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Short links with click reports | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A link-in-bio page | Yes | Yes (1 page on the lowest plans, up to 20) | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Team members with roles | Yes | Yes (Owner, admin, moderator, user and viewer roles on Team plans) | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A free plan | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| QR codes | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Public API | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Bulk import from a file | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| UTM builder | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Thirty links a month is Cuttly's free line; Trizlink's is on the [pricing section](https://trizlink.com/#pricing).

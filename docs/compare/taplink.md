@@ -3,7 +3,7 @@ title: "Moving from Taplink to Trizlink"
 description: "Rebuild a Taplink page in Trizlink: timed blocks become a countdown, forms and pixels move. Taplink's prices and features, with the date read."
 sidebar_label: "Taplink"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["taplink alternative", "move from taplink", trizlink]
 ---
 
@@ -23,17 +23,15 @@ Taplink builds link-in-bio pages with a free tier and two yearly plans that add 
 - **Your Taplink address and custom domain.** Pages here live on `trizlink.com`; a domain can be [verified](/features/custom-domains#not-live) but not served yet.
 - **Click analytics so far.**
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
-Taplink's pricing page showed its questions but not its plan prices when we opened it on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-Taplink's pricing page, read that day, is the source for each row. <a href="https://taplink.at" target="_blank" rel="noopener noreferrer nofollow">Check Taplink on its own site</a>. It did not mention short links, scheduled posts, team roles, email collection or a phone app, so those rows are not shown.
+Taplink's pricing page, read that day, is the source for each row. Its prices depend on the country it is opened from: from Pakistan it showed a quarter of what a reader outside Pakistan was shown on 7 November, and the notes give both figures. <a href="https://taplink.at" target="_blank" rel="noopener noreferrer nofollow">Check Taplink on its own site</a> for the price where you are. It did not mention short links, scheduled posts, team roles, email collection or a phone app, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
-| Basic | $0 a month | Unlimited links | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Pro | $48 a year | The page shows $96.00 struck through and $48.00 a year | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Business | $96 a year | The page shows $192.00 struck through and $96.00 a year | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Basic | $0 a month | Free forever; unlimited links | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pro | $12 a year | Shown to a visitor in Pakistan: $24.00 struck through and $12.00 a year. On 7 November a reader outside Pakistan was shown $96.00 and $48.00; Taplink's prices differ by country | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Business | $24 a year | Shown to a visitor in Pakistan: $48.00 struck through and $24.00 a year. On 7 November a reader outside Pakistan was shown $192.00 and $96.00 | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Taplink | Source |
 |---|---|---|---|

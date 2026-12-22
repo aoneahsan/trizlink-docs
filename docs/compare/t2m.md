@@ -3,7 +3,7 @@ title: "Moving from T2M to Trizlink"
 description: "Leave T2M's lifetime links alone and move the rest, passwords and expiry included. T2M's prices and features, with sources and the day read."
 sidebar_label: "T2M"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["t2m alternative", "move from t2m", trizlink]
 ---
 
@@ -23,7 +23,7 @@ T2M sells a lifetime Basic tier for five dollars and monthly plans that add doma
 - **White-label or dedicated setups.** Trizlink offers neither.
 - **Click counts so far.** They stay in T2M.
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 T2M's pricing page, read that day, is the source for every row. <a href="https://t2mio.com" target="_blank" rel="noopener noreferrer nofollow">Check T2M on its own site</a>. It did not state a bio page, scheduled posts, a free plan or a phone app, so those rows are left out.
 

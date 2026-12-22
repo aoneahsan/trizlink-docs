@@ -3,7 +3,7 @@ title: "Moving from Campsite.bio to Trizlink"
 description: "Move many Campsite.bio profiles: one workspace per client, duplicate a finished page, swap embedded forms. Campsite.bio's prices, with the date read."
 sidebar_label: "Campsite.bio"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["campsite.bio alternative", "move from campsite.bio", trizlink]
 ---
 
@@ -23,7 +23,7 @@ Campsite.bio is a bio-link profile tool with a free plan, a seven-dollar Pro tie
 - **Custom domains on paid plans.** Trizlink cannot [serve a domain](/features/custom-domains#not-live) yet.
 - **The click history so far.**
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Campsite.bio's pricing page, read that day, is behind each row. <a href="https://campsite.bio" target="_blank" rel="noopener noreferrer nofollow">Check Campsite.bio on its own site</a>. It did not mention short links, scheduled posts or a phone app, so those rows are not shown.
 

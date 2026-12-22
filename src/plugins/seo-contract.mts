@@ -8,10 +8,14 @@
  * - Every page: one `<title>`, one description, one self-canonical in the slashed form, no `noindex` except
  *   the 404 page and `/search`; every JSON-LD block parses (SA-P24, P29, P30).
  * - Every `sitemap.xml` URL is slashed and exists in the output.
+ * - Every link on every page obeys the link law (`src/lib/link-policy.ts`): ours followed, every other site
+ *   `nofollow`; and every product and platform link the site lists is one the policy knows as ours.
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+
+import {classifyHref, relProblem} from '../lib/link-policy.ts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
 
@@ -24,6 +28,36 @@ function htmlFiles(dir: string, base = dir): string[] {
 }
 
 const count = (html: string, pattern: RegExp): number => html.match(pattern)?.length ?? 0;
+
+/** One tag's attributes, quoted or not: minified output writes `rel=noopener` without quotes. */
+function attributes(tag: string): Map<string, string> {
+  const found = new Map<string, string>();
+  for (const [, name = '', double, single, bare] of tag.matchAll(/([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?/g)) {
+    found.set(name.toLowerCase(), (double ?? single ?? bare ?? '').replace(/&amp;/g, '&'));
+  }
+  return found;
+}
+
+/**
+ * Checks every off-site link on one built page against the link law. Script bodies are skipped: an anchor inside
+ * a script string is not a link until something injects it.
+ *
+ * @param html - the page's HTML
+ * @param file - its path relative to the locale's output folder
+ * @returns the problems found, empty when every link obeys the law
+ */
+export function linkProblems(html: string, file: string): string[] {
+  const problems: string[] = [];
+  for (const [, inside = ''] of html.replace(/<script\b[\s\S]*?<\/script>/gi, '').matchAll(/<a\b([^>]*)>/gi)) {
+    const found = attributes(inside);
+    const href = found.get('href') ?? '';
+    if (!/^https?:\/\//i.test(href)) continue;
+    const problem = relProblem(href, found.get('rel') ?? '');
+    if (problem !== null) problems.push(`${file}: ${problem}`);
+  }
+  return problems;
+}
+
 const isRedirectPage = (html: string): boolean => /http-equiv=["']?refresh/i.test(html);
 
 /**
@@ -88,7 +122,8 @@ export function checkLocale({outDir, prefix, siteUrl, skip}: {
     if (!relative.endsWith('index.html') && !PAGE_EXCEPTIONS.has(relative)) {
       problems.push(`${relative}: a page outside <route>/index.html is a 404 for its slashed address`);
     }
-    problems.push(...pageProblems(readFileSync(path.join(outDir, file), 'utf8'), relative, siteUrl));
+    const html = readFileSync(path.join(outDir, file), 'utf8');
+    problems.push(...pageProblems(html, relative, siteUrl), ...linkProblems(html, relative));
   }
   const sitemap = path.join(outDir, 'sitemap.xml');
   if (existsSync(sitemap)) {
@@ -111,6 +146,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const siteUrl = /const SITE_URL\s*=[^\n]*?'(https?:\/\/[^']+)'/.exec(config)?.[1] ?? '';
   const problems: string[] = [];
   if (!/^\s*trailingSlash: true,/m.test(config)) problems.push('trailingSlash must be true: GitHub Pages 404s the slashed form otherwise');
+  // Every product and platform the site links to must be one the link policy knows as ours, or it ships nofollow.
+  const roster = JSON.parse(readFileSync(path.join(siteDir, 'src/data/ecosystem.json'), 'utf8')) as {products: {url: string}[]};
+  const platforms = [...readFileSync(path.join(siteDir, 'src/data/platforms.ts'), 'utf8').matchAll(/href: '(https?:\/\/[^']+)'/g)].map((m) => m[1] ?? '');
+  for (const url of [...roster.products.map((product) => product.url), ...platforms]) {
+    if (classifyHref(url) === 'third-party') problems.push(`link policy: ${url} is ours but src/lib/link-policy.ts does not list it`);
+  }
   const buildDir = path.join(siteDir, 'build');
   const i18nDir = path.join(siteDir, 'i18n');
   const locales = existsSync(i18nDir) ? readdirSync(i18nDir).filter((locale) => locale !== 'en') : [];

@@ -3,7 +3,7 @@ title: "Moving from Switchy to Trizlink"
 description: "Moving from Switchy starts with your pixels, and the redirect trade-off a pixel brings on Trizlink. Switchy's prices and features, with the date read."
 sidebar_label: "Switchy"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["switchy alternative", "move from switchy", trizlink]
 ---
 
@@ -23,18 +23,16 @@ Switchy customises links for social sharing and prices by tracked clicks, with r
 - **Audiences already built from Switchy clicks.** They live in your ad accounts, not in either product.
 - **Click history.** New links start at zero.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
-Switchy's pricing page showed no plan text when we opened it on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-Switchy's pricing page that day gave the prices and three of the features below, each linked. <a href="https://www.switchy.io" target="_blank" rel="noopener noreferrer nofollow">Check Switchy on its own site</a>. It said nothing about a bio page, scheduled posts, a free plan, QR codes, passwords, expiry, an API, bulk import, a UTM builder or a phone app, so those rows are not shown.
+Switchy's pricing page that day gave the prices and three of the features below, each linked; the prices were the same as on 7 November. <a href="https://www.switchy.io" target="_blank" rel="noopener noreferrer nofollow">Check Switchy on its own site</a>. It said nothing about a bio page, scheduled posts, a free plan, QR codes, passwords, expiry, an API, bulk import, a UTM builder or a phone app, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
 | Team | $47 a month | Up to 10,000 clicks; 2 custom domains; 1 user | <a href="https://www.switchy.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Pro | $83 a month | Up to 50,000 clicks; 5 custom domains; 5 users | <a href="https://www.switchy.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Business | $119 a month | Up to 100,000 clicks; 15 custom domains; 10 users | <a href="https://www.switchy.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Enterprise | $199 a month | Up to 300,000 clicks | <a href="https://www.switchy.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Enterprise | $199 a month | Up to 300,000 clicks; 25 custom domains; 20 users | <a href="https://www.switchy.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Switchy | Source |
 |---|---|---|---|

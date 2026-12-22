@@ -85,32 +85,32 @@
     {
       "name": "Bitly",
       "comparePath": "/compare/bitly",
-      "factsCheckedOn": "2026-12-20"
+      "factsCheckedOn": "2026-12-22"
     },
     {
       "name": "Linktree",
       "comparePath": "/compare/linktree",
-      "factsCheckedOn": "2026-12-20"
+      "factsCheckedOn": "2026-12-22"
     },
     {
       "name": "Buffer",
       "comparePath": "/compare/buffer",
-      "factsCheckedOn": "2026-12-20"
+      "factsCheckedOn": "2026-12-22"
     },
     {
       "name": "Short.io",
       "comparePath": "/compare/short-io",
-      "factsCheckedOn": "2026-12-20"
+      "factsCheckedOn": "2026-12-22"
     },
     {
       "name": "Rebrandly",
       "comparePath": "/compare/rebrandly",
-      "factsCheckedOn": "2026-12-20"
+      "factsCheckedOn": "2026-12-22"
     },
     {
       "name": "Dub",
       "comparePath": "/compare/dub",
-      "factsCheckedOn": "2026-12-20"
+      "factsCheckedOn": "2026-12-22"
     }
   ],
   "facts": [

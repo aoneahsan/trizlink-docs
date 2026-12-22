@@ -3,7 +3,7 @@ title: "Moving from Sendible to Trizlink"
 description: "Sendible keeps scheduling; each client gets a Trizlink workspace for links and bio pages. Sendible's prices and features, with the date read."
 sidebar_label: "Sendible"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["sendible alternative", "move from sendible", trizlink]
 ---
 
@@ -26,7 +26,7 @@ Try it with one client first. A workspace holds its own links, domains, members 
 - **Approvals on Plus.** Trizlink has no approval step.
 - **TikTok, YouTube and Pinterest.** Not connectable in Trizlink.
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Rows come from Sendible's pricing page as read that day. <a href="https://www.sendible.com" target="_blank" rel="noopener noreferrer nofollow">Check Sendible on its own site</a>. It did not state short links, a bio page, a free plan, an API, a calendar, best-time suggestions or a phone app, so more than half of our usual rows are not shown.
 

@@ -3,7 +3,7 @@ title: "Moving from Rebrandly to Trizlink"
 description: "Bring Rebrandly links across with passwords and end dates intact, and rebuild the link gallery as a bio page. Rebrandly's prices, with the date read."
 sidebar_label: "Rebrandly"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["rebrandly alternative", "move from rebrandly", trizlink]
 ---
 
@@ -23,16 +23,16 @@ Rebrandly is a branded-link platform. It prices by links and QR codes a month, a
 - **QR codes already printed.** They encode Rebrandly addresses and keep working only while those do.
 - **Click history.** It does not import. Counting starts again on each new link.
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
-The rows come from Rebrandly's pricing page as it read that day, each with its link. <a href="https://www.rebrandly.com" target="_blank" rel="noopener noreferrer nofollow">Check Rebrandly on its own site</a>. That page said nothing about scheduled posts, bulk import, a UTM builder or a phone app, so those rows are not shown.
+The rows come from Rebrandly's pricing page as it read that day, each with its link. Its prices rose after 7 November: on yearly billing Essentials went from $8 to $11 a month, Professional from $22 to $32 and Growth from $104 to $149, and the site now says Rebrandly and IntelligenceBank merge to form Radiate. <a href="https://www.rebrandly.com" target="_blank" rel="noopener noreferrer nofollow">Check Rebrandly on its own site</a>. That page said nothing about scheduled posts, bulk import, a UTM builder or a phone app, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
 | Free | $0 a month | 10 links a month, 1 custom domain | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Essentials | $8 a month | Billed yearly; the page shows $11 a month on monthly billing | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Professional | $22 a month | Billed yearly; the page shows $32 a month on monthly billing | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Growth | $104 a month | Billed yearly; the page shows $149 a month on monthly billing | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Essentials | $11 a month | Billed yearly; the page shows $16 a month on monthly billing; 250 links a month | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Professional | $32 a month | Billed yearly; the page shows $39 a month on monthly billing; 1,500 links a month | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Growth | $149 a month | Billed yearly; the page shows $179 a month on monthly billing; 3,500 links a month | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Enterprise | Quote only |  | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Rebrandly | Source |

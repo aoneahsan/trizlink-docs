@@ -3,7 +3,7 @@ title: "Moving from Lnk.Bio to Trizlink"
 description: "Keep Lnk.Bio for scheduled Instagram and TikTok posts and move the page to Trizlink. Lnk.Bio's prices and features, with sources and the day read."
 sidebar_label: "Lnk.Bio"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["lnk.bio alternative", "move from lnk.bio", trizlink]
 ---
 
@@ -23,11 +23,9 @@ Lnk.Bio is a bio-link page with a free plan, a very cheap monthly tier and a one
 - **Scheduled Instagram and TikTok posts.**
 - **The page's history.** Views on the new page count from zero.
 
-## The facts, as of 7 November 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
-Lnk.Bio's site refused our request on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-Rows come from Lnk.Bio's home page as read that day. <a href="https://lnk.bio" target="_blank" rel="noopener noreferrer nofollow">Check Lnk.Bio on its own site</a>. The page did not state short links, team roles, custom domains or a phone app, so those rows are left out.
+Rows come from Lnk.Bio's home page as read that day; the prices were the same as on 7 November. <a href="https://lnk.bio" target="_blank" rel="noopener noreferrer nofollow">Check Lnk.Bio on its own site</a>. The page did not state short links, team roles, custom domains or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|

@@ -3,7 +3,7 @@ title: "Moving from Vista Social to Trizlink"
 description: "Vista Social keeps publishing; the Vista Page becomes a Trizlink bio page. Vista Social's prices and features, with sources and the day read."
 sidebar_label: "Vista Social"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["vista social alternative", "move from vista social", trizlink]
 ---
 
@@ -26,7 +26,7 @@ Check the new page on a phone before you change the address in your bio. Most pe
 - **Approvals on Advanced.**
 - **Scheduled posts and history.**
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Each row is from Vista Social's pricing page as read that day. <a href="https://vistasocial.com" target="_blank" rel="noopener noreferrer nofollow">Check Vista Social on its own site</a>. It did not state short links, a free plan, an API, best-time suggestions or a phone app, so those rows are left out.
 

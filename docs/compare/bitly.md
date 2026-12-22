@@ -3,7 +3,7 @@ title: "Moving from Bitly to Trizlink"
 description: "Export your Bitly links, rename the columns and import them into Trizlink. Why bit.ly addresses and printed codes stay put. Bitly's prices, dated."
 sidebar_label: "Bitly"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["bitly alternative", "move from bitly", trizlink]
 ---
 
@@ -23,7 +23,7 @@ Bitly is the shortener most people already know, and it sells QR codes and a lin
 - **The click counts behind them.** Your Trizlink links start from zero; [analytics](/features/analytics) counts from the first click.
 - **A branded domain.** You can [add it here and prove you own it](/features/custom-domains#not-live), but serving links on it is not switched on, so leave it on Bitly for now.
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Every price and feature below was read on Bitly's own pricing page that day, and each row links to it. <a href="https://bitly.com" target="_blank" rel="noopener noreferrer nofollow">Check Bitly on its own site</a> before you decide. Bitly's pages did not say whether it schedules social posts or puts passwords on links, so those rows are left out.
 

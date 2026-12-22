@@ -3,7 +3,7 @@ title: "Moving from Agorapulse to Trizlink"
 description: "Agorapulse keeps the inbox and publishing; the link-in-bio and protected links move to Trizlink. Agorapulse's prices, each dated and sourced."
 sidebar_label: "Agorapulse"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["agorapulse alternative", "move from agorapulse", trizlink]
 ---
 
@@ -24,7 +24,7 @@ Agorapulse is a per-user inbox and publishing suite with a free plan and a link-
 - **Scheduled posts and connected profiles.**
 - **Multi-step approvals on Custom.**
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Rows come from Agorapulse's pricing page as read that day. <a href="https://www.agorapulse.com" target="_blank" rel="noopener noreferrer nofollow">Check Agorapulse on its own site</a>. It did not state short links, an API, best-time suggestions or a phone app, so those rows are left out.
 
@@ -34,7 +34,7 @@ Rows come from Agorapulse's pricing page as read that day. <a href="https://www.
 | Standard | $79 a month | Per user, paid annually; US$99 monthly; 10 profiles | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Professional | $119 a month | Per user, paid annually; US$149 monthly | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Advanced | $149 a month | Per user, paid annually; US$199 monthly | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Custom | Quote only |  | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Custom | Quote only | Unlimited profiles, multi-step approvals | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Agorapulse | Source |
 |---|---|---|---|

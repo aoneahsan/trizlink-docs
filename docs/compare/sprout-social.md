@@ -3,7 +3,7 @@ title: "Moving from Sprout Social to Trizlink"
 description: "Sprout Social keeps publishing and reports; link-making moves to a Trizlink workspace. Sprout's per-seat prices, with sources and the day read."
 sidebar_label: "Sprout Social"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["sprout social alternative", "move from sprout social", trizlink]
 ---
 
@@ -26,7 +26,7 @@ Start with one campaign that ends on a fixed date. You'll have a finished click 
 - **Scheduled posts, profiles and history.** No import exists.
 - **Employee advocacy.**
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 The rows are from Sprout Social's pricing page as read that day. <a href="https://sproutsocial.com" target="_blank" rel="noopener noreferrer nofollow">Check Sprout Social on its own site</a>. It did not state short links, a bio page, a free plan, an API, approvals or a calendar, so those rows are not shown.
 

@@ -3,7 +3,7 @@ title: "Moving from Komi to Trizlink"
 description: "Products and campaigns stay on Komi; the page, YouTube and Spotify blocks move to Trizlink. Komi's prices and features, dated, with sources."
 sidebar_label: "Komi"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["komi alternative", "move from komi", trizlink]
 ---
 
@@ -25,7 +25,7 @@ Keep the Komi page up for a week after you change the address. When its views st
 - **Fan contacts it has collected.**
 - **A Pro custom domain.** Custom domains [cannot serve traffic on Trizlink yet](/features/custom-domains#not-live).
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Rows come from Komi's pricing page as read that day. <a href="https://www.komi.io" target="_blank" rel="noopener noreferrer nofollow">Check Komi on its own site</a>. It did not mention short links, scheduled posts, team roles, a contact form or a phone app, so those rows are left out.
 

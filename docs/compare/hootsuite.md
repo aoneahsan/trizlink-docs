@@ -3,7 +3,7 @@ title: "Moving from Hootsuite to Trizlink"
 description: "Hootsuite keeps the inbox, listening and publishing; the link work and the seats that only made links can move. Prices, dated, with sources."
 sidebar_label: "Hootsuite"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["hootsuite alternative", "move from hootsuite", trizlink]
 ---
 
@@ -25,7 +25,7 @@ Hootsuite is the large enterprise suite, priced per user, with inbox automation,
 - **Approvals.** Trizlink has none.
 - **TikTok, YouTube and Pinterest.** Not connectable here.
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Each row comes from Hootsuite's plans page as read that day. <a href="https://www.hootsuite.com" target="_blank" rel="noopener noreferrer nofollow">Check Hootsuite on its own site</a>. It did not state a bio page, a free plan, an API, best-time suggestions or a phone app, so those rows are left out.
 

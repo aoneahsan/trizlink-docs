@@ -3,7 +3,7 @@ title: "Moving from Pallyy to Trizlink"
 description: "Pallyy keeps posting and client approvals; each client's bio page moves to its own Trizlink workspace. Pallyy's prices, dated, with sources."
 sidebar_label: "Pallyy"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["pallyy alternative", "move from pallyy", trizlink]
 ---
 
@@ -26,7 +26,7 @@ Tell the client the day you change the address in their bio. Their new report st
 - **Social sets, scheduled posts and history.**
 - **Views on the old bio pages.**
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 Rows come from Pallyy's pricing page as read that day. <a href="https://pallyy.com" target="_blank" rel="noopener noreferrer nofollow">Check Pallyy on its own site</a>. It did not state short links, an API, AI captions, best-time suggestions or a phone app, so those rows are not shown.
 

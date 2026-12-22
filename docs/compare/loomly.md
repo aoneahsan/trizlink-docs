@@ -3,7 +3,7 @@ title: "Moving from Loomly to Trizlink"
 description: "Loomly keeps calendars and approvals; new links come from Trizlink, with expiry for time-limited posts. Loomly's prices, with the date read."
 sidebar_label: "Loomly"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
 keywords: ["loomly alternative", "move from loomly", trizlink]
 ---
 
@@ -26,7 +26,7 @@ Leave the links you've already posted as they are. Swapping them would split one
 - **Every scheduled post and its past performance.**
 - **Links its shorteners already made.**
 
-## The facts, as of 20 December 2026 {#facts}
+## The facts, as of 22 December 2026 {#facts}
 
 The rows come from Loomly's pricing page as read that day. <a href="https://www.loomly.com" target="_blank" rel="noopener noreferrer nofollow">Check Loomly on its own site</a>. It did not state a bio page, a free plan, an API or a phone app, so those rows are dropped.
 
@@ -34,7 +34,7 @@ The rows come from Loomly's pricing page as read that day. <a href="https://www.
 |---|---|---|---|
 | Starter | $49 a month | Billed yearly, $588 a year; $65 a month billed monthly; 12 accounts, 3 users | <a href="https://www.loomly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Beyond | $249 a month | Billed yearly, $2,988 a year; $332 a month billed monthly; 60 accounts, unlimited users | <a href="https://www.loomly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Enterprise | Quote only |  | <a href="https://www.loomly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Enterprise | Quote only | 61 or more accounts | <a href="https://www.loomly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Loomly | Source |
 |---|---|---|---|
