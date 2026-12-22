@@ -18,7 +18,7 @@
 | `@docusaurus/types` | ^3.10.2 | devDependencies |
 | `@types/node` | ^26.6.11 | devDependencies |
 | `@types/react` | ^19.3.3 | devDependencies |
-| `typescript` | ~7.0.2 | devDependencies |
+| `typescript` | ~7.1.2 | devDependencies |
 
 ## 2026-12-22 — React Aria for the product list
 

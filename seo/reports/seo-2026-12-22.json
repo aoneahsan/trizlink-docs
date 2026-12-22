@@ -1,0 +1,509 @@
+{
+ "project": "trizlink",
+ "date": "2026-12-22",
+ "checklist": "1.0.0",
+ "runs": {
+  "docs-build": {
+   "verdict": "GATE SEO: FAIL (3 open, 0 waived, 7 not run, 10 waiting on consoles)",
+   "pages": 112,
+   "of": 112,
+   "results": [
+    {
+     "id": "SEO-01",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-02",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-03",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-04",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-05",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-06",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-07",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-08",
+     "severity": "major",
+     "status": "na",
+     "why": "one language"
+    },
+    {
+     "id": "SEO-09",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-10",
+     "severity": "blocker",
+     "status": "unmeasured",
+     "why": "needs the live host"
+    },
+    {
+     "id": "SEO-11",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-12",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-13",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-14",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-15",
+     "severity": "major",
+     "status": "fail",
+     "count": 25,
+     "evidence": [
+      {
+       "url": "https://docs.trizlink.com/ecosystem/",
+       "measured": "65: Products from Zaions, all made by Trizlink's team | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/achat/",
+       "measured": "77: AchatAI: a chat room you can open for people without accounts | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/aoneahsan-portfolio/",
+       "measured": "68: Ahsan Mahmood, who wrote the code these docs explain | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/callvault/",
+       "measured": "83: CallVault: the link for an Android user who records their own calls | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/capacitor-auth-manager/",
+       "measured": "78: Capacitor Auth Manager: signing in with Google, minus Firebase | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/clearhire/",
+       "measured": "72: ClearHire: the link for a friend who is looking for work | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/eatthis/",
+       "measured": "68: Eat This: the link for someone watching one nutrient | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/empora/",
+       "measured": "85: Empora: the link for a WooCommerce shop that wants free modules first | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/habitforge/",
+       "measured": "75: HabitForge: the link to send friends for a shared challenge | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/labflow/",
+       "measured": "71: LabFlow: the address to send a diagnostic lab's manager | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/lifewell/",
+       "measured": "79: Sharing LifeWell with the person who keeps the family's stories | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/linux-cleanup/",
+       "measured": "77: linux-cleanup: which download to send for which Linux machine | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/macleanup/",
+       "measured": "73: macleanup: the npm link for a developer whose Mac is full | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/native-update/",
+       "measured": "69: Native Update: which package page to send a developer | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/netcage/",
+       "measured": "81: NetCage: the link for someone whose app burns through mobile data | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/pregnancypal/",
+       "measured": "70: PregnancyPal: the link to send before a doctor's visit | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/rentparty/",
+       "measured": "66: Sharing Rent Party: the address that starts a game | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/slackvault/",
+       "measured": "85: SlackVault: the link for a team that wants its Slack history as files | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/smsapp/",
+       "measured": "75: SMS App: texting a whole list from the phone in your pocket | Trizlink Docs",
+       "expected": "30-60 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/strata-storage/",
+       "measured": "85: Strata Storage: the npm link for an app that keeps secrets on a phone | Trizlink Docs",
+       "expected": "30-60 characters"
+      }
+     ]
+    },
+    {
+     "id": "SEO-16",
+     "severity": "major",
+     "status": "fail",
+     "count": 8,
+     "evidence": [
+      {
+       "url": "https://docs.trizlink.com/ecosystem/clearhire/",
+       "measured": "164: Free help for a job search: over fifty career tools including a salary calculator, resumes exported as PDF and DOCX, and a tracker only you see. Which link to send.",
+       "expected": "140-160 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/empora/",
+       "measured": "162: Empora is one WordPress plugin of WooCommerce modules, and the free ones, filters, wishlists and comparison among them, work without a licence. Who to send it to.",
+       "expected": "140-160 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/lifewell/",
+       "measured": "164: Which LifeWell address to send, and to whom: the web app or the Play listing, for someone who wants a page per person, a family tree and their photos kept in order.",
+       "expected": "140-160 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/linux-cleanup/",
+       "measured": "135: linux-cleanup comes as an AppImage, a .deb and an npx command for x86_64 Linux. Which link suits which machine, and what each one runs.",
+       "expected": "140-160 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/native-update/",
+       "measured": "163: Native Update has an npm package for Capacitor, a React Native package and a pub.dev package for Flutter. Which link suits which developer, and what each one gets.",
+       "expected": "140-160 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/netcage/",
+       "measured": "138: Cut one Android app off mobile data, Wi-Fi or both, on a schedule you pick, without NetCage reading what the app sends. Who to send it to.",
+       "expected": "140-160 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/pregnancypal/",
+       "measured": "162: Help for the next check-up: somewhere to write down questions for the doctor, and a running record of readings, symptoms, kicks and visits. Which address to send.",
+       "expected": "140-160 characters"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/waylock/",
+       "measured": "162: A route planner for Android that is still with internal testers, so there is nothing public to install yet; its guides can be read today. What to share meanwhile.",
+       "expected": "140-160 characters"
+      }
+     ]
+    },
+    {
+     "id": "SEO-17",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-18",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-19",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-20",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-21",
+     "severity": "major",
+     "status": "fail",
+     "count": 5,
+     "evidence": [
+      {
+       "url": "https://docs.trizlink.com/ecosystem/capacitor-auth-manager/",
+       "measured": "2 links in",
+       "expected": "3 or more"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/eatthis/",
+       "measured": "2 links in",
+       "expected": "3 or more"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/slackvault/",
+       "measured": "2 links in",
+       "expected": "3 or more"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/smsapp/",
+       "measured": "2 links in",
+       "expected": "3 or more"
+      },
+      {
+       "url": "https://docs.trizlink.com/ecosystem/strata-storage/",
+       "measured": "2 links in",
+       "expected": "3 or more"
+      }
+     ]
+    },
+    {
+     "id": "SEO-22",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-23",
+     "severity": "blocker",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "SEO-24",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-25",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-26",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-27",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-28",
+     "severity": "major",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "SEO-29",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-30",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-31",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-32",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-33",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-34",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "run with --live --lighthouse"
+    },
+    {
+     "id": "SEO-35",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "SEO-36",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "SEO-37",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "runs after the deploy"
+    },
+    {
+     "id": "SEO-38",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-01",
+     "severity": "major",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-02",
+     "severity": "major",
+     "status": "unmeasured",
+     "why": "no roster given"
+    },
+    {
+     "id": "BL-03",
+     "severity": "blocker",
+     "status": "pass",
+     "count": 0
+    },
+    {
+     "id": "BL-04",
+     "severity": "major",
+     "status": "na",
+     "why": "portfolio only"
+    },
+    {
+     "id": "BL-05",
+     "severity": "major",
+     "status": "na",
+     "why": "portfolio only"
+    },
+    {
+     "id": "BL-06",
+     "severity": "minor",
+     "status": "na",
+     "why": "product only"
+    },
+    {
+     "id": "BL-07",
+     "severity": "minor",
+     "status": "na",
+     "why": "no posts"
+    },
+    {
+     "id": "BL-08",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-09",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-10",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-11",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-12",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-13",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-14",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-15",
+     "severity": "external",
+     "status": "unmeasured",
+     "why": "needs a console, store or account"
+    },
+    {
+     "id": "BL-16",
+     "severity": "minor",
+     "status": "pass",
+     "count": 0
+    }
+   ]
+  }
+ }
+}
