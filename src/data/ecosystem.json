@@ -1,6 +1,6 @@
 {
   "source": "projects-finalization-record ecosystem/products.json",
-  "sourceCommit": "17a8bf4",
+  "sourceCommit": "21ad870",
   "vendored": "2026-12-22",
   "products": [
     {
@@ -119,7 +119,7 @@
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.labflow"
       },
-      "accent": "#0EA5E9",
+      "accent": "#6e2bf6",
       "mainOrder": 5,
       "visitName": null
     },
