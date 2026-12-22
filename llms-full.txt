@@ -686,7 +686,7 @@ Source: https://docs.trizlink.com/compare/
 
 One guide per product you might be leaving: the steps, what does not come with you, and the prices and features from that product's own pages, dated. To decide first, start with the comparisons on trizlink.com .
 
-We read 29 of the 37 again on 20 December 2026. Eight could not be opened that day and still carry the facts read on 7 November 2026: TinyURL, BL.INK, Switchy, Taplink, Lnk.Bio, Bio.link, Hopp and Zoho Social. Each of those guides says so above its tables.
+We read all 37 again on 22 December 2026, each on its own pages. Two have moved: BL.INK is now sold as Loftware Digital Link, and Hopp lives at hopp.co. Rebrandly raised its prices, and Taplink shows different prices in different countries; both guides say so above their tables.
 
 The steps differ by line, because the work differs. Links can be imported from a CSV. A bio page has no importer, so you rebuild it from blocks. Social publishing is built and switched off, so those guides cover what you can set up beside the tool you keep using.
 
@@ -771,7 +771,7 @@ The steps differ by line, because the work differs. Links can be imported from a
 - Mixpost
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -801,7 +801,7 @@ The inbox and publishing stay in Agorapulse. Trizlink has no inbox for social me
 
 - Multi-step approvals on Custom.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Rows come from Agorapulse's pricing page as read that day. Check Agorapulse on its own site . It did not state short links, an API, best-time suggestions or a phone app, so those rows are left out.
 
@@ -810,7 +810,7 @@ Free | $0 a month | The page says you can keep using the free plan as long as yo
 Standard | $79 a month | Per user, paid annually; US$99 monthly; 10 profiles | Source |
 Professional | $119 a month | Per user, paid annually; US$149 monthly | Source |
 Advanced | $149 a month | Per user, paid annually; US$199 monthly | Source |
-Custom | Quote only | | Source |
+Custom | Quote only | Unlimited profiles, multi-step approvals | Source |
 
 Feature | Trizlink | Agorapulse | Source |
 A link-in-bio page | Yes | Yes (Professional) | Source |
@@ -824,7 +824,7 @@ AI drafts and captions | Yes | Partly (AI reply suggestions on Custom; captions 
 Per-user maths on one side; Trizlink's pricing section on the other.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -856,7 +856,7 @@ Beacons is a creator page builder: a link in bio plus a store, email tools, a me
 
 - Page analytics to date. Counting restarts on the new page.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Rows below are from Beacons' pricing page as read that day. It lists email collection and a contact form but does not mark which plan each starts on. Check Beacons on its own site . The page did not state short links, scheduled posts, team roles or a phone app, so those rows are dropped.
 
@@ -877,7 +877,7 @@ Page views and tap counts | Yes | Yes | Source |
 Compare against Trizlink's pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -909,11 +909,9 @@ Bio Link's view counts don't come across. Write down last month's number before 
 
 - Your custom domain. Custom domains do not serve here yet .
 
-## The facts, as of 7 November 2026
+## The facts, as of 22 December 2026
 
-Bio.link's site refused our request on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-These rows come from Bio Link's home page as read that day. Check Bio Link on its own site . It did not state short links, scheduled posts, team roles, a free plan, a contact form or a phone app, so more than half of our usual rows are missing here.
+These rows come from Bio Link's home page as read that day; the price was the same as on 7 November. Check Bio Link on its own site . It did not state short links, scheduled posts, team roles, a free plan, a contact form or a phone app, so more than half of our usual rows are missing here.
 
 Plan | Price | Note | Source |
 Pro | $7.49 a month | The figure shown with the yearly toggle; unlimited sites and visitors | Source |
@@ -922,12 +920,12 @@ Feature | Trizlink | Bio Link | Source |
 A link-in-bio page | Yes | Yes | Source |
 Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes | Source |
 Collect emails on the page | Yes | Yes | Source |
-Page views and tap counts | Yes | Yes (Real-time stats) | Source |
+Page views and tap counts | Yes | Yes (Built-in analytics) | Source |
 
 One plan on Bio Link; Trizlink's free and paid plans are on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -957,7 +955,7 @@ Bitly is the shortener most people already know, and it sells QR codes and a lin
 
 - A branded domain. You can add it here and prove you own it , but serving links on it is not switched on, so leave it on Bitly for now.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Every price and feature below was read on Bitly's own pricing page that day, and each row links to it. Check Bitly on its own site before you decide. Bitly's pages did not say whether it schedules social posts or puts passwords on links, so those rows are left out.
 
@@ -984,7 +982,7 @@ A phone app | Partly (Android only; no iOS app) | Yes | Source |
 Trizlink's plans and prices: pricing .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -992,13 +990,13 @@ Last updated on Dec 20, 2026
 
 Source: https://docs.trizlink.com/compare/bl-ink/
 
-BL.INK is an enterprise link and QR code manager, now part of Loftware and sold through a consultation. It earns its place on physical products: GS1 Digital Link QR codes tied to a supply chain, bought on a contract with an onboarding team. Trizlink is for one person or a small team who wants a price on the page, a free plan to start on today, and the links, the bio page and the social drafts in one place. More on who suits which .
+BL.INK is now sold by Loftware as Loftware Digital Link: its old address forwards to Loftware's page, which calls it the product formerly named BL.INK. It earns its place on physical products: GS1 Digital Link QR codes printed from Loftware label templates, whose destinations stay editable after printing, bought through a talk with Loftware's team. Trizlink is for one person or a small team who wants a price on the page, a free plan to start on today, and the links, the bio page and the social drafts in one place. More on who suits which .
 
-## When some links move off BL.INK
+## When some links move off Loftware Digital Link
 
-- Keep product labelling on BL.INK. Codes printed on products under GS1 Digital Link are part of your supply chain. Trizlink does not offer that standard, so those codes stay.
+- Keep product labelling on Loftware Digital Link. Codes printed on products under GS1 Digital Link are part of your supply chain. Trizlink does not offer that standard, so those codes stay.
 
-- Pick out the marketing links. Campaign links, social links and anything not printed on a product are the ones worth moving. Ask your BL.INK contact how to get them out; its API is listed on its pages.
+- Pick out the marketing links. Campaign links, social links and anything not printed on a product are the ones worth moving. Ask your Loftware contact how to get them out; its page lists APIs.
 
 - Create the workspace and invite whoever manages links as a member, or as a viewer if they only read reports.
 
@@ -1006,32 +1004,31 @@ BL.INK is an enterprise link and QR code manager, now part of Loftware and sold 
 
 - Choose error correction before printing new codes. For a flyer, M is fine; for a laminated or curved surface, pick H in the QR panel .
 
-## What stays on BL.INK
+## What stays on Loftware Digital Link
 
-- Codes on products already shipped. They encode BL.INK addresses.
+- Codes on products already shipped. They encode its addresses, so they keep resolving there.
 
 - Your contract and onboarding. Trizlink is self-serve with roles on every plan, and there is no account manager.
 
 - History and domains. Click history does not import, and a custom domain can be verified here but not served.
 
-## The facts, as of 7 November 2026
+## The facts, as of 22 December 2026
 
-On 20 December 2026 BL.INK's address forwarded to a Loftware product page that would not open for us, so these rows are still the ones read on 7 November 2026. Ask BL.INK or Loftware whether it is still sold under this name.
-
-BL.INK publishes no plan prices, so the price row says quote only, as its page did on that day. Check BL.INK on its own site . Its pages confirmed short links, QR codes and an API. They did not state a bio page, scheduled posts, team roles, a free plan, custom domains, passwords, expiry, bulk import, a UTM builder or a phone app, so those rows are not shown.
+These rows come from Loftware's page for Loftware Digital Link, where BL.INK's address now forwards, read that day. It publishes no price, so the price row says quote only. Check Loftware Digital Link on its own site . It describes short links on a branded domain, QR codes, an API and link permissions. It did not state a bio page, scheduled posts, a free plan, passwords, expiry, bulk import, a UTM builder or a phone app, and its custom domains appear only in customer stories, so those rows are not shown.
 
 Plan | Price | Note | Source |
-Enterprise | Quote only | | Source |
+Loftware Digital Link | Quote only | The page offers a talk with an expert and no figure | Source |
 
 Feature | Trizlink | BL.INK | Source |
-Short links with click reports | Yes | Yes | Source |
-QR codes | Yes | Yes | Source |
-Public API | Yes | Yes | Source |
+Short links with click reports | Yes | Partly (Links on a branded short domain; click reports are not described) | Source |
+Team members with roles | Yes | Yes (Permissions, with Locked Links that only an admin or the link owner can change) | Source |
+QR codes | Yes | Yes (GS1 Digital Link and dynamic QR codes) | Source |
+Public API | Yes | Yes (APIs and a resolver) | Source |
 
 Trizlink, by contrast, prints its prices on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1061,7 +1058,7 @@ Buffer keeps posting. Trizlink's social publishing is built and switched off, so
 
 - TikTok, YouTube and Pinterest. They cannot be connected here; see platforms .
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Buffer's pricing page, read that day, is the source for each row but one: the link-in-bio row comes from Buffer's own notice that it is retiring Start Page. Check Buffer on its own site . It did not state best-time suggestions or a phone app, so those two rows are left out.
 
@@ -1084,7 +1081,7 @@ AI drafts and captions | Yes | Yes | Source |
 Per channel on Buffer, per plan on Trizlink: see the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1114,7 +1111,7 @@ Campsite.bio is a bio-link profile tool with a free plan, a seven-dollar Pro tie
 
 - The click history so far.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Campsite.bio's pricing page, read that day, is behind each row. Check Campsite.bio on its own site . It did not mention short links, scheduled posts or a phone app, so those rows are not shown.
 
@@ -1135,7 +1132,7 @@ Page views and tap counts | Yes | Yes | Source |
 Set the $1.50-a-profile maths against Trizlink's pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1165,7 +1162,7 @@ Carrd is a one-page site builder that many people use as a bio page, priced per 
 
 - Your mailing-list subscribers. They are with your provider, not with Carrd or Trizlink.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 These rows come from Carrd's Pro page as read that day. Carrd calls itself a one-page site builder, not a bio product. Check Carrd on its own site . It did not state short links, scheduled posts, team roles, a free plan or a phone app, so those rows are left out.
 
@@ -1184,7 +1181,7 @@ Page views and tap counts | Yes | Yes (Optional, cookie-free, from Pro Standard)
 Carrd bills by the year and by site count; Trizlink's plans are on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1214,7 +1211,7 @@ Cuttly is a shortener with link-in-bio pages, team plans and a detailed feature 
 
 - Click history. It stays in Cuttly's reports.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 These rows come from Cuttly's pricing page as it stood that day. Check Cuttly on its own site . The page did not say whether Cuttly schedules social posts, puts passwords on links, expires links or has a phone app, so those rows are left out.
 
@@ -1239,7 +1236,7 @@ UTM builder | Yes | Yes | Source |
 Thirty links a month is Cuttly's free line; Trizlink's is on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1269,7 +1266,7 @@ Dub is a developer-first link platform, and its distinguishing part is partner a
 
 - Partner and affiliate data. It has no place to land here.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Each row comes from Dub's own pricing page as read that day. Check Dub on its own site . The page did not state a bio page, scheduled posts, a free plan, bulk import, a UTM builder or a phone app, so those rows are omitted.
 
@@ -1290,7 +1287,7 @@ Public API | Yes | Yes | Source |
 Dub's paid plans start with a 14-day trial; Trizlink's free plan and prices are on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1322,7 +1319,7 @@ Hootsuite stays in charge of publishing, the inbox and listening. Trizlink's pub
 
 - TikTok, YouTube and Pinterest. Not connectable here.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Each row comes from Hootsuite's plans page as read that day. Check Hootsuite on its own site . It did not state a bio page, a free plan, an API, best-time suggestions or a phone app, so those rows are left out.
 
@@ -1344,7 +1341,7 @@ AI drafts and captions | Yes | Yes | Source |
 What Trizlink costs instead is on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1352,7 +1349,7 @@ Last updated on Dec 20, 2026
 
 Source: https://docs.trizlink.com/compare/hopp/
 
-Hopp is Wix's link-in-bio page, free to start, with forms, email marketing and a branded shortener. Anyone already running a Wix site who wants welcome emails and cart recovery from the same account belongs there, and so does a page whose followers use its search box. Trizlink suits someone who wants the paid price on the page before signing up, and a social calendar beside the links and the page. Trizlink and Hopp .
+Hopp is Wix's link-in-bio page, free to start, with forms, email marketing and a branded shortener. Anyone already running a Wix site who wants welcome emails and cart recovery from the same account belongs there, and so does someone selling courses and digital files or taking bookings from the same page. Trizlink suits someone who wants the paid price on the page before signing up, and a social calendar beside the links and the page. Trizlink and Hopp .
 
 ## Off Hopp, links and page
 
@@ -1374,15 +1371,13 @@ Hopp is Wix's link-in-bio page, free to start, with forms, email marketing and a
 
 - Short links on Hopp's domain, and your own domain. Old links keep resolving there; Trizlink cannot serve a custom domain yet.
 
-## The facts, as of 7 November 2026
+## The facts, as of 22 December 2026
 
-Hopp's address now forwards to hopp.co, and its pricing page showed no text when we opened it on 20 December 2026, so these rows are still the ones read on 7 November 2026.
-
-Rows are from Hopp's plans page as read that day. Check Hopp by Wix on its own site . It did not state scheduled posts, team roles or a phone app, so those rows are omitted.
+Hopp's old address, hopp.bio, now forwards to hopp.co, and the pricing page there asks for a password, so the paid price is still not public. The rows come from Hopp's home page as read that day. Check Hopp by Wix on its own site . It did not state scheduled posts, team roles or a phone app, so those rows are omitted.
 
 Plan | Price | Note | Source |
-Standard | $0 a month | The page says the standard plan is free | Source |
-Paid plan | Quote only | | Source |
+Standard | $0 a month | The home page offers Start For Free | Source |
+Paid plan | Quote only | Its pricing page asks for a password; the home page mentions a yearly plan and no price | Source |
 
 Feature | Trizlink | Hopp by Wix | Source |
 Short links with click reports | Yes | Yes (Branded link shortener) | Source |
@@ -1396,7 +1391,7 @@ Page views and tap counts | Yes | Yes | Source |
 Trizlink prints its paid prices before sign-up, on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1428,7 +1423,7 @@ Keep the Komi page up for a week after you change the address. When its views st
 
 - A Pro custom domain. Custom domains cannot serve traffic on Trizlink yet .
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Rows come from Komi's pricing page as read that day. Check Komi on its own site . It did not mention short links, scheduled posts, team roles, a contact form or a phone app, so those rows are left out.
 
@@ -1446,7 +1441,7 @@ Page views and tap counts | Yes | Yes | Source |
 Trizlink starts free; its paid prices are on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1476,7 +1471,7 @@ Keep posting from Later. Trizlink cannot publish today; its publishing is built 
 
 - Approvals on Growth. Trizlink has no approval step.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Rows come from Later's pricing page as read that day. Check Later on its own site . It did not state short links, a free plan or an API, so those rows are dropped.
 
@@ -1498,7 +1493,7 @@ A phone app | Partly (Android only; no iOS app) | Yes | Source |
 Social sets on Later, plans on Trizlink: see the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1528,7 +1523,7 @@ Linkly tracks clicks, sells add-on packs for more clicks and links, and has a fl
 
 - The clicks counted so far. History does not import.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 The rows come from Linkly's pricing page as it read that day. Check Linkly on its own site . That page did not state a bio page, scheduled posts, team roles, bulk import or a phone app, so those rows are dropped.
 
@@ -1552,7 +1547,7 @@ UTM builder | Yes | Yes (From Starter) | Source |
 Weigh Linkly's add-on packs against the plans on Trizlink's pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1582,7 +1577,7 @@ Linktree is the link-in-bio page most people have already tapped through, with p
 
 - Views and taps so far. Your new page counts from its first view.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Linktree's pricing and home pages, read that day, are the source for each row. Its pricing page notes that the price shown varies by region. Check Linktree on its own site . Those pages did not state custom domains, a contact form or a phone app, so those rows are left out.
 
@@ -1604,7 +1599,7 @@ Page views and tap counts | Yes | Yes (Basic on Starter, all-time on Premium) | 
 Linktree's regional prices aside, Trizlink's are on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1634,11 +1629,9 @@ Lnk.Bio is a bio-link page with a free plan, a very cheap monthly tier and a one
 
 - The page's history. Views on the new page count from zero.
 
-## The facts, as of 7 November 2026
+## The facts, as of 22 December 2026
 
-Lnk.Bio's site refused our request on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-Rows come from Lnk.Bio's home page as read that day. Check Lnk.Bio on its own site . The page did not state short links, team roles, custom domains or a phone app, so those rows are left out.
+Rows come from Lnk.Bio's home page as read that day; the prices were the same as on 7 November. Check Lnk.Bio on its own site . The page did not state short links, team roles, custom domains or a phone app, so those rows are left out.
 
 Plan | Price | Note | Source |
 Free | $0 a month | Unlimited links, basic statistics, 3 pages | Source |
@@ -1656,7 +1649,7 @@ Page views and tap counts | Yes | Yes | Source |
 Trizlink is priced on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1688,14 +1681,14 @@ Leave the links you've already posted as they are. Swapping them would split one
 
 - Links its shorteners already made.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 The rows come from Loomly's pricing page as read that day. Check Loomly on its own site . It did not state a bio page, a free plan, an API or a phone app, so those rows are dropped.
 
 Plan | Price | Note | Source |
 Starter | $49 a month | Billed yearly, $588 a year; $65 a month billed monthly; 12 accounts, 3 users | Source |
 Beyond | $249 a month | Billed yearly, $2,988 a year; $332 a month billed monthly; 60 accounts, unlimited users | Source |
-Enterprise | Quote only | | Source |
+Enterprise | Quote only | 61 or more accounts | Source |
 
 Feature | Trizlink | Loomly | Source |
 Short links with click reports | Yes | Yes (Listed as link shorteners) | Source |
@@ -1709,7 +1702,7 @@ Best time to post | Yes | Yes | Source |
 Loomly starts at forty-nine dollars; Trizlink's plans are on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1741,7 +1734,7 @@ Copy last month's bio page numbers out of Metricool before you switch. Trizlink 
 
 - The approval step on its Advanced plan.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Rows come from Metricool's pricing page as read that day. Check Metricool on its own site . It did not state short links, team roles, an API, a calendar, AI captions, best-time suggestions or a phone app, so more than half our usual rows are not shown.
 
@@ -1759,7 +1752,7 @@ Post approval before publishing | No | Yes (Advanced) | Source |
 Metricool scales by brand; Trizlink's plans are on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1789,7 +1782,7 @@ Milkshake is a phone-first bio site builder with a free plan and three small mon
 
 - The 30 days of history on Free. Trizlink starts counting from the first view.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Each row is from Milkshake's pricing page as it read that day. Check Milkshake on its own site . The page did not state short links, scheduled posts or team roles, so those rows are dropped.
 
@@ -1806,12 +1799,12 @@ Your own domain | Partly (You can prove you own it; serving links from it is not
 Collect emails on the page | Yes | Yes (Mailing list to Sheets or Mailchimp on Pro) | Source |
 Contact form on the page | Yes | Yes (Pro) | Source |
 Page views and tap counts | Yes | Yes (30 days on Free) | Source |
-A phone app | Partly (Android only; no iOS app) | Yes (The page sends you to download the app) | Source |
+A phone app | Partly (Android only; no iOS app) | Yes (App Store and Google Play links on its home page) | Source |
 
 Milkshake's tiers are small; Trizlink's free plan and paid plans are on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1841,14 +1834,14 @@ Keep Mixpost running for anything that has to post. Trizlink's publishing is bui
 
 - Scheduled posts and connected accounts.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Rows come from Mixpost's pricing page as read that day. Check Mixpost on its own site . It did not state short links, a bio page, best-time suggestions or a phone app, so those rows are left out.
 
 Plan | Price | Note | Source |
 Lite | $0 a month | Free and open source, self-hosted | Source |
 Pro | $299 one time | One-time, self-hosted; 1 domain, 1 year of updates | Source |
-Enterprise | $1199 one time | One-time, self-hosted; for running it as a SaaS, with billing built in | Source |
+Enterprise | $1,199 one time | One-time, self-hosted; for running it as a SaaS, with billing built in | Source |
 Cloud Spark | $29 a month | Hosted by Mixpost; or $249 billed yearly; 1 user, 11 channels. Momentum is $49, Business $79 and Agency $149 a month | Source |
 
 Feature | Trizlink | Mixpost | Source |
@@ -1863,7 +1856,7 @@ AI drafts and captions | Yes | Yes (Pro) | Source |
 Trizlink is hosted only, with a free plan; its prices are on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1895,7 +1888,7 @@ Tell the client the day you change the address in their bio. Their new report st
 
 - Views on the old bio pages.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Rows come from Pallyy's pricing page as read that day. Check Pallyy on its own site . It did not state short links, an API, AI captions, best-time suggestions or a phone app, so those rows are not shown.
 
@@ -1916,7 +1909,7 @@ A content calendar | Yes | Yes | Source |
 Ten dollars a set on Pallyy; Trizlink's plans are on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1946,7 +1939,7 @@ Pillar is a creator storefront and media kit with a free tier and three monthly 
 
 - Your Entrepreneur custom domain. Trizlink cannot serve one yet .
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 These rows are from Pillar's pricing page as read that day. Check Pillar on its own site . It did not state short links, scheduled posts, team roles, email collection, a contact form or page analytics, so most of our usual rows are left out.
 
@@ -1965,7 +1958,7 @@ A phone app | Partly (Android only; no iOS app) | Partly (A branded app for your
 If the links move and the store stays, Trizlink's pricing section shows what the links cost.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1995,7 +1988,7 @@ Client sign-off stays in Planable. Trizlink has no approval step, and its publis
 
 - The analytics add-on and its best-time data.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Rows come from Planable's pricing page as read that day. Check Planable on its own site . It did not state short links, a bio page, AI captions or a phone app, so those rows are not shown.
 
@@ -2016,7 +2009,7 @@ Best time to post | Yes | Yes (Analytics add-on, $12 a workspace a month) | Sour
 Planable charges per workspace; Trizlink's plans are on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2048,14 +2041,14 @@ Linkie updates itself, and this page won't. That is the real cost of the move: e
 
 - Linkie's view history.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Publer's pricing page, read that day, is behind each row. Check Publer on its own site . It did not state short links, an API, a calendar or a phone app, so those rows are left out.
 
 Plan | Price | Note | Source |
 Free | $0 a month | 3 social accounts, not X | Source |
-Professional | Quote only | | Source |
-Business | Quote only | | Source |
+Professional | Quote only | The price is set by sliders the reader could not run; unlimited scheduling and workspaces | Source |
+Business | Quote only | Price not readable on the pages we checked; unlimited AI prompts, best times to post | Source |
 
 Feature | Trizlink | Publer | Source |
 A link-in-bio page | Yes | Yes (Linkie) | Source |
@@ -2069,7 +2062,7 @@ Best time to post | Yes | Yes (Business) | Source |
 No slider on Trizlink's side: the pricing section lists each plan's price.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2099,15 +2092,15 @@ Rebrandly is a branded-link platform. It prices by links and QR codes a month, a
 
 - Click history. It does not import. Counting starts again on each new link.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
-The rows come from Rebrandly's pricing page as it read that day, each with its link. Check Rebrandly on its own site . That page said nothing about scheduled posts, bulk import, a UTM builder or a phone app, so those rows are not shown.
+The rows come from Rebrandly's pricing page as it read that day, each with its link. Its prices rose after 7 November: on yearly billing Essentials went from $8 to $11 a month, Professional from $22 to $32 and Growth from $104 to $149, and the site now says Rebrandly and IntelligenceBank merge to form Radiate. Check Rebrandly on its own site . That page said nothing about scheduled posts, bulk import, a UTM builder or a phone app, so those rows are not shown.
 
 Plan | Price | Note | Source |
 Free | $0 a month | 10 links a month, 1 custom domain | Source |
-Essentials | $8 a month | Billed yearly; the page shows $11 a month on monthly billing | Source |
-Professional | $22 a month | Billed yearly; the page shows $32 a month on monthly billing | Source |
-Growth | $104 a month | Billed yearly; the page shows $149 a month on monthly billing | Source |
+Essentials | $11 a month | Billed yearly; the page shows $16 a month on monthly billing; 250 links a month | Source |
+Professional | $32 a month | Billed yearly; the page shows $39 a month on monthly billing; 1,500 links a month | Source |
+Growth | $149 a month | Billed yearly; the page shows $179 a month on monthly billing; 3,500 links a month | Source |
 Enterprise | Quote only | | Source |
 
 Feature | Trizlink | Rebrandly | Source |
@@ -2124,7 +2117,7 @@ Public API | Yes | Yes | Source |
 For what Trizlink costs, see the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2156,7 +2149,7 @@ Try it with one client first. A workspace holds its own links, domains, members 
 
 - TikTok, YouTube and Pinterest. Not connectable in Trizlink.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Rows come from Sendible's pricing page as read that day. Check Sendible on its own site . It did not state short links, a bio page, a free plan, an API, a calendar, best-time suggestions or a phone app, so more than half of our usual rows are not shown.
 
@@ -2174,7 +2167,7 @@ AI drafts and captions | Yes | Yes | Source |
 Sendible prices by profile; Trizlink by plan, on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2204,7 +2197,7 @@ Short.io puts custom domains and click reports on every plan, the free one inclu
 
 - Past clicks. They stay in Short.io's reports.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Prices and features as Short.io's own pages showed them that day, one source link per row. Check Short.io on its own site . Its pages did not mention scheduled posts, a UTM builder or a phone app, so those rows are dropped.
 
@@ -2230,7 +2223,7 @@ Bulk import from a file | Yes | Yes | Source |
 Trizlink's own numbers are on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2260,7 +2253,7 @@ Your recycling categories stay in SocialBee. Trizlink has no categories, and its
 
 - Connected profiles and history.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Rows come from SocialBee's pricing page as read that day. Check SocialBee on its own site . It did not mention short links, a bio page, a free plan, an API, a calendar, best-time suggestions or a phone app, so more than half of our usual rows are missing.
 
@@ -2278,7 +2271,7 @@ AI drafts and captions | Yes | Yes (Unlimited on every plan) | Source |
 The AI allowance per plan, with the prices, is on Trizlink's pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2310,7 +2303,7 @@ Start with one campaign that ends on a fixed date. You'll have a finished click 
 
 - Employee advocacy.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 The rows are from Sprout Social's pricing page as read that day. Check Sprout Social on its own site . It did not state short links, a bio page, a free plan, an API, approvals or a calendar, so those rows are not shown.
 
@@ -2330,7 +2323,7 @@ A phone app | Partly (Android only; no iOS app) | Yes | Source |
 Seat prices on Sprout, plan prices on Trizlink's pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2360,17 +2353,15 @@ Switchy customises links for social sharing and prices by tracked clicks, with r
 
 - Click history. New links start at zero.
 
-## The facts, as of 7 November 2026
+## The facts, as of 22 December 2026
 
-Switchy's pricing page showed no plan text when we opened it on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-Switchy's pricing page that day gave the prices and three of the features below, each linked. Check Switchy on its own site . It said nothing about a bio page, scheduled posts, a free plan, QR codes, passwords, expiry, an API, bulk import, a UTM builder or a phone app, so those rows are not shown.
+Switchy's pricing page that day gave the prices and three of the features below, each linked; the prices were the same as on 7 November. Check Switchy on its own site . It said nothing about a bio page, scheduled posts, a free plan, QR codes, passwords, expiry, an API, bulk import, a UTM builder or a phone app, so those rows are not shown.
 
 Plan | Price | Note | Source |
 Team | $47 a month | Up to 10,000 clicks; 2 custom domains; 1 user | Source |
 Pro | $83 a month | Up to 50,000 clicks; 5 custom domains; 5 users | Source |
 Business | $119 a month | Up to 100,000 clicks; 15 custom domains; 10 users | Source |
-Enterprise | $199 a month | Up to 300,000 clicks | Source |
+Enterprise | $199 a month | Up to 300,000 clicks; 25 custom domains; 20 users | Source |
 
 Feature | Trizlink | Switchy | Source |
 Short links with click reports | Yes | Yes | Source |
@@ -2380,7 +2371,7 @@ Your own domain | Partly (You can prove you own it; serving links from it is not
 What Trizlink costs is on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2410,7 +2401,7 @@ T2M sells a lifetime Basic tier for five dollars and monthly plans that add doma
 
 - Click counts so far. They stay in T2M.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 T2M's pricing page, read that day, is the source for every row. Check T2M on its own site . It did not state a bio page, scheduled posts, a free plan or a phone app, so those rows are left out.
 
@@ -2434,7 +2425,7 @@ UTM builder | Yes | Yes (From Standard) | Source |
 T2M's lifetime tier has no counterpart here. Trizlink's plans are on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2464,16 +2455,14 @@ Taplink builds link-in-bio pages with a free tier and two yearly plans that add 
 
 - Click analytics so far.
 
-## The facts, as of 7 November 2026
+## The facts, as of 22 December 2026
 
-Taplink's pricing page showed its questions but not its plan prices when we opened it on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-Taplink's pricing page, read that day, is the source for each row. Check Taplink on its own site . It did not mention short links, scheduled posts, team roles, email collection or a phone app, so those rows are not shown.
+Taplink's pricing page, read that day, is the source for each row. Its prices depend on the country it is opened from: from Pakistan it showed a quarter of what a reader outside Pakistan was shown on 7 November, and the notes give both figures. Check Taplink on its own site for the price where you are. It did not mention short links, scheduled posts, team roles, email collection or a phone app, so those rows are not shown.
 
 Plan | Price | Note | Source |
-Basic | $0 a month | Unlimited links | Source |
-Pro | $48 a year | The page shows $96.00 struck through and $48.00 a year | Source |
-Business | $96 a year | The page shows $192.00 struck through and $96.00 a year | Source |
+Basic | $0 a month | Free forever; unlimited links | Source |
+Pro | $12 a year | Shown to a visitor in Pakistan: $24.00 struck through and $12.00 a year. On 7 November a reader outside Pakistan was shown $96.00 and $48.00; Taplink's prices differ by country | Source |
+Business | $24 a year | Shown to a visitor in Pakistan: $48.00 struck through and $24.00 a year. On 7 November a reader outside Pakistan was shown $192.00 and $96.00 | Source |
 
 Feature | Trizlink | Taplink | Source |
 A link-in-bio page | Yes | Yes | Source |
@@ -2485,7 +2474,7 @@ Page views and tap counts | Yes | Yes (Clicks analytics on Pro) | Source |
 Taplink bills yearly; Trizlink's plans are on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2515,27 +2504,29 @@ TinyURL is one of the oldest shorteners on the web, with paid tiers for branded 
 
 - Old click counts. New links count from their first click.
 
-## The facts, as of 7 November 2026
+## The facts, as of 22 December 2026
 
-TinyURL's pricing page showed no plan text when we opened it on 20 December 2026, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-TinyURL's pricing page, read that day, is the source for each row. Check TinyURL on its own site . Most of what we compare was not on that page: nothing about a bio page, scheduled posts, team roles, a free plan, QR codes, passwords on links, an API, a UTM builder or a phone app. Those rows are left out rather than filled with guesses.
+TinyURL's pricing page, read that day, is the source for each row; its prices had not moved since 7 November. Check TinyURL on its own site . The page said nothing about a bio page, scheduled posts, team roles, passwords on links, a UTM builder or a phone app. Those rows are left out rather than filled with guesses.
 
 Plan | Price | Note | Source |
+Free | $0 a month | 30 links a month, unlimited tracked clicks, 1 branded domain | Source |
 Pro | $9 a month | $108 a year; 125 links a month, 3 branded domains | Source |
 Bulk 50K | $69 a month | $828 a year; 50,000 links a month | Source |
-Enterprise | Quote only | | Source |
+Enterprise | Quote only | The page says it starts at $3,999 a year | Source |
 
 Feature | Trizlink | TinyURL | Source |
 Short links with click reports | Yes | Yes | Source |
+A free plan | Yes | Yes (30 links a month) | Source |
 Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes | Source |
+QR codes | Yes | Yes (A QR code generator, listed in its Features menu) | Source |
 Links that expire | Yes | Yes | Source |
+Public API | Yes | Yes (A short-URL API, listed in its Features menu) | Source |
 Bulk import from a file | Yes | Yes (Bulk 50K plan) | Source |
 
 TinyURL's first paid tier gives 125 links a month; Trizlink's limits and prices are on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2567,7 +2558,7 @@ Check the new page on a phone before you change the address in your bio. Most pe
 
 - Scheduled posts and history.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 Each row is from Vista Social's pricing page as read that day. Check Vista Social on its own site . It did not state short links, a free plan, an API, best-time suggestions or a phone app, so those rows are left out.
 
@@ -2588,7 +2579,7 @@ AI drafts and captions | Yes | Yes (Ask Vista) | Source |
 For a two-person team, read Trizlink's pricing section before Vista's Advanced tier.
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2618,7 +2609,7 @@ YOURLS is free, open-source software you install on your own server and domain. 
 
 - Your click log. It is in your database, and it stays there.
 
-## The facts, as of 20 December 2026
+## The facts, as of 22 December 2026
 
 YOURLS has no price list because it costs nothing; the rows below come from its own site as read that day. Check YOURLS on its own site . Its pages did not state a bio page, scheduled posts, team roles, QR codes, passwords, expiry, bulk import, a UTM builder or a phone app. Plugins may add some of these, but the rows are left out because the site does not say so.
 
@@ -2634,7 +2625,7 @@ Public API | Yes | Yes | Source |
 Trizlink is a paid product past its free plan; the plans are on the pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2652,7 +2643,7 @@ Zoho Social keeps posting, and your CRM link stays intact. Trizlink publishes no
 
 - Add your teammates to the workspace. Roles are owner, admin, member and viewer, on every plan.
 
-- Rebuild your Zoho Social bio page as a Trizlink bio page if you want it measured beside your links.
+- Rebuild any bio page you made in Zoho Social as a Trizlink bio page , so it is measured beside your links.
 
 - Tag links the way your CRM expects. Save the tags as UTM templates , so campaign tags reach your CRM spelled the same way every time.
 
@@ -2664,11 +2655,9 @@ Zoho Social keeps posting, and your CRM link stays intact. Trizlink publishes no
 
 - Approvals, if you use them. Trizlink has no approval step.
 
-## The facts, as of 7 November 2026
+## The facts, as of 22 December 2026
 
-Zoho Social's pricing page opened on 20 December 2026 without its plan prices, which a script fills in, so these rows are still the ones read on 7 November 2026. Check its page for today's prices.
-
-Each row comes from Zoho Social's pricing page as read that day. Check Zoho Social on its own site . It did not state short links, an API, approvals, a calendar, AI captions or best-time suggestions, so those rows are dropped.
+Each row comes from Zoho Social's pricing page as read that day, the Agency figure from its For Agencies tab; no price had moved since 7 November. Check Zoho Social on its own site . It did not state short links, an API, approvals, AI captions or best-time suggestions, so those rows are dropped. Its pages named a link-in-bio page on 7 November and no longer do, so that row is gone too.
 
 Plan | Price | Note | Source |
 Free | $0 a month | | Source |
@@ -2678,16 +2667,16 @@ Premium | $40 a month | Billed annually; extra brands US$19.50 and members US$10
 Agency | $230 a month | Billed annually | Source |
 
 Feature | Trizlink | Zoho Social | Source |
-A link-in-bio page | Yes | Yes | Source |
 Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | Source |
 Team members with roles | Yes | Yes (Members added at US$10 each) | Source |
 A free plan | Yes | Yes | Source |
+A content calendar | Yes | Yes (Publishing calendar) | Source |
 A phone app | Partly (Android only; no iOS app) | Yes | Source |
 
 Zoho adds members at ten dollars each; Trizlink's plans are on its pricing section .
 
 Edit this page
-Last updated on Dec 20, 2026
+Last updated on Dec 22, 2026
 
 ---
 

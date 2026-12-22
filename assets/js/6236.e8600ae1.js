@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunktrizlink_docs)?globalThis.webpackChunktrizlink_docs:globalThis.webpackChunktrizlink_docs=[]).push([[6236],{6236(i,r,s){s.d(r,{createCynefinServices:()=>a.t});var a=s(9760);s(184)}}]);

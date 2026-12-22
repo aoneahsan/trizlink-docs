@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunktrizlink_docs)?globalThis.webpackChunktrizlink_docs:globalThis.webpackChunktrizlink_docs=[]).push([[2194],{2194(i,r,a){a.d(r,{createTreemapServices:()=>s.d});var s=a(1048);a(184)}}]);
