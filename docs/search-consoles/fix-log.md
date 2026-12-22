@@ -3,6 +3,17 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## Rival facts read again, and the link law on Markdown links · 2026-12-22 · commit: see `git log -- docs/search-consoles/fix-log.md`
+
+Status: live since 2026-12-22 (`gh-pages` 2e45c99, built from `main` dc00c1e). The served bundle `main.2750ff1f.js` equals the local build; eight pages rendered at 1440 and 390 with their own headings and no console errors. IndexNow answered 200 for 39 addresses.
+
+| Box | SA | What was wrong (evidence) | Root fix (file) | Contract | Live proof |
+|---|---|---|---|---|---|
+| Content · eight guides on 7 November facts | n/a | TinyURL, BL.INK, Switchy, Taplink, Lnk.Bio, Bio.link, Hopp and Zoho Social would not open on 20 December, so their guides still showed facts read on 7 November | All 37 read again on 22 December in the automation browser, the two that block a headless browser in a visible window; tables regenerated from the app's `competitors.json` (`docs/compare/*.md`). Changed: Rebrandly's prices rose; Taplink's depend on the visitor's country; BL.INK is now sold as Loftware Digital Link; Hopp moved to hopp.co; Zoho Social no longer names a bio page; TinyURL shows a free plan; Switchy's Enterprise limits; Cuttly, Carrd and Publer sources moved | the app's `src/content/compare/competitors-contract.test.ts` | live 2026-12-22 |
+| Links · other sites' pages followed | n/a | A bare `www.bl.ink` in the BL.INK guide became a followed link, and the Standard Webhooks link on `/developers/webhooks` shipped without `nofollow` | `src/lib/link-policy.ts` holds the web app's rule; `src/theme/MDXComponents/A` applies it to every Markdown link | `yarn seo:contract` fails on any built anchor whose `rel` breaks the rule; seen failing on the three old links and on two planted ones | live 2026-12-22 |
+
+Retest: open `/compare/rebrandly/` and expect "as of 22 December 2026" and "$11 a month"; open `/developers/webhooks/` and expect the Standard Webhooks link to carry `nofollow`.
+
 ## The docs measured against the fleet checklist · 2026-12-20 · commit: see `git log -- docs/search-consoles/fix-log.md`
 
 Status: live since 2026-12-20. Every address answers 200, the live checklist leaves one point open (main-thread time on the home page) and IndexNow answered 200.
