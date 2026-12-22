@@ -1,0 +1,51 @@
+{
+  "id": "labflow",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "labflow-1",
+      "text": "Run your diagnostic lab end to end.",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "labflow-2",
+      "text": "Patients, orders, samples and results in one system",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "labflow-3",
+      "text": "Validation workflow from draft to released",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "labflow-4",
+      "text": "Billing, inventory and quality control built in",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "labflow-5",
+      "text": "It follows a patient's sample from the order to the released result.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "labflow-6",
+      "text": "A second person approves each result before it is released.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "labflow-7",
+      "text": "A corrected result becomes a new version, and the earlier one stays released.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "labflow-8",
+      "text": "A critical result cannot be released without a recorded escalation.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "labflow-9",
+      "text": "A share opens one frozen report, has an expiry and can be revoked.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

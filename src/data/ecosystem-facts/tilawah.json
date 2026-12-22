@@ -1,0 +1,46 @@
+{
+  "id": "tilawah",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "tilawah-1",
+      "text": "Tilawah offers recorded Tajweed and Tafseer lessons.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "tilawah-2",
+      "text": "Learners can track progress through self-paced lessons.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "tilawah-3",
+      "text": "It offers live one-on-one recitation sessions booked in the learner’s timezone.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "tilawah-4",
+      "text": "Recorded lessons cover Tajweed and Tafseer.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "tilawah-5",
+      "text": "Your progress through each course is kept.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "tilawah-6",
+      "text": "A teacher can hear you recite, one to one.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "tilawah-7",
+      "text": "Session times are shown in your own timezone.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "tilawah-8",
+      "text": "A parent manages the profile of a younger learner.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

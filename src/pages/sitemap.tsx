@@ -4,14 +4,17 @@ import Layout from '@theme/Layout';
 import { usePluginData } from '@docusaurus/useGlobalData';
 
 import type { DiscoveryFeedData } from '../plugins/discoveryFeed';
+import type { EcosystemPagesData } from '../plugins/ecosystem-pages';
 import { BLOG_PATH } from '../data/blog';
 
 /**
  * `/sitemap` — the readable twin of `/sitemap.xml` (search audit SA-P05, 2026-10-30): every documentation page,
- * grouped by section. Built from the same plugin data as `/feed`, so a page that exists is listed in both.
+ * grouped by section. Built from the same plugin data as `/feed`, so a page that exists is listed in both. The pages
+ * about the other products from Zaions come from the plugin that builds them, so each one is listed here too.
  */
 export default function SitemapPage(): ReactNode {
   const { items, posts } = usePluginData('discovery-feed') as DiscoveryFeedData;
+  const { pages } = usePluginData('ecosystem-pages') as EcosystemPagesData;
   const what = posts > 0 ? 'documentation page and blog post' : 'documentation page';
   const sections = [...new Set(items.map((item) => item.category))].sort();
   return (
@@ -37,6 +40,17 @@ export default function SitemapPage(): ReactNode {
             </ul>
           </section>
         ))}
+        <section className="margin-bottom--lg">
+          <h2><Link to="/ecosystem/">Products from Zaions</Link></h2>
+          <ul>
+            {pages.map((page) => (
+              <li key={page.id}>
+                <Link to={page.path}>{page.title}</Link>
+              </li>
+            ))}
+            <li><Link to="/about-developer/">About the developer</Link></li>
+          </ul>
+        </section>
       </main>
     </Layout>
   );

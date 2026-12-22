@@ -1,0 +1,28 @@
+{
+  "line": "For a one-off group: an anonymous room on the web with no accounts, where messages wait through a bad signal.",
+  "title": "AchatAI: a chat room you can open for people without accounts",
+  "description": "A chat app for the web and Android where a room can be opened for people with no account, and messages hold while a phone is offline. Which link to share.",
+  "updated": "2026-12-22",
+  "intro": "AchatAI is the one to share when a group needs somewhere to talk today and nobody wants to sign up: anyone can start an anonymous room, no account asked. It is for talking with people you picked, in a browser or on an Android phone.",
+  "sections": [
+    {
+      "heading": "Which address opens a room fastest?",
+      "body": "The web address. A room starts in the browser with no sign-up, so the link on its own is enough for a group that will only talk once."
+    },
+    {
+      "heading": "What if someone's signal keeps dropping?",
+      "body": "Their messages wait while they are offline and arrive when the phone is back."
+    },
+    {
+      "heading": "When is the Play listing worth sending?",
+      "body": "When the conversation will last. One-to-one chats, groups and whole communities live in the same Android app, and people connect by sharing a username, an invite link or a QR code instead of a number."
+    }
+  ],
+  "facts": [
+    "achat-1",
+    "achat-6",
+    "achat-8",
+    "achat-7",
+    "achat-4"
+  ]
+}

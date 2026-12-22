@@ -1,0 +1,46 @@
+{
+  "id": "netcage",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "netcage-1",
+      "text": "NetCage can refuse Wi-Fi and mobile connections for a selected Android app while the rest of the phone stays online.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "netcage-2",
+      "text": "A rule can target Wi-Fi, mobile data or both.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "netcage-3",
+      "text": "Profiles can group apps and apply rules on chosen days and times.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "netcage-4",
+      "text": "It refuses one Android app the internet and leaves the rest online.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "netcage-5",
+      "text": "A rule can cover Wi-Fi, mobile data or both.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "netcage-6",
+      "text": "A profile applies its rules on the days and times you set.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "netcage-7",
+      "text": "It reads an address and a port, never the contents.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "netcage-8",
+      "text": "It does no ad blocking and no traffic inspection.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

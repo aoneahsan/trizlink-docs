@@ -1,0 +1,26 @@
+{
+  "id": "strata-storage",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "strata-storage-1",
+      "text": "One storage API over localStorage, IndexedDB, cookies and native.",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "strata-storage-2",
+      "text": "Zero dependencies, web plus iOS and Android",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "strata-storage-3",
+      "text": "One interface over every storage layer",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "strata-storage-4",
+      "text": "The iOS Keychain and Android's encrypted preferences for secure values",
+      "checked": "2026-12-16"
+    }
+  ]
+}

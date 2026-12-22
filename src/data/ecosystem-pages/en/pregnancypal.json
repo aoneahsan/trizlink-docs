@@ -1,0 +1,27 @@
+{
+  "line": "Before a check-up: questions saved up for the doctor on one list, with readings, symptoms and kicks noted as they come.",
+  "title": "PregnancyPal: the link to send before a doctor's visit",
+  "description": "Help for the next check-up: somewhere to write down questions for the doctor, and a running record of readings, symptoms, kicks and visits. Which address to send.",
+  "updated": "2026-12-22",
+  "intro": "Send PregnancyPal to an expecting parent who keeps forgetting what to ask at the check-up. They can note questions for their doctor as the questions come up, and log blood pressure, symptoms, the baby's kicks and each visit in between.",
+  "sections": [
+    {
+      "heading": "What can they bring to the appointment?",
+      "body": "Their questions, written down. On Plus or Family they can also produce a single-page report for the visit and a PDF of the whole record."
+    },
+    {
+      "heading": "Does it tell them what to do?",
+      "body": "No. It suggests, and their doctor advises."
+    },
+    {
+      "heading": "Web or Android?",
+      "body": "Either. The web address opens it in a browser, and the Play listing installs it on an Android phone."
+    }
+  ],
+  "facts": [
+    "pregnancypal-8",
+    "pregnancypal-4",
+    "pregnancypal-3",
+    "pregnancypal-9"
+  ]
+}

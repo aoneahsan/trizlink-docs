@@ -1,0 +1,51 @@
+{
+  "id": "linux-cleanup",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "linux-cleanup-1",
+      "text": "See what stays before anything goes.",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "linux-cleanup-2",
+      "text": "Preview the cache paths it can remove, inspect the limits and run a dry run before a real removal.",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "linux-cleanup-3",
+      "text": "A desktop app for x86_64 Linux (AppImage and .deb) with a dry run before every real run and a receipt after it.",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "linux-cleanup-4",
+      "text": "The MIT-licensed command line runs with npx; scan and dry run never delete.",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "linux-cleanup-5",
+      "text": "It shows which cache paths it can remove.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "linux-cleanup-6",
+      "text": "Scan and dry run never delete.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "linux-cleanup-7",
+      "text": "The desktop app gives you a receipt after a real run.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "linux-cleanup-8",
+      "text": "Your file paths never leave the machine.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "linux-cleanup-9",
+      "text": "It comes as an AppImage, a .deb and an npx command.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

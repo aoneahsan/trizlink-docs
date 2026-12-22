@@ -1,0 +1,28 @@
+{
+  "line": "For a Windows disk that keeps filling: the caches developers and browsers pile up, and what old updates leave behind.",
+  "title": "windowsweep: the link for a Windows disk that keeps filling up",
+  "description": "windowsweep reclaims the space package, build, browser and app caches take on Windows, plus temp and update leftovers. It runs from npx or as a desktop app.",
+  "updated": "2026-12-22",
+  "intro": "Send windowsweep to someone whose Windows disk keeps running out. It reclaims the space that quietly disappears into package, build, browser and app caches, and into Windows temp and update leftovers.",
+  "sections": [
+    {
+      "heading": "Who is the first person to send it to?",
+      "body": "A developer: package and build caches grow with every project they open. Browser and app caches fill everybody else's disk too, so the second person is usually whoever asked them for help."
+    },
+    {
+      "heading": "Can it remove something they need?",
+      "body": "Documents, credentials and browser profiles are refused outright, and it never picks one of their own large or old files for them. A dry run that removes nothing comes before any real run, across 33 numbered sections."
+    },
+    {
+      "heading": "Which address should you send?",
+      "body": "windowsweep.aoneahsan.com, for the desktop app. A developer can skip it and run npx windowsweep with nothing installed."
+    }
+  ],
+  "facts": [
+    "windowsweep-5",
+    "windowsweep-8",
+    "windowsweep-9",
+    "windowsweep-3",
+    "windowsweep-10"
+  ]
+}

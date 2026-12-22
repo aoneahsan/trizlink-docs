@@ -1,0 +1,51 @@
+{
+  "id": "macleanup",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "macleanup-1",
+      "text": "A Mac cleanup in 28 numbered sections you can look at before you run one.",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "macleanup-2",
+      "text": "The same section catalogue, for macOS",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "macleanup-3",
+      "text": "Sections that delete files ask first by default; some move files to the Trash and some delete for good",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "macleanup-4",
+      "text": "A dry run shows what would go and deletes nothing",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "macleanup-5",
+      "text": "It cleans a Mac in 28 numbered sections.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "macleanup-6",
+      "text": "You can read what a section removes before you run it.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "macleanup-7",
+      "text": "The dry run deletes no files.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "macleanup-8",
+      "text": "Sections that delete ask you first by default.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "macleanup-9",
+      "text": "The command line has an MIT licence and no limits.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

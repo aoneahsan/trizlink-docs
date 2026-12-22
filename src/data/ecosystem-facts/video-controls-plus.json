@@ -1,0 +1,51 @@
+{
+  "id": "video-controls-plus",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "video-controls-plus-1",
+      "text": "Take complete control of any HTML5 video.",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "video-controls-plus-2",
+      "text": "Speed 0.1×–16×, A–B loop and frame-step",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "video-controls-plus-3",
+      "text": "Audio boost to 400%, filters and color correction",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "video-controls-plus-4",
+      "text": "Screenshots, timestamped notes and 40+ shortcuts",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "video-controls-plus-5",
+      "text": "It changes the speed of a web video from 0.1 to 16 times.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "video-controls-plus-6",
+      "text": "It loops one passage between two points you choose.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "video-controls-plus-7",
+      "text": "It raises quiet audio up to 400 per cent.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "video-controls-plus-8",
+      "text": "Notes carry the moment in the video they were written at.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "video-controls-plus-9",
+      "text": "It is made for Chrome, Firefox and Edge.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

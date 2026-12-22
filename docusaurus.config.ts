@@ -5,6 +5,8 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import discoveryFeed from './src/plugins/discoveryFeed';
+import ecosystemPages from './src/plugins/ecosystem-pages';
+import { personLd } from './src/data/owner';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 
@@ -148,16 +150,8 @@ const config: Config = {
         '@id': ORG_ID,
         name: 'The Trizlink team',
         url: APP_URL,
-        founder: {
-          '@type': 'Person',
-          name: 'Ahsan Mahmood',
-          url: 'https://aoneahsan.com',
-          sameAs: [
-            'https://linkedin.com/in/aoneahsan',
-            'https://github.com/aoneahsan',
-            'https://www.npmjs.com/~aoneahsan',
-          ],
-        },
+        /* Him as his own profile record names him (`src/data/owner.ts`), the node trizlink.com uses too. */
+        founder: personLd,
       }),
     },
   ],
@@ -266,6 +260,8 @@ const config: Config = {
     [discoveryFeed, { description: DISCOVERY_DESCRIPTION }],
     // FAQPage JSON-LD read off the built FAQ pages, so the markup is the page (trizlink-docs#1, SA-P30).
     faqSchema,
+    // /ecosystem/<product>/: one page per product from Zaions, from src/data/ecosystem-pages (2026-12-22).
+    ecosystemPages,
   ],
 
   themeConfig: {
@@ -364,7 +360,9 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Trizlink. Built with Docusaurus.`,
+      /* The fleet's footer credit (owner, 2026-11-25), as trizlink.com prints it: the product, then who makes it;
+         the copyright stays the product's own. */
+      copyright: `<span>Trizlink — developed with love by the Zaions team</span><br />© ${new Date().getFullYear()} Trizlink`,
     },
     prism: {
       theme: prismThemes.github,

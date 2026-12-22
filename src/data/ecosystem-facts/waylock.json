@@ -1,0 +1,46 @@
+{
+  "id": "waylock",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "waylock-1",
+      "text": "Waylock is an Android route planner that puts your stops in order and opens them in Google Maps. It is in internal testing, with no public install yet.",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "waylock-2",
+      "text": "A planned control holds a chosen stop in place while the others are reordered around it.",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "waylock-3",
+      "text": "After a wrong turn, the plan is for the chosen route to stay on the map beside the option to return to it or take a new one.",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "waylock-4",
+      "text": "It puts the stops of a day in order.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "waylock-5",
+      "text": "It opens the finished route in Google Maps.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "waylock-6",
+      "text": "Holding one stop in place is a planned control.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "waylock-7",
+      "text": "Its guides are open to read today.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "waylock-8",
+      "text": "The Android app is still in internal testing.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

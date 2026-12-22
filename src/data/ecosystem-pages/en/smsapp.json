@@ -1,0 +1,27 @@
+{
+  "line": "One text to a long list in Pakistan, sent by your own Android handset with a pause after every number.",
+  "title": "SMS App: texting a whole list from the phone in your pocket",
+  "description": "Texts one message to a long list of Pakistani mobile numbers, sent by your own Android phone and paced so it never goes out all at once. Who it suits.",
+  "updated": "2026-12-22",
+  "intro": "Send SMS App to someone in Pakistan who must send the same text to many people from their own number. The jobs are prepared on a web dashboard, and the phone does the actual sending.",
+  "sections": [
+    {
+      "heading": "Where does the list come from?",
+      "body": "From the phone's contacts, from a spreadsheet saved as CSV, or from numbers typed in by hand. A job sits ready and sends nothing until they release it."
+    },
+    {
+      "heading": "Does the phone send them all at once?",
+      "body": "No. It waits between one message and the next, and a running job can be paused, picked up again or cancelled."
+    },
+    {
+      "heading": "Whose numbers will it text?",
+      "body": "Ordinary mobile numbers in Pakistan."
+    }
+  ],
+  "facts": [
+    "smsapp-1",
+    "smsapp-2",
+    "smsapp-3",
+    "smsapp-4"
+  ]
+}

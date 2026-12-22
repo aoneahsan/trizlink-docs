@@ -42,6 +42,16 @@ const OWNED_PREFIXES: readonly string[] = [
   'www.linkedin.com/in/aoneahsan',
   'play.google.com/store/apps/details?id=com.trizlink.',
   'play.google.com/store/apps/details?id=com.aoneahsan.',
+  'play.google.com/store/apps/details?id=com.zaions.',
+  /* The roster's store and package pages are his too (2026-12-22): every product page lists them, and the link law
+     makes each one followed. `yarn seo:contract` fails on any roster link this list would still call a third party. */
+  'www.npmjs.com/package/native-update',
+  'www.npmjs.com/package/strata-storage',
+  'www.npmjs.com/package/macleanup',
+  'www.npmjs.com/package/linux-cleanup',
+  'pub.dev/packages/native_update',
+  'chromewebstore.google.com/detail/ihafdbecgnhendhckoknblmcminoikdb',
+  'chromewebstore.google.com/detail/ztools-text-utility-tools/olkionpeobbpgmlfigafppbkniomelle',
 ];
 
 /** Every Zaions product sits on its own subdomain of one of these two domains; the dot keeps `not-aoneahsan.com` out. */

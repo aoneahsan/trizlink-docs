@@ -1,0 +1,27 @@
+{
+  "line": "Pick the format for the machine: an AppImage, a .deb for Debian-family systems, or one npx command.",
+  "title": "linux-cleanup: which download to send for which Linux machine",
+  "description": "linux-cleanup comes as an AppImage, a .deb and an npx command for x86_64 Linux. Which link suits which machine, and what each one runs.",
+  "updated": "2026-12-22",
+  "intro": "linux-cleanup comes three ways, and the right link depends on the machine. The desktop app is an AppImage or a .deb for x86_64 Linux, on the latest GitHub release; the command line runs with npx and needs nothing installed.",
+  "sections": [
+    {
+      "heading": "Which file suits which system?",
+      "body": "The .deb installs on Debian, Ubuntu and their relatives. The AppImage runs without being installed. Both sit on the latest release page on GitHub."
+    },
+    {
+      "heading": "What does the command line do before it removes anything?",
+      "body": "Scan and dry run never delete, so a real removal happens only when it is asked for. The command line is MIT-licensed."
+    },
+    {
+      "heading": "Does anything leave the machine?",
+      "body": "No. File paths never leave it."
+    }
+  ],
+  "facts": [
+    "linux-cleanup-9",
+    "linux-cleanup-3",
+    "linux-cleanup-4",
+    "linux-cleanup-8"
+  ]
+}

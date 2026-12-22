@@ -1,0 +1,51 @@
+{
+  "id": "lifewell",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "lifewell-1",
+      "text": "The people and moments of your life, in one place.",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "lifewell-2",
+      "text": "A page for each person who matters: what they told you and what they like",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "lifewell-3",
+      "text": "A family tree that grows across generations, and photos and notes kept with their people and days",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "lifewell-4",
+      "text": "The everyday, health, mind and life stages are there if you want them, on the web and Android",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "lifewell-5",
+      "text": "Each person who matters gets a page of their own.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "lifewell-6",
+      "text": "The family tree grows across generations.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "lifewell-7",
+      "text": "Photos and notes stay with the people and days they belong to.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "lifewell-8",
+      "text": "Health, mind and life stages are there only if you want them.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "lifewell-9",
+      "text": "It runs on the web and on Android, and you can export what you keep.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

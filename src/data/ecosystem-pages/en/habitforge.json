@@ -1,0 +1,28 @@
+{
+  "line": "For friends who want to hold each other to a habit: a shared challenge, and a leaderboard anyone can leave.",
+  "title": "HabitForge: the link to send friends for a shared challenge",
+  "description": "HabitForge lets friends join a challenge together, on the web and Android from one account, with a leaderboard anyone can leave. What to send and who it suits.",
+  "updated": "2026-12-22",
+  "intro": "Send HabitForge to the friends you want to keep a habit with. They can join you in a challenge, and anyone who would rather not be ranked can leave the leaderboard whenever they like.",
+  "sections": [
+    {
+      "heading": "Do they need the same phone as you?",
+      "body": "No. HabitForge runs on the web and on Android from one account, so a friend on a laptop and a friend on a phone are in the same challenge."
+    },
+    {
+      "heading": "What does a missed day cost them?",
+      "body": "Less than they fear. Every check-in thickens a rope they can see, and a single missed day does not send anybody back to zero."
+    },
+    {
+      "heading": "Which link goes in the group chat?",
+      "body": "The web address, so nobody has to install anything to see the challenge, and the Play listing for the ones who want HabitForge on an Android phone."
+    }
+  ],
+  "facts": [
+    "habitforge-8",
+    "habitforge-9",
+    "habitforge-4",
+    "habitforge-5",
+    "habitforge-7"
+  ]
+}

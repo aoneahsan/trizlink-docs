@@ -10,6 +10,8 @@
  * - Every `sitemap.xml` URL is slashed and exists in the output.
  * - Every link on every page obeys the link law (`src/lib/link-policy.ts`): ours followed, every other site
  *   `nofollow`; and every product and platform link the site lists is one the policy knows as ours.
+ * - Every product from Zaions has its built page under the title its words give, and a line in `llms.txt` under that
+ *   title; Trizlink has neither; `/about-developer` names him as his profile record does (`ecosystemProblems`).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
@@ -54,6 +56,84 @@ export function linkProblems(html: string, file: string): string[] {
     if (!/^https?:\/\//i.test(href)) continue;
     const problem = relProblem(href, found.get('rel') ?? '');
     if (problem !== null) problems.push(`${file}: ${problem}`);
+  }
+  return problems;
+}
+
+/** The JSON-LD blocks of one built page, parsed; a block that does not parse is left to `pageProblems`. */
+function jsonLd(html: string): Record<string, unknown>[] {
+  return [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)].flatMap(([, json]) => {
+    try {
+      return [JSON.parse(json ?? '') as Record<string, unknown>];
+    } catch {
+      return [];
+    }
+  });
+}
+
+/** A built page's `<title>` text, its character references turned back into characters. */
+function titleOf(html: string): string {
+  const raw = /<title[^>]*>([^<]*)<\/title>/.exec(html)?.[1] ?? '';
+  return raw
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex: string) => String.fromCodePoint(Number.parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, decimal: string) => String.fromCodePoint(Number(decimal)))
+    .replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+}
+
+const sameList = (a: unknown, b: readonly string[]): boolean => Array.isArray(a) && a.length === b.length && a.every((item, i) => item === b[i]);
+
+/**
+ * The pages about the other products from Zaions (`src/plugins/ecosystem-pages.ts`) and the developer page, checked
+ * on the built output: each roster product has its page, under the title its words give, and a line in `llms.txt`
+ * naming that title and address; every address the roster gives is one the link policy knows as ours; Trizlink is in
+ * neither the roster nor the pages; and `/about-developer` carries the Person from his vendored profile record, with
+ * every name and profile it lists.
+ *
+ * @param siteDir - the site root
+ * @param buildDir - the English output folder
+ * @param siteUrl - the site origin
+ * @returns the problems found
+ */
+export function ecosystemProblems(siteDir: string, buildDir: string, siteUrl: string): string[] {
+  type Row = {id: string; url: string; docsUrl: string | null; platforms: Record<string, string | null>};
+  const problems: string[] = [];
+  const roster = JSON.parse(readFileSync(path.join(siteDir, 'src/data/ecosystem.json'), 'utf8')) as {products: Row[]};
+  const llmsFile = path.join(buildDir, 'llms.txt');
+  const llms = existsSync(llmsFile) ? readFileSync(llmsFile, 'utf8') : '';
+  if (existsSync(path.join(siteDir, 'src/data/ecosystem-pages/en/trizlink.json')) || existsSync(path.join(buildDir, 'ecosystem/trizlink'))) {
+    problems.push('ecosystem: Trizlink has a page about itself');
+  }
+  for (const product of roster.products) {
+    if (product.id === 'trizlink') {
+      problems.push('ecosystem: the vendored roster lists Trizlink itself');
+      continue;
+    }
+    for (const href of [product.url, product.docsUrl, ...Object.values(product.platforms)]) {
+      if (typeof href === 'string' && classifyHref(href) === 'third-party') {
+        problems.push(`ecosystem: ${href} (${product.id}) is ours but src/lib/link-policy.ts does not list it`);
+      }
+    }
+    const words = path.join(siteDir, 'src/data/ecosystem-pages/en', `${product.id}.json`);
+    if (!existsSync(words)) {
+      problems.push(`ecosystem: ${product.id} has no page written`);
+      continue;
+    }
+    const {title} = JSON.parse(readFileSync(words, 'utf8')) as {title: string};
+    const address = `${siteUrl}/ecosystem/${product.id}/`;
+    const built = path.join(buildDir, 'ecosystem', product.id, 'index.html');
+    if (!existsSync(built)) problems.push(`ecosystem: ${address} was not built`);
+    else if (!titleOf(readFileSync(built, 'utf8')).startsWith(title)) problems.push(`ecosystem: ${address} is not titled "${title}"`);
+    if (!llms.includes(`[${title}](${address})`)) problems.push(`llms.txt: no line for ${address} under "${title}"`);
+  }
+  const profile = JSON.parse(readFileSync(path.join(siteDir, 'src/data/owner-profile.json'), 'utf8')) as {
+    person: {name: string; alternateName: string[]; sameAs: string[]};
+  };
+  const aboutFile = path.join(buildDir, 'about-developer', 'index.html');
+  const about = existsSync(aboutFile) ? jsonLd(readFileSync(aboutFile, 'utf8')).find((node) => node['@type'] === 'AboutPage') : undefined;
+  const person = about?.['mainEntity'] as {name?: unknown; alternateName?: unknown; sameAs?: unknown} | undefined;
+  if (person === undefined) problems.push('about-developer: no AboutPage naming its Person');
+  else if (person.name !== profile.person.name || !sameList(person.alternateName, profile.person.alternateName) || !sameList(person.sameAs, profile.person.sameAs)) {
+    problems.push('about-developer: the Person differs from src/data/owner-profile.json');
   }
   return problems;
 }
@@ -153,6 +233,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     if (classifyHref(url) === 'third-party') problems.push(`link policy: ${url} is ours but src/lib/link-policy.ts does not list it`);
   }
   const buildDir = path.join(siteDir, 'build');
+  problems.push(...ecosystemProblems(siteDir, buildDir, siteUrl));
   const i18nDir = path.join(siteDir, 'i18n');
   const locales = existsSync(i18nDir) ? readdirSync(i18nDir).filter((locale) => locale !== 'en') : [];
   const builtLocales = locales.filter((locale) => existsSync(path.join(buildDir, locale, 'index.html')));

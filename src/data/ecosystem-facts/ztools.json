@@ -1,0 +1,56 @@
+{
+  "id": "ztools",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "ztools-1",
+      "text": "Useful digital tools in one place.",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ztools-2",
+      "text": "Formatters, converters, encoders and generators in one place",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "ztools-3",
+      "text": "Many tools run in your browser; others send your file or text to a server, and each tool says which",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ztools-4",
+      "text": "On the web, on Google Play and in the Chrome Web Store",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "ztools-5",
+      "text": "A random picker that fairly picks one or more items from your list, in the browser",
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ztools-6",
+      "text": "More than 500 small tools sit in one place.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ztools-7",
+      "text": "Many of them do their work in your browser.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ztools-8",
+      "text": "Each tool says when a file or text goes to a server.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ztools-9",
+      "text": "Formatters, converters, encoders and generators are all here.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ztools-10",
+      "text": "It is on the web, Google Play and the Chrome Web Store.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

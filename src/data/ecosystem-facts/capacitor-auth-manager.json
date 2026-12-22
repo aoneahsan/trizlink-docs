@@ -1,0 +1,21 @@
+{
+  "id": "capacitor-auth-manager",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "capacitor-auth-manager-1",
+      "text": "Capacitor Auth Manager offers one Google sign-in call for web, Android and iOS.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "capacitor-auth-manager-2",
+      "text": "It does not require Firebase as a dependency.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "capacitor-auth-manager-3",
+      "text": "Google is the only enabled provider in version 4.x.",
+      "checked": "2026-12-02"
+    }
+  ]
+}

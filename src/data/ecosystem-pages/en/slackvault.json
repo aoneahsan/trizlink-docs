@@ -1,0 +1,28 @@
+{
+  "line": "Slack history as files the team keeps: one channel or the lot, in four formats from JSON to Markdown.",
+  "title": "SlackVault: the link for a team that wants its Slack history as files",
+  "description": "Turn a Slack workspace's history into files the team keeps, one channel or all of it, while SlackVault only ever reads from Slack. Who to send it to.",
+  "updated": "2026-12-22",
+  "intro": "Send SlackVault to whoever on a team has been asked to produce the old Slack conversations as files. It writes out one channel, or everything, as Markdown, HTML, CSV or JSON, and it will take in an export that Slack itself produced.",
+  "sections": [
+    {
+      "heading": "Can it change anything in Slack?",
+      "body": "No. Each permission it requests from Slack lets it read and nothing more, so a message can never be posted, edited or removed through it."
+    },
+    {
+      "heading": "How does it stay current?",
+      "body": "While a browser with it is open, it catches up four times an hour, and whatever a closed browser missed arrives with the next run. Messages, threads and reactions land in a Firebase project that belongs to the team."
+    },
+    {
+      "heading": "What does the team pay?",
+      "body": "Nothing. There is a single plan, it costs $0, and there are no seats to count and no trial to run out."
+    }
+  ],
+  "facts": [
+    "slackvault-4",
+    "slackvault-3",
+    "slackvault-2",
+    "slackvault-1",
+    "slackvault-5"
+  ]
+}

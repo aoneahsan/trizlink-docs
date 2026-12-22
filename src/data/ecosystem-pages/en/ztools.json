@@ -1,0 +1,28 @@
+{
+  "line": "A converter or formatter for the colleague who asks where their file goes: every tool tells them.",
+  "title": "ZTools: a quick converter that tells you where your text goes",
+  "description": "Hundreds of small converters and formatters, each labelled with whether it does its work on your device or on a server. Which ZTools link to send, and to whom.",
+  "updated": "2026-12-22",
+  "intro": "Send ZTools when someone needs a quick formatter or converter and wants to know where their text ends up. Each tool states up front whether it works locally in the browser or hands the input to a server.",
+  "sections": [
+    {
+      "heading": "Which address should you send?",
+      "body": "The web address, ztools.zaions.com, opens anywhere. For an Android phone there is a Play listing, and for the browser bar there is a Chrome extension."
+    },
+    {
+      "heading": "What kinds of tools are there?",
+      "body": "Over five hundred: things that format, convert, encode or generate, down to a picker that chooses one or more items from a list fairly."
+    },
+    {
+      "heading": "How do you know a tool keeps your text local?",
+      "body": "It tells you before you use it. Any tool that uploads what you give it says so, and plenty of them never upload anything."
+    }
+  ],
+  "facts": [
+    "ztools-3",
+    "ztools-6",
+    "ztools-9",
+    "ztools-5",
+    "ztools-10"
+  ]
+}

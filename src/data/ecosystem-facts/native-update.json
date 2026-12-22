@@ -1,0 +1,56 @@
+{
+  "id": "native-update",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "native-update-1",
+      "text": "Ship Capacitor app updates without the store wait.",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "native-update-2",
+      "text": "Live over-the-air bundle updates",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "native-update-3",
+      "text": "In-app store-update and review prompts",
+      "checked": "2026-11-10"
+    },
+    {
+      "id": "native-update-4",
+      "text": "Updates come from the hosted service or from your own server that implements the documented HTTP contract.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "native-update-5",
+      "text": "A Flutter SDK updates images and config over the air on Android, and a React Native SDK updates the JavaScript bundle.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "native-update-6",
+      "text": "It sends a signed fix to the copies of your app already installed.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "native-update-7",
+      "text": "A release can go to a percentage of people first.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "native-update-8",
+      "text": "A bad release can be rolled back.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "native-update-9",
+      "text": "It covers Capacitor, React Native, Flutter and Android.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "native-update-10",
+      "text": "Every feature is on the Free plan.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

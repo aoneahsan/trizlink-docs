@@ -1,0 +1,46 @@
+{
+  "id": "rentparty",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "rentparty-1",
+      "text": "Rent Party is a property-trading game that can be paused.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "rentparty-2",
+      "text": "Players can pass one phone around, play against CPU characters or open an online room.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "rentparty-3",
+      "text": "The game handles the bank and keeps deeds in place when play resumes.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "rentparty-4",
+      "text": "It is a property-trading game you can pause and finish days later.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "rentparty-5",
+      "text": "Pass one phone around the table, or play against CPU characters.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "rentparty-6",
+      "text": "Friends elsewhere join an online room with its code.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "rentparty-7",
+      "text": "Auctions, rent, building and mortgages are worked out for you.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "rentparty-8",
+      "text": "You can start a game in your browser without an account.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

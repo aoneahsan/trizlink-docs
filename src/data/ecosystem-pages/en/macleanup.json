@@ -1,0 +1,27 @@
+{
+  "line": "Send the npm page to a developer on a Mac: a free command line, no usage limits, 28 sections to choose from.",
+  "title": "macleanup: the npm link for a developer whose Mac is full",
+  "description": "macleanup's command line installs from npm, is MIT-licensed and has no limits. It splits a Mac clean-up into 28 parts and can rehearse without deleting a file.",
+  "updated": "2026-12-22",
+  "intro": "For a developer, the npm page is the link to send. The command line carries the MIT licence and no usage limits, it divides the clean-up of a Mac into 28 sections, each with a number, and a dry run lists what would go while every file stays where it is.",
+  "sections": [
+    {
+      "heading": "Does everything go to the Trash?",
+      "body": "No. Depending on the section, a file either goes to the Trash or is deleted outright, and by default the deleting sections ask before they act."
+    },
+    {
+      "heading": "Can they read the code first?",
+      "body": "Yes. The repository is on GitHub at github.com/aoneahsan/macleanup, beside the npm package."
+    },
+    {
+      "heading": "Which link suits which reader?",
+      "body": "A developer gets the npm page. Someone who wants to know what each section does before running anything gets macleanup.aoneahsan.com or the docs."
+    }
+  ],
+  "facts": [
+    "macleanup-9",
+    "macleanup-5",
+    "macleanup-4",
+    "macleanup-3"
+  ]
+}

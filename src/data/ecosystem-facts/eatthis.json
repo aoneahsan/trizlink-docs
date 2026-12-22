@@ -1,0 +1,21 @@
+{
+  "id": "eatthis",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "eatthis-1",
+      "text": "Eat This lets a person look for food by nutrient, feeling or time of day.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "eatthis-2",
+      "text": "It shows how much of a nutrient one serving gives.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "eatthis-3",
+      "text": "It identifies a cheap pick and when a question belongs with a doctor.",
+      "checked": "2026-11-25"
+    }
+  ]
+}

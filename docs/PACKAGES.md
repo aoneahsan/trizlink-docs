@@ -1,6 +1,6 @@
 # Packages — trizlink-docs
 
-**Last Updated:** 2026-12-03. Internal record: excluded from the site by `exclude` in
+**Last Updated:** 2026-12-22. Internal record: excluded from the site by `exclude` in
 `docusaurus.config.ts`.
 
 | Package | Range | Kind |
@@ -13,11 +13,20 @@
 | `prism-react-renderer` | ^2.4.1 | dependencies |
 | `react` | ^19.3.1 | dependencies |
 | `react-dom` | ^19.3.1 | dependencies |
+| `react-aria-components` | ^1.23.0 | dependencies |
 | `@docusaurus/module-type-aliases` | ^3.10.2 | devDependencies |
 | `@docusaurus/types` | ^3.10.2 | devDependencies |
 | `@types/node` | ^26.6.11 | devDependencies |
 | `@types/react` | ^19.3.3 | devDependencies |
 | `typescript` | ~7.0.2 | devDependencies |
+
+## 2026-12-22 — React Aria for the product list
+
+- `react-aria-components` 1.23.0, the latest stable release on 22 December 2026, supplies the radio group that switches
+  `/ecosystem` between cards, a list and a table (`src/components/ecosystem/EcosystemViews.tsx`), the same primitive
+  trizlink.com uses for the same control. No other component library came with it; every pixel is the docs' own CSS.
+- `yarn explain peer-requirements` lists 32 unmet peer entries, all inside Docusaurus's bundler and Algolia's
+  autocomplete graph and all present before this addition; none names React Aria.
 
 ## 2026-12-03 — dependency currency
 

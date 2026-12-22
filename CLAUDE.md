@@ -1,6 +1,6 @@
 # CLAUDE.md — trizlink-docs
 
-**Last Updated:** 2026-12-03
+**Last Updated:** 2026-12-22
 **Mirror of `AGENTS.md`** — identical except this header. Update one, update the other.
 
 | Context Budget Last Verified | 2026-10-21 — root and docs ancestor chain is under 32 KiB. Re-check due 2026-11-20. This maintenance pass changed no approved page copy. |
@@ -21,7 +21,7 @@ file carries only what is true of *this* repo.
 | Key | Value |
 |---|---|
 | Repo | `trizlink-docs` (PUBLIC — never commit secrets) · branch `main` |
-| Type | Docusaurus 3 documentation site (classic preset + Mermaid) + a local `discovery-feed` plugin emitting `feed.xml` |
+| Type | Docusaurus 3 documentation site (classic preset + Mermaid) + a local `discovery-feed` plugin emitting `feed.xml` + a local `ecosystem-pages` plugin building `/ecosystem/<product>/` from `src/data/ecosystem-pages/en/` (the build stops on a missing page) |
 | Package manager | yarn (NEVER npm/pnpm) |
 | Node | 26.14.0 (`.nvmrc`, `engines >=26.14.0`) · Yarn 4.19.0 · packages: `docs/PACKAGES.md` (excluded from the site) |
 | Author | Ahsan Mahmood ([aoneahsan@gmail.com](mailto:aoneahsan@gmail.com)) |
@@ -71,7 +71,8 @@ docs/
   about/{privacy-and-data, changelog, about-the-author}.md   (about-the-author is the team page since 2026-10-30)
   MANUAL-TASKS.md · DONE-TASKS.md            (excluded from the build)
 blog/   authors.yml + posts (one .md each; the blog stays off until the first post)
-src/css/custom.css · src/pages/{index,feed,sitemap}.tsx · src/plugins/discoveryFeed.ts · src/data/blog.ts
+src/css/custom.css · src/pages/{index,feed,sitemap,ecosystem,about-developer,apps}.tsx · src/plugins/{discoveryFeed,ecosystem-pages,faq-schema}.ts
+src/components/ecosystem/ (More from Zaions band, /ecosystem views, product page) · src/data/{blog,ecosystem,owner}.ts + vendored ecosystem.json, owner-profile.json
 static/{robots.txt, llms.txt, humans.txt, CNAME, 5ec21df431ff3d1dbf8dd7052aad9671.txt, img/*}
 docusaurus.config.ts · sidebars.ts
 gh-pages branch (generated build; GitHub Pages)

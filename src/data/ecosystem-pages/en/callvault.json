@@ -1,0 +1,28 @@
+{
+  "line": "An Android call recorder you download from its site, each release published with a checksum to verify.",
+  "title": "CallVault: the link for an Android user who records their own calls",
+  "description": "Record your own calls on Android, then search, annotate and export them. CallVault installs from its own site, and each release has a checksum to check.",
+  "updated": "2026-12-22",
+  "intro": "CallVault suits someone who keeps recordings of their own phone calls and needs to find one again later. It is downloaded from its own site, and a checksum published with each release lets them confirm the file they got is the one that was built.",
+  "sections": [
+    {
+      "heading": "Which address should you send?",
+      "body": "callvault.aoneahsan.com, where the releases are. The docs, at callvault-docs.aoneahsan.com, walk through installing one."
+    },
+    {
+      "heading": "What happens to a recording after the call?",
+      "body": "It sits in a library on the phone, where it can be played, searched, written about in notes and exported."
+    },
+    {
+      "heading": "How does it record, and where does the audio go?",
+      "body": "Each phone offers it an audio source, and that is what it records from. Nothing is copied off the device unless its owner switches on the private cloud backup, which starts switched off."
+    }
+  ],
+  "facts": [
+    "callvault-4",
+    "callvault-8",
+    "callvault-2",
+    "callvault-1",
+    "callvault-6"
+  ]
+}

@@ -1,9 +1,17 @@
 import type { ReactNode } from 'react';
+import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Heading from '@theme/Heading';
 import Layout from '@theme/Layout';
 
-import styles from '../components/ecosystem.module.css';
+import ExternalLink from '../components/ecosystem/ExternalLink';
+import styles from '../components/ecosystem/ecosystem.module.css';
+import { OWNER, personLd } from '../data/owner';
+
+const TITLE = 'Who builds Trizlink and its docs';
+const DESCRIPTION =
+  'Ahsan Mahmood builds Trizlink at Zaions. Read why he made it, how these docs are checked against the product, and where to find his other work online.';
 
 const DATES = [
   { day: '2026-06-22', shown: '22 June 2026', what: 'The first pages of these docs were written.' },
@@ -12,13 +20,44 @@ const DATES = [
   { day: '2026-11-20', shown: '20 November 2026', what: 'The Developers section opened: access keys, webhooks, calendar feeds and AI assistants.' },
 ] as const;
 
-/** `/about-developer`: who builds Trizlink and how its documentation is checked. */
+const ELSEWHERE = [
+  { href: OWNER.projects, label: 'His projects' },
+  { href: OWNER.zaions, label: 'Zaions' },
+  { href: OWNER.github, label: 'GitHub' },
+  { href: OWNER.linkedin, label: 'LinkedIn' },
+  { href: 'https://trizlink.com/about-developer', label: 'Why he built Trizlink, on trizlink.com' },
+] as const;
+
+/**
+ * `/about-developer`: who builds Trizlink and how its documentation is checked. The page is about him, so its
+ * structured data is an AboutPage whose main entity is the Person from his own profile record (`src/data/owner.ts`).
+ */
 export default function AboutDeveloper(): ReactNode {
+  const { siteConfig } = useDocusaurusContext();
+  const url = `${siteConfig.url}/about-developer/`;
+  const page = {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    '@id': `${url}#page`,
+    name: TITLE,
+    description: DESCRIPTION,
+    url,
+    mainEntity: personLd,
+  };
+  const crumbs = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Trizlink Docs', item: `${siteConfig.url}/` },
+      { '@type': 'ListItem', position: 2, name: 'About the developer', item: url },
+    ],
+  };
   return (
-    <Layout
-      title="Who builds Trizlink and its docs"
-      description="Ahsan Mahmood builds Trizlink at Zaions. Read why he made it, how these docs are checked against the product, and where to find his other work online."
-    >
+    <Layout title={TITLE} description={DESCRIPTION}>
+      <Head>
+        <script type="application/ld+json">{JSON.stringify(page)}</script>
+        <script type="application/ld+json">{JSON.stringify(crumbs)}</script>
+      </Head>
       <main className="container margin-vert--lg">
         <div className={styles.prose}>
           <Heading as="h1">Ahsan Mahmood builds Trizlink</Heading>
@@ -26,9 +65,18 @@ export default function AboutDeveloper(): ReactNode {
             Ahsan built Trizlink because short links, a bio page and social posts usually mean three apps and three bills.
             He wanted them in one place, on one plan.
           </p>
+          <p className={styles.actions}>
+            <ExternalLink className="button button--primary button--lg" href={OWNER.url}>Visit Ahsan&apos;s portfolio</ExternalLink>
+            <ExternalLink className="button button--outline button--primary button--lg" href={OWNER.zaions}>Visit Zaions</ExternalLink>
+          </p>
+          <Heading as="h2" id="vision">What he wanted</Heading>
           <p>
-            <Link className="button button--primary" href="https://aoneahsan.com">Visit Ahsan&apos;s portfolio</Link>{' '}
-            <Link className="button button--secondary" href="https://zaions.com">Visit Zaions</Link>
+            One app where a long address gets shortened, a link-in-bio page gets built, and posts get planned, with the team
+            and its clients working in the same workspace.
+          </p>
+          <p>
+            Two of those three are finished. Social drafts, previews and the calendar work, and sending a post out is built
+            and switched off. There is no desktop app or iPhone app.
           </p>
           <Heading as="h2" id="docs">How these docs are written</Heading>
           <p>
@@ -38,7 +86,7 @@ export default function AboutDeveloper(): ReactNode {
           </p>
           <p>
             Found a page that is wrong? Every guide has an edit link at the bottom, and{' '}
-            <Link href="https://trizlink.com/contact">the contact page</Link> reaches the same people.
+            <ExternalLink href="https://trizlink.com/contact">the contact page</ExternalLink> reaches the same people.
           </p>
           <Heading as="h2" id="dates">How they got here</Heading>
           <ol className={styles.dates}>
@@ -47,11 +95,12 @@ export default function AboutDeveloper(): ReactNode {
             ))}
           </ol>
           <Heading as="h2" id="elsewhere">Find him elsewhere</Heading>
+          <p>He goes by aoneahsan, sometimes written a1ahsan.</p>
           <ul>
-            <li><Link href="https://aoneahsan.com/projects">His projects</Link></li>
-            <li><Link href="https://github.com/aoneahsan">GitHub</Link></li>
-            <li><Link href="https://www.linkedin.com/in/aoneahsan">LinkedIn</Link></li>
-            <li><Link href="https://trizlink.com/about-developer">Why he built Trizlink, on trizlink.com</Link></li>
+            <li><Link to="/ecosystem/">Every product from Zaions</Link></li>
+            {ELSEWHERE.map(({ href, label }) => (
+              <li key={href}><ExternalLink href={href}>{label}</ExternalLink></li>
+            ))}
           </ul>
         </div>
       </main>

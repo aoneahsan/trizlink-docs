@@ -1,0 +1,27 @@
+{
+  "line": "For a developer keeping a token on a phone: secrets in the Keychain or encrypted preferences, one API for all of it.",
+  "title": "Strata Storage: the npm link for an app that keeps secrets on a phone",
+  "description": "A single API for the browser's storage and the phone's, with secrets kept in the Keychain on iOS and in encrypted preferences on Android. Who to send it to.",
+  "updated": "2026-12-22",
+  "intro": "Send Strata Storage to a developer who keeps a token on a phone and a few settings in the browser, and would rather not learn two storage APIs. One set of calls reaches localStorage, IndexedDB, cookies and the phone's own storage, and a secure value goes to the Keychain on iOS or to encrypted preferences on Android.",
+  "sections": [
+    {
+      "heading": "What does it depend on?",
+      "body": "Nothing: the package has no dependencies of its own. It works in browsers and on both iOS and Android."
+    },
+    {
+      "heading": "Where does a developer get it?",
+      "body": "npm carries it under the name strata-storage, and the site and docs explain the API."
+    },
+    {
+      "heading": "What does one interface buy them?",
+      "body": "Code that reads and writes the same way whether the value lives in IndexedDB in a browser or in the Keychain on a phone."
+    }
+  ],
+  "facts": [
+    "strata-storage-4",
+    "strata-storage-1",
+    "strata-storage-2",
+    "strata-storage-3"
+  ]
+}

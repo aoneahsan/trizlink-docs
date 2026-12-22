@@ -1,0 +1,46 @@
+{
+  "id": "achat",
+  "sourceCommit": "17a8bf4",
+  "facts": [
+    {
+      "id": "achat-1",
+      "text": "AChat is a messaging app on the web and Android for chosen people.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "achat-2",
+      "text": "People can find a user by username, invite link or QR code without a phone number.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "achat-3",
+      "text": "Anonymous rooms can be opened without an account.",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "achat-4",
+      "text": "People find you by username, invite link or QR code.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "achat-5",
+      "text": "Nobody needs your phone number.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "achat-6",
+      "text": "An anonymous room opens without an account.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "achat-7",
+      "text": "Personal chats, groups and communities share one app.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "achat-8",
+      "text": "Messages wait while you are offline.",
+      "checked": "2026-12-22"
+    }
+  ]
+}
