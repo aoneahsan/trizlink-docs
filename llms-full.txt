@@ -276,12 +276,17 @@ This page was last updated on 22 December 2026 .
 Source: https://docs.trizlink.com/about-developer/
 
 Ahsan built Trizlink because short links, a bio page and social posts usually mean three apps and three bills. He wanted them in one place, on one plan.
-Visit Ahsan's portfolio Visit Zaions
+Visit Ahsan's portfolio (opens in a new tab) Visit Zaions (opens in a new tab)
+
+## What he wanted
+
+One app where a long address gets shortened, a link-in-bio page gets built, and posts get planned, with the team and its clients working in the same workspace.
+Two of those three are finished. Social drafts, previews and the calendar work, and sending a post out is built and switched off. There is no desktop app or iPhone app.
 
 ## How these docs are written
 
 Each feature page is written with the code open, so it describes what Trizlink does today. When something is built and switched off, the page says so near the top. Social publishing and custom domains are the two you will meet first.
-Found a page that is wrong? Every guide has an edit link at the bottom, and the contact page reaches the same people.
+Found a page that is wrong? Every guide has an edit link at the bottom, and the contact page (opens in a new tab) reaches the same people.
 
 ## How they got here
 
@@ -292,10 +297,14 @@ Found a page that is wrong? Every guide has an edit link at the bottom, and the 
 
 ## Find him elsewhere
 
-- His projects
-- GitHub
-- LinkedIn
-- Why he built Trizlink, on trizlink.com
+He goes by aoneahsan, sometimes written a1ahsan.
+
+- Every product from Zaions
+- His projects (opens in a new tab)
+- Zaions (opens in a new tab)
+- GitHub (opens in a new tab)
+- LinkedIn (opens in a new tab)
+- Why he built Trizlink, on trizlink.com (opens in a new tab)
 
 ---
 
@@ -2965,143 +2974,1109 @@ Last updated on Dec 20, 2026
 
 ---
 
-# More from Zaions
+# Products from Zaions
 
 Source: https://docs.trizlink.com/ecosystem/
 
-Trizlink is one of 25 products from Zaions, all built by Ahsan Mahmood. Here are the others, sorted by where you would use them. Each link opens that product's own site.
+Trizlink is one of 25 products from Zaions, all built by Ahsan Mahmood. The ones he counts as his main work come first.
+Cards
+List
+Table
 
-## On the web
+-
 
-### Rent Party
+## Rent Party
 
-A property-trading game you can pause: one phone passed around, the computer, or an online room.
-Visit Rent Party
+Its web address starts a game with no account; the Play listing is for the friend who wants it installed.
+rentparty.aoneahsan.com
+Visit Rent Party (opens in a new tab) Details
 
-### LifeWell
+-
 
-A page for each person who matters, a family tree, and the photos and notes that go with them.
-Visit LifeWell
+## LifeWell
 
-### Ahsan Mahmood
+For the relative who already keeps everyone's dates and photos: give each of them their own page, then grow the tree.
+lifewell.aoneahsan.com
+Visit LifeWell (opens in a new tab) Details
 
-The portfolio of the developer behind these products, and how to hire him.
-Visit Ahsan Mahmood
+-
 
-### LabFlow
+## Native Update
 
-Runs a diagnostic lab: patients, orders, samples, results and billing.
-Visit LabFlow
+Send a Capacitor developer to npm and a Flutter one to pub.dev: each package updates apps already installed.
+nativeupdate.aoneahsan.com
+Visit Native Update (opens in a new tab) Details
 
-### ZTools
+- Developer
 
-Formatters, converters, encoders and generators in one place.
-Visit ZTools
+## Ahsan Mahmood
 
-### AchatAI
+The developer who wrote the code these docs describe; a new project with him starts on a call.
+aoneahsan.com
+Visit aoneahsan.com (opens in a new tab) Details
 
-Messaging for the people you choose, without giving out a phone number.
-Visit AchatAI
+-
 
-### ClearHire
+## LabFlow
 
-A resume builder and career tools, with work history a past employer can confirm.
-Visit ClearHire
+Send it to a lab manager: patients, orders, samples, results, billing and stock kept in one system.
+labflow.aoneahsan.com
+Visit LabFlow (opens in a new tab) Details
 
-### HabitForge
+-
 
-A habit tracker that draws your consistency as a rope.
-Visit HabitForge
+## Video Controls Plus
 
-### Empora
+For anyone who learns from recorded video: screenshots, notes pinned to the exact second, and single-frame steps.
+vcpeai.aoneahsan.com
+Visit Video Controls Plus (opens in a new tab) Details
 
-WooCommerce store modules in one WordPress plugin. Switch on the ones you need.
-Visit Empora
+-
 
-### PregnancyPal
+## ZTools
 
-Week-by-week pregnancy tracking, with symptoms, kicks and visits in one log.
-Visit PregnancyPal
+A converter or formatter for the colleague who asks where their file goes: every tool tells them.
+ztools.zaions.com
+Visit ZTools (opens in a new tab) Details
 
-### Tilawah
+-
 
-Recorded Tajweed and Tafseer lessons, and live one-on-one recitation sessions.
-Visit Tilawah
+## windowsweep
 
-### SlackVault
+For a Windows disk that keeps filling: the caches developers and browsers pile up, and what old updates leave behind.
+windowsweep.aoneahsan.com
+Visit windowsweep (opens in a new tab) Details
 
-Copies the Slack messages your plan still returns into a project your team owns.
-Visit SlackVault
+-
 
-## On an Android phone
+## AchatAI
 
-### NetCage
+For a one-off group: an anonymous room on the web with no accounts, where messages wait through a bad signal.
+achat.aoneahsan.com
+Visit AchatAI (opens in a new tab) Details
 
-Cuts Wi-Fi or mobile data for the Android apps you pick, and leaves the rest online.
-Visit NetCage
+-
 
-### CallVault
+## ClearHire
 
-Records calls on Android, with playback, search and notes.
-Visit CallVault
+For a friend job hunting this month: over fifty career tools, none paid, and an application log only they see.
+clearhire.aoneahsan.com
+Visit ClearHire (opens in a new tab) Details
 
-### Waylock
+-
 
-An Android route planner that puts your stops in order. In internal testing.
-Visit Waylock
+## NetCage
 
-### Eat This
+For the one app that eats your data plan: a rule holds that app to Wi-Fi and leaves the others be.
+netcage.aoneahsan.com
+Visit NetCage (opens in a new tab) Details
 
-Finds food by nutrient, feeling or time of day.
-Visit Eat This
+-
 
-### SMS App
+## HabitForge
 
-Sends one text to many Pakistani mobile numbers from your own Android phone.
-Visit SMS App
+For friends who want to hold each other to a habit: a shared challenge, and a leaderboard anyone can leave.
+habitforge.aoneahsan.com
+Visit HabitForge (opens in a new tab) Details
 
-## In the browser bar or on a computer
+-
 
-### Video Controls Plus
+## Empora
 
-A browser extension that adds speed, A–B loop, audio boost and screenshots to any HTML5 video.
-Visit Video Controls Plus
+For a WooCommerce shop on a budget: wishlists, filters and side-by-side comparison come in the free modules.
+empora.aoneahsan.com
+Visit Empora (opens in a new tab) Details
 
-### windowsweep
+-
 
-Cleans up a Windows PC, and names every path before it touches one.
-Visit windowsweep
+## CallVault
 
-### macleanup
+An Android call recorder you download from its site, each release published with a checksum to verify.
+callvault.aoneahsan.com
+Visit CallVault (opens in a new tab) Details
 
-Cleans up a Mac section by section, with a dry run that deletes nothing.
-Visit macleanup
+-
 
-### linux-cleanup
+## PregnancyPal
 
-Shows which Linux caches can go before anything is removed.
-Visit linux-cleanup
+Before a check-up: questions saved up for the doctor on one list, with readings, symptoms and kicks noted as they come.
+pregnancypal.aoneahsan.com
+Visit PregnancyPal (opens in a new tab) Details
 
-## For people who write apps
+-
 
-### Native Update
+## Tilawah
 
-Sends Capacitor app updates over the air, with store-update and review prompts.
-Visit Native Update
+For a parent arranging a child's Quran lessons: the parent runs the profile, and progress is kept.
+tilawah.aoneahsan.com
+Visit Tilawah (opens in a new tab) Details
 
-### Capacitor Auth Manager
+-
 
-One Google sign-in call for Capacitor apps on the web, Android and iOS.
-Visit Capacitor Auth Manager
+## macleanup
 
-### Strata Storage
+Send the npm page to a developer on a Mac: a free command line, no usage limits, 28 sections to choose from.
+macleanup.aoneahsan.com
+Visit macleanup (opens in a new tab) Details
 
-One storage API over localStorage, IndexedDB, cookies and native storage.
-Visit Strata Storage
+-
+
+## linux-cleanup
+
+Pick the format for the machine: an AppImage, a .deb for Debian-family systems, or one npx command.
+linux-cleanup.aoneahsan.com
+Visit linux-cleanup (opens in a new tab) Details
+
+-
+
+## Waylock
+
+The app is with internal testers for now, so send the guides: they explain the route planner before any install.
+waylock.aoneahsan.com
+Visit Waylock (opens in a new tab) Details
+
+-
+
+## Capacitor Auth Manager
+
+For a Capacitor developer who only kept Firebase for the Google button: one call now covers all three platforms.
+www.npmjs.com/package/capacitor-auth-manager
+Visit Capacitor Auth Manager (opens in a new tab) Details
+
+-
+
+## Eat This
+
+For someone chasing one nutrient: pick it, and every food shows what a single serving supplies.
+eatthis.aoneahsan.com
+Visit Eat This (opens in a new tab) Details
+
+-
+
+## SlackVault
+
+Slack history as files the team keeps: one channel or the lot, in four formats from JSON to Markdown.
+slackvault.aoneahsan.com
+Visit SlackVault (opens in a new tab) Details
+
+-
+
+## SMS App
+
+One text to a long list in Pakistan, sent by your own Android handset with a pause after every number.
+smsapp.aoneahsan.com
+Visit SMS App (opens in a new tab) Details
+
+-
+
+## Strata Storage
+
+For a developer keeping a token on a phone: secrets in the Keychain or encrypted preferences, one API for all of it.
+stratastorage.aoneahsan.com
+Visit Strata Storage (opens in a new tab) Details
 
 ## Who builds them
 
 One developer started all of these. His page says why Trizlink exists and how these docs are kept true.
+
+---
+
+# AchatAI: a chat room you can open for people without accounts
+
+Source: https://docs.trizlink.com/ecosystem/achat/
+
+achat.aoneahsan.com
+
+AchatAI is the one to share when a group needs somewhere to talk today and nobody wants to sign up: anyone can start an anonymous room, no account asked. It is for talking with people you picked, in a browser or on an Android phone.
+Visit AchatAI (opens in a new tab) All products from Zaions
+
+## Which address opens a room fastest?
+
+The web address. A room starts in the browser with no sign-up, so the link on its own is enough for a group that will only talk once.
+
+## What if someone's signal keeps dropping?
+
+Their messages wait while they are offline and arrive when the phone is back.
+
+## When is the Play listing worth sending?
+
+When the conversation will last. One-to-one chats, groups and whole communities live in the same Android app, and people connect by sharing a username, an invite link or a QR code instead of a number.
+
+## What AchatAI's own pages say
+
+- AChat is a messaging app on the web and Android for chosen people.
+- An anonymous room opens without an account.
+- Messages wait while you are offline.
+- Personal chats, groups and communities share one app.
+- People find you by username, invite link or QR code.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Google Play (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# Ahsan Mahmood, who wrote the code these docs explain
+
+Source: https://docs.trizlink.com/ecosystem/aoneahsan-portfolio/
+
+aoneahsan.com
+
+Each page of these docs explains something Ahsan Mahmood wrote. He works from Lahore, Pakistan, with clients anywhere in the world, and aoneahsan.com is the next stop for anyone who needs an app of their own built.
+Visit aoneahsan.com (opens in a new tab) All products from Zaions
+
+## Who hires him?
+
+Someone who wants the same product in a browser, on Android and as an extension, and would rather pay for one codebase than three. He writes it once, in React and TypeScript, and ships it to all three.
+
+## How does a project with him begin?
+
+With a conversation. Nothing is priced until the work has been scoped on a call; he offers nine kinds of engineering work, and a small feature with clear edges begins at $800.
+
+## How much has he shipped?
+
+Count the stores: 29 of his products are live across the web, Google Play and three browsers' extension stores, and npm lists 25 of his packages. He has been shipping production software since January 2018.
+
+## What Ahsan Mahmood's own pages say
+
+- The portfolio of Ahsan Mahmood, a full-stack developer in Lahore, Pakistan, who works with clients worldwide.
+- One React and TypeScript codebase becomes a web app, an Android app and a browser extension.
+- Nine engineering services, each scoped on a call before it is quoted; small, well-defined features start at $800.
+- 29 products live on the web, Google Play and the Chrome, Firefox and Edge extension stores, each one designed, built and shipped by him.
+- 25 packages on npm and more than eight years of shipping production software, since January 2018.
+Checked on 19 December 2026.
+
+## Where to find him
+
+- Web (opens in a new tab)
+- Google Play (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# CallVault: the link for an Android user who records their own calls
+
+Source: https://docs.trizlink.com/ecosystem/callvault/
+
+callvault.aoneahsan.com
+
+CallVault suits someone who keeps recordings of their own phone calls and needs to find one again later. It is downloaded from its own site, and a checksum published with each release lets them confirm the file they got is the one that was built.
+Visit CallVault (opens in a new tab) All products from Zaions
+
+## Which address should you send?
+
+callvault.aoneahsan.com, where the releases are. The docs, at callvault-docs.aoneahsan.com, walk through installing one.
+
+## What happens to a recording after the call?
+
+It sits in a library on the phone, where it can be played, searched, written about in notes and exported.
+
+## How does it record, and where does the audio go?
+
+Each phone offers it an audio source, and that is what it records from. Nothing is copied off the device unless its owner switches on the private cloud backup, which starts switched off.
+
+## What CallVault's own pages say
+
+- It records your own calls on an Android phone.
+- Every release comes with a checksum file.
+- Its phone library supports playback, search, notes and export.
+- CallVault records calls on Android through the audio source a phone makes available.
+- Private cloud backup is off until you turn it on.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# Capacitor Auth Manager: signing in with Google, minus Firebase
+
+Source: https://docs.trizlink.com/ecosystem/capacitor-auth-manager/
+
+www.npmjs.com/package/capacitor-auth-manager
+
+Send Capacitor Auth Manager to a developer whose Capacitor app needs a Google sign-in button but no Firebase. A single call covers the browser, Android and iOS, and Firebase never has to be added to the project to make it work.
+Visit Capacitor Auth Manager (opens in a new tab) All products from Zaions
+
+## Is Google the only choice?
+
+In version 4.x, yes: Google is the one provider switched on.
+
+## Where does it install from?
+
+From npm, under the package name capacitor-auth-manager. The docs site walks through the setup.
+
+## Why does leaving Firebase out matter?
+
+A project with no other use for Firebase would otherwise carry it for one button. Here, sign-in arrives without it.
+
+## What Capacitor Auth Manager's own pages say
+
+- Capacitor Auth Manager offers one Google sign-in call for web, Android and iOS.
+- It does not require Firebase as a dependency.
+- Google is the only enabled provider in version 4.x.
+Checked on 2 December 2026.
+
+## Where to get it
+
+- npm (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# ClearHire: the link for a friend who is looking for work
+
+Source: https://docs.trizlink.com/ecosystem/clearhire/
+
+clearhire.aoneahsan.com
+
+Send ClearHire to a friend who is applying for jobs right now. None of its career tools cost anything, the salary calculator included, and every application they send can be logged in a tracker that is theirs alone.
+Visit ClearHire (opens in a new tab) All products from Zaions
+
+## What can they use without paying?
+
+Every career tool, and there are over fifty: help with writing bullet points, checks against applicant tracking systems, and the salary calculator.
+
+## Will their history be public?
+
+No. Their work history stays out of sight until they decide to publish a profile or share a link to a resume.
+
+## What comes out of the resume builder?
+
+Files they can attach anywhere, in PDF or DOCX. The web address works on any computer; the Play listing installs ClearHire on Android.
+
+## What ClearHire's own pages say
+
+- 50+ career tools — from bullet writing to ATS checks.
+- The career tools are free, the salary calculator among them.
+- A private tracker for job applications.
+- Nothing about your employment history appears anywhere until you publish a profile or a resume link.
+- A resume builder that exports real PDF and DOCX files.
+Checked on 18 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Google Play (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# Eat This: the link for someone watching one nutrient
+
+Source: https://docs.trizlink.com/ecosystem/eatthis/
+
+eatthis.aoneahsan.com
+
+Send Eat This to someone trying to get more of one nutrient into their meals. They pick the nutrient, and each food shows what one serving contributes.
+Visit Eat This (opens in a new tab) All products from Zaions
+
+## Can they start from a mood instead?
+
+Yes. A search can begin with how they feel, or with the hour, as well as with a nutrient.
+
+## When does it point them to a doctor?
+
+When the question is a medical one, it says so plainly, and it flags an inexpensive choice in the same way.
+
+## Is there anything to install?
+
+No. eatthis.aoneahsan.com runs in the browser, and the docs explain each kind of search.
+
+## What Eat This's own pages say
+
+- It shows how much of a nutrient one serving gives.
+- Eat This lets a person look for food by nutrient, feeling or time of day.
+- It identifies a cheap pick and when a question belongs with a doctor.
+Checked on 25 November 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# Empora: the link for a WooCommerce shop that wants free modules first
+
+Source: https://docs.trizlink.com/ecosystem/empora/
+
+empora.aoneahsan.com
+
+Send Empora to someone running a WooCommerce shop who wants to try before paying. The free modules keep working without a licence, and filters, wishlists and product comparison are among them.
+Visit Empora (opens in a new tab) All products from Zaions
+
+## How much does a shop have to install?
+
+One WordPress plugin. The modules sit inside it, and a merchant switches on only the ones the shop uses.
+
+## Where are licences handled?
+
+On a web dashboard, which also holds any store connections the merchant chooses to make.
+
+## Which address goes to the shop owner?
+
+empora.aoneahsan.com, where the plugin comes from. Whoever sets it up for them will want the docs as well.
+
+## What Empora's own pages say
+
+- The free modules keep working without a licence.
+- Filters, wishlists and product comparison are among the free ones.
+- Empora puts WooCommerce store modules in one WordPress plugin.
+- A merchant chooses which modules to switch on.
+- Its web dashboard handles licences and optional store connections.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# HabitForge: the link to send friends for a shared challenge
+
+Source: https://docs.trizlink.com/ecosystem/habitforge/
+
+habitforge.aoneahsan.com
+
+Send HabitForge to the friends you want to keep a habit with. They can join you in a challenge, and anyone who would rather not be ranked can leave the leaderboard whenever they like.
+Visit HabitForge (opens in a new tab) All products from Zaions
+
+## Do they need the same phone as you?
+
+No. HabitForge runs on the web and on Android from one account, so a friend on a laptop and a friend on a phone are in the same challenge.
+
+## What does a missed day cost them?
+
+Less than they fear. Every check-in thickens a rope they can see, and a single missed day does not send anybody back to zero.
+
+## Which link goes in the group chat?
+
+The web address, so nobody has to install anything to see the challenge, and the Play listing for the ones who want HabitForge on an Android phone.
+
+## What HabitForge's own pages say
+
+- Friends can join you in a challenge.
+- You can leave the leaderboard whenever you like.
+- Web and Android, from one account.
+- Every check-in thickens a rope you can see.
+- One missed day does not put you back to zero.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Google Play (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# LabFlow: the address to send a diagnostic lab's manager
+
+Source: https://docs.trizlink.com/ecosystem/labflow/
+
+labflow.aoneahsan.com
+
+Send LabFlow to whoever runs a diagnostic lab, not to its patients. A patient's record, the test ordered, the specimen that arrives and the result that leaves all live in the same place, and so do the bills, the stock and the quality checks.
+Visit LabFlow (opens in a new tab) All products from Zaions
+
+## Who in a lab should get the link?
+
+The person who answers for the whole day: the request coming in, the specimen, the report going out and the bill after it. Each sample can be traced from the moment it is ordered to the moment its result goes out.
+
+## What stops a wrong result from going out?
+
+Results move from draft to released through a validation workflow. A critical value is held until someone records an escalation, and only then can it go out.
+
+## Is there more to it than the bench?
+
+Yes. The invoices, the stockroom and the quality checks are part of the same system as the results, not separate tools. For a phone, there is the Play listing.
+
+## What LabFlow's own pages say
+
+- Patients, orders, samples and results in one system.
+- It follows a patient's sample from the order to the released result.
+- Validation workflow from draft to released.
+- A critical result cannot be released without a recorded escalation.
+- Billing, inventory and quality control built in.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Google Play (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# Sharing LifeWell with the person who keeps the family's stories
+
+Source: https://docs.trizlink.com/ecosystem/lifewell/
+
+lifewell.aoneahsan.com
+
+LifeWell is worth sending to whoever in a family already remembers everything. Everyone they care about gets their own page in it, and the family tree keeps growing back through the generations. The web address works on any computer; the Play listing installs it on Android.
+Visit LifeWell (opens in a new tab) All products from Zaions
+
+## Who should get the link?
+
+The one who keeps the photos, the dates and the stories straight. A picture or a note is filed with the person and the day it belongs to, so the pile that person already holds gets a shape.
+
+## Will they be asked to track their health?
+
+No. The sections on health, mind and life stages stay out of the way unless they choose to use them; the people, the tree and the memories need none of it.
+
+## Web or Android?
+
+Either. There is a browser version and an Android app, and whatever they keep can be exported. If you do not know which phone they carry, send the web address.
+
+## What LifeWell's own pages say
+
+- Each person who matters gets a page of their own.
+- The family tree grows across generations.
+- Photos and notes stay with the people and days they belong to.
+- Health, mind and life stages are there only if you want them.
+- It runs on the web and on Android, and you can export what you keep.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Google Play (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# linux-cleanup: which download to send for which Linux machine
+
+Source: https://docs.trizlink.com/ecosystem/linux-cleanup/
+
+linux-cleanup.aoneahsan.com
+
+linux-cleanup comes three ways, and the right link depends on the machine. The desktop app is an AppImage or a .deb for x86_64 Linux, on the latest GitHub release; the command line runs with npx and needs nothing installed.
+Visit linux-cleanup (opens in a new tab) All products from Zaions
+
+## Which file suits which system?
+
+The .deb installs on Debian, Ubuntu and their relatives. The AppImage runs without being installed. Both sit on the latest release page on GitHub.
+
+## What does the command line do before it removes anything?
+
+Scan and dry run never delete, so a real removal happens only when it is asked for. The command line is MIT-licensed.
+
+## Does anything leave the machine?
+
+No. File paths never leave it.
+
+## What linux-cleanup's own pages say
+
+- It comes as an AppImage, a .deb and an npx command.
+- A desktop app for x86_64 Linux (AppImage and .deb) with a dry run before every real run and a receipt after it.
+- The MIT-licensed command line runs with npx; scan and dry run never delete.
+- Your file paths never leave the machine.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Desktop download (opens in a new tab)
+- npm (opens in a new tab)
+- GitHub (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# macleanup: the npm link for a developer whose Mac is full
+
+Source: https://docs.trizlink.com/ecosystem/macleanup/
+
+macleanup.aoneahsan.com
+
+For a developer, the npm page is the link to send. The command line carries the MIT licence and no usage limits, it divides the clean-up of a Mac into 28 sections, each with a number, and a dry run lists what would go while every file stays where it is.
+Visit macleanup (opens in a new tab) All products from Zaions
+
+## Does everything go to the Trash?
+
+No. Depending on the section, a file either goes to the Trash or is deleted outright, and by default the deleting sections ask before they act.
+
+## Can they read the code first?
+
+Yes. The repository is on GitHub at github.com/aoneahsan/macleanup, beside the npm package.
+
+## Which link suits which reader?
+
+A developer gets the npm page. Someone who wants to know what each section does before running anything gets macleanup.aoneahsan.com or the docs.
+
+## What macleanup's own pages say
+
+- The command line has an MIT licence and no limits.
+- It cleans a Mac in 28 numbered sections.
+- A dry run shows what would go and deletes nothing.
+- Sections that delete files ask first by default; some move files to the Trash and some delete for good.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- npm (opens in a new tab)
+- GitHub (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# Native Update: which package page to send a developer
+
+Source: https://docs.trizlink.com/ecosystem/native-update/
+
+nativeupdate.aoneahsan.com
+
+Which Native Update link to send depends on what the developer builds with. Capacitor apps install it from npm, React Native apps from a package of its own and Flutter apps from pub.dev, and each sends a signed fix to the copies of an app people already have.
+Visit Native Update (opens in a new tab) All products from Zaions
+
+## Which page fits which stack?
+
+Capacitor: native-update on npm. React Native: native-update-react-native, which updates the JavaScript bundle. Flutter: native_update on pub.dev, which updates images and config over the air on Android. The site and the docs cover all three.
+
+## Does the developer have to run a server?
+
+No. Updates come from the hosted service, or from a server of their own that implements the documented HTTP contract.
+
+## What if a release goes wrong?
+
+It can reach a percentage of people first, and a bad one can be rolled back. Every feature is on the Free plan, so a developer can try all of it before deciding anything.
+
+## What Native Update's own pages say
+
+- It sends a signed fix to the copies of your app already installed.
+- A Flutter SDK updates images and config over the air on Android, and a React Native SDK updates the JavaScript bundle.
+- Updates come from the hosted service or from your own server that implements the documented HTTP contract.
+- A release can go to a percentage of people first.
+- A bad release can be rolled back.
+- Every feature is on the Free plan.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- npm (opens in a new tab)
+- pub.dev (opens in a new tab)
+- npm, React Native (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# NetCage: the link for someone whose app burns through mobile data
+
+Source: https://docs.trizlink.com/ecosystem/netcage/
+
+netcage.aoneahsan.com
+
+NetCage suits someone with one Android app that uses data it should not. They choose whether the block applies to mobile data, to Wi-Fi or to both, so that app can wait for Wi-Fi while the rest of the phone carries on.
+Visit NetCage (opens in a new tab) All products from Zaions
+
+## Can the block keep office hours?
+
+Yes. Apps can be grouped into a profile, and the profile switches on for the days and hours they pick.
+
+## What does it see of the traffic?
+
+Where a connection is going, as an address and port, and nothing of what is inside it. It neither blocks ads nor inspects traffic, so it is the wrong tool for anyone who wants either.
+
+## Where should the link point?
+
+At netcage.aoneahsan.com, where the Android app starts. The docs explain each kind of rule for someone who wants to read first.
+
+## What NetCage's own pages say
+
+- It refuses one Android app the internet and leaves the rest online.
+- A rule can cover Wi-Fi, mobile data or both.
+- A profile applies its rules on the days and times you set.
+- It reads an address and a port, never the contents.
+- It does no ad blocking and no traffic inspection.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# PregnancyPal: the link to send before a doctor's visit
+
+Source: https://docs.trizlink.com/ecosystem/pregnancypal/
+
+pregnancypal.aoneahsan.com
+
+Send PregnancyPal to an expecting parent who keeps forgetting what to ask at the check-up. They can note questions for their doctor as the questions come up, and log blood pressure, symptoms, the baby's kicks and each visit in between.
+Visit PregnancyPal (opens in a new tab) All products from Zaions
+
+## What can they bring to the appointment?
+
+Their questions, written down. On Plus or Family they can also produce a single-page report for the visit and a PDF of the whole record.
+
+## Does it tell them what to do?
+
+No. It suggests, and their doctor advises.
+
+## Web or Android?
+
+Either. The web address opens it in a browser, and the Play listing installs it on an Android phone.
+
+## What PregnancyPal's own pages say
+
+- It has a place for the questions you want to ask your doctor.
+- A one-page doctor-visit report and PDF record on the Plus and Family plans.
+- Log blood pressure, symptoms, kicks and visits.
+- It suggests, and your doctor advises.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Google Play (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# Sharing Rent Party: the address that starts a game
+
+Source: https://docs.trizlink.com/ecosystem/rentparty/
+
+rentparty.aoneahsan.com
+
+Send the web address. Rent Party opens straight into a game in the browser and asks nobody to sign up, so one short link in a group message is enough to get a table going. The Play listing is the second link, for whoever would rather install it.
+Visit Rent Party (opens in a new tab) All products from Zaions
+
+## Which link goes in the invitation?
+
+The site itself, rentparty.aoneahsan.com. Nothing has to be installed before the first game, and a friend who lives elsewhere joins the same online room by typing its code. Put the address behind a Trizlink short link and you can see how many of the people you asked opened it.
+
+## Can a printed QR code start a game night?
+
+Yes. A QR code on a card at the table points at the same web address, and the game wants nothing from the first player before it begins. One phone can then go round the table, so the code only has to reach one person.
+
+## When is the Play listing the better link?
+
+When the group will play again. A game can be paused and finished days later, and an installed app on an Android phone is where that next evening starts.
+
+## What Rent Party's own pages say
+
+- You can start a game in your browser without an account.
+- Friends elsewhere join an online room with its code.
+- Pass one phone around the table, or play against CPU characters.
+- It is a property-trading game you can pause and finish days later.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Google Play (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# SlackVault: the link for a team that wants its Slack history as files
+
+Source: https://docs.trizlink.com/ecosystem/slackvault/
+
+slackvault.aoneahsan.com
+
+Send SlackVault to whoever on a team has been asked to produce the old Slack conversations as files. It writes out one channel, or everything, as Markdown, HTML, CSV or JSON, and it will take in an export that Slack itself produced.
+Visit SlackVault (opens in a new tab) All products from Zaions
+
+## Can it change anything in Slack?
+
+No. Each permission it requests from Slack lets it read and nothing more, so a message can never be posted, edited or removed through it.
+
+## How does it stay current?
+
+While a browser with it is open, it catches up four times an hour, and whatever a closed browser missed arrives with the next run. Messages, threads and reactions land in a Firebase project that belongs to the team.
+
+## What does the team pay?
+
+Nothing. There is a single plan, it costs $0, and there are no seats to count and no trial to run out.
+
+## What SlackVault's own pages say
+
+- Exports a channel or the whole archive as JSON, CSV, HTML or Markdown, and imports an official Slack export.
+- Every Slack permission it asks for is read-only, so it cannot post, edit or delete anything.
+- Syncs every 15 minutes while the browser is open, and picks up what it missed on the next run.
+- Copies the messages, threads and reactions a Slack plan still returns into a Firebase project the team owns.
+- Costs $0 on one plan: no paid tier, no trial and no seat count.
+Checked on 19 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# SMS App: texting a whole list from the phone in your pocket
+
+Source: https://docs.trizlink.com/ecosystem/smsapp/
+
+smsapp.aoneahsan.com
+
+Send SMS App to someone in Pakistan who must send the same text to many people from their own number. The jobs are prepared on a web dashboard, and the phone does the actual sending.
+Visit SMS App (opens in a new tab) All products from Zaions
+
+## Where does the list come from?
+
+From the phone's contacts, from a spreadsheet saved as CSV, or from numbers typed in by hand. A job sits ready and sends nothing until they release it.
+
+## Does the phone send them all at once?
+
+No. It waits between one message and the next, and a running job can be paused, picked up again or cancelled.
+
+## Whose numbers will it text?
+
+Ordinary mobile numbers in Pakistan.
+
+## What SMS App's own pages say
+
+- Send one text to many ordinary Pakistani mobile numbers from your own Android phone.
+- Build a job from your contacts, a CSV file or typed numbers; nothing sends until you release it.
+- The phone leaves gaps between messages, and you can pause, resume or cancel.
+- An Android app with a web dashboard.
+Checked on 16 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Google Play (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# Strata Storage: the npm link for an app that keeps secrets on a phone
+
+Source: https://docs.trizlink.com/ecosystem/strata-storage/
+
+stratastorage.aoneahsan.com
+
+Send Strata Storage to a developer who keeps a token on a phone and a few settings in the browser, and would rather not learn two storage APIs. One set of calls reaches localStorage, IndexedDB, cookies and the phone's own storage, and a secure value goes to the Keychain on iOS or to encrypted preferences on Android.
+Visit Strata Storage (opens in a new tab) All products from Zaions
+
+## What does it depend on?
+
+Nothing: the package has no dependencies of its own. It works in browsers and on both iOS and Android.
+
+## Where does a developer get it?
+
+npm carries it under the name strata-storage, and the site and docs explain the API.
+
+## What does one interface buy them?
+
+Code that reads and writes the same way whether the value lives in IndexedDB in a browser or in the Keychain on a phone.
+
+## What Strata Storage's own pages say
+
+- The iOS Keychain and Android's encrypted preferences for secure values.
+- One storage API over localStorage, IndexedDB, cookies and native.
+- Zero dependencies, web plus iOS and Android.
+- One interface over every storage layer.
+Checked on 16 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- npm (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# Tilawah: the link for a parent arranging Quran lessons
+
+Source: https://docs.trizlink.com/ecosystem/tilawah/
+
+tilawah.aoneahsan.com
+
+Send Tilawah to a parent looking for Quran lessons for a child. The parent runs the child's profile, the recorded lessons teach Tajweed and Tafseer, and the child's place in each course is remembered.
+Visit Tilawah (opens in a new tab) All products from Zaions
+
+## Can a teacher hear the child recite?
+
+Yes. Live recitation sessions pair the child with a teacher, and the times show in the family's own timezone.
+
+## Can the child go at their own pace?
+
+Yes. The recorded lessons wait for them, and whatever they finished last time is still marked as done next time.
+
+## Which address should the parent get?
+
+tilawah.aoneahsan.com, which opens in a browser.
+
+## What Tilawah's own pages say
+
+- A parent manages the profile of a younger learner.
+- Recorded lessons cover Tajweed and Tafseer.
+- A teacher can hear you recite, one to one.
+- Learners can track progress through self-paced lessons.
+- Session times are shown in your own timezone.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+
+---
+
+# Video Controls Plus: the link for someone who studies from video
+
+Source: https://docs.trizlink.com/ecosystem/video-controls-plus/
+
+vcpeai.aoneahsan.com
+
+Send Video Controls Plus to someone who learns from recorded video. It is an extension for Chrome, Firefox and Edge that adds screenshots, notes tied to the moment they were written at and frame-by-frame stepping to the videos they already watch.
+Visit Video Controls Plus (opens in a new tab) All products from Zaions
+
+## Which link installs it?
+
+The Chrome Web Store listing installs it in Chrome. The site, vcpeai.aoneahsan.com, explains what it does first, which suits someone who has not decided yet.
+
+## What does it add for studying?
+
+Screenshots, timestamped notes and more than 40 shortcuts, with frame-step for the moment that goes past too fast. Each note keeps the point in the video it was written at.
+
+## Does it help with a lecture that is hard to hear?
+
+Yes. Audio can be boosted to 400%, and the speed runs from 0.1× to 16×, so a fast speaker can be slowed right down.
+
+## What Video Controls Plus's own pages say
+
+- Screenshots, timestamped notes and 40+ shortcuts.
+- Notes carry the moment in the video they were written at.
+- Speed 0.1×–16×, A–B loop and frame-step.
+- Audio boost to 400%, filters and color correction.
+- It is made for Chrome, Firefox and Edge.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Chrome Web Store (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# Waylock: what to share before the Android app is out of testing
+
+Source: https://docs.trizlink.com/ecosystem/waylock/
+
+waylock.aoneahsan.com
+
+Waylock has no public install yet: the Android app is still being tried by internal testers. What you can send today is its site and its guides, which are open to read and explain how a day's stops get sorted and passed to Google Maps.
+Visit Waylock (opens in a new tab) All products from Zaions
+
+## Can someone install it from a link?
+
+Not yet. Until testing is over, a link reaches the site and the guides, not an install.
+
+## What will the planner do?
+
+Sort a day's stops into a sensible order and pass the finished route to Google Maps. Holding one stop in place while the others move is a planned control.
+
+## So which address is worth sharing?
+
+The guides, at waylock-docs.aoneahsan.com, for someone who plans routes and wants to know what is coming.
+
+## What Waylock's own pages say
+
+- The Android app is still in internal testing.
+- Its guides are open to read today.
+- It puts the stops of a day in order.
+- It opens the finished route in Google Maps.
+- Holding one stop in place is a planned control.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# windowsweep: the link for a Windows disk that keeps filling up
+
+Source: https://docs.trizlink.com/ecosystem/windowsweep/
+
+windowsweep.aoneahsan.com
+
+Send windowsweep to someone whose Windows disk keeps running out. It reclaims the space that quietly disappears into package, build, browser and app caches, and into Windows temp and update leftovers.
+Visit windowsweep (opens in a new tab) All products from Zaions
+
+## Who is the first person to send it to?
+
+A developer: package and build caches grow with every project they open. Browser and app caches fill everybody else's disk too, so the second person is usually whoever asked them for help.
+
+## Can it remove something they need?
+
+Documents, credentials and browser profiles are refused outright, and it never picks one of their own large or old files for them. A dry run that removes nothing comes before any real run, across 33 numbered sections.
+
+## Which address should you send?
+
+windowsweep.aoneahsan.com, for the desktop app. A developer can skip it and run npx windowsweep with nothing installed.
+
+## What windowsweep's own pages say
+
+- Reclaims the disk space that quietly disappears on a Windows machine: package, build, browser and app caches, and Windows temp and update leftovers.
+- Documents, credentials and browser profiles are refused outright.
+- It never picks one of your own large or old files for you.
+- 33 numbered sections, a dry run that removes nothing, and no network calls from the cleanup itself.
+- It runs from npx or as a Windows desktop app.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Docs (opens in a new tab)
+
+---
+
+# ZTools: a quick converter that tells you where your text goes
+
+Source: https://docs.trizlink.com/ecosystem/ztools/
+
+ztools.zaions.com
+
+Send ZTools when someone needs a quick formatter or converter and wants to know where their text ends up. Each tool states up front whether it works locally in the browser or hands the input to a server.
+Visit ZTools (opens in a new tab) All products from Zaions
+
+## Which address should you send?
+
+The web address, ztools.zaions.com, opens anywhere. For an Android phone there is a Play listing, and for the browser bar there is a Chrome extension.
+
+## What kinds of tools are there?
+
+Over five hundred: things that format, convert, encode or generate, down to a picker that chooses one or more items from a list fairly.
+
+## How do you know a tool keeps your text local?
+
+It tells you before you use it. Any tool that uploads what you give it says so, and plenty of them never upload anything.
+
+## What ZTools's own pages say
+
+- Many tools run in your browser; others send your file or text to a server, and each tool says which.
+- More than 500 small tools sit in one place.
+- Formatters, converters, encoders and generators are all here.
+- A random picker that fairly picks one or more items from your list, in the browser.
+- It is on the web, Google Play and the Chrome Web Store.
+Checked on 22 December 2026.
+
+## Where to get it
+
+- Web (opens in a new tab)
+- Google Play (opens in a new tab)
+- Chrome Web Store (opens in a new tab)
+- Docs (opens in a new tab)
 
 ---
 

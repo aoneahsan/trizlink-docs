@@ -75,8 +75,37 @@ models. It is rewritten with the documentation it indexes, so a claim here is a 
 
 ## More from the same team
 
-- [More from Zaions](https://docs.trizlink.com/ecosystem/): The other products.
+- [Products from Zaions](https://docs.trizlink.com/ecosystem/): The other 24 products from Trizlink's team at Zaions, as cards, a list or a table.
 - [About the developer](https://docs.trizlink.com/about-developer/): Who builds Trizlink and how these docs are checked.
+
+## Products from Zaions
+
+Each page says what one of the other products does, from the angle of someone who uses Trizlink, with facts checked on that product's own pages.
+
+- [Sharing Rent Party: the address that starts a game](https://docs.trizlink.com/ecosystem/rentparty/): Which Rent Party link to send: the web address opens a property-trading game in a browser with no sign-up, and the Play listing suits Android players.
+- [Sharing LifeWell with the person who keeps the family's stories](https://docs.trizlink.com/ecosystem/lifewell/): Which LifeWell address to send, and to whom: the web app or the Play listing, for someone who wants a page per person, a family tree and their photos kept in order.
+- [Native Update: which package page to send a developer](https://docs.trizlink.com/ecosystem/native-update/): Native Update has an npm package for Capacitor, a React Native package and a pub.dev package for Flutter. Which link suits which developer, and what each one gets.
+- [Ahsan Mahmood, who wrote the code these docs explain](https://docs.trizlink.com/ecosystem/aoneahsan-portfolio/): Every Trizlink feature these docs describe was coded by Ahsan Mahmood, who builds for clients from Lahore. Who hires him, and how a project with him starts.
+- [LabFlow: the address to send a diagnostic lab's manager](https://docs.trizlink.com/ecosystem/labflow/): Which LabFlow link to give the person in charge of a diagnostic lab, and what they find: the day's work, from the order to the invoice, in one system.
+- [Video Controls Plus: the link for someone who studies from video](https://docs.trizlink.com/ecosystem/video-controls-plus/): Video Controls Plus adds screenshots, timestamped notes, frame-step and 40+ shortcuts to web video. The Chrome Web Store link installs it; the site explains it.
+- [ZTools: a quick converter that tells you where your text goes](https://docs.trizlink.com/ecosystem/ztools/): Hundreds of small converters and formatters, each labelled with whether it does its work on your device or on a server. Which ZTools link to send, and to whom.
+- [windowsweep: the link for a Windows disk that keeps filling up](https://docs.trizlink.com/ecosystem/windowsweep/): windowsweep reclaims the space package, build, browser and app caches take on Windows, plus temp and update leftovers. It runs from npx or as a desktop app.
+- [AchatAI: a chat room you can open for people without accounts](https://docs.trizlink.com/ecosystem/achat/): A chat app for the web and Android where a room can be opened for people with no account, and messages hold while a phone is offline. Which link to share.
+- [ClearHire: the link for a friend who is looking for work](https://docs.trizlink.com/ecosystem/clearhire/): Free help for a job search: over fifty career tools including a salary calculator, resumes exported as PDF and DOCX, and a tracker only you see. Which link to send.
+- [NetCage: the link for someone whose app burns through mobile data](https://docs.trizlink.com/ecosystem/netcage/): Cut one Android app off mobile data, Wi-Fi or both, on a schedule you pick, without NetCage reading what the app sends. Who to send it to.
+- [HabitForge: the link to send friends for a shared challenge](https://docs.trizlink.com/ecosystem/habitforge/): HabitForge lets friends join a challenge together, on the web and Android from one account, with a leaderboard anyone can leave. What to send and who it suits.
+- [Empora: the link for a WooCommerce shop that wants free modules first](https://docs.trizlink.com/ecosystem/empora/): Empora is one WordPress plugin of WooCommerce modules, and the free ones, filters, wishlists and comparison among them, work without a licence. Who to send it to.
+- [CallVault: the link for an Android user who records their own calls](https://docs.trizlink.com/ecosystem/callvault/): Record your own calls on Android, then search, annotate and export them. CallVault installs from its own site, and each release has a checksum to check.
+- [PregnancyPal: the link to send before a doctor's visit](https://docs.trizlink.com/ecosystem/pregnancypal/): Help for the next check-up: somewhere to write down questions for the doctor, and a running record of readings, symptoms, kicks and visits. Which address to send.
+- [Tilawah: the link for a parent arranging Quran lessons](https://docs.trizlink.com/ecosystem/tilawah/): Quran lessons a parent can set up for a child: recorded lessons in Tajweed and Tafseer, a teacher who listens one to one, and progress that is kept.
+- [macleanup: the npm link for a developer whose Mac is full](https://docs.trizlink.com/ecosystem/macleanup/): macleanup's command line installs from npm, is MIT-licensed and has no limits. It splits a Mac clean-up into 28 parts and can rehearse without deleting a file.
+- [linux-cleanup: which download to send for which Linux machine](https://docs.trizlink.com/ecosystem/linux-cleanup/): linux-cleanup comes as an AppImage, a .deb and an npx command for x86_64 Linux. Which link suits which machine, and what each one runs.
+- [Waylock: what to share before the Android app is out of testing](https://docs.trizlink.com/ecosystem/waylock/): A route planner for Android that is still with internal testers, so there is nothing public to install yet; its guides can be read today. What to share meanwhile.
+- [Capacitor Auth Manager: signing in with Google, minus Firebase](https://docs.trizlink.com/ecosystem/capacitor-auth-manager/): A Capacitor plugin with one Google sign-in call for the browser, Android and iOS, and no Firebase in the app. In version 4.x, Google is its only provider.
+- [Eat This: the link for someone watching one nutrient](https://docs.trizlink.com/ecosystem/eatthis/): Look food up by the nutrient you need and see what a single serving supplies; Eat This also says when a question is one for a doctor. Who to send it to.
+- [SlackVault: the link for a team that wants its Slack history as files](https://docs.trizlink.com/ecosystem/slackvault/): Turn a Slack workspace's history into files the team keeps, one channel or all of it, while SlackVault only ever reads from Slack. Who to send it to.
+- [SMS App: texting a whole list from the phone in your pocket](https://docs.trizlink.com/ecosystem/smsapp/): Texts one message to a long list of Pakistani mobile numbers, sent by your own Android phone and paced so it never goes out all at once. Who it suits.
+- [Strata Storage: the npm link for an app that keeps secrets on a phone](https://docs.trizlink.com/ecosystem/strata-storage/): A single API for the browser's storage and the phone's, with secrets kept in the Keychain on iOS and in encrypted preferences on Android. Who to send it to.
 
 ## Guides
 
