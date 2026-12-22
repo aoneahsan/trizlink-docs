@@ -3,7 +3,7 @@ title: Page tours and the product walkthrough
 description: Press Tour this page for a short guided tour of the page you are on. The product walkthrough shows how Trizlink works, one real screen per step.
 sidebar_position: 17
 last_update:
-  date: 2026-10-22
+  date: 2026-12-23
 keywords: [page tour, tour this page, product walkthrough, how trizlink works, guided tour, onboarding]
 ---
 
@@ -17,79 +17,72 @@ import Head from '@docusaurus/Head';
       headline: 'Page tours and the product walkthrough',
       description:
         'Press Tour this page for a short guided tour of the page you are on. The product walkthrough shows how Trizlink works, one real screen per step.',
-      url: 'https://docs.trizlink.com/features/page-tours-and-walkthrough',
+      url: 'https://docs.trizlink.com/features/page-tours-and-walkthrough/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-10-22',
+      dateModified: '2026-12-23',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>
 </Head>
 
-Eleven Trizlink pages carry a **Tour this page** button beside the page title. Press it and a card walks you
-through that page, pointing at each part on the real screen while the rest stays dimmed behind it. For the whole
-product, open the [walkthrough](https://trizlink.com/walkthrough).
+There are two ways to be shown around. **Tour this page** points at the parts of the page you are on, one after the other.
+The [product walkthrough](https://trizlink.com/walkthrough) goes through all of Trizlink in six pictures, and you can look at
+it before you have an account.
 
-## Which pages have a tour?
+## Which pages have a tour? {#which-pages-have-a-tour}
 
-Home, the dashboard, short links, the new-link form, bio pages, the bio page editor, the social composer,
-analytics, settings, plans and admin. Editing a link has no tour.
+- the home page and Get Trizlink
+- the dashboard
+- short links, and the form for a new one
+- bio pages, and their editor
+- the post composer
+- analytics
+- settings and plans
 
-## How do I start a page tour?
+The admin page has one as well, for whoever runs Trizlink.
 
-Press **Tour this page**. From 1024 px wide the button shows its label; narrower, it is the
-compass icon alone. A second press closes the tour.
+## How do I start a page tour? {#how-do-i-start-a-page-tour}
 
-## How do I move through a tour?
+Press **Tour this page**, beside the page's title. On a phone or in a narrow window it is only the compass icon. A card
+opens and points at the first part, and the rest of the screen goes dim.
 
-**Next** and **Back** step through it, as do the arrow keys while the card has focus. **All steps** lists
-every step, and picking one jumps there. **Skip tour**, **Close the tour**, Escape and a press
-outside the card all end it. On a phone the card is a sheet along the bottom; a swipe down closes it.
+Press the button again to close the tour, and once more to start from the beginning.
 
-## Is the tour different on a phone?
+## How do I move through a tour? {#how-do-i-move-through-a-tour}
 
-Yes. Every tour has three step sets: desktop from 1024 px, tablet from 768 px and phone below that, and on the
-dashboard that means seven steps on desktop and five on a phone. A step whose part is not on screen is left out.
+- **Next** and **Back** go one step on or back. The arrow keys do the same.
+- **All steps** shows the whole list, and you can go straight to one.
+- **Skip tour**, **Close the tour**, the Escape key or a click beside the card ends it.
 
-## How do I replay a tour?
+On a phone the card sits at the bottom of the screen, and you can swipe it down to close it.
 
-Press **Tour this page** again. Every press starts from step 1, and every tour ends by pointing at that
-button.
+## Is the tour different on a phone? {#is-the-tour-different-on-a-phone}
 
-## What is the hint beside the button?
+Yes. It has fewer steps, because a phone shows fewer things at once: five on the dashboard, where a computer has seven. A
+step whose part is not on your screen is left out.
 
-The first time you open a toured page, the button pulses and a note reads *Take a quick tour of this page.*
-It shows once per page and counts as seen the moment it appears — on this browser and, while you are signed
-in, on your account, so a second device does not repeat it. After 8 seconds, or your first press, key, scroll
-or touch, it goes. It does not come back.
+## What is the note beside the button? {#what-is-the-note-beside-the-button}
 
-## How does the walkthrough work?
+The first time you open a page that has a tour, the button pulses and says *Take a quick tour of this page.* It goes after
+eight seconds, or as soon as you do something. You see it once for each page, and not again on another device where you are
+signed in.
 
-The walkthrough at [trizlink.com/walkthrough](https://trizlink.com/walkthrough) is public and shows Trizlink in
-six steps: short links, bio pages, the composer, analytics, AI and plans.
-Trizlink has one AI switch for every workspace, separate from your own setting in Settings → AI; while that
-switch is off, the AI step is left out and the page says five. Each step shows a real screen at desktop and
-phone size.
+## How does the walkthrough work? {#how-does-the-walkthrough-work}
 
-Move with the step list, **Back** and **Next step**, the arrow keys or a swipe. The address keeps your place:
-`?step=4` opens step 4, step 1 has no parameter, and the browser's Back button walks back one step. Any value
-outside 2–6 opens step 1. The last step ends on **Create your free account**, or **Open your dashboard** when
-you are signed in.
+[trizlink.com/walkthrough](https://trizlink.com/walkthrough) has six steps: short links, bio pages, posts, analytics, AI and
+plans. Each one shows a real screen, as it looks on a computer and on a phone. The workspace in the pictures is an example.
 
-It is linked as **Product walkthrough** in the sidebar, account menu and footer. Sign-up links it too.
+Go on with **Next step**, the arrow keys or a swipe. The address remembers where you are, so you can send somebody
+`trizlink.com/walkthrough?step=4` and they start at analytics. The last step takes you to a new account, or to your
+dashboard if you are signed in.
 
-The workspace shown is a demo. Its names and numbers are not yours.
+You find it again as **Product walkthrough** at the foot of the sidebar and in your account menu.
 
 **[Open the walkthrough](https://trizlink.com/walkthrough)**
 
 ## Related
 
-- [Short links](./short-links.md)
-- [Bio pages](./link-in-bio.md)
-- [Social publishing](./social-media.md)
-- [Analytics](./analytics.md)
-- [AI levels and voice](./ai-levels-and-voice.md)
-- [Plans and pricing](https://trizlink.com/#pricing)
-- [What is Trizlink? Short links, bio pages and posts in one workspace](https://trizlink.com/blog/welcome-to-trizlink)
-- [Privacy policy](https://trizlink.com/privacy-policy)
-
+- [Find your way around](../getting-started/the-dashboard.md)
+- [Quick start](../getting-started/quick-start.md)
+- [Trizlink on your phone](./phone-app-view.md)

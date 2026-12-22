@@ -11,120 +11,101 @@ keywords:
   - read click analytics
 ---
 
-This walks you from a signed-in account to a working short link, a scannable QR code, a published bio page and
-your first analytics read. It takes about five minutes and assumes you have already
-[created your account](./create-account.md).
+In about five minutes you will have a short link that works, a QR code for it, a bio page, and your first look at the
+clicks. You need an account first: [create one](./create-account.md).
 
 ## On this page
 
-- [1. Create a short link](#step-1)
-- [2. Draw its QR code](#step-2)
+- [1. Make a short link](#step-1)
+- [2. Get its QR code](#step-2)
 - [3. Publish a bio page](#step-3)
 - [4. Read the clicks](#step-4)
 - [5. What to set up next](#step-5)
 - [FAQ](#faq)
 
-## 1. Create a short link {#step-1}
+## 1. Make a short link {#step-1}
 
-1. Go to **Dashboard → Links** and press **New link**, which opens the full-page form at
-   `/dashboard/links/new`.
-2. Paste your destination URL.
-3. Leave the short code blank to get a generated one, or type your own.
-4. Save.
+1. Choose **New link** on the dashboard.
+2. Paste the address it should lead to. This is the only field you have to fill in.
+3. Type a code of your own under **Short code**, such as `spring`, or leave it blank and get one of six characters.
+4. Choose **Create link**.
 
-The address you copy is `https://trizlink.com/<code>`. The form has ten sections — Destination, Short code,
-Security, Expiry, Targeting, A/B split, UTM, QR, Pixels and Social card — and every one after the first two is
-optional, so a link with only a destination is a complete link.
+You are back on the Links list. The copy button beside your new link gives you its address, `trizlink.com/spring`, and it
+works straight away.
 
-A generated code is six characters drawn from a 32-symbol alphabet with `0`, `O`, `1`, `l` and `I` removed,
-because a short link's job is to survive being read off a poster and typed into a different device. Codes are
-unique case-insensitively across the whole product, so `Spring26` and `spring26` cannot both exist.
+The rest of the form can wait: a password, an end date, other destinations for other countries. You can add all of it later
+to the same link. [Short links](../features/short-links.md) explains every section.
 
-Full field reference: [Short links](../features/short-links.md).
+## 2. Get its QR code {#step-2}
 
-## 2. Draw its QR code {#step-2}
+Choose **QR code** in the link's menu. Download it as **PNG** for most uses, or as **SVG** when it has to be large, such as
+on a poster.
 
-Open the link's **QR** section. The code is drawn from the short URL as an SVG, and nothing about it is
-stored — which is what stops it from ever disagreeing with the link.
+The code holds the short address. If you change where the link leads, a printed code leads there too.
 
-The one control is the error-correction level: **L**, **M** (the default), **Q** or **H**. Higher correction
-survives more damage and makes the code denser.
-
-Two buttons under the code download it: **PNG** at 1,024 pixels square for print, or **SVG** for any size.
-Both are drawn in your browser from the short URL. More, including what counting scans costs you:
-[QR codes](../features/qr-codes.md).
+If you want to know later how many people scanned it, open the link's **QR** section and switch on **Count scans separately**
+**before** you print. [QR codes](../features/qr-codes.md) has more on printing.
 
 ## 3. Publish a bio page {#step-3}
 
-1. Go to **Dashboard → Bio pages** and create a page.
-2. Pick a layout: **Minimal**, **Portfolio** or **Spotlight**. These are three different shapes, not three
-   colour schemes — colour comes from whichever theme the visitor is in.
-3. Add blocks. There are fifteen types, from a plain link button to a countdown, an email capture form or an
-   embedded video.
-4. Set the slug. The page publishes to `trizlink.com/<slug>`.
-5. Press **Publish**.
+A bio page is one address with all the links you would otherwise have to choose between.
 
-A page stays a draft until you publish it, and drafts do not count against your plan's page allowance. Your
-slug shares one address space with short codes, so a name already used by a link is refused rather than
-quietly shadowing it. Detail: [Bio pages](../features/link-in-bio.md).
+1. Open **Bio pages** in the sidebar and choose **New bio page**.
+2. Pick a layout: **Minimal**, **Portfolio** or **Spotlight**. You can change it later.
+3. Add blocks. Start with two or three **link buttons**. There are fifteen kinds, with pictures, video and a countdown
+   among them.
+4. Choose the page's address. It shares one list with your short codes, so a name that is in use as a link cannot be a page.
+5. Choose **Publish**.
+
+If something is missing, Trizlink says what before the page goes live. Until then it is a draft that only your workspace
+can see. More: [Bio pages](../features/link-in-bio.md).
 
 ## 4. Read the clicks {#step-4}
 
-Open `/dashboard/analytics` for the workspace, or a single link's analytics from the Links list.
+Follow your own link once, then choose **Open analytics** in its menu. You see clicks by day, and where they came from: the
+country, the device, the site and the browser.
 
-You get clicks over time plus four breakdowns: **country**, **device**, **referrer** and **browser**. The
-range selector offers today, 7, 14, 30 and 91 days, and the 91-day range needs a plan whose history window
-reaches that far.
+**Analytics** in the sidebar shows the same for the whole workspace, over today, 7, 14, 30 or 91 days.
 
 Two things to know before you read a number:
 
-- **This is not a live feed.** Figures are fetched when you open the page and again when you reload or change
-  the range. Nothing streams in behind you.
-- **Click counts are best-effort, here and everywhere.** Bots inflate a count, a link preview invents one, a
-  privacy blocker removes one you really got. Treat the shape as reliable and the last digit as not.
+- **It does not move while you watch.** Reload the page to see newer clicks.
+- **No click count is exact,** here or anywhere. A bot adds one, and a privacy tool hides one. Trust the shape, and not the
+  last digit.
 
-Detail, including exactly what is stored per click: [Analytics](../features/analytics.md).
+More: [Analytics](../features/analytics.md).
 
 ## 5. What to set up next {#step-5}
 
-- Add a domain you own, and verify it — [Custom domains](../features/custom-domains.md). Read that page's
-  limits section first: verification works today, serving does not.
-- Group links with folders and labels, or import a spreadsheet —
-  [Link organisation](../features/link-organization.md).
-- Tag campaigns, attach a pixel, or receive webhooks —
-  [Tracking and UTM](../features/tracking-and-utm.md).
-- Invite people and give them roles — [Workspaces and teams](../features/workspaces-and-teams.md).
+- **Many links?** [Folders, labels and import](../features/link-organization.md) keep them in order. A CSV file brings in
+  up to 5,000 at once.
+- **A campaign?** [UTM templates and pixels](../features/tracking-and-utm.md) save you typing the same tags again.
+- **A team?** [Invite people](../features/workspaces-and-teams.md#inviting) and give each a role.
+- **Something to watch?** A [traffic alert](../features/traffic-alerts.md) tells you when a link goes quiet.
+- **Your own program or assistant?** The [API, AI assistants and webhooks](../developers/index.md) are on every plan.
+- **Every day?** [Install Trizlink](./install-trizlink.md) and it has an icon of its own.
 
 ## FAQ {#faq}
 
-### Do I need to install anything?
-
-No. Trizlink runs in a browser. The
-[Android app](https://play.google.com/store/apps/details?id=com.trizlink.app) is optional, and there is no
-browser extension.
-
 ### How long do short links last?
 
-Indefinitely, unless you set an expiry date or a click ceiling. Neither deletes the link — an expired link
-shows an expiry page until you extend or remove it.
+As long as you keep them, unless you give one an end date or a number of clicks. After that it shows a page that says so,
+until you move the date or raise the number.
 
-### Can I change a link's destination later?
+### Can I change where a link leads?
 
-Yes. Edit the link; the short address stays the same while the destination changes. That is one reason the
-redirect is answered fresh rather than cached forever by every visitor.
+Yes, at any time. The short address stays the same.
 
-### Are there limits on links and clicks?
+### Is there a limit?
 
-Yes. The Free plan allows 1,000 short links and 50,000 tracked clicks a month; Pro allows 50,000 links and
-500,000 clicks; Team is fair use on links with 2,000,000 clicks. Going over the click allowance stops new
-clicks being recorded — it never stops your links working.
+Free has room for 1,000 short links and 50,000 tracked clicks a month. Past the clicks nothing new is counted, and the links
+go on working. See [Plans and payment](../account/plans-and-payment.md).
 
-### Why is my new link's analytics page empty?
+### Why does my new link show no figures?
 
-Because it has no history yet. A link created a minute ago has nothing to show, and the page says so rather
-than drawing a chart of zeroes.
+Because nobody has followed it yet. The page says so, instead of drawing an empty chart.
 
-### Where does everything live after setup?
+### I closed the page. Where is my link?
 
-Under **Dashboard**: Links, Bio pages, Analytics, Social, Developers (API keys, webhooks, pixels, widgets,
-tools), Workspace and Account.
+Under **Links** in the sidebar. If it is not there, check the workspace at the top of the sidebar. See
+[Find your way around](./the-dashboard.md).

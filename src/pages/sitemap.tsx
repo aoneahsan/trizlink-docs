@@ -3,6 +3,7 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import { usePluginData } from '@docusaurus/useGlobalData';
 
+import { attributesFor } from '../lib/link-policy';
 import type { DiscoveryFeedData } from '../plugins/discoveryFeed';
 import type { EcosystemPagesData } from '../plugins/ecosystem-pages';
 import { BLOG_PATH } from '../data/blog';
@@ -22,7 +23,7 @@ export default function SitemapPage(): ReactNode {
       <main className="container margin-vert--lg">
         <h1>Sitemap</h1>
         <p>
-          Every page of this documentation, by section. Search engines read <Link href="pathname:///sitemap.xml">/sitemap.xml</Link>.
+          Every page of this documentation, by section. Search engines read <Link href="pathname:///sitemap.xml" {...attributesFor('/sitemap.xml')}>/sitemap.xml</Link>.
         </p>
         {sections.map((section) => (
           <section key={section} className="margin-bottom--lg">

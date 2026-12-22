@@ -4,8 +4,8 @@ title_meta: "Share a link and set its preview"
 description: "Copy a Trizlink short link, choose the title and picture a social app shows with it, and find your own referral link. Three kinds of sharing on one page."
 sidebar_position: 16
 last_update:
-  date: 2026-10-31
-keywords: [share referral link, copy short link, social card, link preview]
+  date: 2026-12-23
+keywords: [share a short link, copy short link, social card, link preview, share referral link]
 ---
 
 import Head from '@docusaurus/Head';
@@ -16,11 +16,12 @@ import Head from '@docusaurus/Head';
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Share a link',
-      description: 'Share your referral link from Referrals, copy a short link, and set the preview a social platform may show.',
-      url: 'https://docs.trizlink.com/features/sharing',
+      description:
+        'Copy a Trizlink short link, choose the title and picture a social app shows with it, and find your own referral link. Three kinds of sharing on one page.',
+      url: 'https://docs.trizlink.com/features/sharing/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-10-31',
+      dateModified: '2026-12-23',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>
@@ -28,92 +29,68 @@ import Head from '@docusaurus/Head';
 
 *By The Trizlink team*
 
-## How do I share my referral link?
+## How do I share a short link? {#how-do-i-share-a-short-link}
 
-Open **Dashboard → Referrals** and press **Share** beside your referral link. On the web, Share opens a dialog
-with **Share on X**, **Share on LinkedIn**, **Share on Email** and **Copy link**. In the Android app, it opens your phone's system share
-sheet. The link in either path is your referral link, not a short link from your Links list.
+Copy it and paste it where you want it. Every link on the **Links** page has a copy button, and a link you have just
+made is on that page too. A short link has no share button, because a pasted address works everywhere.
 
-You can also press **Copy link** beside the referral link and paste it yourself. If clipboard access fails, the
-link stays visible in the field for you to select.
+For a poster, a card or a slide, use the link's [QR code](./qr-codes.md) instead.
 
-## What happens when I press Share on the web?
+A bio page is shared the same way: copy its address, `trizlink.com/<name>`, once the page is published. See
+[Bio pages](./link-in-bio.md#publishing).
 
-Choose **Share on X** or **Share on LinkedIn** to open that site's sharing page; **Share on Email** starts a
-message with your referral link in its body. Press **Copy link** to copy the address and close the dialog.
-The dialog's open state is in the page address, so a refresh can reopen it; closing it clears that state.
-No message goes out automatically.
+## How do I choose the preview people see? {#how-do-i-choose-the-preview-people-see}
 
-Only those destinations appear. For another destination, copy the address and paste it in the app you want
-to use. The web button always opens this dialog, so the available actions are visible before you pick a
-service or close the dialog without sending anything.
+Paste a short link into a chat and the app normally shows the page it leads to: that page's title, its text and its
+picture. To show something else, fill in **Social card** when you make or edit the link.
 
-## What happens when I press Share on Android?
-
-Android opens the system share sheet with the referral link. Pick a destination there. Available destinations
-depend on the apps installed on your phone.
-
-Dismiss the sheet to stay on Referrals. Nothing is sent when you close it; the referral link remains in its
-field, ready for you to copy or share again when you choose a destination.
-
-Trizlink does not appear as a destination when you share a page *from* another Android app. This action
-sends your referral link out; it does not make Trizlink a share target.
-
-## How do I share a short link?
-
-Copy its address from **Links** and paste it where you want it. Short link cards have a copy control, but no
-product-wide share dialog. The Referrals Share control applies to the referral link on that page.
-
-The Social card fields below affect how a platform may preview that short link after you paste it, but they
-do not add a share button to the link card or choose a destination for you. An image is optional.
-
-## How do I set a short link's preview?
-
-Open the link form's **Social card** section. When a public short link has saved Social card content, its
-short-link response can carry Open Graph and X tags drawn from these fields:
-
-| Field | What it controls |
+| Field | What it does |
 |---|---|
-| Title and description | The headline and supporting text |
-| Page type | The kind of page described by the tags |
-| Image address | The image a platform may use; **1200 × 630** is the form's recommendation, not a guarantee |
-| Where X differs | Choose **Large image**, **Small thumbnail**, **Player** or **App**; set X-specific title, description and image if needed |
-| Site and author accounts | The X accounts associated with the page and its author |
+| Title and description | The headline and the line under it. Without a title of its own, the card uses the link's |
+| Page type | What kind of page it is, such as an article or a product |
+| Image address | The picture. **1200 × 630** suits most apps |
+| Where X differs | A different card for X: a large image, a small thumbnail, a player or an app, with its own title, text and picture |
+| Site and author accounts | The X accounts named on the card |
 
-When you leave an X-specific title, description or image blank, the short-link response uses the general
-field, while the platform still decides which of the supplied tags appear in its own preview. For an eligible
-public link, the redirect depends on the fields present. A short link
-with neither a pixel nor saved Social card content returns a 302 redirect to its destination; a platform may
-follow it and fetch that destination's tags. A pixel link with blank Social fields returns a 200 HTML
-redirect page with pixel markup and no Social tags. A platform may follow that page too, but fetching the
-destination's tags depends on the platform. Trizlink copies no destination tags. If neither image field is
-set, the short-link response emits no image tag.
-The form warns when **Large image** is selected without an image in either place.
+The form draws the card while you type. The app that shows it has the last word, so look at one real post before you
+share the link widely.
 
-The tags are served on eligible public short links at the shared Trizlink address. Password-protected,
-sign-in-gated, expired, inactive and click-capped links do not expose the card fields; custom-domain serving
-is unavailable. The final card belongs to the platform that reads the tags, so the form preview cannot
-promise that every chat app or social network will draw the same image and text.
+Leave the whole section blank and Trizlink adds nothing.
 
-## Why does an old preview still appear?
+## Which links can have their own preview? {#which-links-can-have-their-own-preview}
 
-The platform showing the card may have cached the tags it read earlier. Changing the Social card fields
-cannot replace a preview already held by that platform. Set the fields before sharing the short link widely.
-If an old card persists and the platform offers a preview or refresh tool, use it to ask for a new fetch, then
-check the resulting card on that platform before you share the link again.
+Every short link that is open to everybody. A link that asks for a password or a sign-in, that is paused, or that has
+expired shows no card, so it cannot give away what is behind it.
 
-Caches keep copies. Trizlink can save the fields you set on the short link. It cannot tell another platform
-when to discard a card that platform has already stored and shown to somebody else.
+A link with a card shows a short page first, and that page moves the visitor on by itself.
 
-## Where can I read more?
+## Why does the old preview still show? {#why-does-the-old-preview-still-show}
 
-Choose by question. The pages below cover the short-link address and redirect, when a short link earns its
-place, the current plan limits, how Trizlink handles data, and the main site; each has a separate job.
+The app that shows it kept the card it read the first time. Changing the fields changes what it reads next time, and it
+decides when that is. Some networks have a page where you can ask for a fresh look; Trizlink cannot do that for you.
 
-- [Short links](./short-links.md) covers the address and redirect.
-- [The comparison with a generic shortener](https://trizlink.com/blog/trizlink-vs-generic-shorteners) explains when a short link earns its place.
-- [Plans and pricing](https://trizlink.com/#pricing) lists the current plan limits.
-- [Privacy Policy](https://trizlink.com/privacy-policy) explains how Trizlink handles data.
-- [Trizlink](https://trizlink.com) is the main site.
+So set the card before you share the link.
 
-**[Open Referrals](https://trizlink.com/dashboard/referrals)**
+## How do I share my referral link? {#how-do-i-share-my-referral-link}
+
+Open **Referrals** and press **Share** beside your link.
+
+- **On the web** a small window offers X, LinkedIn, email and **Copy link**. Nothing is posted by itself: each one opens
+  with your link filled in, and you decide.
+- **In the Android app** your phone's own share list opens, with every app on it that takes a link.
+
+[Referrals](./referrals.md) has what a referral earns.
+
+## Can I share a page to Trizlink from my phone? {#can-i-share-a-page-to-trizlink-from-my-phone}
+
+No. Trizlink is not in the list when you share from another app. Copy the address there, open Trizlink and paste it
+into a new link.
+
+## Related
+
+- [Short links](./short-links.md)
+- [QR codes](./qr-codes.md)
+- [Tracking and UTM](./tracking-and-utm.md), to tell the places you shared a link apart
+- [When a short link earns its place](https://trizlink.com/blog/trizlink-vs-generic-shorteners)
+
+**[Open your links](https://trizlink.com/dashboard/links)**

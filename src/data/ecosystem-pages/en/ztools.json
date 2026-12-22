@@ -1,8 +1,8 @@
 {
   "line": "A converter or formatter for the colleague who asks where their file goes: every tool tells them.",
-  "title": "ZTools: a quick converter that tells you where your text goes",
+  "title": "ZTools: converters that say where text goes",
   "description": "Hundreds of small converters and formatters, each labelled with whether it does its work on your device or on a server. Which ZTools link to send, and to whom.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": "Send ZTools when someone needs a quick formatter or converter and wants to know where their text ends up. Each tool states up front whether it works locally in the browser or hands the input to a server.",
   "sections": [
     {

@@ -1,109 +1,83 @@
 ---
 title: Utility tools
-title_meta: "48 free browser tools"
-description: "A directory of 48 free browser tools on ZTools, a separate product from the same team. Trizlink's own tools were retired in July 2026 in favour of it."
+title_meta: "48 free tools for small jobs"
+description: "The 48 free tools listed inside Trizlink, from joining PDFs to checking a page title, what each group holds, and why they open on ZTools, our other site."
 sidebar_position: 13
 keywords: [free online tools, ztools, pdf tools, image tools, json formatter, qr code generator, tools directory]
 ---
 
-The tools page is a **directory**, not a feature. It lists 48 free browser tools grouped by what you are
-trying to do, and every one of them opens on **ZTools** — a separate product — in a new tab, so whatever you
-were doing in Trizlink stays where it was.
+The **Tools** page lists 48 free tools for the small jobs that come up while you work: make an image smaller, join two PDFs,
+see how a page title looks in a search result. They are on [ZTools](https://ztools.zaions.com), another site from the team
+behind Trizlink. Each one opens in a new tab, so your work here stays as it is.
+
+You find the page in the sidebar, under **Developers**.
 
 ## On this page
 
-- [Why it is a directory](#why-a-directory)
-- [The eight categories](#categories)
-- [If you followed an old bookmark](#old-bookmarks)
+- [What is in the list](#categories)
+- [What happens to your files](#files)
+- [Why they are on another site](#why-a-directory)
+- [Old addresses](#old-bookmarks)
 - [Limits](#limits)
 - [FAQ](#faq)
 
-## Why it is a directory {#why-a-directory}
+## What is in the list {#categories}
 
-Trizlink had its own tools suite once, and **it was removed in July 2026**. Maintaining forty calculators is
-not what a link product is for, and a half-maintained tool is worse than a link to a maintained one.
-
-ZTools is the same developer's dedicated free-tools product, which is why the link is a recommendation rather
-than an advertisement, and why the directory exists here at all rather than leaving you to go looking.
-
-The tools run in your browser on ZTools — nothing is uploaded anywhere, including to us. Trizlink is not in
-the path: it points, and that is the whole of it.
-
-## The eight categories {#categories}
-
-48 tools, at `/dashboard/tools`, with a search box across all of them.
-
-| Category | Examples of what is in it |
+| Group | Tools |
 |---|---|
-| PDF | Merge, split, convert to and from Word and images |
-| Image | Conversion, compression, resizing |
-| Text | Counting, case, comparison |
-| Code and data | JSON formatting, conversion between formats |
-| Colour and design | Pickers, converters, contrast |
-| Calculators | Everyday arithmetic and conversions |
-| Generators | QR codes, passwords, placeholder data |
-| SEO and web | Meta and markup helpers |
+| PDF | Merge PDF, Split PDF, PDF to Word, PDF to Image, Word to PDF, Image to PDF |
+| Image | Image Resizer, Image Compressor, Image Converter, Image Cropper, Background Remover, Photo Editor |
+| Text | Word Counter, Case Converter, Lorem Ipsum Generator, Text Diff, Find & Replace, Text to Speech |
+| Code & Data | JSON Formatter, Code Beautifier, Code Minifier, JSON to CSV, Base64 Encoder/Decoder, URL Encoder/Decoder |
+| Colour & Design | Color Picker, Color Palette, Gradient Generator, RGB ↔ HEX Converter, Contrast Checker, Color Mixer |
+| Calculators | Calculator, Percentage Calculator, Age Calculator, BMI Calculator, Date Calculator, Mortgage Calculator |
+| Generators | Password Generator, QR Code Generator, Barcode Generator, UUID Generator, Invoice Generator, Resume Builder |
+| SEO & Web | SEO Checker, Meta Tag Generator, Robots.txt Generator, Sitemap Generator, SERP Preview, Open Graph Debugger |
 
-The directory is a **curated 48**, not a live feed of everything ZTools has. ZTools itself carries more than
-500, so when nothing here matches what you searched for, it is genuinely worth searching there before
-concluding the tool does not exist — the page offers that search directly.
+The search box goes through all 48. If nothing fits, **Search ZTools for…** takes your word over there, where there are
+more than 500.
 
-## If you followed an old bookmark {#old-bookmarks}
+## What happens to your files {#files}
 
-A link to one of Trizlink's retired tools still resolves. It lands on this page with a banner naming the tool
-you asked for and a direct link to it on ZTools, alongside the rest of the directory.
+Many of the tools do their work in your browser. Some need a server: Background Remover sends your photo to one, and so does
+Word to PDF when you ask for the exact layout. Read a tool's own page before you give it something private.
 
-That is a deliberate choice over a redirect: you get the thing you wanted **and** the context that it moved,
-which is the difference between a redirect and a dead end.
+Trizlink never sees what you put into them.
+
+## Why they are on another site {#why-a-directory}
+
+Trizlink had tools of its own until July 2026. We closed them, because looking after links and looking after dozens of small
+tools are two different jobs. ZTools does only the second one.
+
+## Old addresses {#old-bookmarks}
+
+An address you saved for one of the old tools still opens. You land on this list with the note *That tool moved out of
+Trizlink*. If the tool is one of the 48, a button there opens it on ZTools.
 
 ## Limits {#limits}
 
-- **These tools are not part of Trizlink.** They are on another site, with its own terms and its own privacy
-  position. Trizlink neither processes nor sees anything you put into them.
-- **The directory is curated and can go stale.** If a listed tool has moved, that is a link to fix here.
-- **The QR generator in this list is not the same thing as a link's QR code.** A code generated there is not
-  attached to a short link and its scans are not counted. For a code you can measure, use the one on the link
-  itself — see [QR codes](./qr-codes.md).
-- Nothing here is gated by plan, because there is nothing of ours to gate.
-- Every entry opens in a new tab. That is not configurable.
+- **The tools are not part of Trizlink.** ZTools has its own terms and its own privacy policy.
+- **A QR code made there counts nothing.** For a code that shows you its scans, use the one that comes with a
+  [short link](./qr-codes.md).
+- **The list is chosen by hand,** so it does not change when ZTools gets a new tool.
 
 ## FAQ {#faq}
 
-### Are these tools part of Trizlink?
+### Do the tools use up my plan?
 
-No. They are on ZTools, a separate product by the same developer. The page here is a directory that points at
-them.
+No. The list is on every plan, and nothing you do on ZTools counts towards a limit here.
 
-### What happened to Trizlink's own tools?
+### Can I open the tools in the Android app?
 
-They were retired in July 2026. Maintaining a suite of calculators is not what a link product is for, and the
-same tools are available on a product that does maintain them.
+The list is there too. The tool itself opens on ZTools.
 
-### Are my files uploaded when I use one?
+### A tool on the list does not open. What now?
 
-Not to Trizlink — nothing you do there touches this product at all. The tools run in your browser on ZTools;
-that site's own terms are what govern them.
-
-### How many tools are listed?
-
-48, across eight categories. ZTools itself has more than 500, and the page links to a search there.
-
-### A tool I used to open in Trizlink is gone. Where is it?
-
-Follow the old address. It lands on the directory with a banner naming the tool and a link straight to it.
-
-### Can I use the QR generator here to make a trackable code?
-
-No. That generator makes a plain QR code with no link behind it. A trackable one comes from a short link's own
-QR section.
-
-### Why does the directory sometimes show nothing for my search?
-
-Because it is a curated 48 rather than everything ZTools has. Use the "search ZTools" option the page offers.
+Its address may have changed. Look for it on [ZTools](https://ztools.zaions.com), and
+[tell us](https://trizlink.com/contact), so that we can correct the list.
 
 ## Related
 
 - [QR codes](./qr-codes.md)
 - [Short links](./short-links.md)
-- [Link organisation](./link-organization.md)
-- [Widgets](./widgets.md)
+- [Find your way around](../getting-started/the-dashboard.md)

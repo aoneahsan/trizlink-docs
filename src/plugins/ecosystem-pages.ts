@@ -66,18 +66,22 @@ export const productPath = (id: string): string => `/ecosystem/${id}/`;
 const latest = (dates: readonly string[]): string => [...dates].sort().at(-1) ?? '';
 
 /**
- * The problems with one product's page, if any: the limits its words were written to (a search title of 70
- * characters, a description of 165, a card line of 120), three question headings, and facts the roster holds.
+ * The problems with one product's page, if any: the limits its words were written to (a title that is 30 to 60
+ * characters in search with the site's name behind it, a description of 140 to 160, a card line of 120 at most), three
+ * question headings, and facts the roster holds.
+ *
+ * @param suffix - what the site puts behind every page's title, ` | Trizlink Docs`
  */
-function problemsWith(id: string, copy: PageCopy, facts: readonly Fact[]): string[] {
+function problemsWith(id: string, copy: PageCopy, facts: readonly Fact[], suffix: string): string[] {
   const problems: string[] = [];
   const text = (value: unknown): value is string => typeof value === 'string' && value.trim() !== '';
   for (const field of ['line', 'title', 'description', 'intro'] as const) {
     if (!text(copy[field])) problems.push(`${id}: ${field} is empty`);
   }
   if (!text(copy.updated) || !DAY.test(copy.updated)) problems.push(`${id}: updated is not a YYYY-MM-DD day`);
-  if (copy.title.length > 70) problems.push(`${id}: title is ${copy.title.length} characters (70 at most)`);
-  if (copy.description.length > 165) problems.push(`${id}: description is ${copy.description.length} characters (165 at most)`);
+  const title = copy.title.length + suffix.length;
+  if (title < 30 || title > 60) problems.push(`${id}: title is ${title} characters with "${suffix}" (30 to 60)`);
+  if (copy.description.length < 140 || copy.description.length > 160) problems.push(`${id}: description is ${copy.description.length} characters (140 to 160)`);
   if (copy.line.length > 120) problems.push(`${id}: line is ${copy.line.length} characters (120 at most)`);
   if (!Array.isArray(copy.sections) || copy.sections.length !== 3) problems.push(`${id}: three question sections expected`);
   for (const section of copy.sections ?? []) {
@@ -129,7 +133,7 @@ export default function ecosystemPages(context: LoadContext): Plugin {
         }
         const copy = await readJson<PageCopy>(join(pagesDir, `${product.id}.json`));
         const { facts: all } = await readJson<{ facts: Fact[] }>(join(factsDir, `${product.id}.json`));
-        const found = problemsWith(product.id, copy, all);
+        const found = problemsWith(product.id, copy, all, ` | ${context.siteConfig.title}`);
         problems.push(...found);
         if (found.length > 0) continue;
         const facts = copy.facts.map((id) => all.find((fact) => fact.id === id) as Fact);

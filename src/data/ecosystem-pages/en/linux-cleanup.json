@@ -1,8 +1,8 @@
 {
   "line": "Pick the format for the machine: an AppImage, a .deb for Debian-family systems, or one npx command.",
-  "title": "linux-cleanup: which download to send for which Linux machine",
-  "description": "linux-cleanup comes as an AppImage, a .deb and an npx command for x86_64 Linux. Which link suits which machine, and what each one runs.",
-  "updated": "2026-12-22",
+  "title": "linux-cleanup: which download to send",
+  "description": "linux-cleanup comes as an AppImage, a .deb and an npx command, all for x86_64 Linux. Which link suits which machine, and what each of them runs.",
+  "updated": "2026-12-23",
   "intro": "linux-cleanup comes three ways, and the right link depends on the machine. The desktop app is an AppImage or a .deb for x86_64 Linux, on the latest GitHub release; the command line runs with npx and needs nothing installed.",
   "sections": [
     {

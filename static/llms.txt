@@ -5,68 +5,91 @@
 > seat a month, from 3 seats); paying yearly costs ten months. Product: https://trizlink.com. Made by the Trizlink
 > team at Zaions (support@trizlink.com).
 
-
 ## Get Trizlink
 
 - [All apps](https://docs.trizlink.com/apps/): every released surface of Trizlink.
 - [Trizlink web app](https://trizlink.com)
 - [Google Play](https://play.google.com/store/apps/details?id=com.trizlink.app)
 
-## About
+## What Trizlink is
 
-Trizlink turns long URLs into short links and gives each one a QR code plus click statistics broken down by
-country, referrer, device and browser. Around that it offers bio pages, custom domains, workspaces with four
-fixed roles, UTM templates, tracking pixels, webhooks, embeddable widgets, a social composer, and a public
-HTTP API at https://api.trizlink.com/v1, with an MCP connection for AI assistants.
+Trizlink turns long addresses into short links and gives each one a QR code and click reports by country, device,
+browser and referring site. Around that it offers bio pages, traffic alerts, scheduled reports, dashboards,
+workspaces with four roles, UTM templates, tracking pixels, embeddable widgets, a composer for social posts, and an
+HTTP API at https://api.trizlink.com/v1 with webhooks and an MCP connection for AI assistants. The API is on every plan.
 
-This `llms.txt` follows the [llmstxt.org](https://llmstxt.org) spec — a structured index for large language
-models. It is rewritten with the documentation it indexes, so a claim here is a claim on a page.
+This file follows [llmstxt.org](https://llmstxt.org). It changes together with the pages it lists.
 
-## What Trizlink does not do — stated because these are the questions most often asked wrongly
+## What Trizlink does not do
 
-- **There is no browser extension** for any browser. One was built and never published, and it is **deferred
-  until the web and Android surfaces are complete** — deferred, not cancelled.
-- **Custom domains can be added and verified, but do not serve links yet.** That is waiting on infrastructure,
-  not on the reader.
-- **Social publishing is built but inert.** No post is published today; the switch that enables it fails
-  closed deliberately, because a wrong post under somebody's name cannot be undone.
-- **AI is metered, not bring-your-own-key-only.** It runs on the house key within a monthly allowance;
-  supplying your own OpenAI or Anthropic key removes the limit on every plan, including Free.
-- **There is no share modal and no native OS share sheet.**
-- **The utility tools are a directory of links to a separate site**, not tools that run inside Trizlink.
+- **It does not send posts to social networks.** They can be written, previewed and kept as drafts. Sending is built
+  and switched off, and no account can be connected.
+- **It does not serve links from a customer's own domain.** A domain can be added and verified. Every link is on
+  trizlink.com.
+- **The contact form and the email sign-up on bio pages take nothing.** Both are built and switched off.
+- **There is no browser extension, no iPhone app and no desktop download.** The website can be installed from the
+  browser, and there is an Android app. The extension is deferred, not cancelled.
+- **There is no sign-up with an email address and password.** Google is the only way in. A second step is optional.
+- **Funnels and segments count nobody today.** Attribution counts once the conversion tag is on the customer's website.
+- **AI has a monthly allowance on every plan.** A person's own Anthropic or OpenAI key lifts it.
+- **The 48 utility tools listed in Trizlink are on another site,** ZTools.
+- **It does not work offline.**
 
-## Getting Started
+## Getting started
 
-- [Introduction](https://docs.trizlink.com/intro/): What Trizlink is, who it is for, and which parts are live.
-- [Create your account](https://docs.trizlink.com/getting-started/create-account/): Google-only sign-in and your first workspace.
-- [Quick Start](https://docs.trizlink.com/getting-started/quick-start/): Your first short link and bio page.
+- [Introduction](https://docs.trizlink.com/intro/): What Trizlink is for, where each part stands, the plans in one table, and what it does not do.
+- [Create your account](https://docs.trizlink.com/getting-started/create-account/): Sign in with Google, on the web or on Android, and your first workspace.
+- [Quick start](https://docs.trizlink.com/getting-started/quick-start/): A short link, its QR code, a bio page and a first look at the figures.
+- [Find your way around](https://docs.trizlink.com/getting-started/the-dashboard/): The dashboard, the groups in the sidebar, the workspace switcher and the inbox.
+- [Install Trizlink](https://docs.trizlink.com/getting-started/install-trizlink/): From the browser on a computer, on an iPhone's home screen, or from Google Play.
 
 ## Features
 
-- [Short links](https://docs.trizlink.com/features/short-links/): Custom codes, passwords, expiry, targeting, A/B splits, and what a visitor gets back.
-- [Bio pages](https://docs.trizlink.com/features/link-in-bio/): Three layouts, fifteen block types, and a public slug.
-- [QR codes](https://docs.trizlink.com/features/qr-codes/): Download as PNG or SVG, four error-correction levels, scans counted separately.
-- [Analytics](https://docs.trizlink.com/features/analytics/): Clicks over time by country, referrer, device and browser — with no IP address stored.
-- [Custom domains](https://docs.trizlink.com/features/custom-domains/): Adding and verifying a domain, and what is not live yet.
-- [Link organization](https://docs.trizlink.com/features/link-organization/): One label per link, folders, collections, and CSV import.
-- [Tracking & UTM](https://docs.trizlink.com/features/tracking-and-utm/): UTM templates, tracking pixels, and ten webhook events.
-- [Workspaces & teams](https://docs.trizlink.com/features/workspaces-and-teams/): Four fixed roles; teams and the audit log are Team-plan.
-- [Social media](https://docs.trizlink.com/features/social-media/): Connecting accounts and composing posts, and why nothing publishes yet.
-- [Widgets](https://docs.trizlink.com/features/widgets/): Embed a link list, a collection or a bio page on any site.
-- [AI features](https://docs.trizlink.com/features/ai-features-byok/): Three text panels, metered on the house key, unmetered with your own.
-- [API overview](https://docs.trizlink.com/features/api-access/): What the API is for and how to make a first call, on every plan.
-- [Utility tools](https://docs.trizlink.com/features/utility-tools/): A directory of links to a separate free tools site.
-- [Browser extension](https://docs.trizlink.com/features/browser-extension/): There is none — what to use instead.
-- [Theme customizer](https://docs.trizlink.com/features/theme-customizer/): Ten axes in one control, applied before first paint.
-- [Sharing](https://docs.trizlink.com/features/sharing/): How a link travels, and what the product does not do here.
+- [All features](https://docs.trizlink.com/features/): One page for each part of Trizlink.
+- [Short links](https://docs.trizlink.com/features/short-links/): Own codes, passwords, end dates, targeting, split tests, and what a visitor gets.
+- [Bio pages](https://docs.trizlink.com/features/link-in-bio/): Three layouts, fifteen kinds of block, publishing, passwords and search settings.
+- [QR codes](https://docs.trizlink.com/features/qr-codes/): PNG or SVG, four error-correction levels, scans counted separately.
+- [Analytics](https://docs.trizlink.com/features/analytics/): Clicks by day, country, device, browser and site, with no IP address stored.
+- [Traffic alerts](https://docs.trizlink.com/features/traffic-alerts/): Get told when clicks jump, drop or stop.
+- [Funnels and attribution](https://docs.trizlink.com/features/funnels-and-attribution/): Which channel brought the people who bought or signed up, and what cannot count yet.
+- [Reports](https://docs.trizlink.com/features/reports/): Your figures as a PDF, CSV or JSON file, now or on a schedule.
+- [Custom dashboards](https://docs.trizlink.com/features/custom-dashboards/): The figures you look at most, on one page.
+- [Custom domains](https://docs.trizlink.com/features/custom-domains/): Add a domain and prove it is yours. Serving links from it is not switched on.
+- [Link organisation](https://docs.trizlink.com/features/link-organization/): Folders, labels, and links in and out as CSV.
+- [Tracking and UTM](https://docs.trizlink.com/features/tracking-and-utm/): Campaign tags, templates, ad platforms' pixels and the conversion tag.
+- [Workspaces and teams](https://docs.trizlink.com/features/workspaces-and-teams/): Four roles, invitations, teams and the audit log.
+- [Social media](https://docs.trizlink.com/features/social-media/): Write a post, see how seven networks would show it, and keep it as a draft. Sending is switched off.
+- [Widgets](https://docs.trizlink.com/features/widgets/): A link or a bio page on your own website.
+- [AI features](https://docs.trizlink.com/features/ai-features-byok/): Drafts of posts, taglines and text, the monthly allowance, and using your own key.
+- [AI levels and voice](https://docs.trizlink.com/features/ai-levels-and-voice/): Spark, Pulse and Surge, and saying a link, a post or a bio page out loud.
+- [Public API](https://docs.trizlink.com/features/api-access/): What the API is good for, and a first call.
+- [Utility tools](https://docs.trizlink.com/features/utility-tools/): The 48 tools on ZTools that Trizlink lists.
+- [Browser extension](https://docs.trizlink.com/features/browser-extension/): There is none. What to use instead.
+- [Appearance](https://docs.trizlink.com/features/theme-customizer/): Nine settings in one panel, kept on each device.
+- [Sharing](https://docs.trizlink.com/features/sharing/): Copy a link, choose the preview it shows, and share a referral link.
+- [Referrals](https://docs.trizlink.com/features/referrals/): A month of Pro for every five friends who join.
+- [Trizlink on your phone](https://docs.trizlink.com/features/phone-app-view/): The four tabs, the menu and New link.
+- [Page tours and the walkthrough](https://docs.trizlink.com/features/page-tours-and-walkthrough/): Two ways to be shown around.
+- [Updates](https://docs.trizlink.com/features/app-updates/): What an update notice means and what the button does.
+- [Publish a release](https://docs.trizlink.com/features/release-management/): For whoever runs Trizlink.
+
+## Your account
+
+- [Your account](https://docs.trizlink.com/account/): What belongs to you and not to a workspace.
+- [Settings](https://docs.trizlink.com/account/settings/): Profile, notifications, security, export, leaving and deleting the account.
+- [Plans and payment](https://docs.trizlink.com/account/plans-and-payment/): What each plan includes, how the limits are counted, and how to pay.
+- [Public profile and achievements](https://docs.trizlink.com/account/public-profile-and-achievements/): The page others can see, following, and the badges.
 
 ## Developers
 
-- [Overview](https://docs.trizlink.com/developers/): The API, AI assistants, webhooks and calendar feeds.
-- [Access keys](https://docs.trizlink.com/developers/access-keys/): Make a key, its scopes and its rate limits.
-- [API reference](https://docs.trizlink.com/developers/api-reference/): Resources, paging and the OpenAPI file.
+- [Overview](https://docs.trizlink.com/developers/): The API, AI assistants, webhooks and calendar feeds, with the limits of each plan.
+- [Access keys](https://docs.trizlink.com/developers/access-keys/): Make a key, its scopes, its rate limits and every error code.
+- [API reference](https://docs.trizlink.com/developers/api-reference/): Resources, filters, paging and the OpenAPI file.
 - [AI assistants](https://docs.trizlink.com/developers/assistants/): Connect Claude, ChatGPT, Claude Code or Cursor.
-- [Webhooks](https://docs.trizlink.com/developers/webhooks/): Events, signatures and retries.
+- [Webhooks](https://docs.trizlink.com/developers/webhooks/): Events, signatures and retries, with code to check a request.
+- [Calendar feeds](https://docs.trizlink.com/developers/calendar-feeds/): The days your links expire, in your own calendar.
+- [Two-step sign-in](https://docs.trizlink.com/developers/two-step-sign-in/): Set it up, recovery codes, and a new phone.
+- [Developer changelog](https://docs.trizlink.com/developers/changelog/): What changed for keys, webhooks and the API.
 
 ## Compare
 
@@ -82,40 +105,40 @@ models. It is rewritten with the documentation it indexes, so a claim here is a 
 
 Each page says what one of the other products does, from the angle of someone who uses Trizlink, with facts checked on that product's own pages.
 
-- [Sharing Rent Party: the address that starts a game](https://docs.trizlink.com/ecosystem/rentparty/): Which Rent Party link to send: the web address opens a property-trading game in a browser with no sign-up, and the Play listing suits Android players.
-- [Sharing LifeWell with the person who keeps the family's stories](https://docs.trizlink.com/ecosystem/lifewell/): Which LifeWell address to send, and to whom: the web app or the Play listing, for someone who wants a page per person, a family tree and their photos kept in order.
-- [Native Update: which package page to send a developer](https://docs.trizlink.com/ecosystem/native-update/): Native Update has an npm package for Capacitor, a React Native package and a pub.dev package for Flutter. Which link suits which developer, and what each one gets.
-- [Ahsan Mahmood, who wrote the code these docs explain](https://docs.trizlink.com/ecosystem/aoneahsan-portfolio/): Every Trizlink feature these docs describe was coded by Ahsan Mahmood, who builds for clients from Lahore. Who hires him, and how a project with him starts.
-- [LabFlow: the address to send a diagnostic lab's manager](https://docs.trizlink.com/ecosystem/labflow/): Which LabFlow link to give the person in charge of a diagnostic lab, and what they find: the day's work, from the order to the invoice, in one system.
-- [Video Controls Plus: the link for someone who studies from video](https://docs.trizlink.com/ecosystem/video-controls-plus/): Video Controls Plus adds screenshots, timestamped notes, frame-step and 40+ shortcuts to web video. The Chrome Web Store link installs it; the site explains it.
-- [ZTools: a quick converter that tells you where your text goes](https://docs.trizlink.com/ecosystem/ztools/): Hundreds of small converters and formatters, each labelled with whether it does its work on your device or on a server. Which ZTools link to send, and to whom.
-- [windowsweep: the link for a Windows disk that keeps filling up](https://docs.trizlink.com/ecosystem/windowsweep/): windowsweep reclaims the space package, build, browser and app caches take on Windows, plus temp and update leftovers. It runs from npx or as a desktop app.
-- [AchatAI: a chat room you can open for people without accounts](https://docs.trizlink.com/ecosystem/achat/): A chat app for the web and Android where a room can be opened for people with no account, and messages hold while a phone is offline. Which link to share.
-- [ClearHire: the link for a friend who is looking for work](https://docs.trizlink.com/ecosystem/clearhire/): Free help for a job search: over fifty career tools including a salary calculator, resumes exported as PDF and DOCX, and a tracker only you see. Which link to send.
-- [NetCage: the link for someone whose app burns through mobile data](https://docs.trizlink.com/ecosystem/netcage/): Cut one Android app off mobile data, Wi-Fi or both, on a schedule you pick, without NetCage reading what the app sends. Who to send it to.
-- [HabitForge: the link to send friends for a shared challenge](https://docs.trizlink.com/ecosystem/habitforge/): HabitForge lets friends join a challenge together, on the web and Android from one account, with a leaderboard anyone can leave. What to send and who it suits.
-- [Empora: the link for a WooCommerce shop that wants free modules first](https://docs.trizlink.com/ecosystem/empora/): Empora is one WordPress plugin of WooCommerce modules, and the free ones, filters, wishlists and comparison among them, work without a licence. Who to send it to.
-- [CallVault: the link for an Android user who records their own calls](https://docs.trizlink.com/ecosystem/callvault/): Record your own calls on Android, then search, annotate and export them. CallVault installs from its own site, and each release has a checksum to check.
-- [PregnancyPal: the link to send before a doctor's visit](https://docs.trizlink.com/ecosystem/pregnancypal/): Help for the next check-up: somewhere to write down questions for the doctor, and a running record of readings, symptoms, kicks and visits. Which address to send.
-- [Tilawah: the link for a parent arranging Quran lessons](https://docs.trizlink.com/ecosystem/tilawah/): Quran lessons a parent can set up for a child: recorded lessons in Tajweed and Tafseer, a teacher who listens one to one, and progress that is kept.
-- [macleanup: the npm link for a developer whose Mac is full](https://docs.trizlink.com/ecosystem/macleanup/): macleanup's command line installs from npm, is MIT-licensed and has no limits. It splits a Mac clean-up into 28 parts and can rehearse without deleting a file.
-- [linux-cleanup: which download to send for which Linux machine](https://docs.trizlink.com/ecosystem/linux-cleanup/): linux-cleanup comes as an AppImage, a .deb and an npx command for x86_64 Linux. Which link suits which machine, and what each one runs.
-- [Waylock: what to share before the Android app is out of testing](https://docs.trizlink.com/ecosystem/waylock/): A route planner for Android that is still with internal testers, so there is nothing public to install yet; its guides can be read today. What to share meanwhile.
-- [Capacitor Auth Manager: signing in with Google, minus Firebase](https://docs.trizlink.com/ecosystem/capacitor-auth-manager/): A Capacitor plugin with one Google sign-in call for the browser, Android and iOS, and no Firebase in the app. In version 4.x, Google is its only provider.
-- [Eat This: the link for someone watching one nutrient](https://docs.trizlink.com/ecosystem/eatthis/): Look food up by the nutrient you need and see what a single serving supplies; Eat This also says when a question is one for a doctor. Who to send it to.
-- [SlackVault: the link for a team that wants its Slack history as files](https://docs.trizlink.com/ecosystem/slackvault/): Turn a Slack workspace's history into files the team keeps, one channel or all of it, while SlackVault only ever reads from Slack. Who to send it to.
-- [SMS App: texting a whole list from the phone in your pocket](https://docs.trizlink.com/ecosystem/smsapp/): Texts one message to a long list of Pakistani mobile numbers, sent by your own Android phone and paced so it never goes out all at once. Who it suits.
-- [Strata Storage: the npm link for an app that keeps secrets on a phone](https://docs.trizlink.com/ecosystem/strata-storage/): A single API for the browser's storage and the phone's, with secrets kept in the Keychain on iOS and in encrypted preferences on Android. Who to send it to.
+- [Rent Party: the address that starts a game](https://docs.trizlink.com/ecosystem/rentparty/): Which Rent Party link to send: the web address opens a property-trading game in a browser with no sign-up, and the Play listing suits Android players.
+- [LifeWell: for whoever keeps family stories](https://docs.trizlink.com/ecosystem/lifewell/): Which LifeWell address to send, and to whom: the web app or the Play listing, for someone who wants a page per person, a family tree and photos in order.
+- [Native Update: which package page to send](https://docs.trizlink.com/ecosystem/native-update/): Native Update has an npm package for Capacitor, one for React Native and a pub.dev package for Flutter. Which link suits which developer, and what each gets.
+- [Ahsan Mahmood, who wrote Trizlink's code](https://docs.trizlink.com/ecosystem/aoneahsan-portfolio/): Every Trizlink feature these docs describe was coded by Ahsan Mahmood, who builds for clients from Lahore. Who hires him, and how a project with him starts.
+- [LabFlow: the link for a lab's manager](https://docs.trizlink.com/ecosystem/labflow/): Which LabFlow link to give the person in charge of a diagnostic lab, and what they find: the day's work, from the order to the invoice, in one system.
+- [Video Controls Plus: for studying from video](https://docs.trizlink.com/ecosystem/video-controls-plus/): Video Controls Plus adds screenshots, timestamped notes, frame-step and 40+ shortcuts to web video. The Chrome Web Store link installs it; the site explains it.
+- [ZTools: converters that say where text goes](https://docs.trizlink.com/ecosystem/ztools/): Hundreds of small converters and formatters, each labelled with whether it does its work on your device or on a server. Which ZTools link to send, and to whom.
+- [windowsweep: when a Windows disk fills up](https://docs.trizlink.com/ecosystem/windowsweep/): windowsweep reclaims the space package, build, browser and app caches take on Windows, plus temp and update leftovers. It runs from npx or as a desktop app.
+- [AchatAI: a chat room nobody signs up for](https://docs.trizlink.com/ecosystem/achat/): A chat app for the web and Android where a room can be opened for people with no account, and messages hold while a phone is offline. Which link to share.
+- [ClearHire: for a friend looking for work](https://docs.trizlink.com/ecosystem/clearhire/): Help for a job search: over fifty free career tools, a salary calculator among them, resumes as PDF or DOCX, and a tracker only you see. Which link to send.
+- [NetCage: for an app that burns mobile data](https://docs.trizlink.com/ecosystem/netcage/): Cut one Android app off mobile data, Wi-Fi or both, on a schedule you pick, without NetCage reading what the app sends. Who to send the link to.
+- [HabitForge: a challenge to send to friends](https://docs.trizlink.com/ecosystem/habitforge/): HabitForge lets friends join a challenge together, on the web and Android from one account, with a leaderboard anyone can leave. What to send and who it suits.
+- [Empora: free modules for a WooCommerce shop](https://docs.trizlink.com/ecosystem/empora/): Empora is one WordPress plugin of WooCommerce modules. The free ones, filters, wishlists and comparison among them, need no licence. Who to send it to.
+- [CallVault: record your own calls on Android](https://docs.trizlink.com/ecosystem/callvault/): Record your own calls on Android, then search, annotate and export them. CallVault installs from its own site, and each release has a checksum to check.
+- [PregnancyPal: before a doctor's visit](https://docs.trizlink.com/ecosystem/pregnancypal/): Help for the next check-up: a place to write down questions for the doctor, and a running record of readings, symptoms, kicks and visits. Which link to send.
+- [Tilawah: Quran lessons a parent arranges](https://docs.trizlink.com/ecosystem/tilawah/): Quran lessons a parent can set up for a child: recorded lessons in Tajweed and Tafseer, a teacher who listens one to one, and progress that is kept.
+- [macleanup: the npm link for a full Mac](https://docs.trizlink.com/ecosystem/macleanup/): macleanup's command line installs from npm, is MIT-licensed and has no limits. It splits a Mac clean-up into 28 parts and can rehearse without deleting a file.
+- [linux-cleanup: which download to send](https://docs.trizlink.com/ecosystem/linux-cleanup/): linux-cleanup comes as an AppImage, a .deb and an npx command, all for x86_64 Linux. Which link suits which machine, and what each of them runs.
+- [Waylock: what to share while it is tested](https://docs.trizlink.com/ecosystem/waylock/): A route planner for Android, still with internal testers, so there is nothing public to install yet. Its guides can be read today. What to share meanwhile.
+- [Capacitor Auth Manager: sign-in, no Firebase](https://docs.trizlink.com/ecosystem/capacitor-auth-manager/): A Capacitor plugin with one Google sign-in call for the browser, Android and iOS, and no Firebase in the app. In version 4.x, Google is its only provider.
+- [Eat This: for someone watching one nutrient](https://docs.trizlink.com/ecosystem/eatthis/): Look food up by the nutrient you need and see what a single serving supplies; Eat This also says when a question is one for a doctor. Who to send it to.
+- [SlackVault: a team's Slack history as files](https://docs.trizlink.com/ecosystem/slackvault/): Turn a Slack workspace's history into files the team keeps, one channel or all of it, while SlackVault only ever reads from Slack. Who to send it to.
+- [SMS App: text a whole list from your phone](https://docs.trizlink.com/ecosystem/smsapp/): Texts one message to a long list of Pakistani mobile numbers, sent by your own Android phone and paced so it never goes out all at once. Who it suits.
+- [Strata Storage: for secrets kept on a phone](https://docs.trizlink.com/ecosystem/strata-storage/): A single API for the browser's storage and the phone's, with secrets kept in the Keychain on iOS and in encrypted preferences on Android. Who to send it to.
 
 ## Guides
 
-- [FAQ](https://docs.trizlink.com/guides/faq/): Accounts, pricing, privacy, limits, and the honest answers to what is missing.
+- [FAQ](https://docs.trizlink.com/guides/faq/): Short answers on accounts, plans, links, figures, AI, privacy and what is missing.
 
 ## About
 
-- [Privacy & data](https://docs.trizlink.com/about/privacy-and-data/): No IP stored, a salted visitor hash, and how to delete everything.
-- [Changelog](https://docs.trizlink.com/about/changelog/): Product and documentation history, including the 2.13.0 rebuild and its data reset.
-- [About the Trizlink team](https://docs.trizlink.com/about/about-the-author/): who maintains Trizlink and how to reach support.
+- [Privacy and data](https://docs.trizlink.com/about/privacy-and-data/): What Trizlink keeps about you and your visitors, what these docs count, and how to delete it.
+- [Changelog](https://docs.trizlink.com/about/changelog/): What changed in each version.
+- [About the Trizlink team](https://docs.trizlink.com/about/about-the-author/): Who makes Trizlink and how to reach support.
 
 ## White-label and licensing
 

@@ -11,25 +11,26 @@ keywords:
   - session recording
 ---
 
-This is a plain summary of what Trizlink holds and what it deliberately does not. It is not the legal
-document: the [Privacy Policy](https://trizlink.com/privacy-policy) governs, alongside the
-[Terms](https://trizlink.com/terms), [Cookie Policy](https://trizlink.com/cookie-policy),
-[Data Security](https://trizlink.com/data-security) and
-[Data Deletion](https://trizlink.com/data-deletion) pages. Where this page and the Privacy Policy differ, the
-Privacy Policy wins.
+import Counted from '@site/src/components/Counted';
 
-Two groups of people appear below and they are not the same. **You** have an account. **Your visitors** do
-not, and never agreed to anything with us — which is why the section about them is the strictest part of
-this page.
+This page says in plain words what Trizlink keeps and what it does not. The legal text is the
+[Privacy Policy](https://trizlink.com/privacy-policy), with the [Terms](https://trizlink.com/terms),
+[Cookie Policy](https://trizlink.com/cookie-policy), [Data Security](https://trizlink.com/data-security) and
+[Data Deletion](https://trizlink.com/data-deletion) pages beside it. If this page and the policy ever disagree, the policy
+counts.
+
+Two groups of people come up here. **You** have an account and agreed to something. **Your visitors** only followed a link,
+so we keep as little about them as we can.
 
 ## On this page
 
 - [What is stored about you](#about-you)
 - [What is stored about your visitors](#about-visitors)
-- [Why there is no IP address anywhere](#no-ip)
+- [Why there is no IP address](#no-ip)
 - [Who else sees anything](#third-parties)
 - [The Android app's permissions](#permissions)
 - [Deleting your account](#deletion)
+- [What these docs count](#these-docs)
 - [What this page does not claim](#limits)
 - [FAQ](#faq)
 
@@ -37,162 +38,184 @@ this page.
 
 | What | Detail |
 |---|---|
-| Profile | Your name, email address and avatar, from Google sign-in |
-| Your content | Short links, bio pages and their blocks, folders, labels, collections, UTM templates, pixels, widgets, social drafts |
-| Preferences | Notification settings, and your workspace choices |
-| Session records | Which devices are signed in, so you can revoke one |
+| Profile | Your name, email address and picture from Google, and the handle and short bio you add |
+| What you make | Short links, bio pages, the images you upload, folders, labels, UTM templates, pixels, widgets, post drafts, alerts and reports |
+| Voice recordings | What you said, as text, and the proposal made from it. The sound is deleted within 24 hours |
+| Your own AI key | Only if you add one. It is encrypted on our server, and all you see of it later is the last four characters |
+| AI requests | When, for which feature and how much it used, for 13 months. Not what was written |
+| Settings | Notifications, defaults for new links, language and time zone |
+| Where you are signed in | Each browser and app, so that you can end one |
+| Plan | Which one, how many seats and until when. Card details stay with Polar, our payment partner |
 
-There is **no password**, because Google is the only way in and Trizlink never sees one.
+There is **no password**, because you sign in with Google.
 
-[Appearance settings](../features/theme-customizer.md) are held in your browser rather than on your account,
-so they are not in the list above at all.
+[Appearance](../features/theme-customizer.md) is not in this list. It is kept on the device you set it on.
 
-If you add your own AI key, it is stored **on that device** and not on your account. What it does when you
-use it is described in [AI assistance](../features/ai-features-byok.md#key-handling).
-
-One reservation worth reading rather than discovering: the paid-plan terms reserve the right to use content
-created on a **free** account to improve product features. Content on a paid plan is not used that way
-without your consent. It is a right being reserved rather than a description of something running today, and
-any change to it appears in the Privacy Policy first.
+The terms allow us to use what is made on a **free** account to improve and train Trizlink's features. Recordings, their
+transcripts and the text of AI requests are never part of that, and you can object at any time by writing to us. What is
+made on a paid plan is not used that way without your consent.
 
 ## What is stored about your visitors {#about-visitors}
 
-When somebody follows one of your short links, one row is written. It holds:
+When somebody follows one of your short links, one record is written:
 
 | Field | Detail |
 |---|---|
-| Time | When the click happened |
-| Country | A two-letter code, or nothing |
-| Device | `mobile`, `tablet` or `desktop` |
-| Operating system and browser | Read from the user agent |
-| Referrer **host** | The host only — never the full referring URL |
-| Variant | Which A/B arm they were sent down, if the link has a split |
-| Visitor hash | A salted hash, described below |
-| Outcome | Redirected, or the reason it was refused |
-| Source | Direct, QR scan, or widget |
-| Campaign tags | The `utm_*` values already on the short URL |
+| Time | When it happened |
+| Country | Two letters, or nothing |
+| Device | Phone, tablet or computer, with the operating system and the browser |
+| The site they came from | Its name only, such as `instagram.com`, and never the full address |
+| Destination | Which one they were sent to, if the link is split between several |
+| Outcome | Sent on, or the reason why not |
+| Source | Direct, a QR code or a widget |
+| Campaign tags | The `utm_` tags in the address they followed |
+| Visitor hash | A scrambled value. It shows that the same visitor came back, and not who it is |
 
-**The country is read, never guessed.** It comes from a header the edge attaches to the request. When that
-header is absent the country is empty rather than inferred, and the two placeholder values the edge uses for
-*unknown* and for Tor are rejected rather than stored as if they were countries. Guessing would put real
-visitors in the wrong country in your reports and, with geo targeting on, send them to the wrong page.
+A visit to a bio page leaves less: the time, the country, the site they came from and the visitor hash. A press on one of
+its buttons leaves the same without the country, and nothing at all if you switched counting off for that button.
 
-**Only the referrer host is kept.** A full referrer carries a query string, and query strings carry session
-tokens belonging to whatever site the visitor came from. Storing the host answers *where did this traffic
-come from* without holding somebody else's secrets in our table.
+**The country comes from the network the visitor is on,** so a VPN or a company network gets it wrong. When our edge does not
+know it, the field stays empty.
 
-There is no latitude, no longitude, no city, no postcode, no cross-site identity and no visitor profile.
+**Only the name of the site is kept,** because a full address can have somebody else's session token in it.
 
-## Why there is no IP address anywhere {#no-ip}
+There is no city, no coordinates, no name, and no profile that follows a visitor to other websites.
 
-**No visitor IP address is stored.** The raw address is used to compute two things — the country, and a
-hash — and then it is gone.
+**A pixel is another matter.** If you put an advertising company's [pixel](../features/tracking-and-utm.md#pixels) on a link
+or a bio page, that company sees your visitors as well, under its own rules. That is your choice, and it is for you to tell
+your visitors.
 
-The hash is what identifies a repeat visitor, so that unique clicks mean something and an A/B arm stays
-stable for the same person. It is `SHA-256` of a **secret salt**, the address and the user agent, and the
-salt lives as a server-side function secret rather than as a column in the database.
+## Why there is no IP address {#no-ip}
 
-That last detail is the whole design, and it is worth understanding rather than taking on trust. An
-**unsalted** hash of an IP address is not anonymous: the entire IPv4 space is about four billion values,
-which any laptop can hash exhaustively in an afternoon. Anybody who obtained the table could walk every
-"hash" back to an address, and the column would be an address book with extra steps. A salt they do not
-have makes that impossible.
+**We do not store a visitor's IP address.** It is used at the moment of the visit to work out two things, the country and a
+hash, and then it is gone.
 
-If the salt is ever unavailable, Trizlink hashes nothing at all and every click counts as non-unique. That is
-a worse number, and deliberately not a privacy problem.
+The hash is how Trizlink knows a second visit from a first. Without it, unique clicks would mean nothing, and an A/B split
+could show the same person two different pages. It is a `SHA-256` of the address, the browser's description of itself and a
+**secret salt**.
+
+The salt is what makes it safe. There are only about four billion IPv4 addresses, few enough for an ordinary computer to try
+every one. Without the salt, nobody who got hold of the table could work their way back to an address, and the salt is not
+kept in the database.
+
+If it were ever missing, Trizlink would store no hash at all and count no click as unique. That is a worse number, and not a
+privacy problem.
 
 ## Who else sees anything {#third-parties}
 
-Most providers Trizlink uses are processors: they act on our instruction and are not free to use your data
-for their own purposes. The database and authentication, error reporting, file storage, push notifications
-and update delivery are all in that category.
+Trizlink runs on other companies' services. Most of them do one job for us and nothing else: hosting, the database, sign-in,
+file storage, email, error reports and payments.
 
-**One is not, and it is worth naming plainly. Microsoft Clarity records session interactions, and Microsoft
-may use them for its own purposes.** Typed input is masked. That makes Clarity a genuine third-party share
-rather than a processor, and it is the one place on this page where the honest answer is *yes*.
+These are worth knowing by name:
 
-Trizlink does not sell your links or your analytics, and no collected data targets the house advertisements
-the product shows — those are whatever is scheduled for a slot, with no reference to who is looking at it.
+- **Microsoft Clarity** records how our own public pages are used: the pointer, the clicks, the scrolling. What is typed is
+  masked. It does not run while you are signed in, nor on anybody's bio page or short link. Microsoft may use the recordings
+  for its own purposes, which makes this the one real case of sharing.
+- **Google Analytics** and **Amplitude** count which pages and features are used, in the app and on trizlink.com. Bio pages
+  are on trizlink.com, so visits to them are counted there too.
+- **Anthropic**, and in some cases **OpenAI**, answer your AI requests. They get the text a request needs, and we do not add
+  your email address or anything else about you. Nothing is sent until you press an AI button or open **Insights** under
+  Analytics. See [AI features](../features/ai-features-byok.md).
+- **Groq** turns your voice recordings into text.
 
-If you use [AI assistance](../features/ai-features-byok.md), the draft text you asked about reaches an AI
-provider — OpenAI or Anthropic — through our own server. Nothing is sent unless you press the button.
+We do not sell your links or your figures. The promotions you see in Trizlink are for our own other products, and what you
+do is not used to choose them.
 
 ## The Android app's permissions {#permissions}
 
-The Android app declares **two** permissions: internet access, and an advertising-identifier permission that
-no code in the app reads.
+The app asks you for two things, each at the moment you use the part that needs it:
 
-It has **no camera permission**, so it cannot scan anything. It has **no location permission**, so it cannot
-read where you are — the country in your analytics comes from the network request, not from a device. It has
-no access to your contacts, files, microphone, messages or call log, and no permission that could reach any
-of them.
+- **Notifications**, when you switch on push.
+- **The microphone**, when you press **Start** to say something instead of typing it.
+
+You can refuse both and use everything else. The app never asks for your camera, location, contacts, photos, files, messages
+or calls. The country in your figures comes from the visitor's network, not from anybody's phone.
+
+Google Play also lists the small permissions that apps get without asking, such as internet access and vibration, and an
+advertising identifier that nothing in the app reads.
 
 ## Deleting your account {#deletion}
 
-Request deletion at **Settings → Danger zone**. It is **scheduled with a 30-day window**, not immediate, and
-you can cancel during it. The page shows what deletion will actually remove, counted from your own data,
-before you confirm.
+You do it yourself, under **Settings → Danger zone**. It happens **30 days** later, and you can call it off until then. The
+page shows what will go, counted from your own account.
 
-On the scheduled date the account, its workspaces and their content are removed. Aggregate click counts that
-no longer identify anybody are retained.
+On that day your profile, your uploads, your recordings and the workspaces you own are deleted, with their links, bio pages
+and click history. Two things stay: the record that an AI request was made, for up to 13 months and without your name on it,
+and Polar's own record of your payments.
 
-The product also publishes a request path at
-[trizlink.com/data-deletion](https://trizlink.com/data-deletion) and a canonical deletion page at
-[trizlink.com/account-deletion](https://trizlink.com/account-deletion).
+[Settings](../account/settings.md#delete) has the steps, and how to [take a copy](../account/settings.md#export) first. If
+you cannot sign in, ask for the deletion at [trizlink.com/data-deletion](https://trizlink.com/data-deletion).
 
-You can take your data with you first: the Links list exports the links matching your current filters as a
-CSV, and the danger-zone page exports everything on your account.
+## What these docs count {#these-docs}
+
+This part is about docs.trizlink.com, the site you are reading, and not about the app.
+
+<Counted by="nothing">
+
+**Nothing.** No visit to these pages is counted, and the site sets no cookie.
+
+</Counted>
+<Counted by="anything">
+
+Which pages are read, so we know which ones to fix. The site has no sign-in, no search box and no form, so it never
+learns your name or anything you type. No counting starts before the page has loaded.
+
+</Counted>
+<Counted by="ga4">
+
+**Google Analytics** starts at your first scroll, tap, click or key press. It gets the page's address and title, the
+site you came from, and your browser, screen size, language and rough location.
+
+</Counted>
+<Counted by="amplitude">
+
+**Amplitude** gets the page's address, your browser and language, and a random number kept in a cookie, so that the
+pages of one visit are counted together. No IP address is kept with them.
+
+</Counted>
+<Counted by="clarity">
+
+**Microsoft Clarity** starts at your first scroll, tap, click or key press and records how a page was used: the
+scrolling, the clicks and the path of the pointer. We watch it as a recording, and Microsoft may use it for its own
+purposes.
+
+</Counted>
+<Counted by="anything">
+
+A press on a link to one of our apps, or to another product from Zaions, is counted as well. The address of a page is
+counted without anything after `?` or `#`. An address this site does not have is counted as "not found", without what
+was typed.
+
+</Counted>
+
+GitHub serves these pages, and it logs the IP address of every visitor for security, with or without a GitHub account.
 
 ## What this page does not claim {#limits}
 
-- **It is a summary.** It does not list every provider, every retention period or any legal basis. The
-  Privacy Policy does.
-- **It does not promise that nothing leaves your device.** Trizlink is a hosted product; your links live on a
-  server, and so does the AI request you asked for.
-- **Analytics are best-effort.** Bots inflate a count, a link preview invents one, a privacy blocker removes
-  one you really got. The figures are strong enough to choose a channel and not strong enough to audit.
-- **A short link is public by nature.** Anybody with the address can follow it, and a password gate is a
-  gate rather than encryption.
+- **It is a summary.** It does not name every company we use or every period. The Privacy Policy says more.
+- **It does not say that nothing leaves your device.** Your links live on a server, or nobody could follow them.
+- **A short link is public.** Anybody who has the address can try it. A password keeps people out, and it does not encrypt
+  what is behind it.
 
 ## FAQ {#faq}
 
-### Do you store my visitors' IP addresses?
+### Who do I ask about my data?
 
-No. The address is used to work out the country and to compute a salted hash, then discarded. The salt is a
-server secret, so the hash cannot be reversed back to an address.
+Write to [hello@trizlink.com](mailto:hello@trizlink.com). You can ask what we have, have it corrected or have it deleted, and
+we answer within 30 days.
 
-### How do you know a visitor's country if you do not keep their address?
+### Can the people in my workspace see my account?
 
-The edge attaches a country to the request before it reaches us. When it does not, the country is left empty
-rather than guessed.
+They see your name, handle, picture and role, and what you make in that workspace. They do not see your other workspaces,
+your settings or your recordings.
 
-### Is anything genuinely shared with a third party?
+### Is Trizlink for children?
 
-Yes — Microsoft Clarity, which records session interactions with typed input masked and may use them for its
-own purposes. Everything else is a processor acting on our instruction.
-
-### Can the Android app see my camera or my location?
-
-No. It declares neither permission. The only permissions are internet access and an advertising identifier
-that no code reads.
-
-### What happens to my data when I delete my account?
-
-The account, its workspaces and their content are removed on the scheduled date, 30 days after you ask.
-Aggregate counts that identify nobody are kept.
-
-### Can I get my data out first?
-
-Yes. Export your links as a CSV from the Links list, and everything on your account from Settings → Danger
-zone.
-
-### Does Trizlink sell my links or analytics?
-
-No.
+No. It is not meant for anyone under 16.
 
 ## Related
 
 - [Analytics](../features/analytics.md)
-- [Create your account](../getting-started/create-account.md)
-- [AI assistance](../features/ai-features-byok.md)
+- [Settings](../account/settings.md)
+- [AI features and your own key](../features/ai-features-byok.md)
 - [FAQ](../guides/faq.md)

@@ -3,166 +3,192 @@ title: Short links
 title_meta: "Short links you can edit later"
 description: "A Trizlink short link keeps its address while you change where it goes. Passwords, expiry dates, click limits, country and device rules and A/B splits."
 sidebar_position: 1
-keywords: [short links, url shortener, custom short code, password protected link, link expiry, link targeting, ab split]
+keywords: [short links, url shortener, custom short code, password protected link, link expiry, link targeting, ab split, link preview]
 ---
 
-A Trizlink short link is a short address at `https://trizlink.com/<code>` that resolves to a destination you
-control and can change later without reprinting anything. Every link records its own clicks, can be gated
-behind a password or a sign-in, can stop working on a date or after a number of clicks, and can send different
-visitors to different places based on country, device or an A/B split.
+A Trizlink short link is a short address at `https://trizlink.com/<code>` that sends people to a destination
+you control and can change later without reprinting anything. Every link records its own clicks. It can be
+locked behind a password or a sign-in, it can stop on a date or after a number of clicks, and it can send
+different visitors to different places by country, by device or in an A/B split.
 
 ## On this page
 
 - [The address](#the-address)
 - [What the form offers](#the-form)
 - [Two gates, not one](#gates)
-- [Expiry and ceilings](#expiry)
+- [Expiry and click limits](#expiry)
 - [Targeting, then the split](#targeting)
 - [Campaign tags](#utm)
-- [What a visitor actually gets back](#redirect-behaviour)
+- [How it looks in a chat app](#social-card)
+- [What a visitor gets back](#redirect-behaviour)
 - [Limits](#limits)
 - [FAQ](#faq)
 
 ## The address {#the-address}
 
-The string Trizlink hands you, and the string it encodes into a QR code and writes into exports, is
-`https://trizlink.com/<code>`. The longer form `https://trizlink.com/l/<code>` also resolves and is a
-permanent part of the contract, but it is the explicit route rather than the address you share.
+The address Trizlink hands you, draws into a QR code and writes into exports is `https://trizlink.com/<code>`.
+The longer form `https://trizlink.com/l/<code>` works as well and always will, but it is not the one you share.
 
-Codes match `^[A-Za-z0-9][A-Za-z0-9_-]{2,63}$`. A generated one is six characters from a 32-symbol lowercase
-alphabet with `0`, `O`, `1`, `l` and `I` removed, because a code that needs a particular font to read is a
-code that gets mistyped off a poster. Uniqueness is enforced on the lowercased form and is global across the
-product, so `Spring26` and `spring26` cannot both exist — nobody could tell those apart out loud anyway.
+A code has 3 to 64 characters: letters, numbers, hyphens and underscores, starting with a letter or a number.
+Leave it blank and Trizlink makes one of six characters, from an alphabet of 32 with `0`, `O`, `1`, `l` and `I`
+left out, because a code that needs a particular font to read gets mistyped off a poster.
+
+Capital letters make no difference. `Spring26` and `spring26` are the same code, since nobody could tell them
+apart out loud. A code belongs to one link across the whole product, and a few words the product needs for its
+own pages are reserved.
 
 ## What the form offers {#the-form}
 
-`/dashboard/links/new` is one page in ten sections. Only the first is required.
+`/dashboard/links/new` is one page in ten sections. Only the destination is required.
 
 | Section | Holds |
 |---|---|
-| Destination | The URL to send people to |
-| Short code | Your own code, or blank for a generated one, plus the domain |
-| Security | Password, and "only signed-in people may follow this" |
-| Expiry | A date, a click ceiling, and the message shown when either is reached |
-| Targeting | Per-country rules and per-device destinations |
-| A/B split | Two or more weighted variants |
-| UTM | Default campaign tags applied to the destination |
-| QR | Whether scans are counted separately |
+| Destination | The address people end up at, plus a title, a label, a folder and a private note |
+| Short code | Your own code, or blank for a generated one, and the domain |
+| Security | A password, and a switch that lets in only people signed in to Trizlink |
+| Expiry | A date, a number of clicks, and the sentence shown when either is reached |
+| Targeting | Destinations by country, and separate ones for phones and tablets |
+| A/B split | Two or more destinations, with weights that add up to 100 |
+| UTM | The five campaign tags, typed in or filled from a saved set |
+| QR | The code itself, its error correction, and whether scans are counted apart |
 | Pixels | Which of the workspace's tracking pixels fire on this link |
-| Social card | Title, description and image for a link preview, with an X override |
+| Social card | The title, description and image a chat app or a social network shows |
 
-Links also carry a title, a description, private notes, a folder and a label, and can be switched inactive
-without being deleted.
+The private note is for the people in the workspace, and a visitor never sees it. The title is for them as well,
+but a social card with no title of its own uses the link's.
+
+To stop a link for a while, choose **Pause** in its row's menu on the Links list, and **Resume** when you want
+it back.
 
 ## Two gates, not one {#gates}
 
-A **password** and **require sign-in** look similar and defend against different things, which is why they are
-separate switches.
+A **password** and a **required sign-in** look alike and protect against different things, so they are separate
+switches.
 
-- A **password** protects against the link being forwarded. The visitor lands on an entry page and gives the
-  password before Trizlink resolves anything. The password is stored only as a hash, no client role can read
-  that column, and it is checked on the server — a comparison performed in the page is a comparison the
-  visitor can read.
-- **Require sign-in** protects against anyone who does not have a Trizlink account at all. That visitor is
-  sent to sign in and comes straight back, which is why it needs no screen of its own.
+- **A password** protects against the link being passed on. The visitor sees a page that asks for it, and types
+  it once in that browser. Trizlink keeps a hash of the password and checks it on the server, so the page
+  itself never holds the answer.
+- **Require a Trizlink account** keeps out anybody who is not signed in to Trizlink. They are sent to sign in
+  and come straight back.
 
-## Expiry and ceilings {#expiry}
+With both on, the sign-in comes first. Neither one hides the destination for good: whoever gets through lands
+on an ordinary public address.
 
-A link can stop for two reasons: a date passes, or a click ceiling is reached. Both show your expiry message
-if you wrote one.
+## Expiry and click limits {#expiry}
 
-Neither deletes the link. An expired link keeps showing its expiry page until you extend it, remove the
-ceiling, or delete it yourself. Expiry is also checked **before** the password, because asking somebody for a
-password to reach a link that has stopped working is a worse answer than telling them it stopped.
+A link can stop on a date, after a number of clicks, or on whichever of the two comes first. The visitor then
+sees a page that says so, with your sentence on it if you wrote one.
 
-The ceiling is best-effort in the same way every click count is, so treat it as approximate rather than exact.
+Neither deletes the link. It keeps showing that page until you move the date, raise the number or delete the
+link yourself.
+
+Both are checked **before** the gates, because asking somebody for the password to a link that has stopped is a
+worse answer than telling them it stopped. The click limit is approximate, the way every click count is.
 
 ## Targeting, then the split {#targeting}
 
-Rules are checked in order and the first match wins: country rules, then device destinations, then the A/B
-split. Anything matching nothing falls through to the destination in the first section.
+Rules are checked in order and the first match wins: country rules, then the phone and tablet destinations,
+then the A/B split. Whoever matches nothing goes to the destination in the first section.
 
-Targeting runs before the split on purpose. A geo rule is a statement about *where this visitor goes*; an A/B
-arm is a statement about *which of two equivalent destinations*. Running the split first would send half the
-traffic away from the country it was aimed at.
+A country rule says where *this visitor* should go. A split chooses between destinations that would both do.
+Splitting first would send part of the traffic away from the country it was meant for.
 
-There is deliberately **no catch-all geo default**. A default arm would swallow the split, and a link with
-both configured would run its experiment on nobody while looking perfectly configured.
+There is no rule for "every other country". It would catch everybody the country rules left over, and a split
+on the same link would never run.
 
-A/B assignment is **sticky per visitor**: the same person following the same link twice lands on the same
-arm. A random draw would re-roll on every click and the experiment would measure the coin toss rather than
-the pages. Weights need not add up to 100.
+The country is worked out from the visitor's network address, so a VPN, a company network or a mobile carrier
+gets it wrong sometimes. Don't rest anything important on it.
+
+In a split, a visitor stays on one side: following the same link twice leads to the same destination. The
+weights have to add up to 100 before the link can be saved.
 
 ## Campaign tags {#utm}
 
-A link can carry default `utm_source`, `utm_medium`, `utm_campaign`, `utm_term` and `utm_content` values,
-merged into the destination at redirect time. Precedence has three layers, and it matters:
+A link can carry `utm_source`, `utm_medium`, `utm_campaign`, `utm_term` and `utm_content`, added to the
+destination when somebody follows it. The same tag can be set in three places, and the first of these that has
+it wins:
 
-1. **A tag already written into the destination wins.** Somebody who put `?utm_source=paid` in the destination
-   meant it, and replacing it would change where their own analytics attribute the visit.
-2. **The link's own tags fill in whatever is absent.** That is what "default" means here.
-3. **Tags on the short URL itself are what get recorded on the click** — a paid ad appends its own, and that
-   is the marker attribution reads.
+1. **The destination.** A tag already written into it is left alone.
+2. **The short address as it was followed.** An ad that adds its own `?utm_source=` to your short link has it
+   passed on.
+3. **The link's own tags.** They fill in whatever is still missing.
+
+The click records the tags from the second place, because those say which ad sent this visitor.
 
 More: [Tracking and UTM](./tracking-and-utm.md).
 
-## What a visitor actually gets back {#redirect-behaviour}
+## How it looks in a chat app {#social-card}
 
-Three different answers, and the difference is deliberate.
+Paste a short link into a chat and the app follows it, so the preview it draws is normally the destination's
+own. Fill in the **Social card** section and the short link carries its own title, description and image
+instead. X can have different ones, or show a player or a store listing. The form suggests an image of
+1200 × 630, and draws the card as you type. Leave the whole section blank and nothing is added.
 
-| Situation | Status | Why |
+Two things to know before you rely on it:
+
+- **Platforms keep the first card they read.** Changing the fields does not change a card that is already out
+  there. The platform reads it again when it chooses to, which can take days, and Trizlink cannot force it.
+- **A link with a card answers with a short page first.** The page moves the visitor on by itself, in about
+  half a second.
+
+## What a visitor gets back {#redirect-behaviour}
+
+| Situation | Answer | Why |
 |---|---|---|
 | An ordinary link | **302**, never stored | You can change where the link goes, so a browser has to ask again each time |
-| Password, expiry, or sign-in required | **302** | The answer changes the moment somebody types the password or the owner extends the expiry, so it must not be cached |
-| The link carries an active tracking pixel | **200** with an interstitial | The pixel's tags have to render on a page, which means a real response rather than a redirect |
+| A password, an expiry or a sign-in stands in the way | **302** to the page that says so | The answer changes the moment somebody types the password or you move the date |
+| The link carries an active pixel or a social card | **200**, a short page that moves the visitor on | A pixel needs a page to run on, and a chat app reads the card from one |
 
-A permanent redirect would be wrong for both 302 rows. A browser that had stored one would keep going to the old
-destination after you changed it, or to the password page after you removed the password.
+A permanent redirect would be wrong for the first two. A browser that had stored one would keep going to the
+old destination after you changed it, or to the password page after you removed the password.
 
-Every one of those outcomes is recorded, including the refusals. See [Analytics](./analytics.md).
+Every one of those outcomes is recorded, the refused visits included. See [Analytics](./analytics.md).
 
 ## Limits {#limits}
 
-- Short links per workspace: **1,000** on Free, **50,000** on Pro, fair use on Team.
-- Tracked clicks per month: **50,000**, **500,000**, **2,000,000**. Over the allowance nothing new is
-  recorded and every link keeps resolving — a storage limit must not break somebody's live links.
-- Click totals are maintained by the database from the click rows themselves. No caller writes them, which is
-  why the number on the list and the number on the analytics page cannot disagree.
-- There is no bulk edit of destinations; changes are per link, or through
+- Short links: **1,000** on Free, **50,000** on Pro, fair use on Team, counted across every workspace you own.
+- Tracked clicks per month: **50,000**, **500,000**, **2,000,000**. Over the allowance nothing new is recorded
+  and every link keeps working.
+- A link stays in the workspace it was made in. It cannot be moved to another one.
+- There is no bulk edit of destinations. Change them one link at a time, or through
   the [API](./api-access.md).
+- Deleting a link deletes its recorded clicks with it, and a QR code printed from it stops working.
 
 ## FAQ {#faq}
 
 ### What does a short link look like?
 
-`https://trizlink.com/<code>`, where the code is generated or chosen by you. The `/l/<code>` form resolves as
-well but is not the address you are handed.
+`https://trizlink.com/<code>`, where the code is one you chose or one Trizlink made.
 
 ### Can I change the destination after sharing the link?
 
-Yes, and the short address does not change. That is the main reason to use one.
+Yes, and the short address stays the same for everybody who already has it. That is the main reason to use one.
+
+### Can I change the code later?
+
+Yes, but anything you already shared with the old code stops working.
 
 ### Can I reuse a code somebody deleted?
 
-Yes, if nothing else has taken it since. Codes are unique among live links, not reserved forever.
+Yes, if nobody has taken it since.
 
 ### What happens when a link expires?
 
-Visitors see an expiry page carrying your message, if you wrote one. Nothing is deleted, and the visit is
-still recorded as a refused one.
+Visitors see a page that says so, with your sentence on it if you wrote one. The link is not deleted, and the
+visit is still recorded as a refused one.
 
 ### Does a password stop the click being counted?
 
-No. A password prompt is recorded as an outcome of its own, so you can see that people are arriving and being
-asked.
+No. The click is counted when the visitor gets through. Somebody who stops at the password page is recorded as a
+refused visit.
 
 ### Can two links share a code?
 
-No. Codes are unique case-insensitively across the whole product, including across custom domains.
+No. A code belongs to one link across the whole product, whatever the capital letters.
 
-### Can I turn tracking off for one link?
+### Can I turn counting off for one link?
 
-Yes. A link can be set not to record clicks, and the redirect still works normally.
+No. Every visit to a short link is recorded, including the ones it refused.
 
 ## Related
 

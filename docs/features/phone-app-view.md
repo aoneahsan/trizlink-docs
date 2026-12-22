@@ -3,7 +3,7 @@ title: Use Trizlink on your phone
 description: "Use Trizlink on a phone: what the four tabs at the bottom open, where the full workspace menu is, and how to make a new link from the Dashboard or Links."
 sidebar_position: 0.5
 last_update:
-  date: 2026-10-31
+  date: 2026-12-23
 keywords: [phone app view, bottom tabs, mobile navigation, new link, Trizlink phone]
 ---
 
@@ -16,11 +16,11 @@ import Head from '@docusaurus/Head';
       '@type': 'TechArticle',
       headline: 'Use Trizlink on your phone',
       description:
-        'Find the four bottom tabs, open the full workspace menu and locate New link on Dashboard or Links.',
-      url: 'https://docs.trizlink.com/features/phone-app-view',
+        'Use Trizlink on a phone: what the four tabs at the bottom open, where the full workspace menu is, and how to make a new link from the Dashboard or Links.',
+      url: 'https://docs.trizlink.com/features/phone-app-view/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-10-31',
+      dateModified: '2026-12-23',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>
@@ -28,38 +28,45 @@ import Head from '@docusaurus/Head';
 
 *By The Trizlink team*
 
-## How do I use Trizlink on my phone?
+On a phone, the four pages you need most are at the bottom of the screen, where your thumb is. Everything else is in the
+menu at the top left.
 
-In the signed-in phone app view, use the bottom tabs for **Dashboard**, **Links**, **Bio pages** and
-**Analytics**. The top-left navigation button opens the rest of your workspace; **New link** sits above the
-bar on Dashboard and Links. You can reach the four main pages without reopening the full drawer each time.
+You see it this way in the [Android app](../getting-started/install-trizlink.md#android), and when you open trizlink.com in
+a phone's browser and sign in. A computer never shows the tabs, however narrow you make the window.
 
-On the web, this signed-in view appears only at 767 px or narrower with a coarse pointer; the Android app
-selects it regardless of those web conditions. Shrinking a desktop window alone does not turn it on. Public
-pages have no bottom tabs.
+## How do I move between the main pages? {#how-do-i-move-between-the-main-pages}
 
-Four tabs only. If this is your first visit, the
-[product walkthrough](./page-tours-and-walkthrough.md) shows the main screens at phone size before you make anything.
+Tap **Dashboard**, **Links**, **Bio pages** or **Analytics**. The tab stays marked while you are on a page that belongs to
+it. If you are editing a link, **Links** is marked, and a tap on it takes you back to the list.
 
-## How do I move between the main pages?
+## Where are the other pages? {#where-are-the-other-pages}
 
-Tap a bottom tab. Its label matches the page name in the workspace navigation. The selected tab stays marked
-while you open a page beneath it, so a link's edit form still shows **Links** as selected. Tap that tab to
-return to the list.
+Tap the menu button at the top left. The menu has the same groups as
+[the sidebar on a computer](../getting-started/the-dashboard.md#sidebar), such as social posts, domains, reports, other apps
+and settings. The workspace you are in is at the top, and you can change to another one there. The menu closes when you
+choose a page.
 
-## Where are the other workspace pages?
+Your public profile, your plan and **Sign out** are behind the account button at the top right.
 
-Press the navigation button at the top left. The drawer has the same workspace pages as the wide-screen
-sidebar, including **Social** and **Domains**. The workspace switch sits above the list. Pick a page; the
-drawer closes. The top-right account button opens account choices separately from the page list.
+## How do I make a short link on my phone? {#how-do-i-make-a-short-link-on-my-phone}
 
-## How do I make a short link from the phone view?
+Tap **New link** above the tabs. It is there on **Dashboard** and **Links**, and it opens the same form as on a computer.
 
-On **Dashboard** or **Links**, press **New link** above the bottom bar; if you can create links in the
-workspace, the page opens the new-link form for your destination. Without that permission, the action stays
-visible but the page shows a read-only notice. No form appears.
+If you would rather not type, press the microphone and
+[say where the link should lead](./ai-levels-and-voice.md#how-does-voice-work). Trizlink fills in the form, and you check it
+before the link is made.
 
-The thumb action is absent on **Bio pages**, **Analytics** and other workspace pages. Return to **Dashboard**
-or **Links**.
+A [viewer](./workspaces-and-teams.md#roles) sees the button too, but gets a note instead of the form.
+
+## Can I have Trizlink on my home screen? {#can-i-have-trizlink-on-my-home-screen}
+
+Yes. Android has an app, and on an iPhone you can add the website to the home screen.
+[Install Trizlink](../getting-started/install-trizlink.md) has the steps for both.
+
+## Related
+
+- [Find your way around](../getting-started/the-dashboard.md)
+- [Page tours](./page-tours-and-walkthrough.md), which are shorter on a phone
+- [Updates](./app-updates.md)
 
 **[Open the dashboard](https://trizlink.com/dashboard)**

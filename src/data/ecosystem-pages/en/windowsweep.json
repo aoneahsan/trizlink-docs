@@ -1,8 +1,8 @@
 {
   "line": "For a Windows disk that keeps filling: the caches developers and browsers pile up, and what old updates leave behind.",
-  "title": "windowsweep: the link for a Windows disk that keeps filling up",
+  "title": "windowsweep: when a Windows disk fills up",
   "description": "windowsweep reclaims the space package, build, browser and app caches take on Windows, plus temp and update leftovers. It runs from npx or as a desktop app.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": "Send windowsweep to someone whose Windows disk keeps running out. It reclaims the space that quietly disappears into package, build, browser and app caches, and into Windows temp and update leftovers.",
   "sections": [
     {

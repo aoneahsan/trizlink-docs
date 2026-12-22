@@ -8,31 +8,27 @@ keywords:
   - trizlink contact
 ---
 
-Trizlink is built and maintained by **the Trizlink team**. This page says who to reach and where, and points at
-the pages that explain how the product works.
+Trizlink is made and looked after by **the Trizlink team**. We also write these docs, so if a page is wrong, it is ours to
+fix.
 
 ## About Trizlink
 
-Trizlink is a web and Android link-management platform: short links with QR codes, bio pages, click
-analytics, workspaces with roles, custom domains, campaign tracking, embeddable widgets, social publishing
-and a public API.
+Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages and click
+reports in one workspace. It runs in any browser, and there is an
+[Android app](https://play.google.com/store/apps/details?id=com.trizlink.app).
 
-It is built with React and TypeScript on the web, Capacitor for the Android app, and Supabase on Postgres for
-the backend, with row-level security on every table. Sign-in is Google only.
-
-Social publishing is complete and switched off because the developer applications behind it do not exist yet.
-That is stated plainly on its own page rather than left for you to discover.
-
-If you want to understand the product, start with the [Introduction](../intro.md), then the
+The [Introduction](../intro.md) shows what it can do and what it cannot. To try it, follow the
 [Quick start](../getting-started/quick-start.md).
 
 ## Support and contact
 
-- For product questions, use the [contact page](https://trizlink.com/contact) on the Trizlink site.
-- Or write to [support@trizlink.com](mailto:support@trizlink.com).
+- **A question or a problem:** the [contact page](https://trizlink.com/contact), or
+  [support@trizlink.com](mailto:support@trizlink.com).
+- **Your data:** [hello@trizlink.com](mailto:hello@trizlink.com). See [Privacy and data](./privacy-and-data.md).
+- **A mistake in these docs:** choose **Edit this page** at the foot of the page, or write to support.
 
 ## Related
 
 - [Introduction to Trizlink](../intro.md)
 - [FAQ](../guides/faq.md)
-- [Privacy and data](./privacy-and-data.md)
+- [Changelog](./changelog.md)

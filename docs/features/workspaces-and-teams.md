@@ -1,169 +1,166 @@
 ---
 title: Workspaces and teams
-description: A Trizlink workspace is the tenant that owns links, bio pages and analytics. Four roles and seven capabilities on every plan; teams and the audit log on Team.
+description: "A Trizlink workspace holds its own links, bio pages, domains and people. Four roles decide who may do what, on every plan. Teams and the audit log need Team."
 sidebar_position: 8
-keywords: [workspace, workspace roles, team members, permissions matrix, invite member, audit log, multi tenant]
+keywords: [workspace, workspace roles, team members, permissions matrix, invite member, audit log, workspace settings]
 ---
 
-A workspace is the tenant that owns things in Trizlink. Links, bio pages, domains, pixels, widgets and every
-click row belong to exactly one, and a member's role inside it decides what they may do. Switching workspace
-switches everything you see, so a client's work and a client's numbers never mix with anybody else's.
+A workspace holds its own links, bio pages, domains, people and click history, and everything you see in Trizlink
+belongs to the one you are in. Switch, and the whole dashboard switches with you, so one client's work and numbers
+never mix with another's.
 
 ## On this page
 
-- [What a workspace owns](#what-it-owns)
-- [Four roles, seven capabilities](#roles)
+- [What a workspace holds](#what-it-owns)
+- [What each role can do](#roles)
 - [Inviting people](#inviting)
+- [Workspace settings](#settings)
 - [Teams](#teams)
 - [The audit log](#audit)
 - [Limits](#limits)
 - [FAQ](#faq)
 
-## What a workspace owns {#what-it-owns}
+## What a workspace holds {#what-it-owns}
 
-Everything scoped to work rather than to you personally: short links, bio pages, folders, labels,
-collections, custom domains, tracking pixels, UTM templates, webhooks, widgets, social connections and the
-click and view rows behind the analytics.
+Short links, bio pages, folders, labels, collections, custom domains, pixels, UTM templates, webhook addresses,
+widgets, social accounts, alerts, reports, and the clicks and views behind the analytics.
 
-Your account owns the workspaces. A first one, **My Workspace**, is created when you sign in for the first
-time; manage the rest at `/dashboard/workspaces`.
+Your account owns the workspaces. The first one, **My Workspace**, is made when you sign in for the first time.
+Make more under **Workspaces** in the sidebar: each one needs a name, and an address you can leave blank. The
+switcher at the top of the sidebar moves you between them.
 
-Separation is enforced in the database rather than in the interface. Row-level security means a query issued
-for the wrong workspace returns nothing, not the wrong rows — so a bug in a screen cannot show you somebody
-else's links.
+The separation is in the database, not only on the screen. A request for a workspace you are not in comes back
+empty.
 
-## Four roles, seven capabilities {#roles}
+## What each role can do {#roles}
 
-The roles are a ladder, strongest first.
+There are four, strongest first:
 
-| Role | What it is |
-|---|---|
-| **Owner** | Everything, including deleting the workspace and handing it to someone else |
-| **Admin** | Everything except deleting the workspace or changing who owns it |
-| **Member** | Creates and edits links and bio pages. Cannot change people or settings |
-| **Viewer** | Reads links and analytics. Changes nothing |
+- **Owner**: everything, including deleting the workspace and handing it to somebody else.
+- **Admin**: everything except those two and the plan.
+- **Member**: creates and edits links and bio pages. Cannot change people or settings.
+- **Viewer**: reads links and analytics. Changes no link, page, person or setting.
 
-Underneath, seven capabilities are what the server actually checks:
+| | Owner | Admin | Member | Viewer |
+|---|---|---|---|---|
+| Create links and bio pages | Yes | Yes | Yes | No |
+| Edit links and pages anyone here made | Yes | Yes | Yes | No |
+| Delete links and pages | Yes | Yes | No | No |
+| See analytics | Yes | Yes | Yes | Yes |
+| Invite, remove and change roles | Yes | Yes | No | No |
+| Change workspace settings | Yes | Yes | No | No |
+| Change the plan | Yes | No | No | No |
 
-| Capability | Meaning |
-|---|---|
-| `canCreateLinks` | Create links and bio pages |
-| `canEditLinks` | Edit links anyone here made |
-| `canDeleteLinks` | Delete links |
-| `canViewAnalytics` | See analytics |
-| `canManageTeam` | Invite, remove and change roles |
-| `canManageSettings` | Change workspace settings |
-| `canManageBilling` | Change the plan |
+The same table is in the app, under **Members & teams → Permissions**, with your own column picked out. Some
+things it does not spell out:
 
-Two things follow from that list, and both are deliberate:
+- **Folders, labels, collections, pixels, UTM templates, widgets and social posts** go with editing links, so a
+  member can do them.
+- **Alerts, reports, funnels and custom dashboards** go with seeing analytics, so everybody can make them, a viewer
+  included.
+- **Custom domains and webhook addresses** are for owners and admins. Anybody can make an access key, and only an
+  owner's or an admin's key can change or delete anything.
+- **The plan is the owner's.** A workspace has the limits of its owner's plan, whatever plan the others are on.
 
-- **Bio pages are governed by the link capabilities.** There is no separate bio permission, because a bio
-  page is workspace content like anything else. Adding one would put a row on the permissions matrix for a
-  distinction the product does not make.
-- **Organising is editing.** Folders, labels and collections ride `canEditLinks` rather than
-  `canManageSettings`, so a contributor can file their own work instead of asking an admin for a folder.
-
-The browser holds a copy of this table to draw the matrix and disable controls, and **the browser is not the
-enforcement**. Every write is re-checked server-side against the workspace's own capability table. Asking the
-browser what a role may do would be asking it to widen its own permissions.
-
-Roles are available on **every plan**, Free included.
+The server checks every one of these again when you press the button. A role cannot be talked round by a changed
+page in a browser.
 
 ## Inviting people {#inviting}
 
-From `/dashboard/workspaces/<id>/members`, invite by email and choose the role. The invitation is a link the
-recipient opens at `/invite/<token>` and accepts; they need a Google account, because that is how everybody
-signs in.
+Choose **Members & teams**, then **Invite someone**, type an email address and pick a role. They get an email with
+a link, and nothing changes in your workspace until they accept.
 
-Give the lowest role that lets someone do their job. A stakeholder who wants to see numbers is a viewer, and
-a viewer genuinely cannot change anything — the refusal is in the database, not in a hidden button.
+- **An invitation lasts seven days.** Sending it again starts the seven days over, and **Revoke** stops the link at
+  once.
+- **It works only for the address you wrote to.** Everybody signs in with Google, so that has to be the address of
+  a Google account.
+- **They need no Trizlink account first.** Accepting makes one.
+
+Give the lowest role that lets somebody do their job. A person who only wants the numbers is a viewer.
+
+You can change a role later, and it takes effect at once, even for somebody who is signed in. **Remove** takes
+somebody out, and anybody but the owner can **Leave** by themselves.
+
+## Workspace settings {#settings}
+
+Open **Workspaces → Workspace settings**. Owners and admins can change these for everybody in the workspace:
+
+- **General**: the name people see in the switcher and on invitations, the workspace's address, and a description
+  that only the people in it see.
+- **Email domains that may join**, under **Security**: list `example.com`, and an invitation to an address outside
+  it is refused. An empty list allows everybody.
+- **Branding**: a logo, a small icon and two colours, saved with the workspace. No page and no email uses them,
+  so your bio pages look the same with or without them.
+- **Danger zone**: hand the workspace to somebody who is already in it, or delete it. Only the owner can do either.
+  Handing it over leaves you in it as an admin.
+
+Deleting a workspace takes everything in it along. Its short links stop working for everybody who has them, its bio
+pages go offline, and it cannot be undone. You type the workspace's name first, so it cannot happen by a slip.
 
 ## Teams {#teams}
 
-A team is a named group of members *inside* a workspace. It does not own links, does not have its own
-analytics and does not create a second silo — it exists so responsibilities stay legible when a workspace has
-more people than you can hold in your head.
+A team is a named group of people inside a workspace, such as Design or Growth. It is there so that thirty names
+stay readable. It changes nothing about what anybody may do, since that is on their role. Somebody can be in as
+many teams as you like.
 
-**Teams are part of the Team plan.** So is the audit log. The plan's own line for this is *"Teams and the
-workspace audit log"*. Roles are on every plan; the teams and the log are what Team adds, and the server
-refuses a team on any other plan, whichever way it is asked.
+Teams are part of the **Team** plan.
 
 ## The audit log {#audit}
 
-`/dashboard/workspaces/<id>/audit` records who was added to what and when: every membership change, team
-change and settings change, as it happens.
+**Workspace audit log** shows who was added to what and when: every change to people, teams, invitations and
+settings, as it happens. You can search it, narrow it to one kind of change, and look at seven days, thirty days or
+all of it.
 
-It is worth understanding how it refuses, because there are two different refusals and they mean different
-things:
+- **Nothing is ever taken out.** Nobody can edit or delete a row, the owner included.
+- **The name on a row comes from the signed-in session** on the server, so nobody can write under another name.
+- **There is no export.** You read it here.
 
-- **By role.** If your role cannot change settings, you are told you are not permitted. You are not shown an
-  upsell, because the answer to "may I read this" is not "buy something".
-- **By plan.** If your role would allow it but the workspace is not on Team, you get the locked card
-  explaining what the log adds to the People page you already have.
-
-The server asks both questions again, with a distinct message for each, so a stale entitlement in the browser
-still lands on the right sentence.
-
-Three properties of the log itself:
-
-- **It is append-only.** Update and delete are refused for every role, so the page offers neither. An edit
-  control that always fails is worse than none, because it implies the rest of the row is negotiable.
-- **The actor comes from the session on the server**, never from the request. A client cannot claim to be
-  somebody else.
-- **There is no export**, and that is a decision rather than a gap. The log is a reading surface for the
-  people in the workspace; a CSV of who-joined-when leaving the product is a promise this page does not make.
+It is part of the **Team** plan, and owners and admins can read it. If your role is what keeps you out, the page
+says that and does not try to sell you a plan.
 
 ## Limits {#limits}
 
 | | Free | Pro | Team |
 |---|---|---|---|
-| Workspaces | 5 | 25 | 100 |
-| Members besides the owner | 30 | 100 | Your seats, less your own, never fewer than Free's 30 (up to 499) |
+| Workspaces you own | 5 | 25 | 100 |
+| People besides the owner, in each | 30 | 100 | One for each seat but yours, never under 30, up to 499 |
 | Roles | Yes | Yes | Yes |
-| Teams and the audit log | — | — | Yes |
+| Teams and the audit log | No | No | Yes |
 
-- A link belongs to one workspace and cannot be moved to another. Decide the structure before you create four
-  hundred links.
-- Only the owner can delete a workspace or transfer it.
-- Deleting a workspace removes its content. The owner's own membership row goes with it, never on its own.
+- A link belongs to one workspace and cannot be moved. Decide on the workspaces before you make four hundred links.
+- There are no custom roles.
 
 ## FAQ {#faq}
 
-### What roles exist?
-
-Owner, admin, member and viewer. There is no "editor" — the role that creates and edits links is called
-member.
-
 ### Do I need a paid plan to work with other people?
 
-No. Members, roles and invitations are on every plan, including Free, which allows 30 members. Teams and the audit log are the
-Team-plan additions.
+No. Inviting people and giving them roles is on every plan. Free has room for 30 people besides you in each
+workspace.
 
 ### What is the difference between a workspace and a team?
 
-A workspace owns links, bio pages and analytics. A team is a grouping of people inside one workspace. A team
-owns nothing.
+A workspace holds links, pages and numbers. A team is a group of names inside one, and holds nothing.
 
 ### Can a link belong to two workspaces?
 
-No. It belongs to the workspace it was created in. Check which workspace is active before you start creating.
+No. It stays in the one it was made in, so look at the switcher before you start.
 
-### Can I change somebody's role later?
+### Who can see the audit log?
 
-Yes, from the workspace's members page, if your own role includes `canManageTeam`.
+Owners and admins of a workspace whose owner is on Team.
 
-### Why can a viewer not see the audit log?
+### Can I hand a workspace to somebody else?
 
-Because reading who changed what is a settings-level question. A viewer is told they are not permitted rather
-than being shown an upgrade prompt, since the plan is not what is stopping them.
+Yes, to somebody who is already in it, under **Workspace settings → Danger zone**. It is refused if they already
+own as many workspaces as their plan allows.
 
-### Can I export the audit log?
+### What happens to the links when I remove somebody?
 
-No, by decision. It is a reading surface inside the workspace.
+Nothing. The links belong to the workspace and not to the person who made them.
 
 ## Related
 
 - [Bio pages](./link-in-bio.md)
 - [Analytics](./analytics.md)
 - [Link organisation](./link-organization.md)
-- [Custom domains](./custom-domains.md)
+- [Settings](../account/settings.md)

@@ -9,6 +9,7 @@ import ecosystemPages from './src/plugins/ecosystem-pages';
 import { personLd } from './src/data/owner';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
+import type { AnalyticsIds } from './src/lib/analytics-ids';
 
 /**
  * Whether blog/ holds a post yet. Until it does, the blog stays off: an empty blog page would sit in sitemap.xml with
@@ -17,6 +18,31 @@ import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
  */
 const BLOG_DIR = fileURLToPath(new URL('./blog', import.meta.url));
 const HAS_POSTS = existsSync(BLOG_DIR) && readdirSync(BLOG_DIR).some((name) => /\.mdx?$/.test(name));
+
+/**
+ * The ids of the three tools that count visits, from the environment of the build that gets deployed (`.env.example`).
+ * This repository is public, so none is written here. A tool without its id is off, and nothing of it is loaded; an id
+ * in the wrong shape stops the build, so a slip while pasting is never taken for "off".
+ */
+const ENV_FILE = fileURLToPath(new URL('./.env', import.meta.url));
+if (existsSync(ENV_FILE)) process.loadEnvFile(ENV_FILE);
+
+function idFromEnv(name: string, shape: RegExp): string {
+  const id = process.env[name]?.trim() ?? '';
+  if (id !== '' && !shape.test(id)) throw new Error(`${name} does not look like an id of that kind; .env.example says what it is.`);
+  return id;
+}
+
+const analytics: AnalyticsIds = {
+  ga4: idFromEnv('GA_MEASUREMENT_ID', /^G-[A-Z0-9]+$/),
+  amplitude: idFromEnv('AMPLITUDE_API_KEY', /^[0-9a-f]{32}$/),
+  clarity: idFromEnv('CLARITY_PROJECT_ID', /^[a-z0-9]+$/),
+};
+if (process.env.NODE_ENV === 'production') {
+  const state = ([['Google Analytics', analytics.ga4], ['Amplitude', analytics.amplitude], ['Microsoft Clarity', analytics.clarity]] as const)
+    .map(([tool, id]) => `${tool} ${id === '' ? 'off' : 'on'}`);
+  process.stdout.write(`Visit counting in this build: ${state.join(', ')}\n`);
+}
 
 // ---------------------------------------------------------------------------
 // Trizlink — Documentation site config
@@ -57,6 +83,9 @@ const config: Config = {
 
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'warn',
+  // The home page carried this banner hidden, with a followed link to docusaurus.io in its script. The site has its own
+  // domain and is built with that address, so the fault it warns about cannot happen here.
+  baseUrlIssueBanner: false,
 
   // SEO + AI-citability head tags. JSON-LD payloads (WebSite, Organization,
   // SoftwareApplication) help Google Rich Results, Perplexity, ChatGPT, and
@@ -158,6 +187,10 @@ const config: Config = {
 
   i18n: { defaultLocale: 'en', locales: ['en'] },
 
+  // What the docs count, and when each tool starts: src/clientModules/analytics.ts.
+  customFields: { analytics },
+  clientModules: ['./src/clientModules/analytics.ts'],
+
   // Every page is `<route>/index.html`: GitHub Pages then 301s `/x` to `/x/`. With `false` it served `x.html` and
   // 404ed every slashed link (trizlink-docs#1, SA-P26).
   trailingSlash: true,
@@ -245,9 +278,11 @@ const config: Config = {
               .map((item) => item.lastmod as string)
               .sort()
               .at(-1);
-            /* The features index is generated, so git has no date for it: it changes when a page it lists does. */
-            const features = items.find((item) => item.url === `${SITE_URL}/features/`);
-            if (features) features.lastmod = items.filter((item) => item.url.startsWith(`${SITE_URL}/features/`) && item.lastmod).map((item) => item.lastmod as string).sort().at(-1);
+            /* A generated index has no date in git: it changes when a page it lists does. */
+            for (const index of [`${SITE_URL}/features/`, `${SITE_URL}/account/`]) {
+              const page = items.find((item) => item.url === index);
+              if (page) page.lastmod = items.filter((item) => item.url.startsWith(index) && item.lastmod).map((item) => item.lastmod as string).sort().at(-1);
+            }
             const isBlogIndex = (url: string): boolean => url === blogUrl || url === `${blogUrl}/`;
             return items.map((item) => (isBlogIndex(item.url) && !item.lastmod && newest ? { ...item, lastmod: newest } : item));
           },

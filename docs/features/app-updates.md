@@ -2,8 +2,8 @@
 title: Update Trizlink when a release is ready
 description: "What to do when Trizlink says a new version is out: the normal notice you can put off, the urgent one that blocks the app, and what the Update button does."
 last_update:
-  date: 2026-11-02
-keywords: [Trizlink updates, release notice, urgent release, update block]
+  date: 2026-12-23
+keywords: [Trizlink updates, release notice, urgent release, update Trizlink on Android]
 ---
 
 import Head from '@docusaurus/Head';
@@ -15,11 +15,11 @@ import Head from '@docusaurus/Head';
       '@type': 'TechArticle',
       headline: 'Update Trizlink when a release is ready',
       description:
-        'Understand a normal release notice, an urgent update block and what the Update action means.',
-      url: 'https://docs.trizlink.com/features/app-updates',
+        'What to do when Trizlink says a new version is out: the normal notice you can put off, the urgent one that blocks the app, and what the Update button does.',
+      url: 'https://docs.trizlink.com/features/app-updates/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-11-02',
+      dateModified: '2026-12-23',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>
@@ -27,46 +27,63 @@ import Head from '@docusaurus/Head';
 
 *By The Trizlink team*
 
-## What happens when Trizlink has an update?
+## Do I have to update Trizlink myself? {#do-i-have-to-update-trizlink-myself}
 
-A normal release shows a notice and blocks an older version from the next start. An urgent release blocks
-immediately, with the published reason and one **Update** action. The release has a version, a platform and a
-channel; Trizlink compares the newest relevant release with the version you are running. If your version has
-already reached it, the gate stays out of your way and a stored notice is cleared.
+Mostly not. On the web you get the newest version each time you open or reload Trizlink. The Android app comes from
+Google Play and also updates itself between Play releases. You press something only when a notice asks you to.
 
-That comparison matters.
+## What does the notice mean? {#what-does-the-notice-mean}
 
-## What happens after a normal release notice?
+When we publish a release you should have, a bar says **"Trizlink 2.20.0 is out. You'll need it the next time you open
+Trizlink."** with the version that is out.
 
-The notice tells you a newer version is available. You can choose the notice's update action now or close it
-and continue this run. Choosing the action opens the update block already in its updating state. Closing the
-notice leaves the release pending: start Trizlink again while still on the older version, and the block
-appears with the reason the release publisher supplied.
+- **Update now** gets it straight away.
+- **Later** closes the bar, and you carry on with what you were doing. The next time you open Trizlink, it asks you to
+  update before you go on.
 
-The notice comes first. The block holds until your running version reaches the published version;
-then the stored notice clears.
+Finish what you are typing first. Updating reloads the page.
 
-## What happens with an urgent release?
+## What if it blocks the page? {#what-if-it-blocks-the-page}
 
-An urgent release blocks an older running version as soon as the client finds it. The block shows the
-published reason and gives you one **Update** action. There is no later choice on that screen: the release
-publisher has marked the older version for immediate replacement, and the block stays until your running
-version reaches the published one.
+Then the version you have cannot be used any more, either because the release is urgent or because you chose *Later*
+last time. The screen says **"This version of Trizlink needs an update"**, gives our reason in a sentence, and has one
+button, **Update**.
 
-The reason should tell you why. It comes from the release record, so the block does not invent an explanation
-for the interruption.
+Your links are not affected. They work whatever version you have, and whether you update or not.
 
-## How does Update work on the web?
+## What does Update do on the web? {#what-does-update-do-on-the-web}
 
-**Update** checks the service worker for a new build. If a worker is waiting or installing, Trizlink asks it
-to take over and reloads when control changes. If control does not change, a fallback reload runs after
-8 seconds. If no worker is ready, the page reloads directly.
+It fetches the new version and reloads the page. If that does not work, you see **"The update didn't finish. Reload to
+try again."** Press **Reload**.
 
-If the attempt throws, the block says “The update didn’t finish. Reload to try again.” Press **Reload** to
-try again.
+## What does Update do on Android? {#what-does-update-do-on-android}
 
-A failed release-record read does not create a new block. A normal release already announced on this device
-can still block from a later start until the stored version is reached.
+If the release needs a new app from Google Play, Google Play's own update screen opens, and Trizlink starts again when
+it is done. If it does not, Trizlink downloads the change by itself and starts again with it.
 
-**Update the app** when the notice or block offers the action. If you're a superadmin publishing releases,
-see [release management](./release-management.md).
+If neither works, you see **"The update didn't finish. You can get it from the store instead."** Press **Open the
+store** and update there.
+
+## What if the app says it could not update itself? {#what-if-the-app-says-it-could-not-update-itself}
+
+A phone can miss updates for a long time, for example when Google Play is switched off. The app can then say **"Trizlink
+couldn't update itself on this phone, so this version is missing recent fixes. Get the current one from Google Play."**
+You can still use it.
+
+If the version is too old to be safe, the notice says how many more times it will open, and after that it asks for the
+update first. **Update now** opens Google Play. If Google Play does not open, open it yourself and search for Trizlink.
+
+## When does Trizlink look for a new version? {#when-does-trizlink-look-for-a-new-version}
+
+When you open it, when you come back to it after doing something else, and when your connection returns. While you are
+signed in, a new release also reaches you the moment it is published.
+
+If Trizlink cannot reach the release list, nothing blocks you because of it.
+
+## Which version do I have? {#which-version-do-i-have}
+
+The Android app shows its version at the foot of the public pages, such as the home page. On the web you always have the
+newest one after a reload.
+
+If you publish the releases yourself, see [release management](./release-management.md). What changed in each version is
+in the [changelog](../about/changelog.md).

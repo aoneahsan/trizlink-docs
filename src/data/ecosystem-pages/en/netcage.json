@@ -1,8 +1,8 @@
 {
   "line": "For the one app that eats your data plan: a rule holds that app to Wi-Fi and leaves the others be.",
-  "title": "NetCage: the link for someone whose app burns through mobile data",
-  "description": "Cut one Android app off mobile data, Wi-Fi or both, on a schedule you pick, without NetCage reading what the app sends. Who to send it to.",
-  "updated": "2026-12-22",
+  "title": "NetCage: for an app that burns mobile data",
+  "description": "Cut one Android app off mobile data, Wi-Fi or both, on a schedule you pick, without NetCage reading what the app sends. Who to send the link to.",
+  "updated": "2026-12-23",
   "intro": "NetCage suits someone with one Android app that uses data it should not. They choose whether the block applies to mobile data, to Wi-Fi or to both, so that app can wait for Wi-Fi while the rest of the phone carries on.",
   "sections": [
     {

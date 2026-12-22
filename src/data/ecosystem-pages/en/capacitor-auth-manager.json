@@ -1,8 +1,8 @@
 {
   "line": "For a Capacitor developer who only kept Firebase for the Google button: one call now covers all three platforms.",
-  "title": "Capacitor Auth Manager: signing in with Google, minus Firebase",
+  "title": "Capacitor Auth Manager: sign-in, no Firebase",
   "description": "A Capacitor plugin with one Google sign-in call for the browser, Android and iOS, and no Firebase in the app. In version 4.x, Google is its only provider.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": "Send Capacitor Auth Manager to a developer whose Capacitor app needs a Google sign-in button but no Firebase. A single call covers the browser, Android and iOS, and Firebase never has to be added to the project to make it work.",
   "sections": [
     {

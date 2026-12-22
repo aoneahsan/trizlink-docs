@@ -6,9 +6,10 @@ sidebar_position: 2
 keywords: [bio page, link in bio page, landing page builder, page blocks, bio templates, custom slug, published pages]
 ---
 
-A bio page is one public address holding every link you would otherwise have to choose between — the single
-URL you put in a social profile that only allows one. You build it from blocks, publish it to a slug at
-`trizlink.com/<slug>`, and it records its own views the same way a short link records its clicks.
+A bio page is one public address that holds every link you would otherwise have to choose between: the single
+address a social profile gives you room for. You build it from blocks and publish it at
+`trizlink.com/<name>`. It counts its own views, and the presses on each button, the way a short link counts its
+clicks.
 
 ## On this page
 
@@ -21,95 +22,114 @@ URL you put in a social profile that only allows one. You build it from blocks, 
 
 ## Layouts, not colour schemes {#layouts}
 
-There are three: **Minimal**, **Portfolio** and **Spotlight**. Each is a different arrangement of the page,
-not a different palette — colour comes from whichever theme the visitor is already in, so a page still looks
-like itself in light mode and in dark.
+There are three, and each arranges the page differently:
 
-The page's own header — display name, tagline, location — belongs to the page rather than to a block, so it
-survives deleting every block on it.
+- **Minimal** is centred, with generous space and full-width buttons.
+- **Portfolio** is left-aligned, with a wider column and boxed blocks. It reads well with images.
+- **Spotlight** puts a tinted band behind the header and uses high-contrast buttons.
+
+Colour comes from the theme the visitor is already in, so a page looks right in light mode and in dark. You
+can try a layout from the preview and change it whenever you like. No block is lost.
+
+The header belongs to the page and not to a block, so it survives deleting every block on it. It holds the
+display name, the tagline, a location, and a verified mark you can switch on. The mark is decoration: Trizlink
+does not verify anybody.
+
+Stuck on the tagline? **Suggest three** writes three lines of at most 160 characters from the name you typed,
+and uses one of your [AI requests](./ai-features-byok.md). You can also
+[say it out loud](./ai-levels-and-voice.md).
 
 ## The fifteen blocks {#blocks}
 
 | Group | Blocks |
 |---|---|
-| Essentials | Link, Heading, Text, Image, Divider |
-| Media | Video, Spotify, YouTube |
-| Social | Social links, X feed, Instagram feed |
-| Capture | Contact form, Email collection |
-| Other | Countdown, Custom HTML |
+| Essentials | Link button, Heading, Text, Divider, Social row |
+| Media | Image, Video, Spotify, YouTube |
+| Collect | Contact form, Email capture |
+| Attention | Countdown |
+| Feeds | X feed, Instagram feed |
+| Advanced | Custom HTML |
 
-Each block has its own property panel. A link block, for example, carries a title, a subtitle, a URL, an
-icon, corner radius, a shadow toggle, a hover style, whether it opens in a new tab and whether its clicks are
-counted. A countdown carries a target date, a display format and — because this is the question that actually
-bites — whose timezone it counts in: the visitor's, yours, or UTC.
+**The two Collect blocks are built and switched off.** You can place them on a page, and a visitor then reads
+*"This form isn't taking submissions yet."* No message and no address is collected.
 
-Blocks are rows in the database rather than a blob on the page, so one can be reordered, disabled or counted
-without rewriting everything around it.
+Each block has its own settings. A few that people ask about:
+
+- **Link button:** the text, a second line, the destination, an emoji, a corner radius, a shadow, a hover
+  effect, whether it opens in a new tab and whether its clicks are counted.
+- **Countdown:** whose time it counts in. That is the visitor's, yours or UTC.
+- **Image:** needs alt text before the page can go live, because a screen reader reads it instead of the
+  picture.
+- **Custom HTML:** always runs in a closed frame that cannot reach the rest of the page. Scripts inside it are
+  off until you allow them.
+
+Drag a block to move it, or use the arrows beside it. A block can be hidden without being deleted, and it can
+be duplicated.
 
 ## Drafts, publishing and the address {#publishing}
 
-A page is a draft until you publish it. Drafts are not public and do not count against your plan's page
-allowance, so you can build several and publish the one that works.
+A page is a draft until you publish it. A draft's address answers nobody, and drafts do not count against your
+plan, so you can build several and publish the one that works.
 
-The published address is `trizlink.com/<slug>`. That slug shares a single address space with short codes and
-with public usernames, resolved in a fixed order: static pages first, then `/l/<code>`, then `/u/<username>`,
-then your slug. The guard runs in both directions — a slug cannot take a name a live short link already
-holds, and a short code cannot take a slug's. Without it a bio page could permanently shadow somebody's link,
-which is a 200 showing the wrong page, and that is worse than an error.
+**Publish** reads the page first and names what is missing: a display name, a button with no destination, an
+image with no alt text, a countdown with no date, a feed with no handle, or a page where every block is hidden.
 
-Duplicating a page copies it as a draft with all its blocks. If every address derived from the name is
-already taken, the copy is refused and says so rather than inventing a slug you did not choose.
+**Preview** shows the page at desktop, tablet and phone width. The address is there to copy, with a QR code of
+it below.
+
+The address is lower-case letters, numbers and hyphens, two characters or more. Leave it blank and Trizlink
+builds one from the page's name. Bio pages and short links share one set of addresses, so a name can be one or
+the other, and a name already in use is refused.
+
+Changing the address stops the old one at once, for everybody who has it. Settle it before you print it.
+
+Duplicating a page makes a draft with all its blocks. If every address built from the name is taken, the copy
+is refused and asks you to rename the page first.
 
 ## Who can read it {#privacy}
 
-A stranger reaching your page has no account and is not going to make one to see a list of links, so the page
-is served without the app shell and without a sign-in gate. It also carries **no theme control** — the page
-belongs to whoever made it, and putting Trizlink's appearance panel on somebody else's page would be our
-furniture in their room. It still honours whatever appearance the visitor's own system and stored preferences
-set.
+Anybody with the address, without an account. The page has no sign-in and none of the app around it. At the
+foot it carries one line that leads to Trizlink and a way to report the page. It has no appearance panel,
+because the page is yours: it follows the light or dark setting of whoever is reading.
 
-Public reads go through a single server-side function. No anonymous database policy exists on any bio table,
-which is what stops a password gate from being walked around by reading the blocks directly, and what stops a
-view count from being forged by a browser.
+You can put a **password** on it. The visitor is asked for it before the page shows anything. Only a hash of the
+password is stored, and it is checked on the server.
 
-You can put a **password** on a page. As with short links, only a hash is stored, no client role can read it,
-and it is compared on the server.
-
-View counts work like click counts: an append-only row per view, with the totals on the page maintained by a
-database trigger rather than by any caller.
+Views are counted one row at a time and added up by the database, so a browser cannot raise them. In the
+editor, each button shows its clicks for the last 14 days.
 
 ### One limit worth knowing before you rely on it
 
-A bio page is **not prerendered**. The 24 fixed marketing and legal pages are rendered to static HTML at build
-time, but a bio page is your data and does not exist when the build runs. It sets its title and description in
-the browser instead. That serves a person, and a crawler that runs JavaScript — and not one that does not. If
-being indexed by every crawler matters to you, do not depend on the bio page alone for it.
+A bio page is put together in the visitor's browser, and so are its title and description. That works for a
+person, and for a crawler that runs scripts. A crawler or a chat app that doesn't will not see them.
+
+If the preview in a chat matters to you, share a short link that leads to the page and give that link its own
+[social card](./short-links.md#social-card).
 
 ## Limits {#limits}
 
-- Published pages: **30** on Free, **100** on Pro, **500** on Team. Drafts are unlimited.
-- Bio pages use the same workspace roles as links. There is no separate bio permission, deliberately: a bio
-  page is workspace content governed by the same three verbs as everything else.
-- Bio pages are always on `trizlink.com`. A custom domain can be pointed at one in its settings, but
-  [custom domains do not serve traffic yet](./custom-domains.md#not-live).
-- Blocks that embed a third party — Spotify, YouTube, a social feed — depend on that service being reachable
-  from the visitor's network. Trizlink cannot make a blocked embed appear.
+- Published pages: **30** on Free, **100** on Pro, **500** on Team, counted across every workspace you own.
+  Drafts are unlimited.
+- Bio pages follow the same roles as links: owners, admins and members can create and edit them, and only
+  owners and admins can delete them.
+- Bio pages are always on `trizlink.com`.
+  [Serving from your own domain is not switched on](./custom-domains.md#not-live).
+- Blocks that show another service, such as Spotify, YouTube or a social feed, need that service to be
+  reachable from the visitor's network. Trizlink cannot make a blocked embed appear.
 
 ## FAQ {#faq}
 
 ### What is the difference between a bio page and a short link?
 
-A short link is one address resolving to one destination. A bio page is one address showing a page of many
-destinations. They share an address space, so a name can be one or the other, never both.
+A short link is one address leading to one destination. A bio page is one address showing many of them.
 
 ### How many templates are there?
 
-Three: Minimal, Portfolio and Spotlight. They are layouts; colour follows the visitor's theme.
+Three: Minimal, Portfolio and Spotlight. They are layouts; the colour follows the visitor's theme.
 
-### Can I change my slug after publishing?
+### Can I change the address after publishing?
 
-Yes, from the page's settings. The old address stops working immediately, so change it before you print it
-rather than after.
+Yes, on the **Page** tab of the editor. The old address stops working at once.
 
 ### Do drafts count against my plan?
 
@@ -117,17 +137,21 @@ No. The allowance counts published pages only.
 
 ### Can I password-protect a bio page?
 
-Yes. The visitor is asked before any block is sent, because the whole page is assembled server-side.
+Yes. The visitor is asked for it before anything on the page is shown.
+
+### Can I collect email addresses or messages on it?
+
+No. Both forms are built and switched off, and a visitor who finds one is told so.
 
 ### Does a bio page show up in search results?
 
-Possibly, and less reliably than a normal page. It is rendered in the browser rather than at build time, so
-crawlers that do not run JavaScript see very little. Treat search traffic as a bonus, not the plan.
+It can, less reliably than an ordinary page. A crawler that doesn't run scripts sees very little of it. Treat
+search traffic as a bonus and not as the plan.
 
-### Can I see which block a visitor pressed?
+### Can I see which button a visitor pressed?
 
-A link block carries a **Count clicks on this button** switch. Turning it off means that button is missing
-from the page report; nothing else about the button changes.
+Yes. The editor shows each button's clicks for the last 14 days. Turn off **Count clicks on this button** and
+that button is left out of the count; nothing else about it changes.
 
 ## Related
 

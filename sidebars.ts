@@ -1,7 +1,7 @@
 import type { SidebarsConfig } from '@docusaurus/plugin-content-docs';
 
 /**
- * Sidebar layout for the TrizLink documentation site.
+ * Sidebar layout for the Trizlink documentation site.
  * Every entry maps to a real .md file under docs/.
  */
 const sidebars: SidebarsConfig = {
@@ -14,6 +14,8 @@ const sidebars: SidebarsConfig = {
       items: [
         'getting-started/create-account',
         'getting-started/quick-start',
+        'getting-started/the-dashboard',
+        'getting-started/install-trizlink',
       ],
     },
     {
@@ -28,11 +30,14 @@ const sidebars: SidebarsConfig = {
           'Every part of Trizlink has its own page: short links, bio pages, QR codes, click analytics, workspaces and AI. Each one also says what that part leaves out.',
       },
       items: [
-        'features/phone-app-view',
         'features/short-links',
         'features/link-in-bio',
         'features/qr-codes',
         'features/analytics',
+        'features/traffic-alerts',
+        'features/funnels-and-attribution',
+        'features/reports',
+        'features/custom-dashboards',
         'features/custom-domains',
         'features/link-organization',
         'features/tracking-and-utm',
@@ -46,10 +51,28 @@ const sidebars: SidebarsConfig = {
         'features/browser-extension',
         'features/theme-customizer',
         'features/sharing',
+        'features/referrals',
+        'features/phone-app-view',
+        'features/page-tours-and-walkthrough',
         'features/app-updates',
         'features/release-management',
-        'features/page-tours-and-walkthrough',
-        'features/referrals',
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Your Account',
+      collapsed: true,
+      link: {
+        type: 'generated-index',
+        slug: '/account',
+        title: 'Your Trizlink account and plan',
+        description:
+          'What belongs to you and not to a workspace: your settings, your plan and how to pay for it, your public profile, and how to export or delete your account.',
+      },
+      items: [
+        'account/settings',
+        'account/plans-and-payment',
+        'account/public-profile-and-achievements',
       ],
     },
     {

@@ -1,158 +1,124 @@
 ---
 title: Social publishing
-description: "Write one post, preview it for each network and queue it per account. Trizlink's publishing is built and switched off, and this page explains the reason."
+description: "Write one post, see how it looks on seven networks and keep it as a draft. Sending posts is built and switched off in Trizlink, and this page says why."
 sidebar_position: 9
-keywords: [social publishing, schedule posts, social composer, connected accounts, post queue, platform limits]
+keywords: [social publishing, schedule posts, social composer, connected accounts, post preview, platform limits]
 ---
 
-Social publishing is where you write one post, see how it will look on each network, and queue it against the
-accounts you have connected. The composer, the per-platform previews, the calendar and the per-account queue
-are all built.
+Trizlink has a composer for social posts. You write the text once, see what seven networks would make of it, and keep
+it as a draft.
 
-**Nothing publishes today.** Read the next section before planning around this.
+**Nothing is sent to a network today.** Sending is built and switched off, and no account can be connected. Read
+the next section before you plan around it.
 
 ## On this page
 
-- [What is not live yet](#not-live)
-- [Which platforms exist](#platforms)
-- [The composer](#composer)
-- [The queue](#queue)
-- [How your tokens are held](#tokens)
+- [What is switched off, and why](#not-live)
+- [What you can do today](#composer)
+- [The seven networks](#platforms)
+- [When your links get opened](#timing)
+- [How sending will work](#queue)
 - [Limits](#limits)
 - [FAQ](#faq)
 
-## What is not live yet {#not-live}
+## What is switched off, and why {#not-live}
 
-Publishing is behind a platform switch, and that switch is **off**. It cannot be turned on until the outstanding
-developer applications exist with the networks themselves — a product cannot post to somebody's account without
-being a registered application there.
+To post as you, Trizlink has to be a registered application at each network, and the network reviews that first. Those
+registrations are not finished. Until they are:
 
-Two consequences worth stating plainly:
+- **No account can be connected.** Every **Connect** button says so and goes no further.
+- **No post can be queued**, because a queued post needs an account to go to.
+- **Nothing is sent**, and nothing on the page claims it was.
 
-- With no application, no access token can exist, so every queued item stays pending and the interface says
-  exactly that rather than pretending to send.
-- **The switch fails closed on purpose**, and it is the only switch in the product that does. The others
-  default to on, because a failed settings read should not take the platform down. This one defaults to off,
-  because a wrong post published under somebody else's name is the one failure here that cannot be undone.
+It is off for everybody, on every plan. When it is switched on, sending belongs to Pro and Team. Drafts, previews and
+the calendar are on every plan, Free included.
 
-Everything else on this page describes what is built and what it will do. It is not a description of posts
-going out today.
+## What you can do today {#composer}
 
-## Which platforms exist {#platforms}
+Choose **Social → Composer** in the sidebar.
 
-Seven platforms are modelled. Four can be connected; three never had an integration at all.
+- **Write the post** and watch all seven previews change as you type. Each one shows where that network cuts the text
+  and says when it would refuse it.
+- **Add pictures**: PNG, JPEG, WebP or GIF, up to 10 MB each.
+- **Let AI write a first version.** Say in a sentence what the post is about, and pick *Announce something*, *Turn it
+  into a thread* or *Make it fit X*. It costs one of your [AI requests](./ai-levels-and-voice.md) for the month, and
+  one that fails costs nothing.
+- **Say it.** Press the microphone, talk for up to two minutes, and change the draft that comes back before you use
+  it. That costs one voice request.
+- **Save it as a draft.** Everything you have written is under **Posts**, with a search box.
 
-| Platform | Connectable | Publishes | Text ceiling | Visible before the cut |
-|---|---|---|---|---|
-| X | Yes | **No** | 280 | 280 |
-| Facebook Page | Yes | Yes | 63,206 | 477 |
-| Instagram | Yes | Yes | 2,200 | 125 |
-| LinkedIn | Yes | Yes | 3,000 | 210 |
-| TikTok | No | No | 2,200 | 150 |
-| YouTube | No | No | 5,000 | 157 |
-| Pinterest | No | No | 500 | 50 |
+A draft has no date and no account. Giving one network its own text, a first comment or a thread starts with picking an
+account, so that waits too.
 
-**X connects and reads but will not publish**, and that is a decision rather than a bug. X's free developer
-tier authenticates and reads; posting requires their paid tier, which this product does not take. Connecting
-X is still useful — it is the account identity — but a publish path will refuse it until that changes.
+Until then, copy the text and post it yourself, with a [short link](./short-links.md) in it. The clicks are counted
+whoever does the posting.
 
-**TikTok has no scheduling API at all**, so even as a connectable platform it could never accept a scheduled
-post.
+## The seven networks {#platforms}
 
-The two numbers in that table are different questions. The **text ceiling** is where the platform refuses the
-post. **Visible** is where the feed truncates the caption. The second is the one that changes how you write.
+| Network | Longest text | What readers see first | Needs a picture or video |
+|---|---|---|---|
+| X | 280 | 280 | No |
+| Facebook Page | 63,206 | 477 | No |
+| Instagram | 2,200 | 125 | Yes |
+| LinkedIn | 3,000 | 210 | No |
+| TikTok | 2,200 | 150 | Yes, a video |
+| YouTube | 5,000 | 157 | Yes, a video |
+| Pinterest | 500 | 50 | Yes |
 
-## The composer {#composer}
+The numbers are characters. Past the first one the network refuses the post. Past the second one your reader has to
+press *more*, so that is the one to write for.
 
-One post, seven frames, seven different sets of rules. The preview is not decoration — it is where you find
-out that 300 characters is comfortable on LinkedIn and twenty over on X.
+Facebook Pages, Instagram and LinkedIn are the three Trizlink is built to post to. **X can be connected and not posted
+to**: posting there needs X's paid developer plan, and we do not take it. TikTok, YouTube and Pinterest have a preview
+and nothing behind it.
 
-You write one body and override it per platform where it matters: X takes its own text, Instagram takes a
-first comment, LinkedIn takes an article URL rendered as a card. Media is checked against each platform's own
-count, size and format rules before anything is queued.
+## When your links get opened {#timing}
 
-A draft can be written with AI. That costs one of your monthly allowance, and the remaining count is shown
-beside the button rather than discovered by running out. See [AI assistance](./ai-features-byok.md).
+**Calendar & timing** has a part that works today. It adds up the clicks on your short links by hour and by weekday, in
+your time zone, and shows when people open them. They are clicks on links and not likes or comments, which makes them
+the closest honest guide to when your audience is awake. With only a few clicks it says so and shows nothing.
 
-## The queue {#queue}
+## How sending will work {#queue}
 
-A post to three accounts is **three outcomes**, not one. Each account gets its own row with its own state,
-attempts and error, because a single badge over three results is wrong in one direction or the other.
+This is built and waiting:
 
-| State | Meaning |
-|---|---|
-| `pending` | Waiting for its moment |
-| `processing` | Being sent |
-| `completed` | The platform accepted it, and returned a permalink |
-| `failed` | It did not go, with the reason |
-
-Two states you will see on the page are **derived and never stored**: an item is *blocked* when the account it
-targets cannot publish, and *overdue* when its moment has passed. Storing either is how a row reads "blocked"
-for a week after the account was reconnected — there is always a writer for the failure and rarely one for the
-recovery.
-
-The sweep that sends queued items claims each one exactly once. Double-posting is the other failure a person
-cannot undo.
-
-## How your tokens are held {#tokens}
-
-An access token is not "your data that you should be able to read back" — it is **a capability to act as you
-on somebody else's platform**. So tokens live in their own table with **no client path at all**: no grant for
-any signed-in role, no policy, nothing. Even a grant added by accident later would still be refused.
-
-What the interface legitimately needs is the expiry and the scopes, and neither of those is the credential.
-Those live on the account row, which you can read. Expiry warnings start **14 days** out, because warning
-early is the entire point of the state existing.
+- A post to three accounts is three rows, each with its own result, because one of them can fail while two go out.
+- Each row is tried three times at most. Then it stops and says why.
+- You can move a queued post to another day on the calendar. One that has gone out stays where it is.
+- The permission a network gives us never reaches a browser, yours included. The page shows what it allows and when it
+  runs out.
 
 ## Limits {#limits}
 
-- **Plan-gated to Pro and Team**, enforced server-side. Free has no social publishing.
-- Connecting an account is a settings-level permission; writing a post rides the same capability as editing
-  links. There is no separate publishing role.
-- Per-platform rate ceilings apply on top of everything else, and they are the platforms' numbers, not ours.
-- No analytics come back from the platforms. Trizlink records that a post was accepted and its permalink; how
-  it performed is on the platform. To measure clicks, put a
-  [short link](./short-links.md) in the post.
+- Owners, admins and members can write posts. Connecting an account is for owners and admins.
+- A post is plain text. No network keeps bold or italics.
+- TikTok takes no scheduled posts from any tool, so a post for it always goes out by hand.
 
 ## FAQ {#faq}
 
-### Can I schedule posts right now?
+### Can I schedule a post right now?
 
-You can compose, preview and queue. Nothing is sent, because publishing is switched off until the developer
-applications exist.
+No. A scheduled post needs a connected account, and none can be connected today. You can write it and keep the draft.
 
-### Which networks will post when it is live?
+### Which networks will Trizlink post to?
 
-Facebook Page, Instagram and LinkedIn. X can be connected but will not publish on the free developer tier the
-product uses.
+Facebook Pages, Instagram and LinkedIn. X can be connected, and posting there stays off.
 
 ### Is Threads supported?
 
-No. The seven platforms are X, Facebook Page, Instagram, LinkedIn, TikTok, YouTube and Pinterest, and only the
-first four can be connected.
+No. The seven are X, Facebook Page, Instagram, LinkedIn, TikTok, YouTube and Pinterest.
 
-### Why is the switch off by default rather than on?
+### Do I need a paid plan for drafts?
 
-Because every other switch in the product fails open and this one must not. A settings read that hiccups
-should never cause a post under somebody's name.
+No. Drafts and previews are on every plan. An AI draft uses one of your plan's AI requests.
 
-### Can Trizlink read my social account?
+### How do I measure a post I publish myself?
 
-It holds the connection's token and its scopes. The token is never readable by any browser, including yours,
-and the product does not pull your existing posts or your followers.
-
-### What happens when a token expires?
-
-The connection shows as expiring 14 days ahead and then expired. Queued items targeting it are shown as
-blocked rather than failing silently, and reconnecting clears it.
-
-### Does this cost anything?
-
-It is part of Pro and Team. There is no separate charge, and no charge from us for a post.
+Put a short link in it, one for each network. The [analytics page](./analytics.md) then tells them apart.
 
 ## Related
 
 - [Short links](./short-links.md)
-- [AI assistance](./ai-features-byok.md)
+- [AI levels and voice](./ai-levels-and-voice.md)
 - [Analytics](./analytics.md)
-- [Sharing](./sharing.md)
+- [Tracking and UTM](./tracking-and-utm.md)

@@ -3,7 +3,7 @@ title: AI levels and voice
 description: "Every Trizlink plan has one of three AI levels, Spark, Pulse or Surge, with a monthly allowance for AI and for voice. Your own AI key lifts both of them."
 sidebar_position: 11.5
 last_update:
-  date: 2026-10-22
+  date: 2026-12-23
 keywords: [spark pulse surge, ai level, ai requests, voice requests, own ai key, voice recording, recording retention]
 ---
 
@@ -16,76 +16,85 @@ import Head from '@docusaurus/Head';
       '@type': 'TechArticle',
       headline: 'AI levels and voice',
       description:
-        'Every Trizlink plan includes AI at one of three levels, Spark, Pulse or Surge, with monthly AI and voice allowances. Your own Anthropic or OpenAI key lifts both.',
-      url: 'https://docs.trizlink.com/features/ai-levels-and-voice',
+        'Every Trizlink plan has one of three AI levels, Spark, Pulse or Surge, with a monthly allowance for AI and for voice. Your own AI key lifts both of them.',
+      url: 'https://docs.trizlink.com/features/ai-levels-and-voice/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-10-22',
+      dateModified: '2026-12-23',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>
 </Head>
 
-Every Trizlink plan includes AI at one of three levels. It drafts a post, suggests a bio tagline, reads the
-numbers on your analytics page, and turns up to 2 minutes of speech into a proposal you check before anything is
-written. It runs on our credit, inside monthly allowances your plan sets. Your own Anthropic or OpenAI key lifts
-those allowances on every plan.
+Your plan decides how hard the AI in Trizlink thinks and how often you can ask it. How hard it thinks is a **level**. How
+often is a monthly **allowance**, with a second one for things you say instead of type. What the AI does, and how to use
+your own key, is on [AI features](./ai-features-byok.md).
 
-## What are Spark, Pulse and Surge?
+## What are Spark, Pulse and Surge? {#what-are-spark-pulse-and-surge}
 
-Spark, Pulse and Surge are Trizlink's three AI levels: Spark is quick and light, Pulse has sharper reasoning, and
-Surge does the deepest thinking. Free runs at Spark. Team runs at Surge. Pro runs at Pulse and moves up to Surge
-once you have paid for it 3 months in a row. You see a level, never a model.
+They are the three levels:
 
-A level is the most you get. When our credit runs low, a request can run a level lower for a while; the
-level badge says so, and your level comes back by itself.
+- **Spark** is quick and light. Free runs at Spark.
+- **Pulse** reasons more sharply. Pro runs at Pulse.
+- **Surge** thinks deepest. Team runs at Surge, and so does Pro once you have paid for it three months in a row.
 
-## Does my plan limit AI?
+A small badge beside each AI button shows your level. It is the most you get. When our credit runs low, requests can run at a
+lower level for a while. The badge says so, and your own level comes back by itself.
 
-Yes. Every plan has two monthly allowances: AI requests for drafts, taglines and insights, and voice requests
-for recordings.
+## Does my plan limit AI? {#does-my-plan-limit-ai}
+
+Yes, by the month:
 
 | | Free | Pro | Team |
 |---|---|---|---|
-| AI level | Spark | Pulse · Surge after 3 paid months in a row | Surge |
-| AI requests each month | 50 | 500 | 2,000 |
-| Voice requests each month | 10 | 100 | 150 |
+| AI level | Spark | Pulse, and Surge after three paid months in a row | Surge |
+| AI requests | 50 | 500 | 2,000 |
+| Voice requests | 10 | 100 | 150 |
 
-Without your own key, the count shows before you press. Sometimes our credit cannot pay for a request. The screen then
-says *AI is resting until* a stated time, and nothing is counted while it rests. A paid plan can fall back to
-our paid key and keep going. Free waits.
+Drafts, taglines and readings of your figures are AI requests. Something you say is a voice request. The number you have left
+is shown before you press.
 
-## How do I use my own AI key?
+A key of your own lifts both allowances, on every plan. See [Your own key](./ai-features-byok.md#byok).
 
-Add it from **Settings → AI**. Your own Anthropic or OpenAI key lifts both allowances on every plan; what happens
-to the key, and to the count, is on [AI assistance](./ai-features-byok.md#byok).
+## What does "AI is resting" mean? {#what-does-ai-is-resting-mean}
 
-## How does voice work?
+That our credit cannot pay for a request right now. The line *AI is resting until* names the time it comes back, and nothing
+is counted until then. On Pro and Team, requests can go on with a key that we pay for. On Free you wait, or you use a key of
+your own.
 
-Press the microphone on a post, a bio page or a new link, then say what the post is about, who you are, or where
-the link should go. Pressing Start asks for the microphone. A recording runs up to 2 minutes.
+## How does voice work? {#how-does-voice-work}
 
-You get a proposal: a draft, a tagline with up to 2 text blocks, or a filled-in link form. Nothing is written
-until you confirm it, and a new link is created only when you press **Create link**. Keeping a recording counts
-nothing. Making its proposal counts one voice request. On the web, where the browser can, your words appear as
-you speak.
+You can talk instead of typing in three places:
 
-## How long are recordings kept?
+| Where | Say | What comes back |
+|---|---|---|
+| A post | What it should be about | A draft of the post |
+| A bio page | Who you are and what you do | A tagline and up to two text blocks |
+| A new link | Where it should lead and what to call it, with a label or a folder if you like | The form, filled in |
 
-A recording's audio is deleted within 24 hours. One exception: if the storage service cannot be reached, or does
-not confirm the deletion when the audio is due to go, it is deleted at a later hourly check.
+1. Press the microphone, and then **Start recording**. The first time, your browser or phone asks whether Trizlink may use
+   the microphone.
+2. Talk for up to two minutes, and press **Stop**. In some browsers you see your words while you speak.
+3. Read what Trizlink proposes, and change anything you like.
+4. Confirm it. **Nothing is written before that**, and a link is made only when you press **Create link**.
 
-Its transcripts and the proposal stay until you delete the recording, the workspace it belongs to, or your
-account. Every recording is listed under **Your recordings** in Settings → AI, and your account export includes
-each one's transcripts and proposal. The [privacy policy](https://trizlink.com/privacy-policy) lists what each
-feature sends, and to whom.
+Keeping a recording costs nothing. Making a proposal from it is one voice request. If the proposal does not come back,
+nothing is counted, and you can try again without saying it all once more.
 
-**[Open settings → AI](https://trizlink.com/dashboard/settings?tab=ai)**
+## How long are recordings kept? {#how-long-are-recordings-kept}
+
+**The sound is deleted within 24 hours.** If our storage cannot be reached at that moment, it goes at one of the next hourly
+checks.
+
+What you said as text, and the proposal, stay under **Settings → AI → Your recordings** until you delete them. They also go
+when the workspace or your account is deleted. Only you can see them, and they are part of
+[the copy of your data](../account/settings.md#export).
+
+**[Open Settings → AI](https://trizlink.com/dashboard/settings?tab=ai)**
 
 ## Related
 
-- [AI assistance](./ai-features-byok.md)
-- [Plans and pricing](https://trizlink.com/#pricing)
+- [AI features and your own key](./ai-features-byok.md)
+- [Plans and payment](../account/plans-and-payment.md)
 - [Bio pages](./link-in-bio.md)
-- [Social publishing](./social-media.md)
-- [Changes to our Privacy Policy and Terms, from 22 October 2026](https://trizlink.com/blog/privacy-policy-and-terms-changes-2026-10)
+- [Privacy and data](../about/privacy-and-data.md)

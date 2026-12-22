@@ -11,11 +11,8 @@ keywords:
   - trizlink data reset
 ---
 
-Short answers, each pointing at the page that owns the detail. If you are new, start with the
-[Introduction](../intro.md).
-
-Several answers here are *no*. That is the point of the page — the things Trizlink does not do are the
-things worth knowing before you build a workflow on it.
+Short answers, each with the page that has the rest. Several of them are *no*, and those are worth reading before you plan
+something around Trizlink. If you are new here, start with the [Introduction](../intro.md).
 
 ## On this page
 
@@ -24,7 +21,7 @@ things worth knowing before you build a workflow on it.
 - [Links and bio pages](#links)
 - [Custom domains](#domains)
 - [Organising and teams](#teams)
-- [Analytics and privacy](#analytics)
+- [Figures and privacy](#analytics)
 - [AI, the API and social](#developers)
 - [Things Trizlink does not have](#not-there)
 
@@ -32,196 +29,200 @@ things worth knowing before you build a workflow on it.
 
 ### Is Trizlink free?
 
-There is a Free plan that costs nothing and asks for no card: 1,000 short links, 30 bio pages, 30 members,
-50,000 tracked clicks a month and 90 days of analytics history. **Pro is $9.99 a month and Team is $8.99 per seat a month, from three seats**, and
-annual billing charges ten months for twelve. The full table is in the
-[Introduction](../intro.md#plans).
+There is a Free plan. It costs nothing, needs no card and is not a trial. It has 1,000 short links, 30 published bio pages,
+50,000 tracked clicks a month and 90 days of history. **Pro is $9.99 a month and Team is $8.99 a seat a month, from three
+seats.** [Plans and payment](../account/plans-and-payment.md) has every limit side by side.
 
 ### Can I cancel?
 
-Yes, at any time. Cancelling stops the next renewal, and you keep the plan until the end of the
-period you have already paid for.
+Yes, at any time, under **Your subscription** on the Plans page. Your plan runs to the end of the period you paid for. After
+that you are on Free, and nothing is deleted.
 
 ### How do I sign in?
 
-With Google, and only with Google. There is no email-and-password option, so the password-reset and
-email-verification routes redirect to the sign-in page. See
+With Google, and only with Google. There is no password to choose or forget. See
 [Create your account](../getting-started/create-account.md).
+
+### Can I protect my account with a second step?
+
+Yes, on every plan. After Google, Trizlink asks for a code from an app on your phone. See
+[Two-step sign-in](../developers/two-step-sign-in.md).
 
 ### Can I use Trizlink on my phone?
 
-Yes, in a mobile browser or through the
-[Android app](https://play.google.com/store/apps/details?id=com.trizlink.app).
+Yes. There is an [Android app](https://play.google.com/store/apps/details?id=com.trizlink.app), and on an iPhone you add
+Trizlink to the home screen from Safari. See [Install Trizlink](../getting-started/install-trizlink.md).
 
 ### What is a workspace?
 
-The tenant that owns your links, bio pages, domains and analytics. You can run several — one per client or
-brand — under one account. See [Workspaces and teams](../features/workspaces-and-teams.md).
+The place that holds a set of links, bio pages and figures, and the people who work on them. You can have several, for
+example one for each client. See [Workspaces and teams](../features/workspaces-and-teams.md).
 
 ## My old links stopped working {#the-reset}
 
-### Why do my old short links no longer resolve?
+### Why do my old short links no longer work?
 
-Because Trizlink was rebuilt on a new database, and links, bio pages, analytics history and settings from
-earlier versions did not carry over. Signing in creates a fresh account. This was deliberate, and it is
-covered properly in the [changelog](../about/changelog.md#v2-13-0).
+Because Trizlink was built anew in August 2026, on a new database. Links, bio pages, figures and settings from the versions
+before that did not come along, and signing in makes a new account. The [changelog](../about/changelog.md#v2-13-0) says
+more.
 
 ### Can I get a printed link working again?
 
-Usually, yes. The old codes were not carried over either, so unless somebody else has taken one since, the
-address is free: create the link again and ask for the same code.
+Usually, yes. The old addresses are free unless somebody else has taken one since. Make the link again with the same
+address, and what you printed works.
 
 ## Links and bio pages {#links}
 
 ### What does a short link look like?
 
-`https://trizlink.com/<code>`. The longer `/l/<code>` form also resolves, but it is not the address you are
-handed. See [Short links](../features/short-links.md).
+`trizlink.com/` and a code, such as `trizlink.com/spring`. You choose the code, or you get one of six characters. See
+[Short links](../features/short-links.md).
 
-### Can I change a destination after sharing the link?
+### Can I change where a link leads after I shared it?
 
-Yes, and the short address does not change.
+Yes. The short address stays the same.
 
 ### What happens when a link expires?
 
-Visitors see an expiry page carrying your message. **Expired links are not deleted** — you remove them when
-you want to.
+Whoever follows it reads that it has ended, with a sentence of yours if you wrote one. The link is not deleted, and it works
+again when you move the date.
 
-### Can I password-protect a link?
+### Can I put a password on a link?
 
-Yes, and separately you can require a Trizlink account. They defend against different things: a password
-protects against forwarding, and requiring sign-in protects against anyone with no account at all.
+Yes. You can also let in only people who are signed in to Trizlink. See
+[the two gates](../features/short-links.md#gates).
 
 ### Can I download a link's QR code?
 
-Yes, as a PNG for print or an SVG that scales to any size. The only control is the error-correction level. See
-[QR codes](../features/qr-codes.md#download).
+Yes, as a PNG or as an SVG for any size. See [QR codes](../features/qr-codes.md#download).
 
-### How many bio page templates are there?
+### How many bio page layouts are there?
 
-Three — Minimal, Portfolio and Spotlight — and they are layouts rather than colour schemes. See
+Three: Minimal, Portfolio and Spotlight. The colours follow the visitor's own light or dark setting. See
 [Bio pages](../features/link-in-bio.md).
+
+### Can visitors leave me a message on a bio page?
+
+Not today. The contact form and the email form are built and switched off. See
+[the fifteen blocks](../features/link-in-bio.md#blocks).
 
 ## Custom domains {#domains}
 
 ### Can I use my own domain for short links?
 
-**Not yet.** You can add a domain and verify that you own it today. **Serving traffic on a verified domain is
-not live**, and a verified domain does not answer requests until it is. See
-[Custom domains](../features/custom-domains.md#not-live).
+**No.** You can add a domain and prove that it is yours, and serving links from it is not switched on. Every short link is on
+`trizlink.com`. See [Custom domains](../features/custom-domains.md#not-live).
 
-### Why was my apex domain rejected?
+### Why was my domain refused?
 
-Because the setup requires a `CNAME`, and an apex domain cannot carry one. Use a subdomain such as
-`links.example.com`.
+Most likely because it was a bare domain, such as `example.com`. The setup needs a kind of record that a bare domain cannot
+have. Use a subdomain, such as `links.example.com`.
 
 ## Organising and teams {#teams}
 
 ### Are there folders, or only labels?
 
-Both, and a third thing. A **folder** is exclusive — a link lives in one. A **label** cuts across folders,
-one per link. A **collection** is a shortlist a link can join without moving. See
-[Link organisation](../features/link-organization.md).
+Both. A link can be in one folder and have one label. See [Link organisation](../features/link-organization.md).
 
-### What roles can I give someone?
+### What roles can I give somebody?
 
-Owner, admin, member and viewer. There is no "editor" — the role that creates and edits links is called
-member. Roles are on every plan, including Free.
+Owner, admin, member and viewer, on every plan. A member makes and edits links, and a viewer only looks. See
+[the table of roles](../features/workspaces-and-teams.md#roles).
 
 ### Do I need a paid plan to work with other people?
 
-No. Members, roles and invitations are on Free, up to 30 members. **Teams and the audit log** are what the
-Team plan adds.
+No. On Free, a workspace has room for 30 people besides you. Team adds teams and the audit log.
 
 ### Can I import links from a spreadsheet?
 
 Yes — up to 2 MB and 5,000 rows, in eight recognised columns. The file is parsed in your browser and never
 uploaded, and a bad row is named with its line number rather than quietly repaired.
 
-## Analytics and privacy {#analytics}
+## Figures and privacy {#analytics}
 
-### What can I break clicks down by?
+### What can I see about my clicks?
 
-Country, device, referrer and browser. Operating system is recorded but not currently shown as a breakdown.
-See [Analytics](../features/analytics.md).
+How many there were and when, and the country, the device, the browser and the site they came from. See
+[Analytics](../features/analytics.md).
 
 ### Are the numbers live?
 
-No. They are fetched when you open the page and again when you reload or change the range. There is no
-streaming feed.
+No. They are read when you open the page, and again when you reload it. A [traffic alert](../features/traffic-alerts.md) can
+tell you when something changes while you are not looking.
 
 ### Are click counts exact?
 
-No, and nobody's are. Bots inflate a count, a link preview invents one, a privacy blocker removes one you
-really got. Strong enough to choose a channel; not an audited figure.
+No, and nobody's are. A bot adds a click, and a privacy tool hides one. They are good enough to choose between two channels,
+and not to be audited.
 
 ### Do you store my visitors' IP addresses?
 
-**No.** The address is used to compute the country and a salted hash, then discarded — and the salt is a
-server secret, so the hash cannot be walked back to an address. See
-[Privacy and data](../about/privacy-and-data.md#no-ip).
+**No.** The address is used to work out the country and a scrambled value that tells two visitors apart, and then it is gone.
+See [Privacy and data](../about/privacy-and-data.md#no-ip).
 
-### Is anything shared with a third party?
+### Do you sell my links or my figures?
 
-One thing: Microsoft Clarity, which records session interactions with typed input masked and may use them
-for its own purposes. Everything else is a processor. Trizlink does not sell your links or analytics.
+No. [Privacy and data](../about/privacy-and-data.md#third-parties) names the companies that see anything at all, and what
+they see.
 
 ### How do I delete my account?
 
-**Settings → Danger zone.** Deletion is scheduled with a 30-day window you can cancel inside.
+Under **Settings → Danger zone**. It is deleted 30 days later, and you can call it off until then. See
+[Settings](../account/settings.md#delete).
 
 ## AI, the API and social {#developers}
 
 ### Do I need my own AI key?
 
-No. Suggestions run on our key at your plan's monthly allowance — 50 on Free. **Your own key removes that
-limit on every plan, Free included.** See [AI assistance](../features/ai-features-byok.md).
+No. AI runs on our credit, with 50 requests a month on Free. **A key of your own lifts that limit on every plan, Free
+included.** See [AI features](../features/ai-features-byok.md).
 
-### What can the AI actually do?
+### What can the AI do?
 
-Draft a bio tagline, draft a social post, and read the figures already on your analytics page. There is no
-image generation and no hashtag generator.
+It suggests a tagline for a bio page, drafts a post, tells you what stands out in your figures, and turns something you say
+into a post, a tagline or a link. You check all of it before it is used.
 
 ### Is there an API?
 
-Yes, at `https://api.trizlink.com/v1`, on every plan, Free included, with an MCP connection for AI assistants
-beside it. See [Developers](/developers).
+Yes, on every plan, Free included. There are webhooks and calendar feeds as well, and you can connect Claude, ChatGPT and
+other assistants. See [Developers](../developers/index.md).
 
-### I have `links:write`, so why can I not delete a link?
+### I can change links with my access key. Why can I not delete one?
 
-Because deletion needs `links:delete` as well, and only a workspace owner or admin can give it. Delete is a
-separate tick from Change and is never implied by write access.
+Because deleting is a permission of its own. A key that may change links needs `links:delete` as well, and only an owner or
+an admin of the workspace can give it. See [Access keys](../developers/authentication.md#scopes).
 
-### Can I schedule social posts?
+### Can I publish posts to my social accounts?
 
-You can compose, preview and queue them. **Nothing is published yet** — the platform switch is off until the
-outstanding developer applications exist, and it fails closed on purpose, because a wrong post under
-somebody's name cannot be undone. See [Social publishing](../features/social-media.md#not-live).
+**No.** You can write them, see how seven networks would show them, and keep them as drafts. Sending them is built and
+switched off. See [Social publishing](../features/social-media.md#not-live).
 
 ## Things Trizlink does not have {#not-there}
 
 ### Is there a browser extension?
 
-**No.** One was built and never published, and it is **deferred rather than cancelled** — it waits until the
-web and Android surfaces are complete. The [browser extension page](../features/browser-extension.md) explains
-why and gives three faster ways to shorten a link.
+**No.** One was built and never published. It is deferred, and it is not cancelled. The
+[browser extension page](../features/browser-extension.md) has quicker ways to shorten a link.
 
-### Can I share to X or WhatsApp from inside Trizlink?
+### Is there an app for iPhone, Windows or Mac?
 
-No. There is no in-app share panel and no native share sheet — Trizlink does not register as an Android
-share target either. Copy the link and paste it. What you *can* control is the preview people see, on the
-[sharing page](../features/sharing.md).
+No. You can install Trizlink from the browser on all three, and it then has an icon and a window of its own. See
+[Install Trizlink](../getting-started/install-trizlink.md).
+
+### Can I share a short link to X or WhatsApp from inside Trizlink?
+
+No. Copy it and paste it there. You decide what people see in the chat, under
+[Social card](../features/sharing.md) on the link's form.
 
 ### Are the utility tools part of Trizlink?
 
-No. That page is a directory of 48 tools hosted on ZTools, a separate product. Trizlink's own tools suite was
-retired in July 2026. See [Utility tools](../features/utility-tools.md).
+No. That page is a list of 48 tools on ZTools, another product of ours. See [Utility tools](../features/utility-tools.md).
 
-### Does my theme follow me to another device?
+### Do my colours and text size follow me to another device?
 
-No. Appearance settings live in the browser you set them in, not on your account.
+No. They are kept on the device you set them on.
 
-## Still stuck?
+## Something else?
 
-Browse the feature pages from the [Introduction](../intro.md), or use the
-[contact page](https://trizlink.com/contact) on the product site.
+Write to us through the [contact page](https://trizlink.com/contact), or to
+[support@trizlink.com](mailto:support@trizlink.com).

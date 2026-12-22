@@ -1,81 +1,82 @@
 ---
 title: Link organisation
-description: "Folders, labels and collections do three different jobs in Trizlink. When to use each one, and how to import up to 5,000 links from a CSV in your browser."
+description: "Folders, labels and collections do three different jobs in Trizlink. When to use each one, and how to bring in up to 5,000 links at a time from a CSV file."
 sidebar_position: 6
 keywords: [link folders, link labels, link collections, csv import, bulk import links, export links csv, filter links]
 ---
 
-Trizlink gives you three ways to keep a workspace's links findable, and they are deliberately different from
-each other rather than three words for the same idea. On top of them sit search, filtering, a CSV importer
-and a CSV export.
+Trizlink keeps a workspace's links findable with folders, labels and collections, which do three different jobs.
+Search, filters, a CSV import and a CSV export work on top.
 
 ## On this page
 
-- [Three structures, three jobs](#structures)
-- [Search and filtering](#search)
+- [Three ways to group links](#structures)
+- [Search and filters](#search)
 - [Importing a CSV](#import)
 - [Exporting a CSV](#export)
 - [Who can organise](#permissions)
 - [Limits](#limits)
 - [FAQ](#faq)
 
-## Three structures, three jobs {#structures}
+## Three ways to group links {#structures}
 
-| | What it is | How many per link |
+All three are under **Labels & folders** in the sidebar.
+
+| | What it is for | How many a link can have |
 |---|---|---|
-| **Folder** | Exclusive. Where a link lives | Exactly one, or none |
-| **Label** | A cross-cut. What a link *is* | One, or none |
-| **Collection** | A shortlist. A set you assembled | As many as you like |
+| **Folder** | Where a link lives | One, or none |
+| **Label** | What a link is | One, or none |
+| **Collection** | A set you put together by hand | None today, see below |
 
-- A **folder** is exclusive: a link lives in exactly one. Use it for the structure that genuinely partitions
-  your work — a client, a campaign, a year.
-- A **label** cuts across folders. Everything that is true of links in several folders is a label. Labels
-  carry one of four tones (accent, success, warning, neutral) so the chips read at a glance, and the database
-  refuses any other value rather than letting one row render unstyled.
-- A **collection** is a shortlist. **Nothing moves to join one**, and a link can be in as many as you like.
-  Deleting a collection deletes nothing but the shortlist.
+- **A folder is the shelf.** Use it for the split that really divides your work: a client, a campaign, a year.
+- **A label cuts across folders.** `newsletter` can be on links in six of them. A label has one of four colours,
+  accent, green, amber or grey, so you can spot it in a long list.
+- **A collection is a shortlist**: a launch, a conference, one newsletter issue. You can make, rename and delete
+  one. **Nothing in Trizlink can put a link into it today**, so use a folder or a label for that.
 
-Removing a folder or a label does **not** remove the links filed under them; they simply become unfiled. That
-is stated in the delete dialogue too, because it is the question everybody has at that moment.
+A label and a collection can carry a short note, so the next person picks the right one. You choose a link's folder
+and label on the link's own form.
 
-Names are capped — 48 characters for a folder or collection, 32 for a label — with an optional note up to 160
-characters on labels and collections.
+Deleting any of the three never deletes a link. The links lose the folder or the label and keep working.
 
-Manage all three at `/dashboard/labels`.
+## Search and filters {#search}
 
-## Search and filtering {#search}
+The **Links** list shows 25 links at a time, or 50 if you prefer. Search looks at the short address, the title and
+the destination. You can narrow the list by status (active, expires soon, paused, click budget spent, expired), by
+label and by folder, and sort it by its columns.
 
-The Links list filters by status, folder and label, and searches across your links. All four live in the URL,
-so a filtered view can be bookmarked or sent to a colleague and lands exactly where you left it.
-
-Lists are paginated rather than loaded whole: 20 rows by default, 50 at most. That is a deliberate ceiling —
-fetching an entire workspace to filter it in the browser is how a product becomes slow for the people who use
-it most.
+Whatever you set is in the page's own address. Bookmark it, or send it to somebody in your workspace, and they see
+the same list.
 
 ## Importing a CSV {#import}
 
-`/dashboard/links/bulk-import` is a five-step wizard, and **only the last step writes**. Every step before it
-is reversible by pressing Back, which is what makes it safe to explore with a real file.
+Choose **Links → Bulk import**. It takes five steps, and only the last one writes anything, so you can try it with a
+real file and go back.
 
 **The file is parsed in your browser and never uploaded.** There is nothing for a server to hold: the rows
 become links through the ordinary create path, under the same permissions and the same plan limit as a link
 you make by hand. An upload endpoint would be a second write path with its own authorisation to get wrong.
 
-Eight columns are recognised, and they are the previous version's own column names so that a file exported
-from the old product still imports:
+Trizlink understands eight columns, and needs only the first:
 
-| Column | Required |
+| Column | What goes in it |
 |---|---|
-| `target_url` | **Yes** |
-| `custom_code` | No |
-| `title` | No |
-| `description` | No |
-| `folder_id` | No |
-| `label_ids` | No |
-| `expires_at` | No |
-| `password` | No |
+| `target_url` | Where the link goes. **Required** |
+| `custom_code` | The end of the short address. Left out, you get six characters |
+| `title` | The name you see in the list |
+| `description` | A line about the link |
+| `folder_id` | The name of a folder you already have |
+| `label_ids` | The name of a label you already have. The first one counts |
+| `expires_at` | The day it stops working, as `YYYY-MM-DD` |
+| `password` | A password for the link |
 
-Ceilings: **2 MB** and **5,000 rows** per file.
+- **Your columns can have other names.** The second step guesses which is which, and you correct it. A column we
+  have no use for is ignored.
+- **The first row has to name the columns.**
+- **A folder or a label that does not exist yet is not made for you.** The link comes in without it, so make them
+  first.
+- **One file holds up to 5,000 rows and 2 MB.** Split a bigger one.
+- **There has to be room on your plan for every row.** If there is not, nothing is imported.
 
 **A refused row is never silently repaired.** The check step names every problem with its line number in the
 file and the value it read, because an importer that guesses produces links nobody asked for, which then have
@@ -84,45 +85,43 @@ does not happen.
 
 ## Exporting a CSV {#export}
 
-The Links list exports whatever your **current filters** match. The file is built on the server, walking the
-same list with the same four filters the table is showing, in pages — so what is on screen and what is in the
-file cannot disagree, and your browser never fetches a whole table to build it.
+**Export**, above the Links list, gives you one file with every link your current filters match, not only the page
+you are looking at. Everybody in the workspace can use it, on every plan.
 
-The columns are the importer's own, in the importer's order, so a file goes back in as it came out.
+It has the import's eight columns first, so the file goes back in as it came out, and then the full short address,
+the total clicks, the day the link was made and its status. The password column is there and always empty: Trizlink
+keeps passwords in a form it cannot read back. One file holds up to 50,000 links.
 
 ## Who can organise {#permissions}
 
-Creating and renaming folders, labels and collections rides `canEditLinks`; removing them rides
-`canDeleteLinks`. Organising is editing the links, not administering the workspace — putting it behind the
-settings permission would leave a contributor unable to make a folder for their own work.
-
-See [Workspaces and teams](./workspaces-and-teams.md).
+Whoever can edit links can make and rename folders, labels and collections: owners, admins and members. Deleting one
+is for owners and admins, like deleting a link. See [what each role can do](./workspaces-and-teams.md#roles).
 
 ## Limits {#limits}
 
-- **One label per link.** Labels are a cross-cut, not a tag cloud; if you need several dimensions, use a
-  folder for one of them and a collection for another.
-- **No nested folders.** One level.
-- Import ceilings are 2 MB and 5,000 rows. Split a larger file.
-- Imported links count against your plan's short-link allowance exactly like any other.
-- There is no bulk edit of destinations from the list. Change them one at a time, or through
-  the [API](./api-access.md).
+- **One label for each link.** If you need to say two things about a link, use a folder for one of them.
+- **No folders inside folders.**
+- **No changing many links at once.** You can select several and delete them. A new destination, folder or label is
+  set link by link, or through [the API](../developers/api.md).
+- An imported link counts towards your plan like any other.
 
 ## FAQ {#faq}
 
 ### What is the difference between a folder and a label?
 
-A folder is where a link lives, and a link has one. A label is what a link is, cutting across folders. If you
-find yourself wanting two folders for one link, you want a label or a collection.
+A folder is where a link lives. A label says what it is, whichever folder it is in. A link has one of each at most.
 
 ### Can a link have several labels?
 
-No. One label per link. A collection is the structure for "belongs to many sets".
+No. One label for each link.
 
 ### If I delete a folder, do I lose its links?
 
-No. They become unfiled. The same is true of a label, and of a collection — deleting a collection deletes the
-shortlist, not the links in it.
+No. They stay, without a folder. The same goes for a label.
+
+### Why is my collection empty?
+
+Because nothing in Trizlink can put a link into one today. Folders and labels do work.
 
 ### Is my CSV uploaded anywhere?
 
@@ -134,18 +133,22 @@ never leaves the machine.
 It is refused and named, with the line number and the value that failed. Nothing is guessed and nothing is
 half-imported.
 
+### Can I import a file from another shortener?
+
+Yes, if it is a CSV with a header row. You match its columns to ours on the second step.
+
 ### Can I import a file exported from the old version of Trizlink?
 
-The columns are the same eight, deliberately, so a file in that shape imports. The links themselves were not
-carried across in the rebuild, so re-importing an export is exactly the intended way back.
+Yes. The column names are the same. The links of the old version were not carried over, so this is the way to bring
+yours back.
 
 ### How big a file can I import?
 
-2 MB and 5,000 rows.
+5,000 rows and 2 MB.
 
 ## Related
 
 - [Short links](./short-links.md)
 - [Workspaces and teams](./workspaces-and-teams.md)
 - [Analytics](./analytics.md)
-- [Public API](./api-access.md)
+- [The Trizlink API](../developers/api.md)

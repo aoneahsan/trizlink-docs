@@ -71,30 +71,16 @@
   --ifm-footer-link-hover-color: #c7d2fe;
 }
 
+/* The theme marks every address with a scheme "(opens in new tab)", a mail address too, and that one opens none. */
+.footer__link-item[href^='mailto:'] svg {
+  display: none;
+}
+
 /* ---------------------------------------------------------------------------
  * Code block polish
  * ------------------------------------------------------------------------- */
 .theme-code-block {
   border-radius: 10px;
-}
-
-/* ---------------------------------------------------------------------------
- * Author callout used on the about-the-author page (no extra component needed)
- * ------------------------------------------------------------------------- */
-.tz-author-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding: 1.25rem 1.5rem;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  border-left: 4px solid var(--ifm-color-primary);
-  border-radius: 12px;
-  background: var(--tz-surface-brand);
-  margin: 1.5rem 0;
-}
-
-.tz-author-card a {
-  font-weight: 600;
 }
 
 /* ---------------------------------------------------------------------------

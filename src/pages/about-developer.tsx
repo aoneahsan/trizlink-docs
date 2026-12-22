@@ -18,6 +18,7 @@ const DATES = [
   { day: '2026-09-04', shown: '4 September 2026', what: 'Every page was written again for the rebuilt Trizlink.' },
   { day: '2026-11-07', shown: '7 November 2026', what: 'The guides for moving from other tools arrived, with prices and the day each was read.' },
   { day: '2026-11-20', shown: '20 November 2026', what: 'The Developers section opened: access keys, webhooks, calendar feeds and AI assistants.' },
+  { day: '2026-12-23', shown: '23 December 2026', what: 'Every page was read against the app again, and nine new ones were added.' },
 ] as const;
 
 const ELSEWHERE = [

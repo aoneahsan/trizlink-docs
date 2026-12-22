@@ -20,7 +20,7 @@ export interface Platform {
 
 export const PLATFORMS: readonly Platform[] = [
   {id: 'web', name: 'Trizlink web app', href: 'https://trizlink.com', title: 'In your browser', text: 'Shorten links, build your link-in-bio page and read the click analytics from any computer.', cta: 'Open Trizlink', primary: true, verified: '2026-11-20'},
-  {id: 'android', name: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.trizlink.app', title: 'On your Android phone', text: 'Make a short link from the share sheet and check how it is doing on the move.', cta: 'Get it on Google Play', verified: '2026-11-20'},
+  {id: 'android', name: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.trizlink.app', title: 'On your Android phone', text: 'Make a short link and check how it is doing on the move.', cta: 'Get it on Google Play', verified: '2026-11-20'},
   {id: 'docs', name: 'Documentation', href: 'https://docs.trizlink.com', title: 'These docs', text: 'Every feature, the plans, and the answers to the questions people ask first.', cta: 'Read the docs', verified: '2026-11-20'},
 ];
 
@@ -29,6 +29,7 @@ export const APPS_PAGE = {
   headTitle: 'Get Trizlink on the web and Android',
   description: 'Where to get Trizlink: the web app in any browser, the Android app on Google Play, and these docs. One Google sign-in opens the same workspace in both apps.',
   lead: 'Your links and their numbers on the web and on your phone, with these guides a tab away.',
+  install: 'How to install Trizlink on a phone or a computer',
 } as const;
 
 /** This site is the docs surface. */

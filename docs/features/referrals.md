@@ -1,128 +1,97 @@
 ---
 title: Referrals
 title_meta: "Invite friends and earn points"
-description: "Invite someone to Trizlink and earn points and a dated badge when they join, plus a month of a paid plan at the threshold. How each step is counted."
+description: "Share your Trizlink referral link: what counts as a referral, the points, badges and month of Pro you earn for it, and why one sometimes does not count."
 sidebar_position: 18
-keywords: [referral programme, invite a friend, referral link, referral rewards, free pro month]
+keywords: [referral programme, invite a friend, referral link, referral rewards, free month of pro]
 ---
 
-A Trizlink referral is somebody who signed up through your link and then verified their email. When that
-happens you earn points and a dated badge, and once you reach the threshold you earn a month of a paid plan.
-
-Every number in that sentence — how many points, which badge, how many referrals make a threshold, how many
-months it grants, which tier, and the yearly cap — is set in the admin panel. The referrals page reads them
-live and states the current rule, so what you see there is always the deal being applied, not a figure copied
-into the page when it was written.
+Share your referral link. When somebody new creates a Trizlink account through it, the referral counts: you get points
+and a badge, and every five of them give you a month of Pro.
 
 ## On this page
 
-- [Where to find it](#where)
+- [Where your link is](#where)
 - [What counts as a referral](#what-counts)
 - [What you earn](#what-you-earn)
-- [The cap, and banked months](#cap-and-banking)
-- [What the page never shows](#never-shows)
+- [When the month is not added](#cap-and-banking)
+- [What nobody sees](#never-shows)
 - [FAQ](#faq)
 
-## Where to find it {#where}
+## Where your link is {#where}
 
-**Dashboard → Referrals**, in the Account group of the sidebar. It is also in the account menu behind your
-avatar, and there is an *Invite a friend* row on the dashboard home.
+Open **Referrals** in the sidebar, under *Account*. The account menu has it too, and so does the **Invite a friend**
+row on your dashboard.
 
-The page gives you one link. It is yours permanently — the code does not rotate, and it is safe to put in a
-bio page, an email signature or a talk slide.
+You get one link, and it is yours for good. Press **Copy link** and put it where you like: in a message, in an email
+signature, on a [bio page](./link-in-bio.md). **Share** sends it straight to a few places, as
+[Share a link](./sharing.md) explains.
 
-To send that link, press **Share** on Referrals: the web dialog offers X, LinkedIn, email and Copy, while
-the Android app opens its system share sheet. See [how referral sharing works](./sharing.md) and how to copy a
-short link separately.
-
-If the programme is switched off, those three entry points disappear and the page tells you nothing is being
-counted. Anything you already earned stays exactly where it is.
+If the programme is switched off, those three ways in disappear and the page says that nothing is being counted. What
+you have earned stays.
 
 ## What counts as a referral {#what-counts}
 
-Two things have to be true, in order:
+Somebody new has to create an account through your link. Everybody signs in with Google, which confirms the address, so
+the referral is normally *Confirmed* as soon as the account exists. In the moment before that it is *Pending*.
 
-1. **Somebody opens your link and creates an account.** That records a *pending* referral.
-2. **Their email address is verified.** That turns it *confirmed*, and only then does anything get awarded.
-
-The second step is what the database watches. Nothing about a referral is triggered by a click, a page view
-or a button — a click is not a person, and a programme that paid out for clicks would be paying for traffic
-rather than for users.
-
-Three things cannot happen, because the database refuses them rather than the form discouraging them:
-
-- **You cannot refer yourself.**
-- **Nobody can be referred twice.** Deleting an account and signing up again does not mint a second reward.
-- **An existing account cannot attach a code.** If you have had your account for more than an hour, opening
-  a referral link does nothing. The programme is for new people.
+- **They have to sign up in the browser where they opened your link.** The link is remembered there and nowhere else.
+  They can take their time over it.
+- **An account that already exists does not count**, even if its owner opens your link.
+- **One account counts once**, for the first link it came through.
+- **You cannot refer yourself**, and a click on its own is not a referral.
 
 ## What you earn {#what-you-earn}
 
-**On every confirmed referral:** points on your progression total, and a *Word of mouth* badge stamped with
-the date.
+| For | You get |
+|---|---|
+| Every confirmed referral | 50 points, and a *Word of mouth* badge with its date |
+| Every fifth one | A month of Pro |
 
-The badge **stacks** — you hold one for each confirmed referral, so three referrals means three badges. That
-is deliberately different from the achievement badges on the Achievements page, which you earn once. Keeping
-them separate is what stops "3 of 8 earned" from becoming a number that cannot be right.
+The Referrals page always shows the rule that applies today.
 
-**At the threshold:** a month of a paid tier. The threshold is counted in confirmed referrals, and it grants
-each time you reach it rather than on every referral after the first.
+- **Points are a score.** Every 500 of them is a level, and they buy nothing.
+- **Badges add up.** Three referrals are three badges. They are kept apart from your
+  [achievements](../account/public-profile-and-achievements.md), which you earn once each.
+- **The month is added at the end.** If you already have Pro until a certain day, it starts after that day.
 
-At launch the rule is 50 points and a badge per confirmed referral, and one month of Pro every five. Check
-the page for the current numbers; that is what it is for.
+Each reward is a line on the page, with its date.
 
-## The cap, and banked months {#cap-and-banking}
+## When the month is not added {#cap-and-banking}
 
-Plan months are capped over a rolling year, so the programme cannot be turned into an indefinite free
-subscription by one very effective month of sharing.
+- **After six months of Pro in twelve months.** You still get the points and the badge.
+- **When you already pay for Pro or Team.** The month is then listed among your rewards as *Plan month, banked*, and your
+  plan stays as it is.
 
-**Over the cap, the points and the badge still land.** Only the plan month stops, and the page says so where
-you would look for it.
+## What nobody sees {#never-shows}
 
-If you are already on the tier the reward grants, or above it, the month is **banked** rather than applied.
-It sits in your rewards list with a note saying it applies when your current plan ends. A reward that
-replaced a plan you paid for with a shorter free one would be a downgrade dressed as a gift.
-
-Where a grant does apply, it **extends** rather than replaces: the new end date is a month past whichever is
-later, today or your current end date.
-
-Every award is a row in your rewards list, and that list cannot be edited — corrections are new rows. It is
-what answers "why am I on a paid plan?" months later.
-
-## What the page never shows {#never-shows}
-
-**Who joined.** You see a count and a state — how many are pending, how many confirmed — and never a name, an
-email address or a row per person. Somebody who accepts an invitation has not agreed to appear on a list.
-
-**The invitee is never told what you earned**, and the mirror of that promise is that they are not itemised
-to you either.
-
-**No mail is sent on your behalf.** There is no "invite your contacts", no address-book upload and no
-reminder that appears to come from you. The page produces a link, and what you do with it is yours.
+- **You do not see who joined.** The page shows how many, and never a name or an address.
+- **They do not see what you earned.**
+- **We write to nobody for you.** Trizlink does not ask for your contacts, and the page produces a link and nothing
+  else.
 
 ## FAQ {#faq}
 
-### Does my referral code expire?
+### Does my referral link expire?
 
-No. One code, permanently, and it does not rotate.
+No. It stays the same for as long as you have your account.
 
-### Does the person I invite have to do anything beyond signing up?
+### Somebody joined and I got nothing. Why?
 
-They have to verify their email address. Until they do, the referral sits as pending.
+They probably had an account already, or signed up in another browser than the one they opened your link in. If the
+programme is switched off, the page says so at the top.
 
-### I referred someone but nothing was awarded.
+### Does my friend get something too?
 
-The likeliest reasons are that their email is not verified yet, that they already had an account, or that the
-account they signed up with had been created more than an hour before they opened your link. The programme
-being switched off also stops counting, and the page says so at the top when it is.
+No. The reward is yours, and they start on the Free plan like everybody else.
 
 ### Can I see who used my link?
 
-No, and that is deliberate. The page shows counts and states only.
+No. You see how many people joined, and that is all.
 
-### Where do I change the points, the threshold or the tier?
+## Related
 
-**Dashboard → Admin → Settings**, in the Values section, alongside the off switch in Platform switches. The
-server reads those values when it awards, so a change applies to the next confirmed referral. The database
-refuses a combination that cannot work — a threshold below one, or a yearly cap lower than the months a
-single threshold grants.
+- [Share a link](./sharing.md)
+- [Public profile and achievements](../account/public-profile-and-achievements.md)
+- [Plans and payment](../account/plans-and-payment.md)
+- [Bio pages](./link-in-bio.md)

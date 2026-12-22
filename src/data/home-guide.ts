@@ -27,8 +27,8 @@ export const SETUP: readonly HomeItem[] = [
   { title: 'Meet My Workspace', to: '/features/workspaces-and-teams', body: 'The database creates My Workspace the moment your account exists. Rename it under Dashboard, then Workspaces. If you work for more than one brand or client, make a workspace for each now, because a link belongs to one workspace and cannot be moved to another later.' },
   { title: 'Invite people with the lowest role that works', to: '/features/workspaces-and-teams', body: 'Owner, admin, member or viewer. A viewer reads links and analytics and changes nothing, and that refusal lives in the database rather than in a hidden button. An invitation is a link; whoever accepts it needs a Google account.' },
   { title: 'Turn on two-step sign-in', to: '/developers/two-step-sign-in', body: 'Settings, then Security. Scan the code with an authenticator app, type the six digits, and keep the ten recovery codes somewhere that is not your phone. Each one signs you in once.' },
-  { title: 'Save a UTM template', to: '/features/tracking-and-utm', body: 'If you run campaigns, save your usual source, medium and campaign tags once. New links pick them up. A tag already written into a destination always wins over the template.' },
-  { title: 'Add the Android app, if you want it', to: PLAY_URL, body: 'It is optional. It creates and checks links, shows the same numbers, and signs you in through your phone\'s own browser rather than a screen the app draws.' },
+  { title: 'Save a UTM template', to: '/features/tracking-and-utm', body: 'If you run campaigns, save your usual source, medium and campaign tags once, and pick the set when you make a link. A tag already written into a destination always wins over the template.' },
+  { title: 'Add the Android app, if you want it', to: PLAY_URL, body: 'It is optional. It creates and checks links, shows the same numbers, and signs you in with a Google account your phone already has.' },
 ];
 
 export const FIRST_TASK_LEDE =
@@ -38,16 +38,16 @@ export const FIRST_TASK: readonly HomeItem[] = [
   { title: 'Paste the destination', to: '/features/short-links', body: 'Dashboard, Links, New link. The form has ten sections and only the first is required, so a destination alone makes a complete link.' },
   { title: 'Choose a code people can type', to: '/features/short-links', body: 'Leave it blank for six characters with 0, O, 1, l and I removed, or write your own. Codes are unique regardless of case, so a code someone reads aloud cannot be confused with a neighbour.' },
   { title: 'Pick the QR error-correction level', to: '/features/qr-codes', body: 'L, M, Q or H. M is the default. H survives more damage on a scuffed poster and makes the code denser. Download a PNG at 1,024 pixels for print, or an SVG for any size.' },
-  { title: 'Decide whether scans count separately', to: '/features/qr-codes', body: 'Switch on Count scans separately and a visit from the printed code is tagged as a scan instead of mixing with every other click on that link.' },
+  { title: 'Decide whether scans count separately', to: '/features/qr-codes', body: 'Switch on Count scans separately before you download the code, and each visit from it is recorded as a scan. Traffic alerts and attribution can tell those from other clicks.' },
   { title: 'Test it from a phone that is not signed in', to: '/features/short-links', body: 'Scan the code and follow it. You should land on the destination, or on the password page first if you set one. An expired link shows its expiry page, which is checked before the password.' },
-  { title: 'Read the row your test wrote', to: '/features/analytics', body: 'Open the link\'s analytics and reload. Your visit shows its country, device, referrer and outcome. Analytics are read when the page opens, so nothing appears until you load it again.' },
+  { title: 'Read the row your test wrote', to: '/features/analytics', body: 'Open the link\'s analytics and reload. Your visit is in the breakdowns by country, device, referrer and browser. Analytics are read when the page opens, so nothing appears until you load it again.' },
 ];
 
 export const CONCEPTS: readonly HomeItem[] = [
   { title: 'Account, workspace, team', to: '/features/workspaces-and-teams', body: 'Your account signs in and holds the plan. Workspaces hold the work: links, bio pages, domains, pixels, webhooks and the click rows behind every report. A team is a named group of members inside one workspace, on the Team plan, and it owns nothing of its own.' },
   { title: 'Short codes and slugs share one set of names', to: '/features/link-in-bio', body: 'trizlink.com/spring26 can be a short link or a bio page, never both. A name held by one is refused to the other, in both directions, because a bio page that quietly shadowed a live link would answer with the wrong page and no error.' },
-  { title: 'Folders, labels and collections', to: '/features/link-organization', body: 'A folder holds a link: one folder per link, one level deep. A label cuts across folders, one per link. A collection is a hand-picked list from anywhere, and deleting it deletes only the list.' },
-  { title: 'Tracked clicks and refused visits', to: '/features/analytics', body: 'A visit that redirects moves the link\'s total. A visit stopped by a password, an expiry, a ceiling, a switched-off link or a sign-in still writes a row with that outcome, so you can see where people get stuck. Past your monthly allowance nothing new is recorded, and every link keeps resolving.' },
+  { title: 'Folders, labels and collections', to: '/features/link-organization', body: 'A folder holds a link: one folder per link, one level deep. A label cuts across folders, one per link. A collection can be made and named, and no link can be put into one today.' },
+  { title: 'Tracked clicks and refused visits', to: '/features/analytics', body: 'A visit that redirects moves the link\'s total. A visit stopped by a password, an expiry, a ceiling, a switched-off link or a sign-in still writes a row with that outcome. Past your monthly allowance nothing new is recorded, and every link keeps resolving.' },
   { title: 'Why a redirect is never cached', to: '/features/short-links', body: 'An ordinary short link answers with a 302 and tells the browser not to store it. You can change a destination at any time, and a stored permanent redirect would keep sending people to the old one.' },
   { title: 'What the browser is not trusted with', to: '/features/workspaces-and-teams', body: 'The roles the interface shows are a copy for drawing buttons. Every write is checked again on the server against the workspace\'s own capability table, and click totals are kept by the database from the click rows, so nobody can set one by hand, you included.' },
   { title: 'AI levels and your own key', to: '/features/ai-levels-and-voice', body: 'Spark, Pulse and Surge are levels, not model names. Each plan has a monthly allowance for AI requests and another for voice. Your own Anthropic or OpenAI key, added under Settings, lifts both on every plan, Free included.' },
@@ -58,7 +58,7 @@ export const APP_MAP: readonly HomeItem[] = [
   { title: 'Bio pages', where: '/dashboard/bio', body: 'Drafts and published pages, each with a preview before you publish.' },
   { title: 'Analytics', where: '/dashboard/analytics', body: 'The overview with its four breakdowns, plus custom dashboards, funnels, reports and traffic alerts.' },
   { title: 'Social', where: '/dashboard/social', body: 'The composer, the queue, the calendar and connected accounts. Publishing is switched off.' },
-  { title: 'Developers', where: '/dashboard/api-keys', body: 'Access keys, the API reference, webhooks, tracking pixels and widgets.' },
+  { title: 'Developers', where: '/dashboard/settings/other-apps', body: 'Access keys, assistants, webhooks and calendar feeds. Tracking pixels, widgets and tools are in the same group of the sidebar.' },
   { title: 'Workspaces', where: '/dashboard/workspaces', body: 'Each workspace\'s settings and members, and its audit log on the Team plan.' },
   { title: 'Settings', where: '/dashboard/settings', body: 'Profile, Public profile, Account, Notifications, Security, Preferences and AI. Your plan and the Danger zone sit beside them.' },
   { title: 'Referrals', where: '/dashboard/referrals', body: 'Your referral link, the points it has earned and any plan months, applied or banked.' },
@@ -68,7 +68,7 @@ export const BUILDING: readonly HomeItem[] = [
   { title: 'An access key and the API', to: '/developers/access-keys', body: 'Make a key inside a workspace and give it Read, Change or Delete. Owners and admins may grant all three; any other member may grant Read only, and the rule is checked again on every call.' },
   { title: 'An AI assistant over MCP', to: '/developers/assistants', body: 'Claude, ChatGPT, Claude Code or Cursor can work with a workspace after you approve the connection on a consent page. It carries the same Read, Change and Delete choices as a key.' },
   { title: 'Webhooks', to: '/developers/webhooks', body: 'Your server is told when something happens. Each delivery is signed under the Standard Webhooks scheme, so a forged one fails verification.' },
-  { title: 'A calendar feed', to: '/developers/calendar-feeds', body: 'Scheduled posts and link expiries, in the calendar app you already use.' },
+  { title: 'A calendar feed', to: '/developers/calendar-feeds', body: 'The days your links expire, in the calendar app you already use.' },
 ];
 
 export const BUILDING_LIMITS =
@@ -84,13 +84,13 @@ export const TROUBLE: readonly HomeItem[] = [
   { title: 'The 91-day range is refused', to: '/features/analytics', body: 'History is a plan entitlement: 90 days on Free, 365 on Pro, 730 on Team. Editing the address does not get round it.' },
   { title: 'A slug or a code is refused', to: '/features/link-in-bio', body: 'Short codes, usernames and bio slugs share one set of names. Pick another, or free the one you want first.' },
   { title: 'Visitors see an expiry page', to: '/features/short-links', body: 'The date passed or the click ceiling was reached. The link still exists; extend it or remove the ceiling.' },
-  { title: 'A queued post did not go out', to: '/features/social-media', body: 'Publishing is built and switched off. A queued post stays pending until the platform applications are registered.' },
+  { title: 'A post did not go out', to: '/features/social-media', body: 'Publishing is built and switched off. A post stays a draft until the platform applications are registered.' },
   { title: 'Your own domain answers nothing', to: '/features/custom-domains', body: 'Adding and verifying a domain works. Serving links from it is not switched on.' },
   { title: 'The bio contact form takes nothing', to: '/features/link-in-bio', body: 'Contact forms and email signups are not taking submissions yet, and they tell visitors so.' },
   { title: 'The audit log is locked', to: '/features/workspaces-and-teams', body: 'It needs the Team plan and a role that may change settings. The message says which of the two is missing.' },
   { title: 'AI says it is resting', to: '/features/ai-levels-and-voice', body: 'Our AI credit ran low for a while, and nothing is counted while it rests. A paid plan falls back to a paid key and carries on; Free waits for the time shown.' },
   { title: 'An import row was refused', to: '/features/link-organization', body: 'The check step names the line and the value it read. Nothing is repaired by guessing, so fix the row in the file and go back a step.' },
-  { title: 'The Android app opened a browser to sign in', to: '/getting-started/create-account', body: 'That is deliberate. You type your Google password into a window Google controls, and a trizlink:// link brings you back to the app.' },
+  { title: 'The Android app asks which Google account to use', to: '/getting-started/create-account', body: 'That is the sign-in. Choose the account you use on the web. A different one opens a Trizlink of its own, with nothing in it.' },
   { title: 'Your server rejects a webhook', to: '/developers/webhooks', body: 'Verify the signature against the raw body exactly as it arrived, and check your server\'s clock: a delivery with an old timestamp fails verification.' },
 ];
 
@@ -106,8 +106,8 @@ export const GLOSSARY: readonly HomeItem[] = [
   { title: 'Slug', body: 'The name in a bio page\'s address, from the same pool of names as short codes.' },
   { title: 'Layout', body: 'Minimal, Portfolio or Spotlight: the arrangement of a bio page, not its colours.' },
   { title: 'Block', body: 'One of fifteen kinds of piece a bio page is built from.' },
-  { title: 'Folder, label, collection', body: 'Where a link lives, the tag that cuts across folders, and a hand-picked list from anywhere.' },
-  { title: 'UTM template', body: 'A saved set of campaign tags new links pick up.' },
+  { title: 'Folder, label, collection', body: 'Where a link lives, the tag that cuts across folders, and a named list that cannot take links today.' },
+  { title: 'UTM template', body: 'A saved set of campaign tags that fills in a link for you.' },
   { title: 'Pixel', body: 'A built-in provider\'s tracking tag, attached per link. A link with one answers with a brief page so the tag can load.' },
   { title: 'Tracked click', body: 'A visit Trizlink records and reports on. Your plan sets how many a month.' },
   { title: 'Outcome', body: 'What happened to a visit: redirected, or stopped by a password, an expiry, a ceiling, a switched-off link or a sign-in.' },
@@ -132,7 +132,7 @@ export const DATA_LEDE =
 
 export const DATA: readonly HomeItem[] = [
   { title: 'Links as a CSV, any time', to: '/features/link-organization', body: 'The Links list exports whatever your current filters match, in the importer\'s own columns, so a file goes back in exactly as it came out. This works on every plan, Free included.' },
-  { title: 'Everything on the account', to: '/about/privacy-and-data', body: 'Settings, then Danger zone, exports everything your account holds, including the transcripts and proposals from voice recordings.' },
+  { title: 'Everything on the account', to: '/about/privacy-and-data', body: 'Settings, then Danger zone, exports what your account holds, including the transcripts and proposals from voice recordings. Visits are not in the file.' },
   { title: 'No visitor IP addresses to hand over', to: '/features/analytics', body: 'A click row keeps a salted hash to tell a returning visitor from a new one, and the salt is a server secret. There is no address column to export, leak or reverse.' },
   { title: 'Deletion is scheduled, with 30 days to change your mind', to: '/getting-started/create-account', body: 'Request it under Danger zone. Nothing is removed during the 30 days, and the page shows what deletion will take, counted from your own data, before you confirm.' },
 ];

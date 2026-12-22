@@ -12,9 +12,10 @@
  *
  * `noreferrer` stays off our own links on purpose: it would make our own analytics count the visit as direct.
  *
- * Markdown links reach this through `src/theme/MDXComponents/A`, and `yarn seo:contract` fails the build on any
- * built anchor whose `rel` disagrees with it, because a bare `www.` address in Markdown becomes a link by itself
- * (2026-12-22: `www.bl.ink` on the BL.INK guide shipped followed).
+ * Markdown links reach this through `src/theme/MDXComponents/A`; the navbar, the footer and "Edit this page" through
+ * their own files under `src/theme/`. `yarn seo:contract` fails the build on any built anchor whose `target` or `rel`
+ * is not the one in the table, because the theme's own link writes `noreferrer` on every off-site address and a bare
+ * `www.` address in Markdown becomes a link by itself (2026-12-22: `www.bl.ink` on the BL.INK guide shipped followed).
  */
 
 /** The docs site's own origin. */
@@ -84,11 +85,15 @@ export function classifyHref(href: string, rel?: string | null): LinkKind {
   return owned ? 'owned' : 'third-party';
 }
 
-/** The `target` and `rel` an anchor to `href` must carry; empty for a link that stays on this site. */
-export function attributesFor(href: string, rel?: string | null): { target?: '_blank'; rel?: string } {
+/**
+ * The `target` and `rel` an anchor to `href` must carry. A link that stays on this site, or opens a mail or phone
+ * app, gets neither: both come back as `undefined`, so that spread last they also take off what the theme's link adds
+ * to every address with a scheme.
+ */
+export function attributesFor(href: string, rel?: string | null): { target: '_blank' | undefined; rel: string | undefined } {
   switch (classifyHref(href, rel)) {
     case 'internal':
-      return {};
+      return { target: undefined, rel: undefined };
     case 'owned':
       return { target: '_blank', rel: 'noopener' };
     case 'third-party':
@@ -96,17 +101,30 @@ export function attributesFor(href: string, rel?: string | null): { target?: '_b
   }
 }
 
+/** The words a `rel` may hold beside the policy's own: `me` on one of his profiles, the paid and user-made kinds of `nofollow`. */
+const ALSO_ALLOWED: Readonly<Record<LinkKind, readonly string[]>> = { internal: [], owned: ['me'], 'third-party': ['ugc', 'sponsored'] };
+
+/** `target="…" rel="…"` as it would stand in the tag, for a message a person can compare. */
+const written = (target: string, rel: string): string =>
+  [target && `target="${target}"`, rel && `rel="${rel}"`].filter(Boolean).join(' ') || 'no target and no rel';
+
 /**
- * What is wrong with one built anchor under the link law, if anything.
+ * What is wrong with one built anchor under the link law, if anything: its `target` and `rel` have to be exactly the
+ * ones `attributesFor` gives. A link on this site may still carry a `rel` that says what it is (`tag`, `next`).
  *
  * @param href - the anchor's `href`
- * @param rel - its `rel` as built
+ * @param target - its `target` as built, empty when it has none
+ * @param rel - its `rel` as built, empty when it has none
  * @returns a short reason, or `null` when the anchor obeys the law
  */
-export function relProblem(href: string, rel: string): string | null {
+export function anchorProblem(href: string, target: string, rel: string): string | null {
   const kind = classifyHref(href, rel);
-  const words = rel.toLowerCase().split(/\s+/);
-  if (kind === 'third-party' && !words.includes('nofollow')) return `${href} is another site's page and is followed`;
-  if (kind === 'owned' && (words.includes('nofollow') || words.includes('ugc') || words.includes('sponsored'))) return `${href} is ours and carries ${rel}`;
-  return null;
+  const want = attributesFor(href, rel);
+  const words = rel.toLowerCase().split(/\s+/).filter((word) => word !== '' && !ALSO_ALLOWED[kind].includes(word));
+  const relIsRight = kind === 'internal'
+    ? !words.some((word) => ['noopener', 'noreferrer', 'nofollow', 'ugc', 'sponsored'].includes(word))
+    : words.sort().join(' ') === (want.rel ?? '').split(' ').sort().join(' ');
+  if (relIsRight && target === (want.target ?? '')) return null;
+  const whose = { internal: 'this site\'s or a mail address', owned: 'ours', 'third-party': 'another site\'s' }[kind];
+  return `${href} is ${whose}: built with ${written(target, rel)}, the link law gives it ${written(want.target ?? '', want.rel ?? '')}`;
 }

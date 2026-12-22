@@ -1,8 +1,8 @@
 {
   "line": "An Android call recorder you download from its site, each release published with a checksum to verify.",
-  "title": "CallVault: the link for an Android user who records their own calls",
+  "title": "CallVault: record your own calls on Android",
   "description": "Record your own calls on Android, then search, annotate and export them. CallVault installs from its own site, and each release has a checksum to check.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": "CallVault suits someone who keeps recordings of their own phone calls and needs to find one again later. It is downloaded from its own site, and a checksum published with each release lets them confirm the file they got is the one that was built.",
   "sections": [
     {

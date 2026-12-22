@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import DocPaginator from '@theme/DocPaginator';
 import Heading from '@theme/Heading';
 import Layout from '@theme/Layout';
 
@@ -39,6 +40,16 @@ function structuredData(product: EcosystemProduct, page: ProductPageData, url: s
     ? { '@context': 'https://schema.org', '@type': 'WebPage', name: page.title, url, about: personRef }
     : { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: product.name, url: product.url, description: page.description, creator: personRef };
   return [crumbs, about];
+}
+
+/**
+ * The products before and after this one, in the order `/ecosystem` lists them, the last leading back to the first: the
+ * row every guide ends with. It also gives each product's page two more pages that link to it.
+ */
+function neighbours(product: EcosystemProduct): Record<'previous' | 'next', { title: string; permalink: string }> {
+  const at = PRODUCTS.indexOf(product);
+  const link = ({ id, name }: EcosystemProduct): { title: string; permalink: string } => ({ title: name, permalink: `/ecosystem/${id}/` });
+  return { previous: link(PRODUCTS.at(at - 1) ?? product), next: link(PRODUCTS[(at + 1) % PRODUCTS.length] ?? product) };
 }
 
 /**
@@ -102,6 +113,7 @@ export default function ProductPage({ page }: { readonly page: ProductPageData }
             ))}
           </ul>
         </div>
+        <DocPaginator className="margin-top--xl" {...neighbours(product)} />
       </main>
     </Layout>
   );

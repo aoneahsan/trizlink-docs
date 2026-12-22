@@ -8,8 +8,10 @@
  * - Every page: one `<title>`, one description, one self-canonical in the slashed form, no `noindex` except
  *   the 404 page and `/search`; every JSON-LD block parses (SA-P24, P29, P30).
  * - Every `sitemap.xml` URL is slashed and exists in the output.
- * - Every link on every page obeys the link law (`src/lib/link-policy.ts`): ours followed, every other site
- *   `nofollow`; and every product and platform link the site lists is one the policy knows as ours.
+ * - Every link on every page, the 404 page and links inside scripts included, carries exactly the `target` and `rel`
+ *   the link law gives it (`src/lib/link-policy.ts`); and every product and platform link the site lists is one the
+ *   policy knows as ours.
+ * - The 404 page claims no address: no canonical, no `og:url`, no `hreflang`, and it stays `noindex`.
  * - Every product from Zaions has its built page under the title its words give, and a line in `llms.txt` under that
  *   title; Trizlink has neither; `/about-developer` names him as his profile record does (`ecosystemProblems`).
  */
@@ -17,7 +19,7 @@ import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-import {classifyHref, relProblem} from '../lib/link-policy.ts';
+import {anchorProblem, classifyHref} from '../lib/link-policy.ts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
 
@@ -40,24 +42,50 @@ function attributes(tag: string): Map<string, string> {
   return found;
 }
 
+const SCRIPT = /<script\b[^>]*>([\s\S]*?)<\/script>/gi;
+
+/** A script's text with the escapes taken off the HTML inside its strings: `\u003ca href=\"…\"` becomes `<a href="…"`. */
+const unescaped = (script: string): string => script.replace(/\\+u003c/gi, '<').replace(/\\+u003e/gi, '>').replace(/\\+(["'/])/g, '$1');
+
 /**
- * Checks every off-site link on one built page against the link law. Script bodies are skipped: an anchor inside
- * a script string is not a link until something injects it.
+ * Checks every link on one built page against the link law, in the markup and in the HTML a script holds in a string:
+ * the theme's "base url" banner kept a followed link to its maker there, on the home page, until 2026-12-23.
  *
  * @param html - the page's HTML
  * @param file - its path relative to the locale's output folder
  * @returns the problems found, empty when every link obeys the law
  */
 export function linkProblems(html: string, file: string): string[] {
-  const problems: string[] = [];
-  for (const [, inside = ''] of html.replace(/<script\b[\s\S]*?<\/script>/gi, '').matchAll(/<a\b([^>]*)>/gi)) {
+  const scripts = [...html.matchAll(SCRIPT)].map(([, body = '']) => unescaped(body)).join('\n');
+  const problemsIn = (text: string, place: string): string[] => [...text.matchAll(/<a\b([^>]*)>/gi)].flatMap(([, inside = '']) => {
     const found = attributes(inside);
-    const href = found.get('href') ?? '';
-    if (!/^https?:\/\//i.test(href)) continue;
-    const problem = relProblem(href, found.get('rel') ?? '');
-    if (problem !== null) problems.push(`${file}: ${problem}`);
+    const href = found.get('href');
+    if (href === undefined) return [];
+    const problem = anchorProblem(href, found.get('target') ?? '', found.get('rel') ?? '');
+    return problem === null ? [] : [`${file}: ${place}${problem}`];
+  });
+  return [...problemsIn(html.replace(SCRIPT, ''), ''), ...problemsIn(scripts, 'in a script: ')];
+}
+
+/**
+ * Checks the page GitHub Pages answers with for an address that does not exist. It is nobody's address, its own
+ * included: a canonical or an `og:url` naming `/404.html` would present it as a page of the site.
+ *
+ * @param html - the built `404.html`
+ * @returns the problems found, empty when it claims nothing and stays out of search
+ */
+export function notFoundProblems(html: string): string[] {
+  const problems: string[] = [];
+  const hrefOf = (tag: string): string => attributes(tag).get('href') ?? attributes(tag).get('content') ?? '';
+  for (const [tag] of html.matchAll(/<(?:link|meta)\b[^>]*>/gi)) {
+    const found = attributes(tag);
+    if (found.get('rel') === 'canonical') problems.push(`has a canonical, ${hrefOf(tag)}`);
+    if (found.get('property') === 'og:url') problems.push(`has an og:url, ${hrefOf(tag)}`);
+    if (found.has('hreflang')) problems.push(`has an hreflang alternate, ${hrefOf(tag)}`);
   }
-  return problems;
+  const robots = [...html.matchAll(/<meta\b[^>]*name=["']?robots["'\s][^>]*>/gi)].map(([tag]) => attributes(tag).get('content') ?? '');
+  if (robots.length !== 1 || !/noindex/i.test(robots[0] ?? '')) problems.push(`robots is "${robots.join('" and "')}", it has to be noindex, once`);
+  return problems.map((problem) => `404.html: ${problem}`);
 }
 
 /** The JSON-LD blocks of one built page, parsed; a block that does not parse is left to `pageProblems`. */
@@ -203,7 +231,7 @@ export function checkLocale({outDir, prefix, siteUrl, skip}: {
       problems.push(`${relative}: a page outside <route>/index.html is a 404 for its slashed address`);
     }
     const html = readFileSync(path.join(outDir, file), 'utf8');
-    problems.push(...pageProblems(html, relative, siteUrl), ...linkProblems(html, relative));
+    problems.push(...pageProblems(html, relative, siteUrl), ...linkProblems(html, relative), ...(relative === '404.html' ? notFoundProblems(html) : []));
   }
   const sitemap = path.join(outDir, 'sitemap.xml');
   if (existsSync(sitemap)) {
@@ -216,6 +244,16 @@ export function checkLocale({outDir, prefix, siteUrl, skip}: {
     }
   }
   return problems.map((problem) => `${prefix || '/'} ${problem}`);
+}
+
+/** One line per fault, with the first place it was found and how many more have it: a navbar link is wrong on every page at once. */
+function grouped(problems: readonly string[]): string[] {
+  const places = new Map<string, string[]>();
+  for (const problem of problems) {
+    const [, where = '', what = problem] = /^(.*?): ([\s\S]*)$/.exec(problem) ?? [];
+    places.set(what, [...(places.get(what) ?? []), where]);
+  }
+  return [...places].map(([what, [first = '', ...more]]) => `${first && `${first}: `}${what}${more.length > 0 ? ` (and in ${more.length} more)` : ''}`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -243,7 +281,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, skip: new Set()}));
   }
   if (problems.length > 0) {
-    process.stderr.write(`seo-contract: ${problems.length} problem(s)\n${problems.slice(0, 60).join('\n')}\n`);
+    process.stderr.write(`seo-contract: ${problems.length} problem(s)\n${grouped(problems).slice(0, 60).join('\n')}\n`);
     process.exit(1);
   }
   process.stdout.write(`seo-contract: ${1 + builtLocales.length} locale(s) pass\n`);

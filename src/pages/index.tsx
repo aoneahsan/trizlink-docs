@@ -5,6 +5,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 
+import ExternalLink from '@site/src/components/ecosystem/ExternalLink';
 import {
   AppMap, Building, Concepts, FirstTask, Glossary, Moving, PrintedLinks, SetUp, Troubleshooting, YourData,
 } from '@site/src/components/HomeGuide';
@@ -21,7 +22,7 @@ const DEFINITION =
   'Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages and click reports in one workspace.';
 
 /** The day the words on this page last changed. */
-const UPDATED = { day: '2026-12-22', shown: '22 December 2026' } as const;
+const UPDATED = { day: '2026-12-23', shown: '23 December 2026' } as const;
 
 const START: readonly { title: string; to: string; body: string }[] = [
   { title: 'Create your account', to: '/getting-started/create-account', body: 'Sign in with Google. A workspace is made for you, and no card is asked for.' },
@@ -32,7 +33,7 @@ const START: readonly { title: string; to: string; body: string }[] = [
 
 const GUIDES: readonly { title: string; to: string; body: string }[] = [
   { title: 'Bring your team in', to: '/features/workspaces-and-teams', body: 'Four roles, invitations, and one workspace per client or brand.' },
-  { title: 'Tidy a few hundred links', to: '/features/link-organization', body: 'Folders, labels and collections, and a CSV import of up to 5,000 rows.' },
+  { title: 'Tidy a few hundred links', to: '/features/link-organization', body: 'Folders, labels, and a CSV import of up to 5,000 rows.' },
   { title: 'Track a campaign', to: '/features/tracking-and-utm', body: 'Saved UTM templates, pixels and conversions.' },
   { title: 'Use the API or an AI assistant', to: '/developers', body: 'Access keys, signed webhooks, and a connection for Claude, ChatGPT and Cursor.' },
   { title: 'Move from another tool', to: '/compare', body: 'Steps for Bitly, Linktree, Buffer and 34 others, with what has to stay behind.' },
@@ -61,14 +62,9 @@ const FEATURES: Feature[] = [
     body: 'One append-only row per visit: country, device, browser, referrer host, and whether it was refused. The database writes the totals from those rows. No caller can set one, including you. Real click counts are best-effort everywhere — bots, prefetching and privacy blockers all distort them.',
   },
   {
-    /* 🔴 AMENDED AT PUBLISH, 2026-09-05. The approved slot read "Four error-correction
-       levels, and nothing else to set", which was written BEFORE the QR download shipped
-       earlier the same day. Left as approved it would have put this landing page at odds
-       with its own feature page, which now documents the download — the third instance of
-       one pattern this week, and the one TASK-033 exists for. A truth correction, in the
-       same class as removing `yet` from the band heading. */
+    /* The approved line was written before the download (2026-09-05) and the scan switch existed; it names both now. */
     title: 'QR codes',
-    body: 'Every short link has one, drawn from the link rather than stored. Download it as PNG or SVG; four error-correction levels, and nothing else to set — a printed code cannot be changed, which is why suspending a workspace never stops its short links resolving.',
+    body: 'Every short link has one, drawn from the link rather than stored. Download it as PNG or SVG, with one of four error-correction levels, and decide whether scans count separately. A printed code cannot be changed, which is why suspending a workspace never stops its short links resolving.',
   },
   {
     title: 'Workspaces and teams',
@@ -103,14 +99,14 @@ function HomepageHeader(): ReactNode {
           <Link className="button button--secondary button--lg" to="/getting-started/quick-start">
             Quick start
           </Link>
-          <Link className="button button--outline button--lg" href={PRIMARY_PLATFORM.href}>
+          <ExternalLink className="button button--outline button--lg" href={PRIMARY_PLATFORM.href}>
             Open Trizlink
-          </Link>
+          </ExternalLink>
         </div>
         <p className={styles.also}>
           <span>Also on</span>
           {OTHER_PLATFORMS.filter((platform) => !platform.primary).map((platform) => (
-            <Link key={platform.id} href={platform.href}>{platform.name}</Link>
+            <ExternalLink key={platform.id} href={platform.href}>{platform.name}</ExternalLink>
           ))}
           <Link to="/apps">All apps →</Link>
         </p>
@@ -160,7 +156,7 @@ function Plans(): ReactNode {
         <p className={styles.limitBody}>
           Free costs nothing and has no end date. Pro is $9.99 a month. Team is $8.99 a seat a month, from three seats, and
           adds teams and the workspace audit log. Paying for a year costs ten months. The full table, with every limit, is on{' '}
-          <Link href="https://trizlink.com/#pricing">the Trizlink pricing section</Link>.
+          <ExternalLink href="https://trizlink.com/#pricing">the Trizlink pricing section</ExternalLink>.
         </p>
       </div>
     </section>
@@ -235,8 +231,8 @@ function AuthorStrip(): ReactNode {
       <div className="container">
         <p>
           Built and maintained by the Trizlink team —{' '}
-          <Link href="https://trizlink.com/contact">Contact</Link> ·{' '}
-          <Link href="mailto:support@trizlink.com">support@trizlink.com</Link>
+          <ExternalLink href="https://trizlink.com/contact">Contact</ExternalLink> ·{' '}
+          <a href="mailto:support@trizlink.com">support@trizlink.com</a>
         </p>
         <p>This page was last updated on <time dateTime={UPDATED.day}>{UPDATED.shown}</time>.</p>
       </div>

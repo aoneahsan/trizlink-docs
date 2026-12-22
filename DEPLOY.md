@@ -1,22 +1,28 @@
-# Deploying TrizLink Docs
+# Deploying Trizlink Docs
 
-The docs site is served by **GitHub Pages, and only GitHub Pages**, at `https://docs.trizlink.com`.
-
-🔴 **This is a fleet rule, not a preference** (`~/.claude/rules/docs-sites.md`): a docs site is GitHub Pages,
-never Firebase. Until 2026-09-04 this file offered Firebase Hosting as "Option A" and called the site
-"dual-hosted". It never was — the live host has answered `server: GitHub.com` since the site went up, the
-repo has no `firebase.json` and no `.firebaserc`, and pointing one hostname at two hosts is exactly what the
-old version of this file then warned you not to do. The option is removed rather than deprecated, because a
-second documented path is a second thing that can be chosen by mistake.
+The docs site is served by **GitHub Pages, and only GitHub Pages**, at `https://docs.trizlink.com`. It has never been on
+Firebase, and this repo has no `firebase.json`.
 
 ## Build
 
+Commit first. The sitemap and the feed take a page's date from git, so a build made before the commit shows the old one.
+
 ```bash
 yarn install
-yarn build        # → ./build  (includes CNAME, robots.txt, llms.txt, sitemap.xml)
+yarn typecheck
+yarn build        # → ./build  (with CNAME, robots.txt, llms.txt, sitemap.xml and feed.xml)
 ```
 
-## Deploy — publish the built tree
+Set the three ids from [`.env.example`](./.env.example) in the shell or in a `.env` beside it, or the site counts no visits.
+The build prints which of the three are on:
+
+```text
+Visit counting in this build: Google Analytics on, Amplitude on, Microsoft Clarity on
+```
+
+The values are the ones trizlink.com is built with. They are never written into this repo.
+
+## Deploy: publish the built tree
 
 GitHub Pages serves the `gh-pages` branch at `/` in legacy branch mode. A push to `main` records source only.
 After `yarn typecheck` and `yarn build`, inspect the built page at phone and desktop widths. Then fetch
@@ -34,11 +40,14 @@ The domain remains `docs.trizlink.com`, with **Enforce HTTPS** on.
 
 - `curl -sI https://docs.trizlink.com | grep -i '^server:'` → `GitHub.com`. Anything else means the DNS
   moved, not that the build failed.
-- Submit `https://docs.trizlink.com/sitemap.xml` in Google Search Console + Bing Webmaster Tools.
-- Verify `robots.txt`, `llms.txt`, and the JSON-LD render in `view-source`.
+- Submit `https://docs.trizlink.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+- Verify `robots.txt`, `llms.txt`, and the JSON-LD in `view-source`.
+- With counting on, open two pages and scroll, then look for both visits in Google Analytics (Realtime), Amplitude and
+  Clarity. In the Google Analytics stream, Enhanced measurement needs **Page changes based on browser history events** and
+  **Site search** off, because the site sends its page views itself.
 
 ## What an agent must never do here
 
 Deploy this site to Firebase · add a `firebase.json`, `.firebaserc` or a `firebase:*` script · commit a
 secret to this **public** repo · edit `docs/MANUAL-TASKS.md` (the owner ticks those, and it is deliberately
-excluded from the build — `docusaurus.config.ts`).
+excluded from the build in `docusaurus.config.ts`).

@@ -1,154 +1,328 @@
 {
   "$schema": "trizlink-docs-content-tracker",
-  "description": "Per-page documentation content + SEO enrichment progress for the TrizLink docs site. Resumable across sessions: the first page with status != 'complete' is the next thing to work on.",
+  "description": "Per-page documentation content + SEO enrichment progress for the Trizlink docs site. Resumable across sessions: the first page with status != 'complete' is the next thing to work on.",
   "site": "trizlink-docs",
   "liveUrl": "https://docs.trizlink.com",
   "product": "https://trizlink.com",
   "createdAt": "2026-06-22",
-  "lastUpdated": "2026-09-04",
+  "lastUpdated": "2026-12-23",
   "author": "Ahsan Mahmood",
   "seoFloorPerPage": "definition-first intro, use cases, how-it-works steps, tips, 5-7 FAQ, distinct title + meta description, ~700-1000 unique words",
-  "totalPages": 23,
-  "completePages": 23,
+  "totalPages": 52,
+  "completePages": 52,
   "remainingPages": 0,
   "pages": [
     {
       "path": "intro",
-      "title": "Introduction to TrizLink",
+      "title": "Introduction to Trizlink",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "getting-started/create-account",
       "title": "Create your account",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "getting-started/quick-start",
-      "title": "Quick Start",
+      "title": "Quick start",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/short-links",
       "title": "Short links",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/link-in-bio",
-      "title": "Link-in-bio pages",
+      "title": "Bio pages",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/qr-codes",
       "title": "QR codes",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/analytics",
       "title": "Analytics",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/custom-domains",
       "title": "Custom domains",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/link-organization",
-      "title": "Link organization",
+      "title": "Link organisation",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/tracking-and-utm",
-      "title": "Tracking & UTM",
+      "title": "Tracking and UTM",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/workspaces-and-teams",
-      "title": "Workspaces & teams",
+      "title": "Workspaces and teams",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/social-media",
-      "title": "Social media",
+      "title": "Social publishing",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/widgets",
       "title": "Widgets",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/ai-features-byok",
-      "title": "AI features (BYOK)",
+      "title": "AI features",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/api-access",
-      "title": "API access",
+      "title": "Public API",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/utility-tools",
       "title": "Utility tools",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/browser-extension",
       "title": "Browser extension",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/theme-customizer",
-      "title": "Theme customizer",
+      "title": "Appearance",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "features/sharing",
-      "title": "Sharing",
+      "title": "Share a link",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "guides/faq",
-      "title": "FAQ",
+      "title": "Frequently asked questions",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "about/privacy-and-data",
-      "title": "Privacy & data",
+      "title": "Privacy and data",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "about/changelog",
       "title": "Changelog",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
     },
     {
       "path": "about/about-the-author",
-      "title": "About the author",
+      "title": "About the Trizlink team",
       "status": "complete",
-      "lastDerived": "2026-09-04"
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "account/plans-and-payment",
+      "title": "Plans and payment",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "account/public-profile-and-achievements",
+      "title": "Public profile and achievements",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "account/settings",
+      "title": "Settings",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "developers/api",
+      "title": "The Trizlink API",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "developers/authentication",
+      "title": "Trizlink Access Keys: Scopes, Roles and Limits",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "developers/calendar-feed",
+      "title": "Trizlink Calendar Feeds",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "developers/changelog",
+      "title": "Trizlink Developer Changelog",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "developers/index",
+      "title": "Trizlink for developers",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "developers/mcp",
+      "title": "Connect Claude, ChatGPT, Claude Code or Cursor to Trizlink",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "developers/two-step-sign-in",
+      "title": "Two-Step Sign-In for Trizlink",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "developers/webhooks",
+      "title": "Trizlink Webhooks: Events, Signatures and Retries",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "features/ai-levels-and-voice",
+      "title": "AI levels and voice",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "features/app-updates",
+      "title": "Update Trizlink when a release is ready",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "features/custom-dashboards",
+      "title": "Custom dashboards",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "features/funnels-and-attribution",
+      "title": "Funnels and attribution",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "features/page-tours-and-walkthrough",
+      "title": "Page tours and the product walkthrough",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "features/phone-app-view",
+      "title": "Use Trizlink on your phone",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "features/referrals",
+      "title": "Referrals",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "features/release-management",
+      "title": "Publish a Trizlink release",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "features/reports",
+      "title": "Reports",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "features/traffic-alerts",
+      "title": "Traffic alerts",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "getting-started/install-trizlink",
+      "title": "Install Trizlink",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "getting-started/the-dashboard",
+      "title": "Find your way around",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "white-label/faq",
+      "title": "White-label questions",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "white-label/index",
+      "title": "White-label and licensing",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "white-label/platform-groups",
+      "title": "What each platform group delivers",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "white-label/setup",
+      "title": "From payment to a running deployment",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "white-label/updates-and-renewals",
+      "title": "Updates and renewals",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
+    },
+    {
+      "path": "white-label/verify-a-licence",
+      "title": "Verifying a licence",
+      "status": "complete",
+      "lastDerived": "2026-12-23"
     }
   ],
   "runHistory": [

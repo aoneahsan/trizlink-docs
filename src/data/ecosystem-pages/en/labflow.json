@@ -1,8 +1,8 @@
 {
   "line": "Send it to a lab manager: patients, orders, samples, results, billing and stock kept in one system.",
-  "title": "LabFlow: the address to send a diagnostic lab's manager",
+  "title": "LabFlow: the link for a lab's manager",
   "description": "Which LabFlow link to give the person in charge of a diagnostic lab, and what they find: the day's work, from the order to the invoice, in one system.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": "Send LabFlow to whoever runs a diagnostic lab, not to its patients. A patient's record, the test ordered, the specimen that arrives and the result that leaves all live in the same place, and so do the bills, the stock and the quality checks.",
   "sections": [
     {

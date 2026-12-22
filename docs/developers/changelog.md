@@ -8,6 +8,11 @@ keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]
 
 # Developer changelog
 
+## 26 November 2026
+
+- A create sent with an `Idempotency-Key` can be sent again within 24 hours. You get the first record back, and no second
+  one is made. How to send it: [Trizlink API](./api.md).
+
 ## 20 November 2026
 
 - The API, keys and webhooks move to Trizlink's new open platform. The address stays `https://api.trizlink.com/v1`.

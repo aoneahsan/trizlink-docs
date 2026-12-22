@@ -3,6 +3,7 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import { usePluginData } from '@docusaurus/useGlobalData';
 
+import { attributesFor } from '../lib/link-policy';
 import type { DiscoveryFeedData } from '../plugins/discoveryFeed';
 
 /**
@@ -19,7 +20,7 @@ export default function FeedPage(): ReactNode {
       <main className="container margin-vert--lg">
         <h1>Feed</h1>
         <p>
-          Every {what}, newest change first. Subscribe with <Link href="pathname:///feed.xml">/feed.xml</Link>.
+          Every {what}, newest change first. Subscribe with <Link href="pathname:///feed.xml" {...attributesFor('/feed.xml')}>/feed.xml</Link>.
         </p>
         <ol>
           {items.map((item) => (

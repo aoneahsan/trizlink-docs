@@ -1,0 +1,40 @@
+/* The first-visit bar, in the docs' own Infima surface, border and shadow, so it belongs in light and dark. The wrapper
+   only places it and takes no press; the page around it stays usable. */
+.wrap {
+  position: fixed;
+  z-index: var(--ifm-z-index-fixed);
+  inset-inline: 0.75rem;
+  inset-block-end: calc(1rem + env(safe-area-inset-bottom, 0px));
+  pointer-events: none;
+}
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem 1rem;
+  max-width: 36rem;
+  margin-inline: auto;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  background: var(--ifm-background-surface-color);
+  box-shadow: var(--ifm-global-shadow-md);
+  color: var(--ifm-font-color-base);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  pointer-events: auto;
+}
+.text { flex: 1 1 16rem; min-width: 0; }
+.text p { margin: 0; }
+.text p + p { margin-block-start: 0.25rem; }
+.text a { text-decoration: underline; text-underline-offset: 3px; }
+.okay { display: inline-flex; align-items: center; min-height: 2.75rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .bar { animation: arrive 260ms ease-out both; }
+}
+@keyframes arrive {
+  from { opacity: 0; transform: translateY(0.75rem); }
+  to { opacity: 1; transform: none; }
+}

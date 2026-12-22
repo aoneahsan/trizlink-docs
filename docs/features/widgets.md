@@ -1,59 +1,63 @@
 ---
 title: Widgets
 title_meta: "Put a link or bio page on a site"
-description: "Embed a Trizlink link, bio page or collection on any site as an inline card, a button, a popup or a QR code, using a snippet you copy from the app once."
+description: "Put a Trizlink short link or bio page on any website as a button, a list, a corner popup or a QR code. Copy one snippet, paste it, and count its clicks."
 sidebar_position: 10
-keywords: [embed widget, iframe embed, embed short link, embed bio page, popup widget, qr widget, embed snippet]
+keywords: [embed widget, embed short link, embed bio page, iframe embed, popup widget, qr widget, embed snippet]
 ---
 
-A widget is a piece of Trizlink you put on somebody else's page. It points at one thing — a short link, a bio
-page or a collection — and renders in one of four shapes. You copy a snippet, paste it into a site, and the
-widget's views and clicks are counted back in your workspace.
+A widget puts one of your links or bio pages on a website: your own, a partner's, a help page. You choose what it
+points at and what shape it has, copy a piece of code and paste it into that site. Its views and clicks are counted in
+Trizlink.
 
 ## On this page
 
+- [Make one](#make)
 - [The four shapes](#shapes)
-- [What a widget can point at](#targets)
-- [The snippet](#snippet)
+- [What it can point at](#targets)
+- [The code you paste](#snippet)
 - [What is counted](#counting)
 - [Limits](#limits)
 - [FAQ](#faq)
 
+## Make one {#make}
+
+1. Open **Widgets** in the sidebar and choose **New widget**.
+2. Give it a name you will recognise. It is also the frame's title, which a screen reader reads out.
+3. Pick a shape and what it points at, then press **Create the widget**.
+4. Press **Copy the snippet** and paste it into the page, where the widget should appear.
+
+A preview shows the widget on a plain page that is not yours, because that is where it will live. You need to be able
+to edit links in the workspace; a viewer sees the widgets and their numbers.
+
 ## The four shapes {#shapes}
 
-| Shape | What you paste | Good for |
+| Shape | What it is | Good for |
 |---|---|---|
-| **Inline** | An `<iframe>` with a width, height and corner radius | A block in a page's flow — a link list in a sidebar or a post |
-| **Button** | A single `<a>` element | A call to action in existing copy, styled by the host page |
-| **Popup** | A `<script>` tag with a position | A floating launcher on every page of a site |
-| **QR** | An `<iframe>` rendering a scannable code | A screen people photograph — a slide, a display, a kiosk |
+| **Inline** | A framed list in the flow of the page | A sidebar, a post, a help page |
+| **Button** | A plain link, which takes the site's own style | A call to action in text that is already there |
+| **Popup** | A small frame fixed to the bottom right corner | Something every page of a site should show |
+| **QR** | A framed code | A screen or a slide people photograph |
 
-The inline and QR shapes are iframes and carry nothing of yours into the host page. The button is a plain
-anchor, so it inherits the host site's own styling. The popup is the only one that loads a script.
+You can change the shape later. Copy the snippet again when you do, because each shape has its own.
 
-## What a widget can point at {#targets}
+Options: the text on the button, a QR code inside the inline and popup shapes, and the small line *Powered by
+Trizlink*, which you can turn off on every plan.
 
-Three kinds of target: a **short link**, a **bio page**, or a **collection** of links.
+## What it can point at {#targets}
 
-There is deliberately **no foreign key** from a widget to its target. A widget pointing at something that has
-been deleted is a real state, and it says so on the page it is embedded in — rather than the widget silently
-vanishing from a customer's site, or rendering the word `undefined`. A dangling target renders its own empty
-state, which is the behaviour you want on a page you no longer control.
+One thing: a **short link** or a **bio page**. The list holds your twelve newest active short links and twenty newest bio
+pages. It also offers collections. Nothing puts a link into a collection today, so a widget on one would be empty.
 
-## The snippet {#snippet}
+What it points at is fixed when you make it. To send people somewhere else, change the destination of the short link, and
+the widget follows. To show a different link or page, make a new widget.
 
-The snippet is **generated from the widget every time you look at it, never stored**.
+If you pause or delete what a widget points at, the widget stays on the other site with nothing in it, and it is back
+when the link is. If you delete the widget itself, it says it is no longer available.
 
-That sounds like an implementation detail and is not. The previous version of this product stored the embed
-code as a string, with a *"regenerate embed code"* button beside it — which is the shape of a bug: every field
-that changes the snippet needs a writer, and the day one is missed, the customer's page keeps loading the old
-one. Here there is nothing to regenerate, because there is nothing stored to go stale.
+## The code you paste {#snippet}
 
-Each widget also has a public page at `trizlink.com/widget/<id>`, which is what the iframes load.
-
-The panel offers a width, height, corner radius and button tone, plus two options: whether to show a QR code
-alongside, and whether to show Trizlink branding. Copy the snippet with the button rather than retyping it —
-the indentation in the block is part of what you paste.
+An inline widget looks like this:
 
 ```html
 <!-- Trizlink widget -->
@@ -67,69 +71,51 @@ the indentation in the block is part of what you paste.
 ></iframe>
 ```
 
+The button is an `<a>` tag, and the popup is one `<script>` tag from trizlink.com.
+
+Every widget has a public address too, `trizlink.com/widget/<id>`. Search engines are asked to leave it out.
+
 ## What is counted {#counting}
 
-Two events: a **view** when the widget loads, and a **click** when somebody follows something in it.
+- **A view** each time the widget loads.
+- **A click** each time somebody follows what is in it.
 
-Both counters on the widget are maintained by the database from those event rows, and no browser holds the
-grant to write them — the same arrangement that protects a link's click total. A widget nobody has loaded
-reports zero and says so, rather than showing an estimate.
+The panel shows both for the last fourteen days, and the share of views that led to a click. A widget that has never
+loaded shows zero. A **button** has clicks and no views: until somebody presses it, it is an ordinary link on a page
+Trizlink cannot see.
 
-A widget view also records one **impression** for each short link it rendered, which is what makes a funnel
-from *seen* to *clicked* possible rather than inferred.
-
-Clicks that pass through a short link carry `?via=widget`, so widget traffic is separable from direct traffic
-in [Analytics](./analytics.md).
+A click also counts on the short link itself, marked as coming from a widget. In [Analytics](./analytics.md) it is one of
+the link's clicks like any other, and in [attribution](./funnels-and-attribution.md) it counts as a referral.
 
 ## Limits {#limits}
 
-- One widget points at one target. There is no multi-target widget.
-- The inline and QR shapes are iframes, so the host page cannot restyle their insides. Use the button shape
-  when you want the host site's own styling.
-- The popup shape loads a script on the host page. Some sites will not allow that; the other three shapes do
-  not need it.
-- A widget is public. Anything embedded in it is readable by anyone who finds the widget URL, so do not point
-  one at something you meant to keep private.
-- The widget page does not carry the theme control. It inherits nothing from your dashboard.
+- **A widget is public.** Anybody who has its address can open it. Do not point one at something private.
+- **You cannot style the inside of a framed widget.** Use the button when it has to look like the site around it.
+- **Some sites do not allow scripts.** The popup needs one. The other three do not.
+- One widget points at one thing.
 
 ## FAQ {#faq}
 
-### Where do I manage widgets?
+### Do I have to paste the code again after a change?
 
-`/dashboard/widgets`. Each widget's detail panel carries its snippet and its counts.
+Only when you change the shape or the text on a button. A new destination, a QR code or the line at the bottom reaches
+the page by itself.
 
-### Do I need to regenerate the embed code after changing a widget?
+### Do people have to be signed in to use a widget?
 
-No. The snippet is derived from the widget, so what you pasted keeps pointing at the current settings.
-Dimensions are in the snippet itself, so a size change is the one case worth re-copying.
+No. It is made for strangers on somebody else's site.
 
-### What happens if I delete the link a widget points at?
+### Is a widget view a click on my link?
 
-The widget renders its own empty state on the host page. It does not disappear and it does not print an
-error.
+No. A view is a view. When somebody follows the link, that is a click, and it counts on the link as well.
 
-### Can I embed a widget on a site I do not control?
+### Can I put a widget on a site I do not run?
 
-You can hand somebody the snippet. Whether their site accepts an iframe or a script is their decision, and
-the popup shape is the one most likely to be blocked.
-
-### Are widget views counted as link clicks?
-
-No. A view is a view. When a visitor actually follows a link in the widget, that is a click, and it is marked
-as coming from a widget.
-
-### Does a widget work if the visitor is not signed in?
-
-Yes. A widget is public and has no sign-in gate — it is meant for strangers on somebody else's page.
-
-### Can I style the inline widget with my own CSS?
-
-Not its contents; it is an iframe. You control its width, height and corner radius. The button shape is the
-one that inherits your styling.
+Send them the code. Whether their site takes a frame or a script is up to them.
 
 ## Related
 
 - [Short links](./short-links.md)
 - [Bio pages](./link-in-bio.md)
 - [QR codes](./qr-codes.md)
-- [Analytics](./analytics.md)
+- [Funnels and attribution](./funnels-and-attribution.md)

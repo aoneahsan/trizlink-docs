@@ -1,8 +1,9 @@
 ---
 title: Publish a Trizlink release
 description: "For Trizlink admins: choose the platform, channel, version and severity of a release, and decide when people are told to update and when they have to."
+sidebar_position: 20
 last_update:
-  date: 2026-10-31
+  date: 2026-12-23
 keywords: [Trizlink releases, publish a release, superadmin, app updates]
 ---
 
@@ -15,11 +16,11 @@ import Head from '@docusaurus/Head';
       '@type': 'TechArticle',
       headline: 'Publish a Trizlink release',
       description:
-        'Choose the platform, channel, version and severity that control when people must update Trizlink.',
-      url: 'https://docs.trizlink.com/features/release-management',
+        'For Trizlink admins: choose the platform, channel, version and severity of a release, and decide when people are told to update and when they have to.',
+      url: 'https://docs.trizlink.com/features/release-management/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-10-31',
+      dateModified: '2026-12-23',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>
@@ -27,43 +28,58 @@ import Head from '@docusaurus/Head';
 
 *By The Trizlink team*
 
-## How does a superadmin publish a release?
+This page is for whoever runs Trizlink: our own team, or the team of a company with a
+[white-label licence](../white-label/index.md). If you saw a notice and want to know what it means, read
+[Updates](./app-updates.md) instead.
 
-Open **Releases** under the platform admin dashboard. Select **Platform** and **Channel**, enter a **Version**
-and the **Reason people will see**, then choose **Severity** and press **Publish a release**. Only a
-superadmin can publish. The server checks that role before writing the record.
+A release tells the app which version people should have. It does not put that version anywhere. Bring the new version to the
+web or to Google Play first, and publish the release after that. Otherwise people are asked for an update they cannot get.
 
-The form starts at **Web**, **Test** and **Normal**. Check the channel. **Production** addresses the live
-channel, while **Test** addresses the test channel; a release on one platform and channel does not set the
-target for another. Below the form, the last 20 published records appear newest first. Each shows its
-version, platform, channel, severity, reason and publication time.
+## How do I publish a release? {#how-do-i-publish-a-release}
 
-## What should I enter for the version and reason?
+You need the superadmin role.
 
-Use a version in `x.y.z` form, such as `2.17.0`. Write a reason that explains the update to the person who
-will see the block. The reason must contain text and stay within 280 characters. **Publish a release**
-remains unavailable until the required fields are valid.
+1. Open **Releases** in the admin area.
+2. Choose the **Platform**, Web or Android.
+3. Choose the **Channel**. **Production** is for everybody. **Test** reaches only test builds.
+4. Enter the **Version** as three numbers, such as `2.20.0`.
+5. Choose the **Severity**.
+6. Write the **Reason people will see**, in up to 280 characters. It is on the screen that asks them to update.
+7. Press **Publish a release**. The button works once the version and the reason are filled in.
 
-For **Android**, the form also shows an optional **Minimum app version**. When set, it accepts the same
-`x.y.z` format and is sent only with Android releases. The release gate compares it with the installed
-native version to decide whether a new binary is required. Web has no such field.
+The form starts on Web, **Test** and Normal, so look at the channel before you press it. The last 20 releases are listed
+below the form, the newest first.
 
-## When does the release stop an older version?
+## Should I choose Normal or Urgent? {#should-i-choose-normal-or-urgent}
 
-Choose **Normal** to show a notice now and require the newer version from the next start; choose **Urgent**
-to block an older running version as soon as the release is found. No later start is needed. The block shows
-the reason you entered and one **Update** action. The [app update guide](./app-updates.md) explains what the
-person sees.
+| Severity | What people see |
+|---|---|
+| **Normal: required from the next start** | A bar they can close. The next time they open Trizlink, they have to update |
+| **Urgent: blocks now** | A screen over the page, with your reason and the button **Update**. They cannot go on without it |
 
-The warning about a version not above the live build compares against the version embedded in the
-dashboard's current build, even when **Android** is selected. It does not disable publication. Check the
-target build yourself before you press the button.
+Urgent stops people in the middle of what they are doing. Keep it for a fault that does harm while the old version runs.
 
-## How do I correct a published release?
+Whoever is signed in hears of a release at once. Everybody else does the next time they open Trizlink or come back to it.
 
-Publish another release for the same platform and channel. The list is read-only. The client reads the latest
-published record, but a notice already shown for the same version is not repeated in that run. An open block
-also stays put. The prior reason may remain visible until the next start, and a failed release read can keep
-it longer because the device still holds the first notice.
+## What is the minimum app version for? {#what-is-the-minimum-app-version-for}
+
+It is there for Android only, and you can leave it empty. The Android app takes most changes by itself. When a release needs
+a new app from Google Play, enter the oldest app version that can still run it. Anybody with an older one is sent to Google
+Play.
+
+## What does "not above the live build" mean? {#what-does-not-above-the-live-build-mean}
+
+The number you typed is not higher than the version of the admin page you are looking at. It is a hint, and you can publish
+anyway. The page knows only its own version, so for Android compare the number with the one on Google Play yourself.
+
+## How do I correct a release? {#how-do-i-correct-a-release}
+
+Publish another one for the same platform and channel. A release cannot be changed or deleted, and the app goes by the
+newest. Somebody who has the old notice on the screen keeps it until they open Trizlink again.
+
+## Related
+
+- [Updates](./app-updates.md), as people see them
+- [Changelog](../about/changelog.md)
 
 **[Open Releases](https://trizlink.com/dashboard/admin/releases)**

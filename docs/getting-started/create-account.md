@@ -10,126 +10,105 @@ keywords:
   - account deletion
 ---
 
-Creating a Trizlink account means signing in with Google. There is no registration form, no password to
-choose and no confirmation email, because Google is the only identity provider Trizlink accepts. The first
-time you sign in, the database creates your profile and one workspace to hold your links, bio pages and
-analytics, and drops you on the dashboard.
+You create a Trizlink account by signing in with Google. There is no form to fill in, no password to choose and no email
+to confirm. The first time, Trizlink makes your profile and one workspace for your links and bio pages, and opens the
+dashboard.
 
 ## On this page
 
 - [What you need](#what-you-need)
-- [How signing in works](#how-it-works)
+- [Sign in](#how-it-works)
 - [The workspace you start with](#your-first-workspace)
-- [Where your settings live](#settings)
-- [Deleting your account](#deletion)
+- [Make the account safer](#two-step)
+- [Your settings](#settings)
+- [If you want to leave again](#deletion)
 - [If you used Trizlink before](#the-reset)
 - [FAQ](#faq)
 
 ## What you need {#what-you-need}
 
-A Google account, personal or Workspace, and a browser. The
-[Android app](https://play.google.com/store/apps/details?id=com.trizlink.app) is optional. That is the whole
-list — the Free plan costs nothing and asks for no card.
+A Google account, a private one or one from your work or school, and a browser. The Free plan costs nothing and asks for no
+card.
 
-## How signing in works {#how-it-works}
+## Sign in {#how-it-works}
 
 1. Open [trizlink.com](https://trizlink.com) and choose **Sign in**.
-2. Press **Continue with Google** and pick the account you want to use.
-3. Approve the consent screen. Trizlink receives your name, email address and avatar, and uses them to build
-   your profile.
-4. You land on the dashboard with a workspace already created.
+2. Choose **Continue with Google** and pick the account you want to use.
+3. Google asks whether Trizlink may have your name, email address and picture. Say yes. They become your profile.
+4. You are on the dashboard, in a workspace that is ready to use.
 
-On Android the same button opens your **system browser** rather than a view inside the app, and returns
-through a `trizlink://` link when Google is done. That is deliberate: you should be typing a Google password
-into a window Google controls, never into one an app draws.
+In the [Android app](https://play.google.com/store/apps/details?id=com.trizlink.app), the same button shows the Google
+accounts your phone already knows, and you pick one.
 
-Two paths you might expect are not there. `/reset-password` and `/email-verification` both redirect
-permanently to the sign-in page, because there is no password to reset and no address to verify — Google
-already did both.
-
-If you open the sign-in page while already signed in, it says so and offers the dashboard instead of showing
-you a form inviting you to do it again.
+You only ever type your Google password on Google's own page. Trizlink never sees it.
 
 ## The workspace you start with {#your-first-workspace}
 
-A workspace is the tenant that owns things. Links, bio pages, domains, pixels and click rows all belong to
-one, and a role inside it decides what a member may do.
+A workspace holds links, bio pages, domains and their figures, and the people who may work on them. Your first one is called
+**My Workspace**. You can rename it, or make more, under **Workspaces** in the sidebar.
 
-Your first one is created by the database the moment your account exists. It is called **My Workspace** and
-described as *"My personal workspace for managing links and bio pages."* Rename it, or create more, from
-**Dashboard → Workspaces** at `/dashboard/workspaces`. Each workspace has its own settings, member list and —
-on the Team plan — audit log, at `/dashboard/workspaces/<id>/settings`, `/members` and `/audit`.
+Links cannot be moved from one workspace to another. If you look after more than one brand or client, make a workspace for
+each **before** you add their links. Free allows five. More about them:
+[Workspaces and teams](../features/workspaces-and-teams.md).
 
-Create a second workspace **before** you start adding links if you manage more than one brand or client.
-Moving links between workspaces later is more work than starting in the right place.
+## Make the account safer {#two-step}
 
-## Where your settings live {#settings}
+Your account is as safe as your Google account. You can put a second lock on it: a code from an app on your phone, which
+Trizlink asks for after Google. It takes two minutes to set up, on every plan. See
+[Two-step sign-in](../developers/two-step-sign-in.md).
 
-`/dashboard/settings` holds seven sections: Profile, Public profile, Account, Notifications, Security,
-Preferences and AI. Two more sit beside them — `/dashboard/settings/plans` for your plan, and
-`/dashboard/settings/danger` for the irreversible things.
+## Your settings {#settings}
 
-## Deleting your account {#deletion}
+**Settings** in the sidebar has seven parts: Profile, Public profile, Account, Notifications, Security, Preferences and AI.
+Beside them are **Other apps**, your **Plans** and the **Danger zone**. [Settings](../account/settings.md) goes through them
+one by one.
 
-Deletion is requested at **Settings → Danger zone** and is **scheduled, not immediate**. You get a **30-day**
-window in which the request can be cancelled and nothing has been removed. The page shows you what deletion
-will actually take before you confirm it, counted from your own data rather than described in general terms.
+## If you want to leave again {#deletion}
 
-The product also publishes a deletion request path at
-[trizlink.com/data-deletion](https://trizlink.com/data-deletion), and the full legal text is in the
-[privacy policy](https://trizlink.com/privacy-policy). What is stored and why is summarised in
-[Privacy and data](../about/privacy-and-data.md).
+You can take a copy of everything and delete the account yourself, in the **Danger zone**. Deletion is set for **30 days**
+later. Until then nothing is removed and you can call it off. After that your short links stop working for everybody who
+has them. [What happens on that day](../account/settings.md#delete) is written down in full.
 
-One thing worth reading before you decide it does not apply to you: the paid-plan terms reserve the right to
-use content created on a **free** account to improve product features. Content on a paid plan is not used
-that way without your consent. That is a reservation rather than a description of something running today,
-and any change to it appears in the privacy policy first.
+If you cannot get into your account, ask for the deletion at
+[trizlink.com/data-deletion](https://trizlink.com/data-deletion).
+
+One thing to know before you start: the terms allow us to use what is made on a **free** account to improve and train
+Trizlink's features. Recordings, their transcripts and AI texts are never part of that, and you can object at any time by
+writing to us. What is made on a paid plan is not used that way without your consent. The
+[privacy policy](https://trizlink.com/privacy-policy) has the exact words.
 
 ## If you used Trizlink before {#the-reset}
 
-Trizlink was rebuilt on a new database. Links, bio pages, analytics history and settings from earlier
-versions did not carry over, and signing in creates a fresh account rather than restoring an old one.
+Trizlink was built anew in 2026, on a new database. Links, bio pages, figures and settings from the earlier versions did not
+come along, and signing in makes a new account.
 
-That includes short links you had already shared, which no longer resolve — anything printed on a card or
-encoded into a QR code among them. The old codes were not carried over either, so unless somebody else has
-taken one since, the address is free: create the link again, ask for the same code, and what is printed works
-again.
+Short links from back then no longer work, printed ones included. The old addresses are free unless somebody has taken one
+since. Make the link again with the same address, and what you printed works again.
 
 ## FAQ {#faq}
 
-### Can I sign up with an email address and password instead?
+### Can I sign up with an email address and a password?
 
-No. Google is the only provider. The password-reset and email-verification routes redirect to the sign-in
-page because neither has anything to do.
+No. Google is the only way in.
 
-### Does creating an account cost anything?
+### Does it cost anything?
 
-No. The Free plan is $0 and asks for no card. Pro at $9.99 a month and Team at $8.99 per seat a month, from three seats, are the paid plans,
-and you can stay on Free indefinitely.
+No. The Free plan is $0 for as long as you like. Pro is $9.99 a month and Team is $8.99 a seat a month, from three seats.
+[Plans and payment](../account/plans-and-payment.md) shows them side by side.
 
-### What does Trizlink receive from Google?
+### What does Trizlink get from Google?
 
-Your name, email address and avatar, taken from the sign-in profile. That is what builds your account.
-
-### Can I have more than one workspace?
-
-Yes. You start with one and can create more from `/dashboard/workspaces`. The Free plan allows 5, Pro 25 and
-Team 100.
+Your name, your email address and your picture. Nothing from your mail, files or calendar.
 
 ### Who can see my links?
 
-Only members of the workspace that owns them, and only at the role you gave them. Row-level security in the
-database enforces that, so a query issued by another account returns nothing rather than the wrong rows.
-
-### What happens during the 30 days after I request deletion?
-
-Nothing is removed and you can cancel. The request simply sits scheduled until the window closes.
+The people in the workspace they belong to, and nobody else. The short address itself is public: whoever has it can follow
+it, unless you put a [password](../features/short-links.md#gates) on it.
 
 ### Do I need the Android app?
 
-No. It is the same product in a native shell; everything works in a browser.
+No. Everything works in a browser. See [Install Trizlink](./install-trizlink.md) if you would like an icon for it.
 
 ## Next step
 
-[Quick start](./quick-start.md) — your first short link, its QR code, a bio page and your first analytics
-read.
+[Quick start](./quick-start.md): your first short link, its QR code, a bio page and a first look at the figures.

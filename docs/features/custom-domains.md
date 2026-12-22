@@ -1,160 +1,130 @@
 ---
 title: Custom domains
-description: Add a domain you own to Trizlink and prove it with three DNS records. Verification works today; serving short links on a verified domain is not live yet.
+description: "Add a domain you own to Trizlink and prove it is yours with a DNS record. That works today. Serving short links on your own domain is not switched on."
 sidebar_position: 5
 keywords: [custom domain, branded short link, dns verification, cname record, txt record, domain ownership]
 ---
 
-A custom domain is a host you own, registered with Trizlink so that short links can eventually be issued and
-served on it instead of `trizlink.com`. You add the host, publish three DNS records, and Trizlink verifies
-them by looking them up over DNS-over-HTTPS.
-
-Read the next section before you plan anything around this feature.
+A custom domain is a host you own, such as `links.example.com`, registered with Trizlink so that short links can
+one day use it in place of `trizlink.com`. You can add it and prove it is yours today. Serving links from it is
+not switched on, so read the next section before you plan anything around it.
 
 ## On this page
 
-- [What is not live yet](#not-live)
+- [What is not switched on](#not-live)
 - [Adding a domain](#adding)
 - [The three DNS records](#records)
-- [Verification and its four statuses](#verification)
-- [Per-domain settings](#settings)
+- [What the check tells you](#verification)
+- [Settings for each domain](#settings)
 - [Limits](#limits)
 - [FAQ](#faq)
 
-## What is not live yet {#not-live}
+## What is not switched on {#not-live}
 
-**Adding a domain and verifying that you own it work today. Serving traffic on a verified domain does not.**
+**Trizlink does not answer on your own domain.** Every short link and every bio page is on `trizlink.com`,
+whatever you have set up here. Don't print a branded address on anything.
 
-A verified domain is recorded, its records are confirmed and the product shows it as yours — and requests
-arriving at it are not yet answered by Trizlink. Serving begins when `trizlink.com` completes its move onto
-the edge that terminates customer hostnames. The app says the same thing on the domains page itself:
-*"Verified — serving starts at cutover."* A domain's certificate status stays **pending** until then.
+**Add the TXT record now, and leave the CNAME until serving is switched on.** The TXT record proves the domain is
+yours and is safe to add today. The CNAME sends your address to our edge, which does not answer for your
+domain, so with it in place your own address would stop working for everyone.
 
-Nothing you set up now needs to change when serving switches on. But do not point a domain you depend on at
-Trizlink expecting links to resolve on it, and do not put a branded address on printed material yet.
+That has one effect you will notice. The check wants both records, so today it finds the TXT, names the CNAME as
+missing and leaves the domain at **Not found yet**. Nothing is wrong. The domains page will say so on the day
+serving starts, and what you have set up stays as it is.
 
-Everything below describes what verification actually does. Where it describes serving behaviour, it is
-describing what a verified domain will do, not what it does today, and says so.
+The rest of this page describes the whole setup, so you know what comes next.
 
 ## Adding a domain {#adding}
 
-Go to **Dashboard → Domains** at `/dashboard/domains` and add the host.
+Choose **Domains** in the sidebar, then **Add a domain**, and type the host: no `https://`, no path.
 
-Two refusals surprise people, so they are worth stating up front:
+Two refusals surprise people:
 
-- **An apex domain is refused.** The host needs three labels or more — `links.example.com`, not
-  `example.com`. The reason is DNS rather than policy: the required record is a `CNAME`, and an apex cannot
-  carry one alongside the `SOA` and `NS` records it must have.
-- **A host can belong to one workspace, globally.** Hosts are unique across the whole product, so a domain
-  already registered elsewhere cannot be added again.
+- **It has to be a subdomain.** `links.example.com` works and `example.com` does not. The setup needs a CNAME, and
+  a bare domain cannot carry one. It also keeps your main site out of harm's way.
+- **A domain belongs to one workspace.** One that is already registered in Trizlink cannot be added a second time.
 
-Hosts are stored lowercase, and anything containing a scheme or a path is rejected before it is saved.
+Removing a domain has an **Undo**, for the moment after you press the wrong button.
 
 ## The three DNS records {#records}
 
-Trizlink derives the records from your host and a token it generates. They are never stored as text you could
-edit, which is what keeps the page you read and the lookup that verifies you from ever asking for different
-things.
+The page shows them with a copy button beside each value. You add them wherever you manage the DNS for that domain.
 
-| Type | Name | Value | Required |
+| Type | Name | Value | Needed |
 |---|---|---|---|
-| `CNAME` | `links.example.com` | `edge.trizlink.com` | Yes |
-| `TXT` | `_trizlink.links.example.com` | `trizlink-site-verification=<32 hex characters>` | Yes |
-| `CNAME` | `www.links.example.com` | `edge.trizlink.com` | No |
+| `TXT` | `_trizlink.links.example.com` | `trizlink-site-verification=` and 32 characters | Yes, now |
+| `CNAME` | `links.example.com` | `edge.trizlink.com` | Yes, once serving is switched on |
+| `CNAME` | `www.links.example.com` | `edge.trizlink.com` | Only if people type the `www` form |
 
-TTL 3600, which is one hour.
+The TTL is 3600, which is one hour. Leave every other record alone.
 
-- The first record points the address at our edge. A `CNAME` to a **name** rather than an `A` record to an
-  address is deliberate — an address can change, a name does not.
-- The `TXT` record proves the domain is yours. You can remove it once the domain is verified.
-- The `www` record is optional and only matters if somebody types the `www` form. Demanding it would fail
-  every customer who never wanted one.
+## What the check tells you {#verification}
 
-Add them in whichever panel manages DNS for that domain, and leave everything else alone.
+**Check DNS now** looks the names up and marks each record as found or not visible yet. The domain then shows one
+of four states:
 
-## Verification and its four statuses {#verification}
-
-Press **Check DNS now**. Trizlink resolves the three names over DNS-over-HTTPS and stores what it saw for
-each one separately, so the panel can tick individual records instead of reducing three answers to one word.
-
-| Status | Meaning |
+| State | Meaning |
 |---|---|
-| `pending` | Added, never checked |
-| `verifying` | A lookup is running |
-| `failed` | The last lookup could not see a required record. The panel names which one |
-| `verified` | Every required record was found |
+| Waiting for DNS | Added, and not checked yet |
+| Checking | A lookup is running |
+| Not found yet | A record it needs was not there. The page names which one |
+| Live | Every record it needs was found |
 
-A failed first check is normal. DNS takes time to spread, and the panel says so rather than implying you did
-something wrong. The optional `www` record being absent never causes a failure.
+**Live** means that the records are right. It does not mean that links work on the domain: until serving is
+switched on, they don't.
 
-Verification results are written by the verifier alone. No browser can set a domain's status, because a
-browser that could write `verified` would be a browser that can claim anybody's domain.
+A new record can take a few minutes to spread, and sometimes longer. If the TXT stays missing, compare the value
+letter by letter, the `trizlink-site-verification=` in front included.
 
-## Per-domain settings {#settings}
+## Settings for each domain {#settings}
 
-Each domain carries its own settings, applying to requests arriving on that address only. They take effect
-when serving is live.
+They apply to visits arriving on that domain, so they do nothing until serving is switched on.
 
-| Setting | Effect |
+| Setting | What it will do |
 |---|---|
-| Redirect `http` to `https` | Anybody typing the address without a scheme lands on the secure one. Available once the certificate is issued |
-| Send `www` to the bare host | Both forms work and only one is canonical. Available once the domain verifies |
-| Count clicks arriving here | Off means the redirect still works and records nothing, which is what some legal teams ask for |
-| Primary | New links are created on this domain unless you choose otherwise. A domain has to verify first |
+| Redirect http to https | Sends anybody who types the address without a scheme to the secure one |
+| Send www to the bare host | Makes both forms work, with one of them as the real address |
+| Count clicks arriving here | Off means that the link still works and nothing is recorded |
+| Make this the primary | New links start on this domain unless you choose another |
 
-Exactly one domain per workspace can be primary.
+One domain in a workspace can be the primary.
 
 ## Limits {#limits}
 
-- Domains: **1** on Free, **5** on Pro, **25** on Team.
-- **The allowance is counted per account across every workspace you own**, not per workspace. Adding a
-  second workspace does not give you a second domain.
-- The database enforces that count as well as the page, so the limit holds regardless of what a browser
-  sends.
-- Trizlink does not host your DNS, register domains, or issue records on your behalf. You publish the three
-  records at your own provider.
-- Bio pages live on `trizlink.com`. A domain's settings include a bio slug field for when serving is live;
-  until then bio pages are unaffected by anything on this page.
+- Domains: **1** on Free, **5** on Pro, **25** on Team, counted across every workspace you own.
+- Trizlink does not sell domains and does not host your DNS. You add the records at your own provider.
+- Bio pages stay on `trizlink.com`. Nothing on this page changes where they live.
 
 ## FAQ {#faq}
 
-### Can I use my custom domain for short links right now?
+### Can I use my own domain for short links right now?
 
-No. You can add it and verify it. Serving is not live yet, and a verified domain does not answer requests
-until it is.
+No. You can add it and prove it is yours, and serving is not switched on. Every short link is on `trizlink.com`.
 
-### Why was my apex domain rejected?
+### Why does my domain say "Not found yet"?
 
-Because the setup needs a `CNAME`, and an apex domain cannot carry one. Use a subdomain such as
+Because the check wants the CNAME as well as the TXT, and you should leave the CNAME out for now. If it names the
+TXT as missing too, look at that record's value again.
+
+### Why was my bare domain refused?
+
+The setup needs a CNAME, and a bare domain such as `example.com` cannot carry one. Use a subdomain, such as
 `links.example.com` or `go.example.com`.
 
-### How long does verification take?
+### Can I delete the TXT record later?
 
-The lookup is immediate. The DNS records themselves usually spread within a few minutes and can take longer
-depending on your provider and the TTL you had set previously.
+Yes, once the domain has reached **Live**. It proves ownership once.
 
-### It says a record is missing but I added it. What now?
+### Can two workspaces share a domain?
 
-Check the value matches exactly, including the `trizlink-site-verification=` prefix on the `TXT` record and
-the absence of a trailing dot mismatch on the `CNAME`. Then check again — the panel counts your attempts and
-names the specific record it could not see.
-
-### Can I delete the TXT record after verifying?
-
-Yes. It only proves ownership once.
-
-### Can two workspaces share one domain?
-
-No. A host maps to one workspace across the entire product.
+No. A domain belongs to one workspace in the whole product.
 
 ### Does a custom domain cost extra?
 
-The allowance is part of your plan: 1 on Free, 5 on Pro, 25 on Team. Buying and renewing the domain itself is
-between you and your registrar.
+No. The number you can add is part of your plan. Buying and renewing the domain is between you and your registrar.
 
 ## Related
 
 - [Short links](./short-links.md)
-- [Analytics](./analytics.md)
-- [Workspaces and teams](./workspaces-and-teams.md)
 - [Bio pages](./link-in-bio.md)
+- [Workspaces and teams](./workspaces-and-teams.md)

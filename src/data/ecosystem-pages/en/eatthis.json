@@ -1,8 +1,8 @@
 {
   "line": "For someone chasing one nutrient: pick it, and every food shows what a single serving supplies.",
-  "title": "Eat This: the link for someone watching one nutrient",
+  "title": "Eat This: for someone watching one nutrient",
   "description": "Look food up by the nutrient you need and see what a single serving supplies; Eat This also says when a question is one for a doctor. Who to send it to.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": "Send Eat This to someone trying to get more of one nutrient into their meals. They pick the nutrient, and each food shows what one serving contributes.",
   "sections": [
     {

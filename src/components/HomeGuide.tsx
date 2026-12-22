@@ -8,10 +8,12 @@ import {
 } from '@site/src/data/home-guide';
 import styles from '@site/src/pages/index.module.css';
 
+import ExternalLink from './ecosystem/ExternalLink';
+
 /**
  * The docs home's added sections (2026-12-22). 🔴 NO NEW VISUAL STYLE: the numbered rail is `styles.steps` from
  * Start here, the titled grid is `styles.questions`, the bordered list is `styles.guides`. Every heading has an id.
- * Our own links are plain `Link`s: do-follow, and `onBrokenLinks: 'throw'` checks every docs path at build time.
+ * A docs path is a plain `Link`, which `onBrokenLinks: 'throw'` checks at build time; a web address is an `ExternalLink`.
  */
 
 /** A section wrapper matching Start here and Guides. */
@@ -36,7 +38,7 @@ function slug(prefix: string, title: string): string {
 function Title({ item }: { item: HomeItem }): ReactNode {
   if (item.to === undefined) return <strong>{item.title}</strong>;
   return item.to.startsWith('http')
-    ? <Link href={item.to}><strong>{item.title}</strong></Link>
+    ? <ExternalLink href={item.to}><strong>{item.title}</strong></ExternalLink>
     : <Link to={item.to}><strong>{item.title}</strong></Link>;
 }
 

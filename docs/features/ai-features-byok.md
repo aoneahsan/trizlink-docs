@@ -1,147 +1,110 @@
 ---
-title: AI assistance
+title: AI features
 title_meta: "AI suggestions with your own key"
 description: "What Trizlink's AI suggests and what it costs: a monthly allowance on every plan, and your own Anthropic or OpenAI key to lift it, the Free plan included."
 sidebar_position: 11
 keywords: [ai requests, bring your own key, byok, openai key, anthropic key, ai allowance, ai settings]
 last_update:
-  date: 2026-10-22
+  date: 2026-12-23
 ---
 
-Trizlink's AI features are three optional suggestion panels and a voice recorder, each drafting text you then
-edit. They run on our credit, at your plan's AI level and within its monthly allowances. You can add your own
-Anthropic or OpenAI key, and doing so **lifts both limits on every plan, including Free**.
+Trizlink can write a first version for you in four places. You change it, use it or throw it away. It runs on our credit,
+within your plan's monthly allowance, and a key of your own from Anthropic or OpenAI **lifts that allowance on every plan,
+Free included**.
 
 ## On this page
 
-- [Where AI appears](#where)
-- [The allowance](#allowance)
-- [Bringing your own key](#byok)
+- [Where you find it](#where)
+- [The monthly allowance](#allowance)
+- [Your own key](#byok)
 - [What happens to your key](#key-handling)
-- [Turning it off](#off)
+- [Turn it off](#off)
 - [Limits](#limits)
 - [FAQ](#faq)
 
-## Where AI appears {#where}
+## Where you find it {#where}
 
-Four features, and nowhere else:
+| Where | What you get |
+|---|---|
+| [**Bio page**](./link-in-bio.md) | **Suggest three** writes three taglines, each at most 160 characters |
+| [**Post**](./social-media.md) | A first draft from one sentence about what the post should say |
+| [**Analytics**](./analytics.md) | A few sentences on what stands out in your figures, each with the number it came from |
+| **By voice** | You say what you want on a post, a bio page or a new link, and check what comes back. See [AI levels and voice](./ai-levels-and-voice.md#how-does-voice-work) |
 
-- **Bio page tagline.** *Suggest three* offers three one-line options, each at most 160 characters. Pick one and
-  it lands in the field, editable like anything you typed.
-- **Social composer draft.** One instruction, one first version, which you then rewrite.
-- **Analytics insights.** A short read of the numbers already on the page. Each insight names the figure it
-  came from, so you can check it.
-- **Voice.** A recording of up to 2 minutes becomes a proposal you check; nothing is written until you confirm
-  it. How it works, and how long recordings are kept: [AI levels and voice](./ai-levels-and-voice.md).
+None of the four publishes, saves or changes anything by itself.
 
-Every one of them produces a draft you edit. None of them acts on your behalf, publishes anything, or changes
-a link.
-
-## The allowance {#allowance}
+## The monthly allowance {#allowance}
 
 | | Free | Pro | Team |
 |---|---|---|---|
-| AI requests each month | 50 | 500 | 2,000 |
+| AI requests a month | 50 | 500 | 2,000 |
+| Voice requests a month | 10 | 100 | 150 |
 
-Your AI level and the voice allowance are on [AI levels and voice](./ai-levels-and-voice.md#does-my-plan-limit-ai).
+One draft is one request. So is a set of three taglines, and so is each reading of your figures. What you have left is shown
+beside the button **before** you press it, and it starts again on the first of the month. A request that fails is not
+counted.
 
-The count is shown **beside the button, before you press it**. With your own key, no count appears. When the
-allowance is spent, the panel says so and points at the way out rather than failing.
+When it is used up, the panel says so. You can wait for the first, take a larger plan or add a key of your own.
 
-If the allowance cannot be read at all, the surface shows no number rather than a confident zero, because
-*"none left"* and *"we could not ask"* are different things to a reader.
+How good the answers are depends on your [AI level](./ai-levels-and-voice.md), and that comes with the plan as well.
 
-AI is the only part of Trizlink that can cost money **per request**, which is why it is the only line rationed
-tightly. A row in a table costs nothing, so those limits are generous; a model call can cost money, so this one
-is not.
+## Your own key {#byok}
 
-## Bringing your own key {#byok}
+1. Open **Settings → AI** and find **Use your own key**.
+2. Choose **Anthropic** or **OpenAI** and paste the key. OpenAI also needs the name of the model, typed exactly as OpenAI
+   writes it.
+3. Choose **Save key**.
 
-Add a key from **Settings → AI**. Two providers are offered: **OpenAI** and **Anthropic**. An OpenAI key also
-needs the model name, typed exactly as OpenAI names it.
+From then on that company bills you for your AI requests, and Trizlink no longer limits them. Your voice requests are not
+limited either. It works the same on Free as on Team.
 
-A key of your own replaces our credit **for your requests only**, and while it is present **it lifts both
-allowances, AI requests and voice requests** — on Free as much as on Team. The reasoning is worth stating: an
-AI request your provider bills you for costs us nothing, so there is nothing to ration.
+The key is yours and not the workspace's. It works in every workspace you are in and on every device you sign in on, and
+nobody else can use it.
 
-Your key sits **on top of** your plan, never instead of it. Remove it and your requests run on our credit
-again, back at your plan's level and allowances.
+**Remove key** takes it away again, with an **Undo**. Your requests then run on our credit, inside your plan's allowance.
 
 ## What happens to your key {#key-handling}
 
-This is the part most worth reading carefully, because it changed: your key is now held on our server.
+- **It is stored on our server, encrypted** (AES-256-GCM). After you save it, you see its last four characters and no more.
+- **It goes to one place,** the company it belongs to, and only with the requests it pays for.
+- **It is in no log and no error report.**
+- **It is deleted** when you remove it or delete your account.
 
-- **It is stored on our server, encrypted, against your account**, one key per provider. It follows you to
-  every browser and device you sign in on, and it is shown back only as the provider and its last 4
-  characters.
-- **It travels to one place beyond our server** — the provider it belongs to, on the AI requests it pays for,
-  and on nothing else. The prompts are ours and stay on the server, so the call is made there rather than from
-  your browser. That means one implementation per feature. It also means the output caps hold when you bring
-  your own key, and what you type for a draft or a tagline is still not stored.
-- **It is written down once, sealed.** The database holds it encrypted (AES-256-GCM). It goes into no log line
-  and no error report, and it is deleted when you remove it or delete your account.
+## Turn it off {#off}
 
-An earlier version of this product promised the key "is never uploaded", and the next kept it in your browser
-and sent it with each request. Neither is how it works now, so this page was changed rather than quietly kept.
-A security claim a product cannot keep is worse than no claim at all, because the reader stops checking.
-
-## Turning it off {#off}
-
-**Settings → AI** has a switch that removes every suggestion button and every microphone in the product. Off
-means off: the panels are absent rather than present-and-broken, because a feature that cannot work should not
-offer a button that fails.
+**AI suggestions**, under **Settings → AI**, is one switch for all of it. With it off, there is no suggestion button and no
+microphone anywhere in Trizlink. It is your own setting, so it changes nothing for the other people in your workspace.
 
 ## Limits {#limits}
 
-- **What is sent is only what the feature needs** — the brief and draft, the page's name and tagline, your
-  workspace's click totals and busiest links, or a recording's transcripts. Trizlink adds no other workspace,
-  no email address, password or payment details, and nobody else's data.
-- **AI runs only where you open or press it.** Nothing runs in the background.
-- No image generation. No hashtag generator. No performance forecast. Three text panels and a voice recorder
-  are the whole feature.
-- Suggestions are drafts. They can be confidently wrong, and they are placed in an editable field for exactly
-  that reason.
-- Your own key belongs to you, not to a workspace, so one setup covers your requests in every workspace and on
-  every device.
+- **Check what you get.** A suggestion can be wrong and still sound sure of itself.
+- **Only what a feature needs is sent:** what you typed, the page's name and tagline, the workspace's totals and busiest
+  links, or the words of a recording. We add no email address, no payment details and nothing from another workspace.
+- **Nothing happens on its own.** Trizlink asks the AI when you open or press something, and at no other time.
+- **No pictures, no hashtags and no forecasts.**
 
 ## FAQ {#faq}
 
-### Do I need my own API key to use AI?
+### Do I need my own key?
 
-No. AI works on the Free plan on our credit, at Spark, with 50 AI requests and 10 voice requests a month. Your
-own key lifts both limits.
+No. AI works on every plan without one. A key only lifts the monthly limits.
 
-### Does bringing my own key only help on paid plans?
+### Which companies can the key be from?
 
-No, and this is the point of the design. Your own key lifts both monthly limits on **every** plan, Free
-included.
+Anthropic or OpenAI. You can store one from each, and Trizlink then uses the one from Anthropic.
 
-### Which providers can I use?
+### Can other people in my workspace use my key?
 
-OpenAI or Anthropic.
+No. It pays for your requests and for nobody else's.
 
-### Is my key sent anywhere?
+### Is what I type kept?
 
-To our server once, when you save it; then only to its provider, on the AI requests it pays for. It is stored
-encrypted on our server against your account, and it appears in no log line or error report.
-
-### Will my key sync to my other devices?
-
-Yes. It is held against your account, not the device, so it works wherever you sign in.
-
-### What does Trizlink send to the model?
-
-Only what the feature needs. The full list is in the [privacy policy](https://trizlink.com/privacy-policy).
-
-### Can I turn AI off completely?
-
-Yes, from Settings → AI. Every suggestion button and every microphone disappears.
+No. We keep a record that a request was made, with the time, the feature and how much it used, for 13 months. The words are
+not in it. The [privacy policy](https://trizlink.com/privacy-policy) lists what each feature sends.
 
 ## Related
 
 - [AI levels and voice](./ai-levels-and-voice.md)
 - [Bio pages](./link-in-bio.md)
 - [Social publishing](./social-media.md)
-- [Analytics](./analytics.md)
-- [Public API](./api-access.md)
-- [Plans and pricing](https://trizlink.com/#pricing)
+- [Plans and payment](../account/plans-and-payment.md)

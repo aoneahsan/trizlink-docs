@@ -1,8 +1,8 @@
 {
   "line": "Send a Capacitor developer to npm and a Flutter one to pub.dev: each package updates apps already installed.",
-  "title": "Native Update: which package page to send a developer",
-  "description": "Native Update has an npm package for Capacitor, a React Native package and a pub.dev package for Flutter. Which link suits which developer, and what each one gets.",
-  "updated": "2026-12-22",
+  "title": "Native Update: which package page to send",
+  "description": "Native Update has an npm package for Capacitor, one for React Native and a pub.dev package for Flutter. Which link suits which developer, and what each gets.",
+  "updated": "2026-12-23",
   "intro": "Which Native Update link to send depends on what the developer builds with. Capacitor apps install it from npm, React Native apps from a package of its own and Flutter apps from pub.dev, and each sends a signed fix to the copies of an app people already have.",
   "sections": [
     {

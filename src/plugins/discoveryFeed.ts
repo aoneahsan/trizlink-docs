@@ -25,6 +25,10 @@ export type DiscoveryFeedData = {
 const CATEGORY: Record<string, string> = {
   'getting-started': 'Getting started',
   features: 'Features',
+  account: 'Your account',
+  developers: 'Developers',
+  compare: 'Moving to Trizlink',
+  'white-label': 'White-label and licensing',
   guides: 'Guides',
   about: 'About',
   blog: 'Blog',

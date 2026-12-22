@@ -6,9 +6,9 @@ sidebar_position: 3
 keywords: [qr code, short link qr, error correction level, scan tracking, printed qr code]
 ---
 
-A Trizlink QR code is a scannable image of a short link, drawn from the address itself every time it is
-displayed. Nothing about it is stored on the link, which is the point: a stored image would go stale the
-moment you changed the code, and a printed poster would then point at nothing.
+A Trizlink QR code is a scannable image of a short link, drawn from the address itself every time you open it.
+No image is stored, because a stored one would go stale the moment you changed the code. What you print is the
+short address, so you can change where it leads after the poster is on the wall.
 
 ## On this page
 
@@ -22,13 +22,11 @@ moment you changed the code, and a printed poster would then point at nothing.
 
 ## How it is produced {#how-it-works}
 
-Open a link from the Links list, or the **QR** section of the link form. The code is rendered as an SVG in the
-page, encoding `https://trizlink.com/<code>` exactly as you would share it. It resolves like any other QR
-code, because it is any other QR code — there is no Trizlink redirector in the middle beyond the short link
-you already made.
+Choose **QR code** in a link's menu on the Links list, or open the **QR** section of the link form. The code
+holds `https://trizlink.com/<code>`, exactly as you would share it, and any phone camera reads it.
 
-Because it is derived rather than saved, it can never disagree with the link, and a code you printed last
-year keeps working as long as the short link does.
+It is drawn from the link and not saved beside it, so the two can never disagree. A code you printed last year
+keeps working for as long as the short link does.
 
 ## Error correction {#error-correction}
 
@@ -41,56 +39,52 @@ Four levels, selectable beside the code:
 | **Q** | Tolerant |
 | **H** | Most tolerant |
 
-Higher correction survives more damage and makes the code denser. Pick **H** for anything that will be
-printed on a curved surface, laminated, or stuck somewhere it can be scuffed; **L** or **M** is fine on a
-screen.
-
-If the address is too long to encode at any version, the panel says so rather than drawing something broken.
-A short link never will be; a very long code on a very long custom domain eventually could.
+Higher correction survives more damage and makes the code denser. Pick **H** for anything printed on a curved
+surface, laminated, or stuck where it can be scuffed. **L** or **M** is fine on a screen.
 
 ## Counting scans {#counting-scans}
 
-By default a scan is indistinguishable from a tap, because it is the same URL either way.
+A scan is counted like any other click. Trizlink cannot tell the two apart by itself, because the address is
+the same either way.
 
-The link form has a **Count scans separately** switch. Turning it on appends `?qr=1` **inside the encoded
-address**, so the redirect can tell a scan from a click and report the two apart. Leaving it off keeps the
-encoded address byte-identical to the short link itself.
+The link form has a **Count scans separately** switch. It adds `?qr=1` to the address **inside the code**, so
+each scan is recorded as a scan. Left off, the code holds exactly the address you share.
 
-That trade is worth stating plainly: the marker is what makes scan counting possible, and it is also a
-difference between what the QR code contains and what you copied to your clipboard. Decide before you print,
-because a printed code carrying the wrong choice cannot be changed.
+Two things to know before you print:
 
-Scans that are counted show up alongside clicks in [Analytics](./analytics.md), with the same country, device,
-referrer and browser breakdowns.
+- **Take the file from the form.** Only the code in the form's **QR** section carries the marker. The one in the
+  list's menu always holds the plain address.
+- **A printed code cannot be changed.** Decide about the switch first.
+
+On the [analytics](./analytics.md) pages a scan is a click among the others. The totals and the four breakdowns
+do not show scans on their own. A [traffic alert](./traffic-alerts.md) can watch them, and
+[attribution](./funnels-and-attribution.md#channels) counts them as a channel of their own.
 
 ## Downloading it {#download}
 
-Two buttons under the code, and both draw the file in your browser from the short URL — nothing is uploaded
-and nothing is held server-side.
+Two buttons under the code draw the file in your browser. Nothing is uploaded and nothing is kept.
 
-- **PNG** is 1,024 pixels square, which is enough for a poster or a print shop. The quiet zone around it is
-  painted white deliberately: a transparent PNG placed on a dark background is a code no scanner will read,
-  and that is a failure you would only find after printing.
-- **SVG** scales to any size without softening. Use it if a designer is placing the code, or if it is going
-  on anything larger than a page.
+- **PNG** is 1,024 pixels square. Its margin is painted white, because a transparent one on a dark background is
+  a code no scanner will read, and you would only find that out after printing.
+- **SVG** scales to any size without softening. Use it if a designer is placing the code, or for anything larger
+  than a page.
 
-The file is named for the link and the error-correction level you had selected, so two codes for the same
-link at different levels do not overwrite each other in your downloads folder. Whichever you take, it is the
-code you were looking at — the file is serialised from what is on screen rather than encoded a second time,
-so a printed code cannot differ from the one you approved.
+The file is named after the link and the error-correction level, so two codes for the same link do not
+overwrite each other in your downloads folder. It is the code you were looking at, saved as it stands.
 
 ## What this does not include {#not-included}
 
-- **There is no appearance customisation.** No colours, no logo in the middle, no rounded modules. Error
-  correction is the only control.
-- **There is no batch export.** One code, one link, one panel.
-- **A QR code cannot be attached to something that is not a short link.** If you need a code for an arbitrary
-  URL, the [tools directory](./utility-tools.md) points at a standalone generator hosted on a separate site.
+- **There is no styling.** No colours, no logo in the middle, no rounded corners. Error correction is the only
+  control over how the code looks.
+- **There is no batch export.** One link, one code.
+- **There is no code for an address outside Trizlink.** Short links have one, and so does a
+  [bio page](./link-in-bio.md#publishing), in its preview. For anything else the
+  [tools directory](./utility-tools.md) points at a generator on a separate site.
 
 ## Printing advice {#printing}
 
-- Save at a size larger than you need. An SVG scales without loss, so export or screenshot generously.
-- Leave the quiet zone alone. The white margin drawn around the code is part of the code.
+- For anything big, print from the SVG.
+- Leave the white margin alone. It is part of the code, and a scanner needs it.
 - Keep the contrast high and do not invert it. Some scanners cope; enough do not.
 - Test the actual printed piece with a phone before you order a thousand of them.
 
@@ -98,7 +92,7 @@ so a printed code cannot differ from the one you approved.
 
 ### Does every short link have a QR code?
 
-Yes. It is derived from the address, so every link already has one whether you have looked at it or not.
+Yes. It is drawn from the address, so every link has one whether you have looked at it or not.
 
 ### Can I download the QR code as a PNG or SVG file?
 
@@ -111,18 +105,18 @@ No. The only control is the error-correction level.
 
 ### Do scans appear in my analytics?
 
-Yes, as clicks. They are only reported *as scans* when **Count scans separately** is switched on for that
-link, which changes what the code encodes.
+Yes, as clicks. With **Count scans separately** on, each scan is also recorded as a scan, but the analytics pages
+do not split them out.
 
 ### Will I see who scanned it?
 
-No. You see the same aggregate breakdowns as any click — country, device, referrer, browser — and never a
-person. No visitor address is stored anywhere. See [Analytics](./analytics.md#privacy).
+No. You see what you see for any click: country, device, referrer and browser, and never a person. No visitor's
+IP address is stored. See [Analytics](./analytics.md#privacy).
 
 ### The code stopped scanning after I reprinted it smaller. Why?
 
-A denser code needs more physical size. Raise the error-correction level, or print it larger, and test the
-piece itself rather than the screen.
+The squares got too small for the camera. Print it larger, or pick a lower error-correction level, which draws
+fewer squares. Test the printed piece and not the screen.
 
 ## Related
 

@@ -1,6 +1,6 @@
 # CLAUDE.md — trizlink-docs
 
-**Last Updated:** 2026-12-22
+**Last Updated:** 2026-12-23
 **Mirror of `AGENTS.md`** — identical except this header. Update one, update the other.
 
 | Context Budget Last Verified | 2026-10-21 — root and docs ancestor chain is under 32 KiB. Re-check due 2026-11-20. This maintenance pass changed no approved page copy. |
@@ -8,9 +8,8 @@
 
 Public Docusaurus documentation site for **Trizlink** (https://trizlink.com), a link-management platform.
 
-✅ **Every page describes the REBUILT app.** All 23 pages were re-derived from `../trizlink/src` on 2026-09-04
-(`DONE-001`), the referrals page was added on 2026-09-05 (24 content pages), and the landing prose passed the
-story system's GATE 4 the same day. 🔴 Derive from `../trizlink/src`, never from `../trizlink-old/` and never from
+✅ **Every page describes the REBUILT app.** 52 docs pages and 38 comparison pages; the 52 were read against
+`../trizlink/src` on 2026-12-23 (`docs/tracking/trizlink-docs-content-tracker.json` holds the date per page). 🔴 Derive from `../trizlink/src`, never from `../trizlink-old/` and never from
 memory — the legacy tree is read-only reference material and has not been a source for these docs since 2026-08-31.
 
 Fleet law auto-loads from `~/.claude/rules/` at session start — **never restate a global rule here.** This
@@ -62,21 +61,35 @@ yarn build           # docusaurus build → ./build, incl. feed.xml from the dis
 ```
 docs/
   intro.md
-  getting-started/{create-account, quick-start}.md
+  getting-started/{create-account, quick-start, install-trizlink, the-dashboard}.md
+  account/{settings, plans-and-payment, public-profile-and-achievements}.md
   features/{short-links, link-in-bio, qr-codes, analytics, custom-domains, link-organization,
             tracking-and-utm, workspaces-and-teams, social-media, widgets, ai-features-byok,
             api-access, utility-tools, browser-extension, theme-customizer, sharing,
-            page-tours-and-walkthrough, phone-app-view, referrals}.md
+            page-tours-and-walkthrough, phone-app-view, referrals, ai-levels-and-voice, app-updates,
+            release-management, traffic-alerts, funnels-and-attribution, reports, custom-dashboards}.md
+  developers/{index, authentication, api, mcp, webhooks, calendar-feed, two-step-sign-in, changelog}.md
+  white-label/*.md · compare/*.md            (compare/: how to move from 37 other products, one page each)
   guides/faq.md
   about/{privacy-and-data, changelog, about-the-author}.md   (about-the-author is the team page since 2026-10-30)
   MANUAL-TASKS.md · DONE-TASKS.md            (excluded from the build)
 blog/   authors.yml + posts (one .md each; the blog stays off until the first post)
 src/css/custom.css · src/pages/{index,feed,sitemap,ecosystem,about-developer,apps}.tsx · src/plugins/{discoveryFeed,ecosystem-pages,faq-schema}.ts
+src/plugins/seo-contract.mts (stops a build whose links, 404, titles or languages break the contract)
+src/clientModules/analytics.ts · src/lib/analytics-ids.ts · src/components/{FirstVisitNotice,Counted}   (visit counting, off without its ids)
+src/theme/ (Root, SiteMetadata, NavbarItem, Footer/LinkItem, EditThisPage: the link law and the notice)
 src/components/ecosystem/ (More from Zaions band, /ecosystem views, product page) · src/data/{blog,ecosystem,owner}.ts + vendored ecosystem.json, owner-profile.json
 static/{robots.txt, llms.txt, humans.txt, CNAME, 5ec21df431ff3d1dbf8dd7052aad9671.txt, img/*}
 docusaurus.config.ts · sidebars.ts
 gh-pages branch (generated build; GitHub Pages)
 ```
+
+## Visit counting
+
+`GA_MEASUREMENT_ID`, `AMPLITUDE_API_KEY` and `CLARITY_PROJECT_ID` (`.env.example`) switch the three tools on, each by
+itself; without them a build counts nothing and says so. They are the ids trizlink.com is built with. Set them in the
+shell, or in a git-ignored `.env`, for the build that is deployed. The privacy page and the first-visit bar follow what
+that build has (`Counted`, `src/theme/Root`), so change `docs/about/privacy-and-data.md` with `analytics.ts`.
 
 ## Blog
 
