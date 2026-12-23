@@ -161,7 +161,7 @@ const config: Config = {
 
   i18n: { defaultLocale: 'en', locales: ['en'] },
 
-  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/layOutInTurns.ts'],
 
   // Every page is `<route>/index.html`: GitHub Pages then 301s `/x` to `/x/`. With `false` it served `x.html` and
   // 404ed every slashed link (trizlink-docs#1, SA-P26).
