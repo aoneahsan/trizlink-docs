@@ -125,6 +125,7 @@ export default function MoreFromZaions(): ReactNode {
 
   return (
     <section
+      data-later
       id="more-from-zaions"
       className={styles.band}
       aria-roledescription="carousel"

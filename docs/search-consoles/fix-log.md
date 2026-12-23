@@ -7,6 +7,12 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 
 Status: pending deploy.
 
+SEO-34, blocking time on the home page. Most of the first layout went on waiting for the font of each text size on a very long page. The lower blocks now wait: they are laid out in turns, in idle moments after the page has loaded, and a press on a section link lays out the rest first, so it lands on its heading. Pushed, not published
+
+## Lighter first load · 2026-12-23
+
+Status: pending deploy.
+
 SEO-34, the blocking time. Code samples stay as served while a page starts; their buttons come alive one by one after the first touch, key or wheel turn, or after 8 seconds, and at once under the mouse (`src/theme/CodeBlock/`). Clarity no longer counts a scroll the page makes itself as a reader's (`src/clientModules/analytics.ts`). Pushed, not published: this site holds pages for features that are not live yet.
 
 ## Lighter first load · 2026-12-23

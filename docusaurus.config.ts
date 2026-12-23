@@ -192,7 +192,7 @@ const config: Config = {
 
   // What the docs count, and when each tool starts: src/clientModules/analytics.ts.
   customFields: { analytics },
-  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts', './src/clientModules/analytics.ts'],
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/layOutInTurns.ts', './src/clientModules/analytics.ts'],
 
   // Every page is `<route>/index.html`: GitHub Pages then 301s `/x` to `/x/`. With `false` it served `x.html` and
   // 404ed every slashed link (trizlink-docs#1, SA-P26).
