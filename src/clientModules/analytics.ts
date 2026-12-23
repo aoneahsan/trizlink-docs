@@ -13,7 +13,7 @@ import { isPage } from '../lib/known-page';
  * - A tool whose id the build was not given is off: no script, no queue, no request (`docusaurus.config.ts`,
  *   `.env.example`).
  * - Nothing loads with the page. Every script waits until the page has loaded and gone quiet; Google Analytics and
- *   Clarity also wait for the reader's first scroll, tap, click or key press. trizlink.com loads the three the same way.
+ *   Clarity also wait for the reader's first wheel turn, tap, click or key press. trizlink.com loads the three the same way.
  * - Facts only: which page, and which of our own links was pressed. Never the address after `?` or `#`, never the text
  *   of a mistyped address, never anything typed.
  *
@@ -40,7 +40,8 @@ interface Vendors {
    experiment tag, which hides the page while it decides. */
 const AMPLITUDE_SDK = 'https://cdn.amplitude.com/libs/analytics-browser-2.42.4-min.js.gz';
 
-const FIRST_USE = ['pointerdown', 'keydown', 'scroll', 'touchstart'] as const;
+/* Never `scroll`: a link to a section scrolls the page with nobody there. */
+const FIRST_USE = ['pointerdown', 'keydown', 'wheel', 'touchstart'] as const;
 
 const ids = analyticsIds(siteConfig.customFields);
 const vendors = (): Vendors => window as unknown as Vendors;
@@ -66,7 +67,7 @@ function loadScript(src: string, onReady?: () => void): void {
   else window.addEventListener('load', whenQuiet, { once: true });
 }
 
-/** Runs `work` once, on the reader's first scroll, tap, click or key press. */
+/** Runs `work` once, on the reader's first wheel turn, tap, click or key press. */
 function onFirstUse(work: () => void): void {
   const run = (): void => {
     for (const name of FIRST_USE) window.removeEventListener(name, run, true);
