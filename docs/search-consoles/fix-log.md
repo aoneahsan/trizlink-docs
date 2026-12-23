@@ -7,6 +7,12 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 
 Status: pending deploy.
 
+SEO-34, the blocking time. Code samples stay as served while a page starts; their buttons come alive one by one after the first touch, key or wheel turn, or after 8 seconds, and at once under the mouse (`src/theme/CodeBlock/`). Clarity no longer counts a scroll the page makes itself as a reader's (`src/clientModules/analytics.ts`). Pushed, not published: this site holds pages for features that are not live yet.
+
+## Lighter first load · 2026-12-23
+
+Status: pending deploy.
+
 SEO-33 and SEO-34, the speed checks. The home page's start-up script goes from 557,005 to 473,453 bytes: React sits in its own file, the code highlighter loads with the first code block, and links on screen are fetched one at a time. Long pages lay out their lower blocks as they come near, and a section link lays out the whole page first so it lands on its heading. Text links are underlined and the light code colours reach 4.5:1. Pushed only: this branch also holds pages about features that aren't live yet.
 
 ## Rival facts read again, and the link law on Markdown links · 2026-12-22 · commit: see `git log -- docs/search-consoles/fix-log.md`
