@@ -10,6 +10,9 @@ import { personLd } from './src/data/owner';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import type { AnalyticsIds } from './src/lib/analytics-ids';
+import noGlobalHighlighter from './src/plugins/no-global-highlighter';
+import reactApart from './src/plugins/react-apart';
+import {lightCode} from './src/plugins/light-code';
 
 /**
  * Whether blog/ holds a post yet. Until it does, the blog stays off: an empty blog page would sit in sitemap.xml with
@@ -189,7 +192,7 @@ const config: Config = {
 
   // What the docs count, and when each tool starts: src/clientModules/analytics.ts.
   customFields: { analytics },
-  clientModules: ['./src/clientModules/analytics.ts'],
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts', './src/clientModules/analytics.ts'],
 
   // Every page is `<route>/index.html`: GitHub Pages then 301s `/x` to `/x/`. With `false` it served `x.html` and
   // 404ed every slashed link (trizlink-docs#1, SA-P26).
@@ -292,6 +295,8 @@ const config: Config = {
   ],
 
   plugins: [
+    reactApart,
+    noGlobalHighlighter,
     [discoveryFeed, { description: DISCOVERY_DESCRIPTION }],
     // FAQPage JSON-LD read off the built FAQ pages, so the markup is the page (trizlink-docs#1, SA-P30).
     faqSchema,
@@ -400,7 +405,7 @@ const config: Config = {
       copyright: `<span>Trizlink — developed with love by the Zaions team</span><br />© ${new Date().getFullYear()} Trizlink`,
     },
     prism: {
-      theme: prismThemes.github,
+      theme: lightCode,
       darkTheme: prismThemes.dracula,
       additionalLanguages: ['bash', 'json', 'typescript', 'jsx', 'yaml', 'diff'],
     },
