@@ -5,613 +5,37 @@
     <link>https://docs.trizlink.com/</link>
     <description><![CDATA[How Trizlink works, from the code: short links, bio pages, QR codes, click analytics that store no visitor IP address, and what is not switched on.]]></description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://docs.trizlink.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Moving to Trizlink</title>
-      <link>https://docs.trizlink.com/compare</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Step-by-step guides for moving from 37 link shorteners, bio page hosts and social schedulers to Trizlink, with what stays behind and dated facts.]]></description>
-    </item>
-    <item>
-      <title>Moving from Agorapulse to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/agorapulse</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/agorapulse</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Agorapulse keeps the inbox and publishing; the link-in-bio and protected links move to Trizlink. Agorapulse's prices, each dated and sourced.]]></description>
-    </item>
-    <item>
-      <title>Moving from Beacons to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/beacons</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/beacons</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Keep the Beacons store and media kit, move the plain links and forms to a Trizlink bio page. Beacons' prices and features, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Bio Link to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/bio-link</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/bio-link</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Rebuild a Bio Link page in Trizlink; the AI chat and collected emails stay behind. Bio Link's price and the rows its pages left out, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Bitly to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/bitly</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/bitly</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Export your Bitly links, rename the columns and import them into Trizlink. Why bit.ly addresses and printed codes stay put. Bitly's prices, dated.]]></description>
-    </item>
-    <item>
-      <title>Moving from BL.INK to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/bl-ink</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/bl-ink</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[BL.INK is now Loftware Digital Link. Product labels stay there; marketing links can move to Trizlink. Which is which, how to import them, and its pricing.]]></description>
-    </item>
-    <item>
-      <title>Moving from Buffer to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/buffer</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/buffer</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Buffer keeps posting, because Trizlink's publishing is switched off. Move the Start Page and the links. Buffer's prices, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Campsite.bio to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/campsite-bio</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/campsite-bio</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Move many Campsite.bio profiles: one workspace per client, duplicate a finished page, swap embedded forms. Campsite.bio's prices, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Carrd to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/carrd</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/carrd</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[When a Carrd site is really a bio page, rebuild it with Trizlink blocks; when it is a website, keep it. Carrd's prices, dated, with sources.]]></description>
-    </item>
-    <item>
-      <title>Moving from Cuttly to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/cuttly</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/cuttly</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[From Cuttly to Trizlink: export, map five roles onto four, keep your UTM tags and rebuild bio pages. Cuttly's prices and features, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Dub to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/dub</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/dub</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Keep Dub's partner payouts, move the other links through its API and a CSV, and switch your scripts to Trizlink's API. Dub's prices, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Hootsuite to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/hootsuite</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/hootsuite</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Hootsuite keeps the inbox, listening and publishing; the link work and the seats that only made links can move. Prices, dated, with sources.]]></description>
-    </item>
-    <item>
-      <title>Moving from Hopp by Wix to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/hopp</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/hopp</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Move Hopp's shortener links by CSV first, then rebuild the page. Email marketing stays with Wix. Hopp's prices and features, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Komi to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/komi</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/komi</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Products and campaigns stay on Komi; the page, YouTube and Spotify blocks move to Trizlink. Komi's prices and features, dated, with sources.]]></description>
-    </item>
-    <item>
-      <title>Moving from Later to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/later</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/later</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Keep posting from Later and move its bio page to Trizlink, with expiring links for offers. Later's prices and features, dated, with sources.]]></description>
-    </item>
-    <item>
-      <title>Moving from Linkly to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/linkly</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/linkly</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Bring Linkly links across and rebuild their country and device rules by hand. Linkly's prices and features, each with its source and the day it was read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Linktree to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/linktree</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/linktree</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Rebuild a Linktree as a Trizlink bio page block by block, and what stays behind: sign-ups, sales and history. Linktree's prices, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Lnk.Bio to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/lnk-bio</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/lnk-bio</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Keep Lnk.Bio for scheduled Instagram and TikTok posts and move the page to Trizlink. Lnk.Bio's prices and features, with sources and the day read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Loomly to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/loomly</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/loomly</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Loomly keeps calendars and approvals; new links come from Trizlink, with expiry for time-limited posts. Loomly's prices, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Metricool to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/metricool</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/metricool</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Metricool keeps posting and competitor reports; its paid-tier bio page moves to Trizlink's free one. Metricool's prices, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Milkshake to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/milkshake</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/milkshake</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Turn a Milkshake site into one Trizlink bio page and keep sign-ups inside the product. Milkshake's prices and features, dated, with sources.]]></description>
-    </item>
-    <item>
-      <title>Moving from Mixpost to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/mixpost</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/mixpost</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Mixpost stays on your server for posting; hand Trizlink the links and bio page you no longer want to host. Mixpost's prices, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Pallyy to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/pallyy</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/pallyy</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Pallyy keeps posting and client approvals; each client's bio page moves to its own Trizlink workspace. Pallyy's prices, dated, with sources.]]></description>
-    </item>
-    <item>
-      <title>Moving from Pillar to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/pillar</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/pillar</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Pillar keeps the store; Trizlink takes the links page and the contact form. Pillar's prices and the rows its page left out, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Planable to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/planable</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/planable</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Client sign-off stays in Planable. Set up one Trizlink workspace per client for links and bio pages. Planable's prices, dated, with sources.]]></description>
-    </item>
-    <item>
-      <title>Moving from Publer to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/publer</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/publer</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Publer keeps posting; rebuild Linkie as a Trizlink bio page you arrange yourself. Publer's prices and features, with sources and the day read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Rebrandly to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/rebrandly</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/rebrandly</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Bring Rebrandly links across with passwords and end dates intact, and rebuild the link gallery as a bio page. Rebrandly's prices, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Sendible to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/sendible</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/sendible</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Sendible keeps scheduling; each client gets a Trizlink workspace for links and bio pages. Sendible's prices and features, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Short.io to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/short-io</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/short-io</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Move links off Short.io while its custom domains keep serving the old ones, and set device rules again. Short.io's prices and features, dated.]]></description>
-    </item>
-    <item>
-      <title>Moving from SocialBee to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/socialbee</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/socialbee</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Keep SocialBee's recycling categories and give each evergreen post a Trizlink short link. SocialBee's prices, with sources and the day read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Sprout Social to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/sprout-social</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/sprout-social</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Sprout Social keeps publishing and reports; link-making moves to a Trizlink workspace. Sprout's per-seat prices, with sources and the day read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Switchy to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/switchy</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/switchy</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Moving from Switchy starts with your pixels, and the redirect trade-off a pixel brings on Trizlink. Switchy's prices and features, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from T2M to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/t2m</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/t2m</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Leave T2M's lifetime links alone and move the rest, passwords and expiry included. T2M's prices and features, with sources and the day read.]]></description>
-    </item>
-    <item>
-      <title>Moving from Taplink to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/taplink</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/taplink</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Rebuild a Taplink page in Trizlink: timed blocks become a countdown, forms and pixels move. Taplink's prices and features, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Moving from TinyURL to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/tinyurl</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/tinyurl</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Move the TinyURL links you still edit into Trizlink and leave the forgotten ones be. TinyURL's prices, and what its page did not say, dated.]]></description>
-    </item>
-    <item>
-      <title>Moving from Vista Social to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/vista-social</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/vista-social</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Vista Social keeps publishing; the Vista Page becomes a Trizlink bio page. Vista Social's prices and features, with sources and the day read.]]></description>
-    </item>
-    <item>
-      <title>Moving from YOURLS to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/yourls</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/yourls</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Pull links from your own YOURLS database into a Trizlink CSV, and keep the server up until traffic drops. YOURLS facts, dated, with sources.]]></description>
-    </item>
-    <item>
-      <title>Moving from Zoho Social to Trizlink</title>
-      <link>https://docs.trizlink.com/compare/zoho-social</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/compare/zoho-social</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Run Trizlink beside Zoho Social for links and a bio page, with UTM templates your CRM can rely on. Zoho Social's prices, with the date read.]]></description>
-    </item>
-    <item>
-      <title>Tracking and UTM</title>
-      <link>https://docs.trizlink.com/features/tracking-and-utm</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/tracking-and-utm</guid>
-      <pubDate>Sun, 20 Dec 2026 16:44:57 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Add tracking pixels to Trizlink links, save UTM templates, get webhooks on ten events and record conversions without storing a single visitor address.]]></description>
-    </item>
-    <item>
-      <title>Changelog</title>
-      <link>https://docs.trizlink.com/about/changelog</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/about/changelog</guid>
-      <pubDate>Sun, 20 Dec 2026 16:41:04 GMT</pubDate>
-      <category>About</category>
-      <description><![CDATA[Every notable change to Trizlink and to these docs, newest first. Version 2.13.0 rebuilt the product on a new database and left the old data behind.]]></description>
-    </item>
-    <item>
-      <title>Short links</title>
-      <link>https://docs.trizlink.com/features/short-links</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/short-links</guid>
-      <pubDate>Sun, 20 Dec 2026 16:41:04 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[A Trizlink short link keeps its address while you change where it goes. Passwords, expiry dates, click limits, country and device rules and A/B splits.]]></description>
-    </item>
-    <item>
-      <title>Trizlink for developers</title>
-      <link>https://docs.trizlink.com/developers</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/developers</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Use Trizlink from a script, an AI assistant, another app or your calendar: an API, an MCP connection, signed webhooks and two-step sign-in, on every plan.]]></description>
-    </item>
-    <item>
-      <title>Trizlink Access Keys: Scopes, Roles and Limits</title>
-      <link>https://docs.trizlink.com/developers/access-keys</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/developers/access-keys</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Make a Trizlink access key for one workspace, choose what it may read, change or delete, see it again after signing in, and stay inside the rate limits.]]></description>
-    </item>
-    <item>
-      <title>The Trizlink API</title>
-      <link>https://docs.trizlink.com/developers/api-reference</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/developers/api-reference</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Trizlink's REST API: the base address, a first request, the OpenAPI 3.1 file, what each resource can do, workspace scoping and paging through results.]]></description>
-    </item>
-    <item>
-      <title>Connect Claude, ChatGPT, Claude Code or Cursor to Trizlink</title>
-      <link>https://docs.trizlink.com/developers/assistants</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/developers/assistants</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Connect an AI assistant to a Trizlink workspace through MCP: the address, the steps per assistant, what the approval page asks, and how deletes wait for you.]]></description>
-    </item>
-    <item>
-      <title>Trizlink Calendar Feeds</title>
-      <link>https://docs.trizlink.com/developers/calendar-feeds</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/developers/calendar-feeds</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Add a Trizlink workspace's scheduled posts and link expiry dates to Google Calendar, Outlook or Apple Calendar, read only, from one private address.]]></description>
-    </item>
-    <item>
-      <title>Trizlink Developer Changelog</title>
-      <link>https://docs.trizlink.com/developers/changelog</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/developers/changelog</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[What changed for developers, newest first: Trizlink's API, the MCP connection, webhooks, calendar feeds and two-step sign-in, each with its own date.]]></description>
-    </item>
-    <item>
-      <title>Trizlink Webhooks: Events, Signatures and Retries</title>
-      <link>https://docs.trizlink.com/developers/webhooks</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/developers/webhooks</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Trizlink posts to your server when links, bio pages, domains and members change. Each call is signed, retried for a day and paused after five failing days.]]></description>
-    </item>
-    <item>
-      <title>Analytics</title>
-      <link>https://docs.trizlink.com/features/analytics</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/analytics</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Trizlink records one row per click with country, device, referrer and browser. It stores no visitor IP address, and it reports the refused visits as well.]]></description>
-    </item>
-    <item>
-      <title>Public API</title>
-      <link>https://docs.trizlink.com/features/api-access</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/api-access</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[The Trizlink API, assistant connection, webhooks and calendar feeds now live in the Developers section, on every plan, at the same address api.trizlink.com/v1.]]></description>
-    </item>
-    <item>
-      <title>Bio pages</title>
-      <link>https://docs.trizlink.com/features/link-in-bio</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/link-in-bio</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[A Trizlink bio page holds all your links at one public address. Fifteen block types, three layouts, drafts, passwords and view counts, explained in order.]]></description>
-    </item>
-    <item>
-      <title>Link organisation</title>
-      <link>https://docs.trizlink.com/features/link-organization</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/link-organization</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Folders, labels and collections do three different jobs in Trizlink. When to use each one, and how to import up to 5,000 links from a CSV in your browser.]]></description>
-    </item>
-    <item>
-      <title>QR codes</title>
-      <link>https://docs.trizlink.com/features/qr-codes</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/qr-codes</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Every Trizlink short link has a QR code you can download as PNG or SVG. How to pick an error-correction level, test a print and count scans on their own.]]></description>
-    </item>
-    <item>
-      <title>Referrals</title>
-      <link>https://docs.trizlink.com/features/referrals</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/referrals</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Invite someone to Trizlink and earn points and a dated badge when they join, plus a month of a paid plan at the threshold. How each step is counted.]]></description>
-    </item>
-    <item>
-      <title>Social publishing</title>
-      <link>https://docs.trizlink.com/features/social-media</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/social-media</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Write one post, preview it for each network and queue it per account. Trizlink's publishing is built and switched off, and this page explains the reason.]]></description>
-    </item>
-    <item>
-      <title>Theme control</title>
-      <link>https://docs.trizlink.com/features/theme-customizer</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/theme-customizer</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[One panel, nine appearance axes, applied before the first paint from a single registry. Preferences are held on the device rather than synced to your account.]]></description>
-    </item>
-    <item>
-      <title>Utility tools</title>
-      <link>https://docs.trizlink.com/features/utility-tools</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/utility-tools</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[A directory of 48 free browser tools on ZTools, a separate product from the same team. Trizlink's own tools were retired in July 2026 in favour of it.]]></description>
-    </item>
-    <item>
-      <title>Widgets</title>
-      <link>https://docs.trizlink.com/features/widgets</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/widgets</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Embed a Trizlink link, bio page or collection on any site as an inline card, a button, a popup or a QR code, using a snippet you copy from the app once.]]></description>
-    </item>
-    <item>
-      <title>Create your account</title>
-      <link>https://docs.trizlink.com/getting-started/create-account</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/getting-started/create-account</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Getting started</category>
-      <description><![CDATA[Sign in to Trizlink with Google and meet the workspace made for you. Read how deletion and its 30-day window work before you put anything in the account.]]></description>
-    </item>
-    <item>
-      <title>Quick start</title>
-      <link>https://docs.trizlink.com/getting-started/quick-start</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/getting-started/quick-start</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Getting started</category>
-      <description><![CDATA[Create your first Trizlink short link, draw its QR code, publish a bio page and read the click breakdowns, with the limits of each step stated as you go.]]></description>
-    </item>
-    <item>
-      <title>Frequently asked questions</title>
-      <link>https://docs.trizlink.com/guides/faq</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/guides/faq</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Guides</category>
-      <description><![CDATA[Short answers about Trizlink: what Free includes, signing in, custom domains, the missing browser extension, AI limits, the API and where old links went.]]></description>
-    </item>
-    <item>
-      <title>Introduction to Trizlink</title>
-      <link>https://docs.trizlink.com/intro</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/intro</guid>
-      <pubDate>Sun, 20 Dec 2026 16:16:02 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[What Trizlink does and where it stops: short links, bio pages and post drafts in one workspace, one set of click reports, and the parts not switched on.]]></description>
-    </item>
-    <item>
-      <title>Browser extension</title>
-      <link>https://docs.trizlink.com/features/browser-extension</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/browser-extension</guid>
-      <pubDate>Fri, 20 Nov 2026 18:51:56 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Trizlink does not offer a browser extension. Here is why, what to use instead to shorten a link quickly, and what would have to be true for one to ship.]]></description>
-    </item>
-    <item>
-      <title>Two-Step Sign-In for Trizlink</title>
-      <link>https://docs.trizlink.com/developers/two-step-sign-in</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/developers/two-step-sign-in</guid>
-      <pubDate>Fri, 20 Nov 2026 18:49:43 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Turn on two-step sign-in for your Trizlink account: an authenticator code, ten recovery codes, remembering a browser for seven days, and what support can do.]]></description>
-    </item>
-    <item>
-      <title>White-label and licensing</title>
-      <link>https://docs.trizlink.com/white-label</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/white-label</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[How a Trizlink white-label licence works, what the source buyout hands over, how updates and renewals run, and how anyone can verify a licensed deployment.]]></description>
-    </item>
-    <item>
-      <title>White-label questions</title>
-      <link>https://docs.trizlink.com/white-label/faq</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/white-label/faq</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[Answers to the questions buyers ask about a Trizlink white-label licence and the source buyout, from source code and exclusivity to iOS and acquired products.]]></description>
-    </item>
-    <item>
-      <title>What each platform group delivers</title>
-      <link>https://docs.trizlink.com/white-label/platform-groups</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/white-label/platform-groups</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[The two Trizlink platform groups a white-label licence can cover, the web app and the mobile app, what each one includes, and when iOS is built.]]></description>
-    </item>
-    <item>
-      <title>From payment to a running deployment</title>
-      <link>https://docs.trizlink.com/white-label/setup</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/white-label/setup</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[What happens after you pay for a Trizlink white-label licence: the email and certificate, your domain and branding, then deployment with a licence file.]]></description>
-    </item>
-    <item>
-      <title>Updates and renewals</title>
-      <link>https://docs.trizlink.com/white-label/updates-and-renewals</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/white-label/updates-and-renewals</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[The six months of Trizlink updates included with every white-label licence and buyout, what counts as an update, and how a 3, 6 or 12 month renewal is counted.]]></description>
-    </item>
-    <item>
-      <title>Verifying a licence</title>
-      <link>https://docs.trizlink.com/white-label/verify-a-licence</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/white-label/verify-a-licence</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[How to check whether a deployment of Trizlink is licensed, by its licence key or by its domain, and what each answer from the licensing service means.]]></description>
-    </item>
-    <item>
-      <title>Update Trizlink when a release is ready</title>
-      <link>https://docs.trizlink.com/features/app-updates</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/app-updates</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[What to do when Trizlink says a new version is out: the normal notice you can put off, the urgent one that blocks the app, and what the Update button does.]]></description>
-    </item>
-    <item>
-      <title>Use Trizlink on your phone</title>
-      <link>https://docs.trizlink.com/features/phone-app-view</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/phone-app-view</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Use Trizlink on a phone: what the four tabs at the bottom open, where the full workspace menu is, and how to make a new link from the Dashboard or Links.]]></description>
-    </item>
-    <item>
-      <title>Publish a Trizlink release</title>
-      <link>https://docs.trizlink.com/features/release-management</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/release-management</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[For Trizlink admins: choose the platform, channel, version and severity of a release, and decide when people are told to update and when they have to.]]></description>
-    </item>
-    <item>
-      <title>Share a link</title>
-      <link>https://docs.trizlink.com/features/sharing</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/sharing</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Copy a Trizlink short link, choose the title and picture a social app shows with it, and find your own referral link. Three kinds of sharing on one page.]]></description>
-    </item>
-    <item>
-      <title>About the Trizlink team</title>
-      <link>https://docs.trizlink.com/about/about-the-author</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/about/about-the-author</guid>
-      <pubDate>Fri, 30 Oct 2026 18:56:26 GMT</pubDate>
-      <category>About</category>
-      <description><![CDATA[Trizlink is built and maintained by the Trizlink team. Product questions go to the contact page on trizlink.com, or to support@trizlink.com.]]></description>
-    </item>
-    <item>
-      <title>AI assistance</title>
+      <title>Plans and payment</title>
+      <link>https://docs.trizlink.com/account/plans-and-payment</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/account/plans-and-payment</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Your account</category>
+      <description><![CDATA[What Free, Pro and Team include in Trizlink, how each limit is counted, how to pay by card, change seats or stop renewal, and what happens when a plan ends.]]></description>
+    </item>
+    <item>
+      <title>Public profile and achievements</title>
+      <link>https://docs.trizlink.com/account/public-profile-and-achievements</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/account/public-profile-and-achievements</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Your account</category>
+      <description><![CDATA[Choose a handle and get a public Trizlink page with your name, bio pages and badges. Switch each part off, and earn extra links from nine achievements.]]></description>
+    </item>
+    <item>
+      <title>Settings</title>
+      <link>https://docs.trizlink.com/account/settings</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/account/settings</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Your account</category>
+      <description><![CDATA[Every Trizlink account setting: profile, sign-in, notifications, security, appearance and AI. Plus how to export your data, leave a workspace or delete it all.]]></description>
+    </item>
+    <item>
+      <title>AI features</title>
       <link>https://docs.trizlink.com/features/ai-features-byok</link>
       <guid isPermaLink="true">https://docs.trizlink.com/features/ai-features-byok</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Features</category>
       <description><![CDATA[What Trizlink's AI suggests and what it costs: a monthly allowance on every plan, and your own Anthropic or OpenAI key to lift it, the Free plan included.]]></description>
     </item>
@@ -619,41 +43,689 @@
       <title>AI levels and voice</title>
       <link>https://docs.trizlink.com/features/ai-levels-and-voice</link>
       <guid isPermaLink="true">https://docs.trizlink.com/features/ai-levels-and-voice</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Features</category>
       <description><![CDATA[Every Trizlink plan has one of three AI levels, Spark, Pulse or Surge, with a monthly allowance for AI and for voice. Your own AI key lifts both of them.]]></description>
+    </item>
+    <item>
+      <title>Update Trizlink when a release is ready</title>
+      <link>https://docs.trizlink.com/features/app-updates</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/app-updates</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[What to do when Trizlink says a new version is out: the normal notice you can put off, the urgent one that blocks the app, and what the Update button does.]]></description>
+    </item>
+    <item>
+      <title>Custom dashboards</title>
+      <link>https://docs.trizlink.com/features/custom-dashboards</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/custom-dashboards</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Arrange your workspace's clicks, bio page views and busiest links on a board of your own. Eight kinds of widget, moved by hand or by keyboard, saved at once.]]></description>
+    </item>
+    <item>
+      <title>Funnels and attribution</title>
+      <link>https://docs.trizlink.com/features/funnels-and-attribution</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/funnels-and-attribution</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[See which channel brought the people who bought or signed up: four ways to share out the credit, how a click gets its channel, and what funnels cannot do.]]></description>
     </item>
     <item>
       <title>Page tours and the product walkthrough</title>
       <link>https://docs.trizlink.com/features/page-tours-and-walkthrough</link>
       <guid isPermaLink="true">https://docs.trizlink.com/features/page-tours-and-walkthrough</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Features</category>
       <description><![CDATA[Press Tour this page for a short guided tour of the page you are on. The product walkthrough shows how Trizlink works, one real screen per step.]]></description>
     </item>
     <item>
-      <title>Workspaces and teams</title>
-      <link>https://docs.trizlink.com/features/workspaces-and-teams</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/workspaces-and-teams</guid>
-      <pubDate>Tue, 06 Oct 2026 09:39:29 GMT</pubDate>
+      <title>Use Trizlink on your phone</title>
+      <link>https://docs.trizlink.com/features/phone-app-view</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/phone-app-view</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Features</category>
-      <description><![CDATA[A Trizlink workspace is the tenant that owns links, bio pages and analytics. Four roles and seven capabilities on every plan; teams and the audit log on Team.]]></description>
+      <description><![CDATA[Use Trizlink on a phone: what the four tabs at the bottom open, where the full workspace menu is, and how to make a new link from the Dashboard or Links.]]></description>
+    </item>
+    <item>
+      <title>Publish a Trizlink release</title>
+      <link>https://docs.trizlink.com/features/release-management</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/release-management</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[For Trizlink admins: choose the platform, channel, version and severity of a release, and decide when people are told to update and when they have to.]]></description>
+    </item>
+    <item>
+      <title>Reports</title>
+      <link>https://docs.trizlink.com/features/reports</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/reports</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Put a workspace's clicks and bio page views in a PDF, CSV or JSON file, once or on a schedule. Every file stays as it was made, and you can download it later.]]></description>
+    </item>
+    <item>
+      <title>Share a link</title>
+      <link>https://docs.trizlink.com/features/sharing</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/sharing</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Copy a Trizlink short link, choose the title and picture a social app shows with it, and find your own referral link. Three kinds of sharing on one page.]]></description>
+    </item>
+    <item>
+      <title>Traffic alerts</title>
+      <link>https://docs.trizlink.com/features/traffic-alerts</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/traffic-alerts</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Set a rule on clicks, bio page views or QR scans, and Trizlink tells you in the app, by email or at a webhook when the number jumps, drops or stops.]]></description>
+    </item>
+    <item>
+      <title>Install Trizlink</title>
+      <link>https://docs.trizlink.com/getting-started/install-trizlink</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/getting-started/install-trizlink</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Getting started</category>
+      <description><![CDATA[Put Trizlink on your phone or computer: install it from the browser in one step, add it to an iPhone's home screen, or get the Android app from Google Play.]]></description>
+    </item>
+    <item>
+      <title>Find your way around</title>
+      <link>https://docs.trizlink.com/getting-started/the-dashboard</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/getting-started/the-dashboard</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Getting started</category>
+      <description><![CDATA[Where everything is in Trizlink: what the dashboard shows, what each group in the sidebar opens, how to switch workspaces and what the bell is telling you.]]></description>
+    </item>
+    <item>
+      <title>About the Trizlink team</title>
+      <link>https://docs.trizlink.com/about/about-the-author</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/about/about-the-author</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>About</category>
+      <description><![CDATA[Trizlink is built and maintained by the Trizlink team. Product questions go to the contact page on trizlink.com, or to support@trizlink.com.]]></description>
+    </item>
+    <item>
+      <title>Changelog</title>
+      <link>https://docs.trizlink.com/about/changelog</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/about/changelog</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>About</category>
+      <description><![CDATA[Every notable change to Trizlink and to these docs, newest first. Version 2.13.0 rebuilt the product on a new database and left the old data behind.]]></description>
     </item>
     <item>
       <title>Privacy and data</title>
       <link>https://docs.trizlink.com/about/privacy-and-data</link>
       <guid isPermaLink="true">https://docs.trizlink.com/about/privacy-and-data</guid>
-      <pubDate>Fri, 04 Sep 2026 09:10:05 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
       <category>About</category>
       <description><![CDATA[What Trizlink stores, what it deliberately does not store, and why no visitor IP address exists in the database. A plain summary alongside the legal text.]]></description>
+    </item>
+    <item>
+      <title>Trizlink for developers</title>
+      <link>https://docs.trizlink.com/developers</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/developers</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Developers</category>
+      <description><![CDATA[Use Trizlink from a script, an AI assistant, another app or your calendar: an API, an MCP connection, signed webhooks and two-step sign-in, on every plan.]]></description>
+    </item>
+    <item>
+      <title>Trizlink Access Keys: Scopes, Roles and Limits</title>
+      <link>https://docs.trizlink.com/developers/access-keys</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/developers/access-keys</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Developers</category>
+      <description><![CDATA[Make a Trizlink access key for one workspace, choose what it may read, change or delete, see it again after signing in, and stay inside the rate limits.]]></description>
+    </item>
+    <item>
+      <title>The Trizlink API</title>
+      <link>https://docs.trizlink.com/developers/api-reference</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/developers/api-reference</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Developers</category>
+      <description><![CDATA[Trizlink's REST API: the base address, a first request, the OpenAPI 3.1 file, what each resource can do, workspace scoping and paging through results.]]></description>
+    </item>
+    <item>
+      <title>Connect Claude, ChatGPT, Claude Code or Cursor to Trizlink</title>
+      <link>https://docs.trizlink.com/developers/assistants</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/developers/assistants</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Developers</category>
+      <description><![CDATA[Connect an AI assistant to a Trizlink workspace through MCP: the address, the steps per assistant, what the approval page asks, and how deletes wait for you.]]></description>
+    </item>
+    <item>
+      <title>Trizlink Calendar Feeds</title>
+      <link>https://docs.trizlink.com/developers/calendar-feeds</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/developers/calendar-feeds</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Developers</category>
+      <description><![CDATA[See the days your Trizlink links expire in Google Calendar, Outlook or Apple Calendar. Each feed has one private address, reads only, and can be removed.]]></description>
+    </item>
+    <item>
+      <title>Trizlink Developer Changelog</title>
+      <link>https://docs.trizlink.com/developers/changelog</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/developers/changelog</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Developers</category>
+      <description><![CDATA[What changed for developers, newest first: Trizlink's API, the MCP connection, webhooks, calendar feeds and two-step sign-in, each with its own date.]]></description>
+    </item>
+    <item>
+      <title>Two-Step Sign-In for Trizlink</title>
+      <link>https://docs.trizlink.com/developers/two-step-sign-in</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/developers/two-step-sign-in</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Developers</category>
+      <description><![CDATA[Turn on two-step sign-in for your Trizlink account: an authenticator code, ten recovery codes, remembering a browser for seven days, and what support can do.]]></description>
+    </item>
+    <item>
+      <title>Trizlink Webhooks: Events, Signatures and Retries</title>
+      <link>https://docs.trizlink.com/developers/webhooks</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/developers/webhooks</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Developers</category>
+      <description><![CDATA[Trizlink posts to your server when links, bio pages, domains and members change. Each call is signed, tried for a day, and stopped after five failing days.]]></description>
+    </item>
+    <item>
+      <title>Analytics</title>
+      <link>https://docs.trizlink.com/features/analytics</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/analytics</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Trizlink records one row per click with country, device, referrer and browser. It stores no visitor IP address, and refused visits get a row of their own.]]></description>
+    </item>
+    <item>
+      <title>Public API</title>
+      <link>https://docs.trizlink.com/features/api-access</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/api-access</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[What the Trizlink API is good for: links made in bulk, links made by another program and reports of your own. With a first request to copy, on every plan.]]></description>
+    </item>
+    <item>
+      <title>Browser extension</title>
+      <link>https://docs.trizlink.com/features/browser-extension</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/browser-extension</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Trizlink does not offer a browser extension. Here is why, what to use instead to shorten a link quickly, and what would have to be true for one to ship.]]></description>
     </item>
     <item>
       <title>Custom domains</title>
       <link>https://docs.trizlink.com/features/custom-domains</link>
       <guid isPermaLink="true">https://docs.trizlink.com/features/custom-domains</guid>
-      <pubDate>Fri, 04 Sep 2026 08:45:38 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
       <category>Features</category>
-      <description><![CDATA[Add a domain you own to Trizlink and prove it with three DNS records. Verification works today; serving short links on a verified domain is not live yet.]]></description>
+      <description><![CDATA[Add a domain you own to Trizlink and prove it is yours with a DNS record. That works today. Serving short links on your own domain is not switched on.]]></description>
+    </item>
+    <item>
+      <title>Bio pages</title>
+      <link>https://docs.trizlink.com/features/link-in-bio</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/link-in-bio</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[A Trizlink bio page holds all your links at one public address. Fifteen block types, three layouts, drafts, passwords and view counts, explained in order.]]></description>
+    </item>
+    <item>
+      <title>Link organisation</title>
+      <link>https://docs.trizlink.com/features/link-organization</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/link-organization</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Folders, labels and collections do three different jobs in Trizlink. When to use each one, and how to bring in up to 5,000 links at a time from a CSV file.]]></description>
+    </item>
+    <item>
+      <title>QR codes</title>
+      <link>https://docs.trizlink.com/features/qr-codes</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/qr-codes</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Every Trizlink short link has a QR code you can download as PNG or SVG. How to pick an error-correction level, test a print and count scans on their own.]]></description>
+    </item>
+    <item>
+      <title>Referrals</title>
+      <link>https://docs.trizlink.com/features/referrals</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/referrals</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Share your Trizlink referral link: what counts as a referral, the points, badges and month of Pro you earn for it, and why one sometimes does not count.]]></description>
+    </item>
+    <item>
+      <title>Short links</title>
+      <link>https://docs.trizlink.com/features/short-links</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/short-links</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[A Trizlink short link keeps its address while you change where it goes. Passwords, expiry dates, click limits, country and device rules and A/B splits.]]></description>
+    </item>
+    <item>
+      <title>Social publishing</title>
+      <link>https://docs.trizlink.com/features/social-media</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/social-media</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Write one post, see how it looks on seven networks and keep it as a draft. Sending posts is built and switched off in Trizlink, and this page says why.]]></description>
+    </item>
+    <item>
+      <title>Appearance</title>
+      <link>https://docs.trizlink.com/features/theme-customizer</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/theme-customizer</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Light or dark, three colours, text size, corners, typeface, motion and sound: what each setting in Trizlink's appearance panel does, and where it is kept.]]></description>
+    </item>
+    <item>
+      <title>Tracking and UTM</title>
+      <link>https://docs.trizlink.com/features/tracking-and-utm</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/tracking-and-utm</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Add your ad platforms' pixels to short links, save UTM templates for campaign tags, and let your own site tell Trizlink when a visit led to something.]]></description>
+    </item>
+    <item>
+      <title>Utility tools</title>
+      <link>https://docs.trizlink.com/features/utility-tools</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/utility-tools</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[The 48 free tools listed inside Trizlink, from joining PDFs to checking a page title, what each group holds, and why they open on ZTools, our other site.]]></description>
+    </item>
+    <item>
+      <title>Widgets</title>
+      <link>https://docs.trizlink.com/features/widgets</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/widgets</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Put a Trizlink short link or bio page on any website as a button, a list, a corner popup or a QR code. Copy one snippet, paste it, and count its clicks.]]></description>
+    </item>
+    <item>
+      <title>Workspaces and teams</title>
+      <link>https://docs.trizlink.com/features/workspaces-and-teams</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/workspaces-and-teams</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[A Trizlink workspace holds its own links, bio pages, domains and people. Four roles decide who may do what, on every plan. Teams and the audit log need Team.]]></description>
+    </item>
+    <item>
+      <title>Create your account</title>
+      <link>https://docs.trizlink.com/getting-started/create-account</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/getting-started/create-account</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Getting started</category>
+      <description><![CDATA[Sign in to Trizlink with Google and meet the workspace made for you. Read how deletion and its 30-day window work before you put anything in the account.]]></description>
+    </item>
+    <item>
+      <title>Quick start</title>
+      <link>https://docs.trizlink.com/getting-started/quick-start</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/getting-started/quick-start</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Getting started</category>
+      <description><![CDATA[Create your first Trizlink short link, draw its QR code, publish a bio page and read the click breakdowns, with the limits of each step stated as you go.]]></description>
+    </item>
+    <item>
+      <title>Frequently asked questions</title>
+      <link>https://docs.trizlink.com/guides/faq</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/guides/faq</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Guides</category>
+      <description><![CDATA[Short answers about Trizlink: what Free includes, signing in, custom domains, the missing browser extension, AI limits, the API and where old links went.]]></description>
+    </item>
+    <item>
+      <title>Introduction to Trizlink</title>
+      <link>https://docs.trizlink.com/intro</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/intro</guid>
+      <pubDate>Tue, 22 Dec 2026 23:45:12 GMT</pubDate>
+      <category>Overview</category>
+      <description><![CDATA[What Trizlink does and where it stops: short links, bio pages and post drafts in one workspace, one set of click reports, and the parts not switched on.]]></description>
+    </item>
+    <item>
+      <title>Moving to Trizlink</title>
+      <link>https://docs.trizlink.com/compare</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Step-by-step guides for moving from 37 link shorteners, bio page hosts and social schedulers to Trizlink, with what stays behind and dated facts.]]></description>
+    </item>
+    <item>
+      <title>Moving from Agorapulse to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/agorapulse</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/agorapulse</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Agorapulse keeps the inbox and publishing; the link-in-bio and protected links move to Trizlink. Agorapulse's prices, each dated and sourced.]]></description>
+    </item>
+    <item>
+      <title>Moving from Beacons to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/beacons</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/beacons</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Keep the Beacons store and media kit, move the plain links and forms to a Trizlink bio page. Beacons' prices and features, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Bio Link to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/bio-link</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/bio-link</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Rebuild a Bio Link page in Trizlink; the AI chat and collected emails stay behind. Bio Link's price and the rows its pages left out, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Bitly to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/bitly</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/bitly</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Export your Bitly links, rename the columns and import them into Trizlink. Why bit.ly addresses and printed codes stay put. Bitly's prices, dated.]]></description>
+    </item>
+    <item>
+      <title>Moving from BL.INK to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/bl-ink</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/bl-ink</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[BL.INK is now Loftware Digital Link. Product labels stay there; marketing links can move to Trizlink. Which is which, how to import them, and its pricing.]]></description>
+    </item>
+    <item>
+      <title>Moving from Buffer to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/buffer</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/buffer</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Buffer keeps posting, because Trizlink's publishing is switched off. Move the Start Page and the links. Buffer's prices, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Campsite.bio to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/campsite-bio</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/campsite-bio</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Move many Campsite.bio profiles: one workspace per client, duplicate a finished page, swap embedded forms. Campsite.bio's prices, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Carrd to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/carrd</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/carrd</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[When a Carrd site is really a bio page, rebuild it with Trizlink blocks; when it is a website, keep it. Carrd's prices, dated, with sources.]]></description>
+    </item>
+    <item>
+      <title>Moving from Cuttly to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/cuttly</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/cuttly</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[From Cuttly to Trizlink: export, map five roles onto four, keep your UTM tags and rebuild bio pages. Cuttly's prices and features, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Dub to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/dub</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/dub</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Keep Dub's partner payouts, move the other links through its API and a CSV, and switch your scripts to Trizlink's API. Dub's prices, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Hootsuite to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/hootsuite</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/hootsuite</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Hootsuite keeps the inbox, listening and publishing; the link work and the seats that only made links can move. Prices, dated, with sources.]]></description>
+    </item>
+    <item>
+      <title>Moving from Hopp by Wix to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/hopp</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/hopp</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Move Hopp's shortener links by CSV first, then rebuild the page. Email marketing stays with Wix. Hopp's prices and features, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Komi to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/komi</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/komi</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Products and campaigns stay on Komi; the page, YouTube and Spotify blocks move to Trizlink. Komi's prices and features, dated, with sources.]]></description>
+    </item>
+    <item>
+      <title>Moving from Later to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/later</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/later</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Keep posting from Later and move its bio page to Trizlink, with expiring links for offers. Later's prices and features, dated, with sources.]]></description>
+    </item>
+    <item>
+      <title>Moving from Linkly to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/linkly</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/linkly</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Bring Linkly links across and rebuild their country and device rules by hand. Linkly's prices and features, each with its source and the day it was read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Linktree to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/linktree</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/linktree</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Rebuild a Linktree as a Trizlink bio page block by block, and what stays behind: sign-ups, sales and history. Linktree's prices, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Lnk.Bio to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/lnk-bio</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/lnk-bio</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Keep Lnk.Bio for scheduled Instagram and TikTok posts and move the page to Trizlink. Lnk.Bio's prices and features, with sources and the day read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Loomly to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/loomly</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/loomly</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Loomly keeps calendars and approvals; new links come from Trizlink, with expiry for time-limited posts. Loomly's prices, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Metricool to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/metricool</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/metricool</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Metricool keeps posting and competitor reports; its paid-tier bio page moves to Trizlink's free one. Metricool's prices, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Milkshake to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/milkshake</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/milkshake</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Turn a Milkshake site into one Trizlink bio page and keep sign-ups inside the product. Milkshake's prices and features, dated, with sources.]]></description>
+    </item>
+    <item>
+      <title>Moving from Mixpost to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/mixpost</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/mixpost</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Mixpost stays on your server for posting; hand Trizlink the links and bio page you no longer want to host. Mixpost's prices, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Pallyy to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/pallyy</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/pallyy</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Pallyy keeps posting and client approvals; each client's bio page moves to its own Trizlink workspace. Pallyy's prices, dated, with sources.]]></description>
+    </item>
+    <item>
+      <title>Moving from Pillar to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/pillar</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/pillar</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Pillar keeps the store; Trizlink takes the links page and the contact form. Pillar's prices and the rows its page left out, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Planable to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/planable</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/planable</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Client sign-off stays in Planable. Set up one Trizlink workspace per client for links and bio pages. Planable's prices, dated, with sources.]]></description>
+    </item>
+    <item>
+      <title>Moving from Publer to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/publer</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/publer</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Publer keeps posting; rebuild Linkie as a Trizlink bio page you arrange yourself. Publer's prices and features, with sources and the day read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Rebrandly to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/rebrandly</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/rebrandly</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Bring Rebrandly links across with passwords and end dates intact, and rebuild the link gallery as a bio page. Rebrandly's prices, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Sendible to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/sendible</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/sendible</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Sendible keeps scheduling; each client gets a Trizlink workspace for links and bio pages. Sendible's prices and features, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Short.io to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/short-io</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/short-io</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Move links off Short.io while its custom domains keep serving the old ones, and set device rules again. Short.io's prices and features, dated.]]></description>
+    </item>
+    <item>
+      <title>Moving from SocialBee to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/socialbee</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/socialbee</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Keep SocialBee's recycling categories and give each evergreen post a Trizlink short link. SocialBee's prices, with sources and the day read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Sprout Social to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/sprout-social</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/sprout-social</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Sprout Social keeps publishing and reports; link-making moves to a Trizlink workspace. Sprout's per-seat prices, with sources and the day read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Switchy to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/switchy</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/switchy</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Moving from Switchy starts with your pixels, and the redirect trade-off a pixel brings on Trizlink. Switchy's prices and features, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from T2M to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/t2m</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/t2m</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Leave T2M's lifetime links alone and move the rest, passwords and expiry included. T2M's prices and features, with sources and the day read.]]></description>
+    </item>
+    <item>
+      <title>Moving from Taplink to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/taplink</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/taplink</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Rebuild a Taplink page in Trizlink: timed blocks become a countdown, forms and pixels move. Taplink's prices and features, with the date read.]]></description>
+    </item>
+    <item>
+      <title>Moving from TinyURL to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/tinyurl</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/tinyurl</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Move the TinyURL links you still edit into Trizlink and leave the forgotten ones be. TinyURL's prices, and what its page did not say, dated.]]></description>
+    </item>
+    <item>
+      <title>Moving from Vista Social to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/vista-social</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/vista-social</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Vista Social keeps publishing; the Vista Page becomes a Trizlink bio page. Vista Social's prices and features, with sources and the day read.]]></description>
+    </item>
+    <item>
+      <title>Moving from YOURLS to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/yourls</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/yourls</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Pull links from your own YOURLS database into a Trizlink CSV, and keep the server up until traffic drops. YOURLS facts, dated, with sources.]]></description>
+    </item>
+    <item>
+      <title>Moving from Zoho Social to Trizlink</title>
+      <link>https://docs.trizlink.com/compare/zoho-social</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/compare/zoho-social</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Moving to Trizlink</category>
+      <description><![CDATA[Run Trizlink beside Zoho Social for links and a bio page, with UTM templates your CRM can rely on. Zoho Social's prices, with the date read.]]></description>
+    </item>
+    <item>
+      <title>White-label and licensing</title>
+      <link>https://docs.trizlink.com/white-label</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/white-label</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>White-label and licensing</category>
+      <description><![CDATA[How a Trizlink white-label licence works, what the source buyout hands over, how updates and renewals run, and how anyone can verify a licensed deployment.]]></description>
+    </item>
+    <item>
+      <title>White-label questions</title>
+      <link>https://docs.trizlink.com/white-label/faq</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/white-label/faq</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>White-label and licensing</category>
+      <description><![CDATA[Answers to the questions buyers ask about a Trizlink white-label licence and the source buyout, from source code and exclusivity to iOS and acquired products.]]></description>
+    </item>
+    <item>
+      <title>What each platform group delivers</title>
+      <link>https://docs.trizlink.com/white-label/platform-groups</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/white-label/platform-groups</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>White-label and licensing</category>
+      <description><![CDATA[The two Trizlink platform groups a white-label licence can cover, the web app and the mobile app, what each one includes, and when iOS is built.]]></description>
+    </item>
+    <item>
+      <title>From payment to a running deployment</title>
+      <link>https://docs.trizlink.com/white-label/setup</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/white-label/setup</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>White-label and licensing</category>
+      <description><![CDATA[What happens after you pay for a Trizlink white-label licence: the email and certificate, your domain and branding, then deployment with a licence file.]]></description>
+    </item>
+    <item>
+      <title>Updates and renewals</title>
+      <link>https://docs.trizlink.com/white-label/updates-and-renewals</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/white-label/updates-and-renewals</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>White-label and licensing</category>
+      <description><![CDATA[The six months of Trizlink updates included with every white-label licence and buyout, what counts as an update, and how a 3, 6 or 12 month renewal is counted.]]></description>
+    </item>
+    <item>
+      <title>Verifying a licence</title>
+      <link>https://docs.trizlink.com/white-label/verify-a-licence</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/white-label/verify-a-licence</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <category>White-label and licensing</category>
+      <description><![CDATA[How to check whether a deployment of Trizlink is licensed, by its licence key or by its domain, and what each answer from the licensing service means.]]></description>
     </item>
   </channel>
 </rss>
