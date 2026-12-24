@@ -113,3 +113,11 @@ main p > a:not([class*='button'], [class*='card']) {
   text-decoration-thickness: 0.06em;
   text-underline-offset: 0.2em;
 }
+
+/* The small second button: Infima's near-black on this indigo is 3.7:1. White on the deeper indigo is 6.3:1. */
+.button--secondary:not(.button--lg) {
+  --ifm-button-color: #ffffff;
+  --ifm-button-background-color: #4f46e5;
+  --ifm-button-border-color: #4f46e5;
+  color: #ffffff;
+}

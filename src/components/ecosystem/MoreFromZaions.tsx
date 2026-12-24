@@ -73,7 +73,7 @@ function turnForward(row: HTMLElement): void {
  * stops, whoever moved it, and it speaks only while the row holds still.
  */
 export default function MoreFromZaions(): ReactNode {
-  const track = useRef<HTMLUListElement>(null);
+  const track = useRef<HTMLDivElement>(null);
   const lineOf = useProductLines();
   const [at, setAt] = useState(0);
   const [stopped, setStopped] = useState(false);
@@ -160,9 +160,9 @@ export default function MoreFromZaions(): ReactNode {
             </button>
           </div>
         </div>
-        <ul ref={track} className={styles.row}>
+        <div ref={track} className={styles.row}>
           {MAIN_PRODUCTS.map((product, index) => (
-            <li
+            <div
               key={product.id}
               className={styles.slide}
               role="group"
@@ -195,9 +195,9 @@ export default function MoreFromZaions(): ReactNode {
                   </Link>
                 </div>
               </div>
-            </li>
+            </div>
           ))}
-        </ul>
+        </div>
         <div className={styles.all}>
           <Link to="/ecosystem/" className={styles.allButton}>See all products from Zaions</Link>
           <Link to="/about-developer/" className={styles.details}>About the developer</Link>
