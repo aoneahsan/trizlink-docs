@@ -3749,7 +3749,7 @@ Visit LifeWell (opens in a new tab) Details
 ## Native Update
 
 Send a Capacitor developer to npm and a Flutter one to pub.dev: each package updates apps already installed.
-nativeupdate.aoneahsan.com
+nativeupdate.com
 Visit Native Update (opens in a new tab) Details
 
 - Developer
@@ -3829,7 +3829,7 @@ Visit HabitForge (opens in a new tab) Details
 ## Empora
 
 For a WooCommerce shop on a budget: wishlists, filters and side-by-side comparison come in the free modules.
-empora.aoneahsan.com
+emporacommerce.com
 Visit Empora (opens in a new tab) Details
 
 -
@@ -4151,7 +4151,7 @@ Checked on 25 November 2026.
 
 Source: https://docs.trizlink.com/ecosystem/empora/
 
-empora.aoneahsan.com
+emporacommerce.com
 
 Send Empora to someone running a WooCommerce shop who wants to try before paying. The free modules keep working without a licence, and filters, wishlists and product comparison are among them.
 Visit Empora (opens in a new tab) All products from Zaions
@@ -4166,7 +4166,7 @@ On a web dashboard, which also holds any store connections the merchant chooses 
 
 ## Which address goes to the shop owner?
 
-empora.aoneahsan.com, where the plugin comes from. Whoever sets it up for them will want the docs as well.
+emporacommerce.com, where the plugin comes from. Whoever sets it up for them will want the docs as well.
 
 ## What Empora's own pages say
 
@@ -4379,7 +4379,7 @@ Checked on 22 December 2026.
 
 Source: https://docs.trizlink.com/ecosystem/native-update/
 
-nativeupdate.aoneahsan.com
+nativeupdate.com
 
 Which Native Update link to send depends on what the developer builds with. Capacitor apps install it from npm, React Native apps from a package of its own and Flutter apps from pub.dev, and each sends a signed fix to the copies of an app people already have.
 Visit Native Update (opens in a new tab) All products from Zaions
