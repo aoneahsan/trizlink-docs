@@ -657,22 +657,7 @@ you cannot sign in, ask for the deletion at trizlink.com/data-deletion .
 
 This part is about docs.trizlink.com, the site you are reading, and not about the app.
 
-Which pages are read, so we know which ones to fix. The site has no sign-in, no search box and no form, so it never
-learns your name or anything you type. No counting starts before the page has loaded.
-
-Google Analytics starts at your first scroll, tap, click or key press. It gets the page's address and title, the
-site you came from, and your browser, screen size, language and rough location.
-
-Amplitude gets the page's address, your browser and language, and a random number kept in a cookie, so that the
-pages of one visit are counted together. No IP address is kept with them.
-
-Microsoft Clarity starts at your first scroll, tap, click or key press and records how a page was used: the
-scrolling, the clicks and the path of the pointer. We watch it as a recording, and Microsoft may use it for its own
-purposes.
-
-A press on a link to one of our apps, or to another product from Zaions, is counted as well. The address of a page is
-counted without anything after ? or # . An address this site does not have is counted as "not found", without what
-was typed.
+Nothing. No visit to these pages is counted, and the site sets no cookie.
 
 GitHub serves these pages, and it logs the IP address of every visitor for security, with or without a GitHub account.
 
@@ -3748,7 +3733,7 @@ Table
 ## Rent Party
 
 Its web address starts a game with no account; the Play listing is for the friend who wants it installed.
-rentparty.aoneahsan.com
+playrentparty.com
 Visit Rent Party (opens in a new tab) Details
 
 -
@@ -3756,7 +3741,7 @@ Visit Rent Party (opens in a new tab) Details
 ## LifeWell
 
 For the relative who already keeps everyone's dates and photos: give each of them their own page, then grow the tree.
-lifewell.aoneahsan.com
+lifewellapp.com
 Visit LifeWell (opens in a new tab) Details
 
 -
@@ -4279,7 +4264,7 @@ Checked on 22 December 2026.
 
 Source: https://docs.trizlink.com/ecosystem/lifewell/
 
-lifewell.aoneahsan.com
+lifewellapp.com
 
 LifeWell is worth sending to whoever in a family already remembers everything. Everyone they care about gets their own page in it, and the family tree keeps growing back through the generations. The web address works on any computer; the Play listing installs it on Android.
 Visit LifeWell (opens in a new tab) All products from Zaions
@@ -4509,14 +4494,14 @@ Checked on 22 December 2026.
 
 Source: https://docs.trizlink.com/ecosystem/rentparty/
 
-rentparty.aoneahsan.com
+playrentparty.com
 
 Send the web address. Rent Party opens straight into a game in the browser and asks nobody to sign up, so one short link in a group message is enough to get a table going. The Play listing is the second link, for whoever would rather install it.
 Visit Rent Party (opens in a new tab) All products from Zaions
 
 ## Which link goes in the invitation?
 
-The site itself, rentparty.aoneahsan.com. Nothing has to be installed before the first game, and a friend who lives elsewhere joins the same online room by typing its code. Put the address behind a Trizlink short link and you can see how many of the people you asked opened it.
+The site itself, playrentparty.com. Nothing has to be installed before the first game, and a friend who lives elsewhere joins the same online room by typing its code. Put the address behind a Trizlink short link and you can see how many of the people you asked opened it.
 
 ## Can a printed QR code start a game night?
 
