@@ -657,7 +657,22 @@ you cannot sign in, ask for the deletion at trizlink.com/data-deletion .
 
 This part is about docs.trizlink.com, the site you are reading, and not about the app.
 
-Nothing. No visit to these pages is counted, and the site sets no cookie.
+Which pages are read, so we know which ones to fix. The site has no sign-in, no search box and no form, so it never
+learns your name or anything you type. No counting starts before the page has loaded.
+
+Google Analytics starts at your first scroll, tap, click or key press. It gets the page's address and title, the
+site you came from, and your browser, screen size, language and rough location.
+
+Amplitude gets the page's address, your browser and language, and a random number kept in a cookie, so that the
+pages of one visit are counted together. No IP address is kept with them.
+
+Microsoft Clarity starts at your first scroll, tap, click or key press and records how a page was used: the
+scrolling, the clicks and the path of the pointer. We watch it as a recording, and Microsoft may use it for its own
+purposes.
+
+A press on a link to one of our apps, or to another product from Zaions, is counted as well. The address of a page is
+counted without anything after ? or # . An address this site does not have is counted as "not found", without what
+was typed.
 
 GitHub serves these pages, and it logs the IP address of every visitor for security, with or without a GitHub account.
 
