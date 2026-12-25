@@ -128,8 +128,8 @@
       "name": "LifeWell",
       "kind": null,
       "category": "web-app",
-      "url": "https://lifewell.aoneahsan.com",
-      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "url": "https://lifewellapp.com",
+      "docsUrl": "https://docs.lifewellapp.com",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
       },
@@ -217,8 +217,8 @@
       "name": "Rent Party",
       "kind": null,
       "category": "web-app",
-      "url": "https://rentparty.aoneahsan.com",
-      "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "url": "https://playrentparty.com",
+      "docsUrl": "https://docs.playrentparty.com",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty"
       },

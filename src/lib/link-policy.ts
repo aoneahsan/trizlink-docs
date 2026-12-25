@@ -35,6 +35,10 @@ const OWNED_PREFIXES: readonly string[] = [
   'www.trizlink.com/',
   'zaions.com/',
   'www.zaions.com/',
+  'lifewellapp.com/',
+  'playrentparty.com/',
+  'nativeupdate.com/',
+  'emporacommerce.com/',
   'github.com/aoneahsan',
   'www.npmjs.com/package/capacitor-auth-manager',
   'www.npmjs.com/~aoneahsan',
@@ -56,7 +60,7 @@ const OWNED_PREFIXES: readonly string[] = [
 ];
 
 /** Every Zaions product sits on its own subdomain of one of these two domains; the dot keeps `not-aoneahsan.com` out. */
-const OWNED_SUFFIXES: readonly string[] = ['.aoneahsan.com', '.zaions.com', '.trizlink.com'];
+const OWNED_SUFFIXES: readonly string[] = ['.aoneahsan.com', '.zaions.com', '.trizlink.com', '.lifewellapp.com', '.playrentparty.com', '.nativeupdate.com', '.emporacommerce.com'];
 
 const NON_NAVIGATION = /^(mailto:|tel:|sms:|#)/i;
 

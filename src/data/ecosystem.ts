@@ -77,7 +77,7 @@ export const PRODUCTS: readonly EcosystemProduct[] = fromRoster(roster.products)
 /** His main products, in his order: the band above the footer. */
 export const MAIN_PRODUCTS: readonly EcosystemProduct[] = PRODUCTS.filter((product) => product.mainOrder !== null);
 
-/** The address a card prints: the URL without its scheme or a closing slash, e.g. `rentparty.aoneahsan.com`. */
+/** The address a card prints: the URL without its scheme or a closing slash, e.g. `playrentparty.com`. */
 export function productHost(product: EcosystemProduct): string {
   return product.url.replace(/^https?:\/\//, '').replace(/\/$/, '');
 }
