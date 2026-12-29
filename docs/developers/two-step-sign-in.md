@@ -1,6 +1,6 @@
 ---
 title: "Two-Step Sign-In for Trizlink"
-description: "Turn on two-step sign-in for your Trizlink account: an authenticator code, ten recovery codes, remembering a browser for seven days, and what support can do."
+description: "Turn on two-step sign-in for your Trizlink account: an authenticator code, ten recovery codes, remembering a browser for 30 days, and what support can do."
 slug: /developers/two-step-sign-in
 sidebar_position: 7
 keywords: [two-step sign-in, two-factor authentication, authenticator app, recovery codes, trizlink security]
@@ -25,7 +25,7 @@ Each one signs you in once without your phone, and Trizlink emails you when one 
 
 ## Remember this browser {#remember-this-browser}
 
-**Remember this browser for 7 days** is off unless you tick it on the code screen. Google still signs you in each time,
+**Remember this browser for 30 days** is off unless you tick it on the code screen. Google still signs you in each time,
 and only the code is skipped. The browsers you have remembered are listed under **Settings → Security**, and you can
 **Forget** any of them.
 
