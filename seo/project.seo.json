@@ -155,7 +155,10 @@
     "product": {
       "origin": "https://trizlink.com",
       "indexNowKey": "c877a0163edd12c76f92e35ee7d3c1d2",
-      "touchIcon": "/icons/apple-touch-icon.png"
+      "touchIcon": "/icons/apple-touch-icon.png",
+      "notFound": [
+        { "document": "/bio-shell/", "proof": "workers/redirect/src/index.test.ts" }
+      ]
     },
     "docs": {
       "origin": "https://docs.trizlink.com",
