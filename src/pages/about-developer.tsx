@@ -67,7 +67,7 @@ export default function AboutDeveloper(): ReactNode {
             He wanted them in one place, on one plan.
           </p>
           <p className={styles.actions}>
-            <ExternalLink className="button button--primary button--lg" href={OWNER.url}>Visit Ahsan&apos;s portfolio</ExternalLink>
+            <ExternalLink className="button button--primary button--lg" href={OWNER.url}>Visit Ahsan’s portfolio</ExternalLink>
             <ExternalLink className="button button--outline button--primary button--lg" href={OWNER.zaions}>Visit Zaions</ExternalLink>
           </p>
           <Heading as="h2" id="vision">What he wanted</Heading>

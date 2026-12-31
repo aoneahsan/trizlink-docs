@@ -28,7 +28,7 @@ so we keep as little about them as we can.
 - [What is stored about your visitors](#about-visitors)
 - [Why there is no IP address](#no-ip)
 - [Who else sees anything](#third-parties)
-- [The Android app's permissions](#permissions)
+- [The Android app’s permissions](#permissions)
 - [Deleting your account](#deletion)
 - [What these docs count](#these-docs)
 - [What this page does not claim](#limits)
@@ -39,19 +39,22 @@ so we keep as little about them as we can.
 | What | Detail |
 |---|---|
 | Profile | Your name, email address and picture from Google, and the handle and short bio you add |
-| What you make | Short links, bio pages, the images you upload, folders, labels, UTM templates, pixels, widgets, post drafts, alerts and reports |
+| What you make | Short links, folders, labels and collections, bio pages, posts, the images you upload, UTM templates, pixels, widgets, dashboards, funnels, segments, alerts and reports |
 | Voice recordings | What you said, as text, and the proposal made from it. The sound is deleted within 24 hours |
 | Your own AI key | Only if you add one. It is encrypted on our server, and all you see of it later is the last four characters |
-| AI requests | When, for which feature and how much it used, for 13 months. Not what was written |
+| AI requests | When, for which feature and how much it used, for 13 months. The last reading of **Insights** stays with its workspace |
+| Background tasks | Exports, reports, imports, drafts and taglines, with what came of them, for seven days. A draft is listed under the first words of what you typed. The result of an import is your file again, without the passwords |
 | Settings | Notifications, defaults for new links, language and time zone |
-| Where you are signed in | Each browser and app, so that you can end one |
+| Where you are signed in | Each browser and app, with its IP address, so that you can end one. There is also a log of your sign-ins |
+| Two-step sign-in | Only if you [turn it on](../developers/two-step-sign-in.md): its secret, your recovery codes in a form nobody can read back, and the browsers you asked us to remember. Turning it off deletes all of it |
+| Keys, assistants and webhooks | Your [access keys](../developers/authentication.md) and calendar feed addresses, encrypted, and when a key was last used. Which [assistants](../developers/mcp.md) you connected and what they may do. What a [webhook](../developers/webhooks.md) sent is deleted after 30 days |
 | Plan | Which one, how many seats and until when. Card details stay with Polar, our payment partner |
 
 There is **no password**, because you sign in with Google.
 
 [Appearance](../features/theme-customizer.md) is not in this list. It is kept on the device you set it on.
 
-The terms allow us to use what is made on a **free** account to improve and train Trizlink's features. Recordings, their
+The terms allow us to use what is made on a **free** account to improve and train Trizlink’s features. Recordings, their
 transcripts and the text of AI requests are never part of that, and you can object at any time by writing to us. What is
 made on a paid plan is not used that way without your consent.
 
@@ -74,24 +77,29 @@ When somebody follows one of your short links, one record is written:
 A visit to a bio page leaves less: the time, the country, the site they came from and the visitor hash. A press on one of
 its buttons leaves the same without the country, and nothing at all if you switched counting off for that button.
 
-**The country comes from the network the visitor is on,** so a VPN or a company network gets it wrong. When our edge does not
-know it, the field stays empty.
+**The country comes from the network the visitor is on,** so a VPN or a company network gets it wrong. When it cannot be told,
+the field stays empty.
 
-**Only the name of the site is kept,** because a full address can have somebody else's session token in it.
+**Only the name of the site is kept,** because a full address can hold private details.
 
 There is no city, no coordinates, no name, and no profile that follows a visitor to other websites.
 
-**A pixel is another matter.** If you put an advertising company's [pixel](../features/tracking-and-utm.md#pixels) on a link
+**A try at a password is counted,** by the same kind of hash, so that nobody can go on guessing. The count is gone after a week.
+
+**You can keep less.** An owner or an admin of a workspace can have visits counted without their details, or have the
+details removed after a number of days. See [Analytics](../features/analytics.md#what-is-recorded).
+
+**A pixel is another matter.** If you put an advertising company’s [pixel](../features/tracking-and-utm.md#pixels) on a link
 or a bio page, that company sees your visitors as well, under its own rules. That is your choice, and it is for you to tell
 your visitors.
 
 ## Why there is no IP address {#no-ip}
 
-**We do not store a visitor's IP address.** It is used at the moment of the visit to work out two things, the country and a
+**We do not store a visitor’s IP address.** It is used at the moment of the visit to work out two things, the country and a
 hash, and then it is gone.
 
 The hash is how Trizlink knows a second visit from a first. Without it, unique clicks would mean nothing, and an A/B split
-could show the same person two different pages. It is a `SHA-256` of the address, the browser's description of itself and a
+could show the same person two different pages. It is a `SHA-256` of the address, the browser’s description of itself and a
 **secret salt**.
 
 The salt is what makes it safe. There are only about four billion IPv4 addresses, few enough for an ordinary computer to try
@@ -103,33 +111,34 @@ privacy problem.
 
 ## Who else sees anything {#third-parties}
 
-Trizlink runs on other companies' services. Most of them do one job for us and nothing else: hosting, the database, sign-in,
-file storage, email, error reports and payments.
+Trizlink runs on other companies’ services. Most of them do one job for us and nothing else: hosting, the database, sign-in,
+file storage, email, push notifications, error reports and payments.
 
 These are worth knowing by name:
 
 - **Microsoft Clarity** records how our own public pages are used: the pointer, the clicks, the scrolling. What is typed is
-  masked. It does not run while you are signed in, nor on anybody's bio page or short link. Microsoft may use the recordings
+  masked. It does not run while you are signed in, nor on anybody’s bio page or short link. Microsoft may use the recordings
   for its own purposes, which makes this the one real case of sharing.
 - **Google Analytics** and **Amplitude** count which pages and features are used, in the app and on trizlink.com. Bio pages
   are on trizlink.com, so visits to them are counted there too.
-- **Anthropic**, and in some cases **OpenAI**, answer your AI requests. They get the text a request needs, and we do not add
-  your email address or anything else about you. Nothing is sent until you press an AI button or open **Insights** under
-  Analytics. See [AI features](../features/ai-features-byok.md).
-- **Groq** turns your voice recordings into text.
+- **Anthropic**, and in some cases **OpenAI**, answer your AI requests. They get what a request needs, and never your email
+  address or payment details. Nothing is sent until you press an AI button or open **Insights** under Analytics. See
+  [AI features](../features/ai-features-byok.md).
+- **Groq** turns your voice recordings into text. In some browsers you see your words while you speak. That is the browser’s
+  own doing, and it may send the sound to the company that makes it.
 
 We do not sell your links or your figures. The promotions you see in Trizlink are for our own other products, and what you
 do is not used to choose them.
 
-## The Android app's permissions {#permissions}
+## The Android app’s permissions {#permissions}
 
 The app asks you for two things, each at the moment you use the part that needs it:
 
-- **Notifications**, when you switch on push.
-- **The microphone**, when you press **Start** to say something instead of typing it.
+- **Notifications**, when you switch on [**Product news on this device**](../account/settings.md#news).
+- **The microphone**, when you press **Speak** and then **Start recording**.
 
 You can refuse both and use everything else. The app never asks for your camera, location, contacts, photos, files, messages
-or calls. The country in your figures comes from the visitor's network, not from anybody's phone.
+or calls. The country in your figures comes from the visitor’s network, not from anybody’s phone.
 
 Google Play also lists the small permissions that apps get without asking, such as internet access and vibration, and an
 advertising identifier that nothing in the app reads.
@@ -139,9 +148,9 @@ advertising identifier that nothing in the app reads.
 You do it yourself, under **Settings → Danger zone**. It happens **30 days** later, and you can call it off until then. The
 page shows what will go, counted from your own account.
 
-On that day your profile, your uploads, your recordings and the workspaces you own are deleted, with their links, bio pages
-and click history. Two things stay: the record that an AI request was made, for up to 13 months and without your name on it,
-and Polar's own record of your payments.
+On that day your profile and your recordings are deleted, and so are the workspaces you own, with their links, bio pages,
+images and click history. Three things stay: what you made in somebody else’s workspace, the record that an AI request was
+made, for up to 13 months and without your name on it, and Polar’s own record of your payments.
 
 [Settings](../account/settings.md#delete) has the steps, and how to [take a copy](../account/settings.md#export) first. If
 you cannot sign in, ask for the deletion at [trizlink.com/data-deletion](https://trizlink.com/data-deletion).
@@ -163,13 +172,13 @@ learns your name or anything you type. No counting starts before the page has lo
 </Counted>
 <Counted by="ga4">
 
-**Google Analytics** starts at your first scroll, tap, click or key press. It gets the page's address and title, the
+**Google Analytics** starts at your first scroll, tap, click or key press. It gets the page’s address and title, the
 site you came from, and your browser, screen size, language and rough location.
 
 </Counted>
 <Counted by="amplitude">
 
-**Amplitude** gets the page's address, your browser and language, and a random number kept in a cookie, so that the
+**Amplitude** gets the page’s address, your browser and language, and a random number kept in a cookie, so that the
 pages of one visit are counted together. No IP address is kept with them.
 
 </Counted>
@@ -183,7 +192,7 @@ purposes.
 <Counted by="anything">
 
 A press on a link to one of our apps, or to another product from Zaions, is counted as well. The address of a page is
-counted without anything after `?` or `#`. An address this site does not have is counted as "not found", without what
+counted without anything after `?` or `#`. An address this site does not have is counted as “not found”, without what
 was typed.
 
 </Counted>

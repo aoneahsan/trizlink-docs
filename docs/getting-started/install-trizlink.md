@@ -1,10 +1,10 @@
 ---
 title: Install Trizlink
 title_meta: "Install Trizlink on any device"
-description: "Put Trizlink on your phone or computer: install it from the browser in one step, add it to an iPhone's home screen, or get the Android app from Google Play."
+description: "Put Trizlink on your phone or computer: install it from the browser in one step, add it to an iPhone’s home screen, or get the Android app from Google Play."
 sidebar_position: 4
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
 keywords: [install trizlink, trizlink app, trizlink android, add to home screen, web app, trizlink iphone]
 ---
 
@@ -37,9 +37,9 @@ It is the same Trizlink everywhere. Sign in with the same Google account and you
 
 1. Open [trizlink.com](https://trizlink.com) in Chrome or Edge and sign in.
 2. Go to **Settings → Preferences** and find **This app on this device**.
-3. Choose **Install Trizlink**, and then **Install** in the browser's own question.
+3. Choose **Install Trizlink**, and then **Install** in the browser’s own question.
 
-Trizlink opens in its own window, without the browser's bars. It is in your start menu or applications folder like any other
+Trizlink opens in its own window, without the browser’s bars. It is in your start menu or applications folder like any other
 program, and you can pin it.
 
 If the card is not there, your browser cannot install websites. Firefox is one of those. Use Trizlink in a tab, or open it
@@ -62,10 +62,16 @@ The [Android app](https://play.google.com/store/apps/details?id=com.trizlink.app
 newer. When you sign in, your phone shows the Google accounts it already knows and you pick one, so you do not type a
 password.
 
-The app can send **notifications to your phone**, which the website cannot. You switch them on for each event under
-[Settings → Notifications](../account/settings.md#notifications).
+A few things are different from the website in a tab:
 
-You cannot buy a plan in the app. It shows the one you have, and you change it on the web.
+- **You stay signed in** until you sign out. With [two-step sign-in](../developers/two-step-sign-in.md) switched on, the
+  app asks for one code each time you sign in.
+- **A link to trizlink.com opens in the app.** Tap an invitation in a message, or a notification from us, and you are on
+  that page. A short link still goes where it leads.
+- **Back** closes what is open on top, then goes back one page. From the first page it puts the app away, and you find it
+  as you left it.
+- **Nothing is sold in it.** It shows the plan you have. Plans and prices are on the website, so open trizlink.com in a
+  browser to change yours.
 
 If you would rather not use Google Play, open trizlink.com in Chrome on the phone and install it from
 **Settings → Preferences**, as on a computer.
@@ -76,8 +82,9 @@ How the app is laid out on a small screen: [Trizlink on your phone](../features/
 
 Two things, and each only when you use the part that needs it:
 
-- **Notifications**, when you switch on push.
-- **The microphone**, when you press **Start** to dictate a link, a page or a post.
+- **Notifications**, when you switch on **Product news on this device** under
+  [Settings → Notifications](../account/settings.md#notifications).
+- **The microphone**, when you press **Speak** and then **Start recording**.
 
 You can refuse both and use everything else. The app never asks for your camera, location, contacts, photos, messages or
 calls.
@@ -87,9 +94,9 @@ calls.
 Trizlink needs the internet. It does not keep a copy of your work on the device, so there is no offline mode, installed or
 not.
 
-If the connection goes while you are working, a screen tells you *Trizlink can't reach the internet right now*. The page
-behind it stays as you left it, with anything you had typed. The screen closes by itself when you are connected again, and
-**Try again** checks at once.
+If the connection goes while you are working, a message covers the whole screen: *Trizlink can’t reach the internet right
+now*. The page behind it stays as you left it, with anything you had typed. The message goes by itself when you are
+connected again, and you carry on where you were. **Try again** checks at once.
 
 Your short links and bio pages are not affected. They run on our side, whether your computer is on or not.
 
@@ -115,7 +122,7 @@ No. It works with the plan you have, Free included.
 ### Do I have to update it?
 
 Rarely. The website you installed is the current one each time you open it, and the Android app updates itself. Now and then
-a notice asks you to press **Update**. See [Updates](../features/app-updates.md).
+a notice asks you to press **Update now**. See [Updates](../features/app-updates.md).
 
 ### Can I be signed in on several devices?
 

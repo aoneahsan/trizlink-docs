@@ -67,7 +67,7 @@ It is there for Android only, and you can leave it empty. The Android app takes 
 a new app from Google Play, enter the oldest app version that can still run it. Anybody with an older one is sent to Google
 Play.
 
-## What does "not above the live build" mean? {#what-does-not-above-the-live-build-mean}
+## What does “not above the live build” mean? {#what-does-not-above-the-live-build-mean}
 
 The number you typed is not higher than the version of the admin page you are looking at. It is a hint, and you can publish
 anyway. The page knows only its own version, so for Android compare the number with the one on Google Play yourself.

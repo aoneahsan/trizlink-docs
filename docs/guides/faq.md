@@ -92,13 +92,13 @@ again when you move the date.
 Yes. You can also let in only people who are signed in to Trizlink. See
 [the two gates](../features/short-links.md#gates).
 
-### Can I download a link's QR code?
+### Can I download a link’s QR code?
 
 Yes, as a PNG or as an SVG for any size. See [QR codes](../features/qr-codes.md#download).
 
 ### How many bio page layouts are there?
 
-Three: Minimal, Portfolio and Spotlight. The colours follow the visitor's own light or dark setting. See
+Three: Minimal, Portfolio and Spotlight. They arrange the page and do not choose its colours. See
 [Bio pages](../features/link-in-bio.md).
 
 ### Can visitors leave me a message on a bio page?
@@ -126,7 +126,8 @@ Both. A link can be in one folder and have one label. See [Link organisation](..
 
 ### What roles can I give somebody?
 
-Owner, admin, member and viewer, on every plan. A member makes and edits links, and a viewer only looks. See
+Admin, member or viewer, on every plan. The owner is one person, and can hand the workspace to somebody else. A member
+makes and edits links. A viewer reads the figures and can’t change a link. See
 [the table of roles](../features/workspaces-and-teams.md#roles).
 
 ### Do I need a paid plan to work with other people?
@@ -135,8 +136,13 @@ No. On Free, a workspace has room for 30 people besides you. Team adds teams and
 
 ### Can I import links from a spreadsheet?
 
-Yes — up to 2 MB and 5,000 rows, in eight recognised columns. The file is parsed in your browser and never
-uploaded, and a bad row is named with its line number rather than quietly repaired.
+Yes, from a CSV file with up to 5,000 rows. You see every link before it is made, and every row that can’t come in is
+listed with the reason. See [Importing a CSV](../features/link-organization.md#import).
+
+### I deleted a link by mistake. Can I get it back?
+
+For eight seconds, with **Undo**. After that it is gone, with its clicks. The address is free then, so you can make a
+link with the same one.
 
 ## Figures and privacy {#analytics}
 
@@ -152,10 +158,10 @@ tell you when something changes while you are not looking.
 
 ### Are click counts exact?
 
-No, and nobody's are. A bot adds a click, and a privacy tool hides one. They are good enough to choose between two channels,
+No, and nobody’s are. A bot adds a click, and a privacy tool hides one. They are good enough to choose between two channels,
 and not to be audited.
 
-### Do you store my visitors' IP addresses?
+### Do you store my visitors’ IP addresses?
 
 **No.** The address is used to work out the country and a scrambled value that tells two visitors apart, and then it is gone.
 See [Privacy and data](../about/privacy-and-data.md#no-ip).
@@ -212,7 +218,7 @@ No. You can install Trizlink from the browser on all three, and it then has an i
 ### Can I share a short link to X or WhatsApp from inside Trizlink?
 
 No. Copy it and paste it there. You decide what people see in the chat, under
-[Social card](../features/sharing.md) on the link's form.
+[Social card](../features/sharing.md) on the link’s form.
 
 ### Are the utility tools part of Trizlink?
 

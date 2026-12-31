@@ -14,7 +14,7 @@ and a badge, and every five of them give you a month of Pro.
 - [Where your link is](#where)
 - [What counts as a referral](#what-counts)
 - [What you earn](#what-you-earn)
-- [When the month is not added](#cap-and-banking)
+- [When a month waits, and when there is none](#cap-and-banking)
 - [What nobody sees](#never-shows)
 - [FAQ](#faq)
 
@@ -35,8 +35,8 @@ you have earned stays.
 Somebody new has to create an account through your link. Everybody signs in with Google, which confirms the address, so
 the referral is normally *Confirmed* as soon as the account exists. In the moment before that it is *Pending*.
 
-- **They have to sign up in the browser where they opened your link.** The link is remembered there and nowhere else.
-  They can take their time over it.
+- **They have to sign up where they opened your link,** in the same browser or in the app. It is remembered there and
+  nowhere else. They can take their time over it.
 - **An account that already exists does not count**, even if its owner opens your link.
 - **One account counts once**, for the first link it came through.
 - **You cannot refer yourself**, and a click on its own is not a referral.
@@ -53,15 +53,16 @@ The Referrals page always shows the rule that applies today.
 - **Points are a score.** Every 500 of them is a level, and they buy nothing.
 - **Badges add up.** Three referrals are three badges. They are kept apart from your
   [achievements](../account/public-profile-and-achievements.md), which you earn once each.
-- **The month is added at the end.** If you already have Pro until a certain day, it starts after that day.
+- **A month never overlaps with the plan you have.** It waits until that plan is over.
 
 Each reward is a line on the page, with its date.
 
-## When the month is not added {#cap-and-banking}
+## When a month waits, and when there is none {#cap-and-banking}
 
-- **After six months of Pro in twelve months.** You still get the points and the badge.
-- **When you already pay for Pro or Team.** The month is then listed among your rewards as *Plan month, banked*, and your
-  plan stays as it is.
+- **You are on Pro or Team already.** Your plan stays as it is, and the month is listed among your rewards as *Plan month,
+  banked*. When your plan ends, the month starts by itself.
+- **You have earned six months in the last twelve.** Then a fifth referral brings no month. You still get the points and
+  the badge.
 
 ## What nobody sees {#never-shows}
 

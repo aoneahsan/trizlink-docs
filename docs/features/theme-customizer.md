@@ -1,12 +1,12 @@
 ---
 title: Appearance
 title_meta: "Change the theme and text size"
-description: "Light or dark, three colours, text size, corners, typeface, motion and sound: what each setting in Trizlink's appearance panel does, and where it is kept."
+description: "Light or dark, three colours, text size, corners, typeface, motion and sound: what each setting in Trizlink’s appearance panel does, and where it is kept."
 sidebar_position: 15
 keywords: [dark mode, light mode, appearance settings, text size, colour theme, reduced motion]
 ---
 
-Trizlink's appearance panel has nine settings, from light or dark to text size and motion. Open it with the appearance
+Trizlink’s appearance panel has nine settings, from light or dark to text size and motion. Open it with the appearance
 button at the top of any page, signed in or not. A change shows at once.
 
 You can also get there from **Settings → Preferences → Open appearance settings**.
@@ -14,7 +14,7 @@ You can also get there from **Settings → Preferences → Open appearance setti
 ## On this page
 
 - [The nine settings](#axes)
-- [The sidebar](#sidebar)
+- [The sidebar and the bar at the foot](#sidebar)
 - [Where your choices are kept](#storage)
 - [Limits](#limits)
 - [FAQ](#faq)
@@ -36,31 +36,36 @@ You can also get there from **Settings → Preferences → Open appearance setti
 - **System** follows your phone or computer. Under *Appearance* it takes light or dark from there and changes when that
   changes. Under *Motion* it follows the reduced-motion setting there.
 - **Reduced** motion keeps the fades and takes out everything that moves.
-- **Text size** makes all text larger or smaller, and **Density** the space around it. Together with your browser's own
-  zoom they are the quickest help for tired eyes.
+- **Text size** makes all text larger or smaller, and **Density** the space around it. Together with your browser’s own
+  zoom they are the quickest help for tired eyes. For shorter rows in tables alone, there is **Dense tables** under
+  **Settings → Preferences**.
 - **Sound** is three short cues. None of them is ever the only sign that something happened.
 
 Your settings are in place before a page appears, so it does not start light and turn dark, and the text does not jump.
 
-## The sidebar {#sidebar}
+## The sidebar and the bar at the foot {#sidebar}
 
-On a computer, the dashboard's sidebar folds down to its icons with the button at the start of the top bar. That is not
-in the appearance panel, and Trizlink remembers it in the same way.
+Two more things can be made smaller, and neither is in the appearance panel:
+
+- **The sidebar** folds down to its icons on a computer, with the button at the start of the top bar.
+- **[The bar at the foot](../getting-started/the-dashboard.md#toolbar)** folds away with the small arrow on its edge.
+
+Trizlink remembers both on the device, like the nine settings.
 
 ## Where your choices are kept {#storage}
 
 **On the device, in that browser.** They are not saved to your account, so another browser, another computer and the
 Android app each start with the defaults. You choose once on each.
 
-Clearing the browser's data for trizlink.com sets everything back.
+Clearing the browser’s data for trizlink.com sets everything back.
 
 ## Limits {#limits}
 
 - **No colours of your own.** The three palettes are checked for contrast in light and in dark, and a free choice of
   colour could not be.
-- **It is your setting, not the workspace's.** Nobody else sees Trizlink the way you set it.
-- **It does not change what others see on your bio pages.** They follow the setting of whoever is reading. See
-  [Bio pages](./link-in-bio.md#layouts).
+- **It is your setting, not the workspace’s.** Nobody else sees Trizlink the way you set it.
+- **It does not change what others see on your bio pages.** Those are dark, unless the person reading has chosen another
+  appearance on Trizlink. See [Bio pages](./link-in-bio.md#layouts).
 - **Three typefaces**, and no upload.
 
 ## FAQ {#faq}

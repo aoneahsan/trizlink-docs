@@ -1,15 +1,15 @@
 ---
 title: Tracking and UTM
-description: "Add your ad platforms' pixels to short links, save UTM templates for campaign tags, and let your own site tell Trizlink when a visit led to something."
+description: "Add your ad platforms’ pixels to short links, save UTM templates for campaign tags, and let your own site tell Trizlink when a visit led to something."
 sidebar_position: 7
 keywords: [tracking pixel, utm template, campaign tags, conversion tag, meta pixel, google analytics 4]
 ---
 
-Tracking in Trizlink is three things you set up once: **pixels** fire your ad platforms' own tags when somebody
+Tracking in Trizlink is three things you set up once: **pixels** fire your ad platforms’ own tags when somebody
 follows a link, **UTM templates** save campaign tags you would otherwise retype, and the **conversion tag** goes
 on your own site and tells Trizlink that a visit led to something.
 
-All three are on one page, **Pixels & UTM** in the sidebar.
+You find all three under **Pixels & UTM** in the sidebar.
 
 ## On this page
 
@@ -24,7 +24,7 @@ All three are on one page, **Pixels & UTM** in the sidebar.
 
 ## Tracking pixels {#pixels}
 
-A pixel is your advertising platform's own tag. You register it once with the id the platform gave you, then tick
+A pixel is your advertising platform’s own tag. You register it once with the id the platform gave you, then tick
 it in the **Pixels** section of each link that should carry it. Nothing is sent anywhere until somebody follows
 one of those links.
 
@@ -42,7 +42,7 @@ Trizlink checks the shape of the id as you type, so a mistyped one is caught now
 | Snapchat | 36 characters with hyphens |
 
 There is a ninth, **Custom**, for a tag of your own. **It is built and switched off** while we find a safe way to
-run other people's code next to a signed-in page. A custom tag you saved earlier stays saved and does not run.
+run other people’s code next to a signed-in page. A custom tag you saved earlier stays saved and does not run.
 
 You choose which events a pixel sends, at least one: page view, link click, bio view, conversion, sign-up,
 purchase and custom. **Every event you tick is sent at the same moment**, when the page opens, because that is all
@@ -52,8 +52,9 @@ people need page views and nothing more.
 **Bio view** works differently. Ticking it puts the pixel on every bio page in the workspace, since a bio page
 has no pixel settings of its own.
 
-**Pause** stops a pixel and keeps its settings, which is what you want between two campaigns. A second pixel with
-the same id is refused, because two of them would report everything twice.
+**Pause** stops a pixel and keeps its settings, which is what you want between two campaigns. Deleting one takes it off
+its links, with an **Undo** for eight seconds. A second pixel with the same id is refused, because two of them would
+report everything twice.
 
 ## What a pixel does to your link {#interstitial}
 
@@ -82,7 +83,7 @@ The same tag can be set in three places. The first of these that has it wins:
 
 1. **The destination.** If you wrote `?utm_source=paid` into it yourself, you meant it.
 2. **The short address as it was followed.** An ad that adds its own tags to your short link has them passed on.
-3. **The link's own tags.** They fill in whatever is still missing.
+3. **The link’s own tags.** They fill in whatever is still missing.
 
 The click in Trizlink records the tags from the second place. They say which ad sent this visitor.
 
@@ -96,21 +97,21 @@ page, Trizlink matches the visit to the last short link they followed in this wo
 [Attribution](./funnels-and-attribution.md) then shows which channels brought the people who converted.
 
 - **It sets no cookie and runs no script.** The match uses the same salted fingerprint as the click.
-- **It works for thirty days, on the same device and browser.** Somebody who clicks on a phone and buys on a
-  laptop is not matched.
+- **It works for thirty days, for the same browser on the same connection.** Somebody who clicks on a phone and buys on
+  a laptop is not matched, and neither is somebody who clicks at home and buys on mobile data.
 - **The image is the same whether there was a match or not**, so nobody can use it to find out who clicked what.
 
 ## Webhooks {#webhooks}
 
 A webhook tells your own server when something happens in Trizlink: a link is made, a click arrives, somebody is
-invited. Webhooks moved out of this page on 20 November 2026. You add an address under
-**Settings → Other apps**, on every plan.
+invited. You add an address under **Settings → Other apps**, on every plan.
 
 The events, the signature and the retries are on the [webhooks page](../developers/webhooks.md) for developers.
 
 ## Limits {#limits}
 
 - Pixels, templates and the conversion tag belong to one workspace. Owners, admins and members can change them.
+- A workspace has room for fifty pixels and fifty UTM templates.
 - An ad blocker stops a pixel here as it does anywhere else.
 - A link with a pixel opens a short page first. See [above](#interstitial).
 
@@ -118,7 +119,7 @@ The events, the signature and the retries are on the [webhooks page](../develope
 
 ### Where are the UTM templates?
 
-On the **Pixels & UTM** page, on the second tab.
+On the **Pixels & UTM** page, under **UTM templates**.
 
 ### Does a pixel slow my links down?
 

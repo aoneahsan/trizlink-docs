@@ -40,7 +40,7 @@ more than 500.
 ## What happens to your files {#files}
 
 Many of the tools do their work in your browser. Some need a server: Background Remover sends your photo to one, and so does
-Word to PDF when you ask for the exact layout. Read a tool's own page before you give it something private.
+Word to PDF when you ask for the exact layout. Read a tool’s own page before you give it something private.
 
 Trizlink never sees what you put into them.
 

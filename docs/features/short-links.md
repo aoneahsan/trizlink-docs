@@ -51,13 +51,29 @@ own pages are reserved.
 | A/B split | Two or more destinations, with weights that add up to 100 |
 | UTM | The five campaign tags, typed in or filled from a saved set |
 | QR | The code itself, its error correction, and whether scans are counted apart |
-| Pixels | Which of the workspace's tracking pixels fire on this link |
+| Pixels | Which of the workspace’s tracking pixels fire on this link |
 | Social card | The title, description and image a chat app or a social network shows |
 
 The private note is for the people in the workspace, and a visitor never sees it. The title is for them as well,
-but a social card with no title of its own uses the link's.
+but a social card with no title of its own uses the link’s, and so does a [widget](./widgets.md) that shows it.
 
-To stop a link for a while, choose **Pause** in its row's menu on the Links list, and **Resume** when you want
+Good to know while you fill it in:
+
+- **A domain is enough.** Type `example.com/menu`, and Trizlink puts `https://` in front.
+- **Your own code is checked as you type.** **Generate** makes one up for you.
+- **A missing label or folder can be made right there.** **+ New label…** and **+ New folder…** are the last
+  choice in their lists.
+- **Trizlink tells you when a link to that address is there already.** Choose **Open the one you have**, or
+  **Create a second one** if you want to count the two apart.
+- **An end date you didn’t type** comes from **Default expiry** in your preferences. **Take the date off** clears
+  it for this link.
+- **When something is in the way of saving,** the form lists it and marks the field. What you typed stays.
+
+**Your workspace may have rules of its own.** An owner or an admin can switch off passwords, end dates or codes you
+choose yourself, and can ask to [approve each new link](./workspaces-and-teams.md#link-rules) first. The form says so
+where it matters. A link that waits for approval opens nothing yet.
+
+To stop a link for a while, choose **Pause** in its row’s menu on the Links list, and **Resume** when you want
 it back.
 
 ## Two gates, not one {#gates}
@@ -65,19 +81,23 @@ it back.
 A **password** and a **required sign-in** look alike and protect against different things, so they are separate
 switches.
 
-- **A password** protects against the link being passed on. The visitor sees a page that asks for it, and types
-  it once in that browser. Trizlink keeps a hash of the password and checks it on the server, so the page
-  itself never holds the answer.
+- **A password** protects against the link being passed on. The visitor sees a page that asks for it, on every
+  visit, and has ten tries an hour. Trizlink keeps a hash of the password and checks it on the server, so the
+  page itself never holds the answer.
 - **Require a Trizlink account** keeps out anybody who is not signed in to Trizlink. They are sent to sign in
   and come straight back.
 
 With both on, the sign-in comes first. Neither one hides the destination for good: whoever gets through lands
 on an ordinary public address.
 
+What the visit came with goes along. A scan is still counted as a scan, and the campaign tags on the short address
+are still there, after the password or the sign-in.
+
 ## Expiry and click limits {#expiry}
 
 A link can stop on a date, after a number of clicks, or on whichever of the two comes first. The visitor then
-sees a page that says so, with your sentence on it if you wrote one.
+sees a page that says **This link has expired** or **This link has been used up**, with your sentence on it if you
+wrote one. A link you paused says **This link is switched off**.
 
 Neither deletes the link. It keeps showing that page until you move the date, raise the number or delete the
 link yourself.
@@ -93,13 +113,14 @@ then the A/B split. Whoever matches nothing goes to the destination in the first
 A country rule says where *this visitor* should go. A split chooses between destinations that would both do.
 Splitting first would send part of the traffic away from the country it was meant for.
 
-There is no rule for "every other country". It would catch everybody the country rules left over, and a split
+There is no rule for “every other country”. It would catch everybody the country rules left over, and a split
 on the same link would never run.
 
-The country is worked out from the visitor's network address, so a VPN, a company network or a mobile carrier
-gets it wrong sometimes. Don't rest anything important on it.
+The country is worked out from the visitor’s network address, so a VPN, a company network or a mobile carrier
+gets it wrong sometimes. Don’t rest anything important on it.
 
-In a split, a visitor stays on one side: following the same link twice leads to the same destination. The
+In a split, a visitor stays on one side: following the same link twice leads to the same destination. Trizlink
+tells a visitor by network and browser, so the same person on another network can land on the other side. The
 weights have to add up to 100 before the link can be saved.
 
 ## Campaign tags {#utm}
@@ -111,7 +132,7 @@ it wins:
 1. **The destination.** A tag already written into it is left alone.
 2. **The short address as it was followed.** An ad that adds its own `?utm_source=` to your short link has it
    passed on.
-3. **The link's own tags.** They fill in whatever is still missing.
+3. **The link’s own tags.** They fill in whatever is still missing.
 
 The click records the tags from the second place, because those say which ad sent this visitor.
 
@@ -119,7 +140,7 @@ More: [Tracking and UTM](./tracking-and-utm.md).
 
 ## How it looks in a chat app {#social-card}
 
-Paste a short link into a chat and the app follows it, so the preview it draws is normally the destination's
+Paste a short link into a chat and the app follows it, so the preview it draws is normally the destination’s
 own. Fill in the **Social card** section and the short link carries its own title, description and image
 instead. X can have different ones, or show a player or a store listing. The form suggests an image of
 1200 × 630, and draws the card as you type. Leave the whole section blank and nothing is added.
@@ -152,7 +173,8 @@ Every one of those outcomes is recorded, the refused visits included. See [Analy
 - A link stays in the workspace it was made in. It cannot be moved to another one.
 - There is no bulk edit of destinations. Change them one link at a time, or through
   the [API](./api-access.md).
-- Deleting a link deletes its recorded clicks with it, and a QR code printed from it stops working.
+- Deleting a link deletes its recorded clicks with it, and a QR code printed from it stops working. **Undo** brings
+  it back for eight seconds. After that, or once you close the tab, it is gone for good.
 
 ## FAQ {#faq}
 
@@ -186,6 +208,10 @@ refused visit.
 
 No. A code belongs to one link across the whole product, whatever the capital letters.
 
+### Does Trizlink remember that somebody typed the password?
+
+No. It asks on every visit, on the same phone too.
+
 ### Can I turn counting off for one link?
 
 No. Every visit to a short link is recorded, including the ones it refused.
@@ -195,4 +221,4 @@ No. Every visit to a short link is recorded, including the ones it refused.
 - [QR codes](./qr-codes.md)
 - [Analytics](./analytics.md)
 - [Custom domains](./custom-domains.md)
-- [Link organisation](./link-organization.md)
+- [Link organisation](./link-organization.md): finding, grouping, importing and exporting them

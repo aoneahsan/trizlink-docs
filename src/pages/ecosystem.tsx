@@ -45,8 +45,8 @@ export default function Ecosystem(): ReactNode {
   };
   return (
     <Layout
-      title="Products from Zaions, by Trizlink's team"
-      description="Trizlink's team at Zaions also makes a family app, lab software, a resume builder, a video extension, cleanup tools and more. Each has its own site here."
+      title="Products from Zaions, by Trizlink’s team"
+      description="Trizlink’s team at Zaions also makes a family app, lab software, a resume builder, a video extension, cleanup tools and more. Each has its own site here."
     >
       <Head><script type="application/ld+json">{JSON.stringify(list)}</script></Head>
       <main className={`container margin-vert--lg ${styles.page}`}>

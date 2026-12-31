@@ -38,12 +38,12 @@ to the same link. [Short links](../features/short-links.md) explains every secti
 
 ## 2. Get its QR code {#step-2}
 
-Choose **QR code** in the link's menu. Download it as **PNG** for most uses, or as **SVG** when it has to be large, such as
+Choose **QR code** in the link’s menu. Download it as **PNG** for most uses, or as **SVG** when it has to be large, such as
 on a poster.
 
 The code holds the short address. If you change where the link leads, a printed code leads there too.
 
-If you want to know later how many people scanned it, open the link's **QR** section and switch on **Count scans separately**
+If you want to know later how many people scanned it, open the link’s **QR** section and switch on **Count scans separately**
 **before** you print. [QR codes](../features/qr-codes.md) has more on printing.
 
 ## 3. Publish a bio page {#step-3}
@@ -51,10 +51,11 @@ If you want to know later how many people scanned it, open the link's **QR** sec
 A bio page is one address with all the links you would otherwise have to choose between.
 
 1. Open **Bio pages** in the sidebar and choose **New bio page**.
-2. Pick a layout: **Minimal**, **Portfolio** or **Spotlight**. You can change it later.
-3. Add blocks. Start with two or three **link buttons**. There are fifteen kinds, with pictures, video and a countdown
-   among them.
-4. Choose the page's address. It shares one list with your short codes, so a name that is in use as a link cannot be a page.
+2. Give it a **Page name** and look at the **Address**, which is made from it. Addresses and short codes share one list, so a
+   name that is in use as a link cannot be a page.
+3. Pick a **Template**: **Minimal**, **Portfolio** or **Spotlight**. You can change it later. Then choose **Create page**.
+4. In the editor, add blocks: **Link button** first, two or three times. There are fifteen kinds, with pictures, video and a
+   countdown among them.
 5. Choose **Publish**.
 
 If something is missing, Trizlink says what before the page goes live. Until then it is a draft that only your workspace
@@ -65,7 +66,8 @@ can see. More: [Bio pages](../features/link-in-bio.md).
 Follow your own link once, then choose **Open analytics** in its menu. You see clicks by day, and where they came from: the
 country, the device, the site and the browser.
 
-**Analytics** in the sidebar shows the same for the whole workspace, over today, 7, 14, 30 or 91 days.
+**Analytics** in the sidebar shows the same for the whole workspace, over today or the last 7, 14, 30, 90 or 365 days. Free
+goes back 90.
 
 Two things to know before you read a number:
 

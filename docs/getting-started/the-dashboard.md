@@ -4,12 +4,12 @@ title_meta: "The dashboard and its menu"
 description: "Where everything is in Trizlink: what the dashboard shows, what each group in the sidebar opens, how to switch workspaces and what the bell is telling you."
 sidebar_position: 3
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
 keywords: [trizlink dashboard, sidebar, workspace switcher, notifications inbox, busiest links, navigation]
 ---
 
-After you sign in you land on the dashboard. The sidebar on the left opens everything else, and the bar at the top has what
-you need from every page. This page tells you what is where.
+After you sign in you land on the dashboard. The sidebar on the left opens everything else. The bar at the top has what you
+need from every page, and the one at the foot starts what you do most. This page tells you what is where.
 
 ## On this page
 
@@ -17,6 +17,7 @@ you need from every page. This page tells you what is where.
 - [The sidebar](#sidebar)
 - [Which workspace you are in](#workspace)
 - [The bar at the top](#top-bar)
+- [The bar at the foot](#toolbar)
 - [On a phone](#phone)
 - [FAQ](#faq)
 
@@ -30,7 +31,7 @@ It sums up the workspace you are in:
   Choose a name in the legend to hide it and see the others more clearly.
 - **Busiest links** over the same days.
 - **Needs a look.** Links that expire within a week, invitations nobody has accepted yet, and domains that are not verified.
-  When it is empty, nothing is waiting for you.
+  If it only asks you to [invite a friend](../features/referrals.md), nothing is waiting for you.
 - **Recent activity.** What was made, published and sent out lately.
 
 **New link** is at the top of the page.
@@ -50,7 +51,8 @@ A new account has no chart. It appears with the first click on one of your links
 | **Workspace** | Your [workspaces](../features/workspaces-and-teams.md), with their settings, members and audit log |
 | **Account** | [Achievements](../account/public-profile-and-achievements.md), [referrals](../features/referrals.md), [plans](../account/plans-and-payment.md), [settings](../account/settings.md) |
 
-Some pages show under their group only while you are in it, such as the editor of the link you opened.
+Some pages show under their group only while you are in it. **New link** and **Bulk import** stand under **Links**, and
+[**Background tasks**](../features/link-organization.md#background) under **Settings**.
 
 At the foot are the [product walkthrough](../features/page-tours-and-walkthrough.md), which shows Trizlink in six
 pictures, and your plan. The line there changes when you get close to a limit.
@@ -69,17 +71,35 @@ If a link seems to be missing, look here first. It is probably in another worksp
 
 - **Appearance** opens light and dark, text size and seven more settings. See
   [Appearance](../features/theme-customizer.md).
-- **The bell** is your inbox. A number means there is something you have not read. Messages are marked Legal, Account,
-  Workspace, Product or Billing, and **Mark all as read** clears the number.
-- **Your account** has your public profile, achievements, referrals, plans, settings and **Sign out**.
+- **The bell** is your inbox. The number on it counts what you have not read, and what the dashboard lists under **Needs a
+  look**. Messages are marked Legal, Account, Workspace, Product, Billing or Alert. **Mark all as read** is at the top.
+- **Your picture** opens your public profile, achievements, referrals, background tasks, plans, settings and **Sign out**.
 
 On important pages you also see **Tour this page**, which points at the parts one by one. See
 [Page tours](../features/page-tours-and-walkthrough.md).
 
+## The bar at the foot {#toolbar}
+
+It stays where it is on every page while you are signed in:
+
+| Where | What is in it |
+|---|---|
+| On a computer | **New link**, **Speak**, **New post** |
+| On a phone | **Dashboard**, **Links**, **Speak**, **Bio pages**, **Analytics** |
+
+**Speak** is the round button in the middle. With it you
+[say a link or a post](../features/ai-levels-and-voice.md#how-does-voice-work) instead of typing it.
+
+The small arrow on the edge of the bar folds it away (**Hide the toolbar**), and the same arrow brings it back (**Show the
+toolbar**). Trizlink remembers that on this device. While you type, or while a dialog is open, the bar steps aside by
+itself.
+
+You only see what you may use. A viewer cannot make a link or a post, so on a computer a viewer has no bar at the foot.
+
 ## On a phone {#phone}
 
-Four tabs at the bottom replace the sidebar: Dashboard, Links, Bio pages and Analytics. Everything else is behind the menu
-button at the top left. See [Trizlink on your phone](../features/phone-app-view.md).
+There is no sidebar. The bar at the foot has the four pages you need most, with **Speak** between them, and everything else
+is behind the menu button at the top left. See [Trizlink on your phone](../features/phone-app-view.md).
 
 ## FAQ {#faq}
 

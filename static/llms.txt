@@ -30,7 +30,8 @@ This file follows [llmstxt.org](https://llmstxt.org). It changes together with t
 - **There is no browser extension, no iPhone app and no desktop download.** The website can be installed from the
   browser, and there is an Android app. The extension is deferred, not cancelled.
 - **There is no sign-up with an email address and password.** Google is the only way in. A second step is optional.
-- **Funnels and segments count nobody today.** Attribution counts once the conversion tag is on the customer's website.
+- **Purchases and sign-ups are counted only with the conversion tag** on the customer's own website. Attribution, and a
+  funnel that ends in one, need it.
 - **AI has a monthly allowance on every plan.** A person's own Anthropic or OpenAI key lifts it.
 - **The 48 utility tools listed in Trizlink are on another site,** ZTools.
 - **It does not work offline.**
@@ -40,7 +41,7 @@ This file follows [llmstxt.org](https://llmstxt.org). It changes together with t
 - [Introduction](https://docs.trizlink.com/intro/): What Trizlink is for, where each part stands, the plans in one table, and what it does not do.
 - [Create your account](https://docs.trizlink.com/getting-started/create-account/): Sign in with Google, on the web or on Android, and your first workspace.
 - [Quick start](https://docs.trizlink.com/getting-started/quick-start/): A short link, its QR code, a bio page and a first look at the figures.
-- [Find your way around](https://docs.trizlink.com/getting-started/the-dashboard/): The dashboard, the groups in the sidebar, the workspace switcher and the inbox.
+- [Find your way around](https://docs.trizlink.com/getting-started/the-dashboard/): The dashboard, the groups in the sidebar, the bar at the foot, the workspace switcher and the bell.
 - [Install Trizlink](https://docs.trizlink.com/getting-started/install-trizlink/): From the browser on a computer, on an iPhone's home screen, or from Google Play.
 
 ## Features
@@ -51,11 +52,11 @@ This file follows [llmstxt.org](https://llmstxt.org). It changes together with t
 - [QR codes](https://docs.trizlink.com/features/qr-codes/): PNG or SVG, four error-correction levels, scans counted separately.
 - [Analytics](https://docs.trizlink.com/features/analytics/): Clicks by day, country, device, browser and site, with no IP address stored.
 - [Traffic alerts](https://docs.trizlink.com/features/traffic-alerts/): Get told when clicks jump, drop or stop.
-- [Funnels and attribution](https://docs.trizlink.com/features/funnels-and-attribution/): Which channel brought the people who bought or signed up, and what cannot count yet.
+- [Funnels and attribution](https://docs.trizlink.com/features/funnels-and-attribution/): Which channel brought the people who bought or signed up, where others stop on the way, and segments.
 - [Reports](https://docs.trizlink.com/features/reports/): Your figures as a PDF, CSV or JSON file, now or on a schedule.
 - [Custom dashboards](https://docs.trizlink.com/features/custom-dashboards/): The figures you look at most, on one page.
 - [Custom domains](https://docs.trizlink.com/features/custom-domains/): Add a domain and prove it is yours. Serving links from it is not switched on.
-- [Link organisation](https://docs.trizlink.com/features/link-organization/): Folders, labels, and links in and out as CSV.
+- [Link organisation](https://docs.trizlink.com/features/link-organization/): Folders, labels, collections, changing many links at once, and links in and out as CSV.
 - [Tracking and UTM](https://docs.trizlink.com/features/tracking-and-utm/): Campaign tags, templates, ad platforms' pixels and the conversion tag.
 - [Workspaces and teams](https://docs.trizlink.com/features/workspaces-and-teams/): Four roles, invitations, teams and the audit log.
 - [Social media](https://docs.trizlink.com/features/social-media/): Write a post, see how seven networks would show it, and keep it as a draft. Sending is switched off.
@@ -68,7 +69,7 @@ This file follows [llmstxt.org](https://llmstxt.org). It changes together with t
 - [Appearance](https://docs.trizlink.com/features/theme-customizer/): Nine settings in one panel, kept on each device.
 - [Sharing](https://docs.trizlink.com/features/sharing/): Copy a link, choose the preview it shows, and share a referral link.
 - [Referrals](https://docs.trizlink.com/features/referrals/): A month of Pro for every five friends who join.
-- [Trizlink on your phone](https://docs.trizlink.com/features/phone-app-view/): The four tabs, the menu and New link.
+- [Trizlink on your phone](https://docs.trizlink.com/features/phone-app-view/): The bar at the foot with Speak in its middle, the menu and New link.
 - [Page tours and the walkthrough](https://docs.trizlink.com/features/page-tours-and-walkthrough/): Two ways to be shown around.
 - [Updates](https://docs.trizlink.com/features/app-updates/): What an update notice means and what the button does.
 - [Publish a release](https://docs.trizlink.com/features/release-management/): For whoever runs Trizlink.

@@ -30,11 +30,14 @@ Everything belongs to a **workspace**. Its **owners and admins** may give a key 
 and *Delete*. Every other **member** can only give *Read*. The rule is checked when the key is made and again on
 every call, so a member whose role changes loses writes at once, and someone who leaves loses everything.
 
+In a workspace that [asks everybody for two-step sign-in](../features/workspaces-and-teams.md#settings), a key or an
+assistant reaches nothing while its person has not set it up.
+
 ## What nothing outside Trizlink can do {#what-nothing-outside-trizlink-can-do}
 
 - See or change your plan, payments or invoices.
 - Change how you sign in, or your two-step sign-in.
-- See another member's email address or keys.
+- See another member’s email address or keys.
 - Invite, remove or promote people.
 - Reach a workspace you did not choose for it.
 - Delete something an assistant asked to delete, until you say so on Trizlink yourself.
@@ -54,5 +57,5 @@ under **Other apps**.
 | Calendar feeds | 2 | 10 | 20 |
 
 Every key may also send 120 requests a minute. The daily number is one total for all your keys and assistants, and
-starts again at midnight UTC. Webhook addresses count against the workspace owner's plan. What you have used is at the
-foot of **Other apps**.
+starts again at midnight UTC. Webhook addresses count against the workspace owner’s plan, the paused ones too. What you
+have used is at the foot of **Other apps**.

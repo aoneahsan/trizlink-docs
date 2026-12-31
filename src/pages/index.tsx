@@ -22,7 +22,7 @@ const DEFINITION =
   'Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages and click reports in one workspace.';
 
 /** The day the words on this page last changed. */
-const UPDATED = { day: '2026-12-23', shown: '23 December 2026' } as const;
+const UPDATED = { day: '2026-12-31', shown: '31 December 2026' } as const;
 
 const START: readonly { title: string; to: string; body: string }[] = [
   { title: 'Create your account', to: '/getting-started/create-account', body: 'Sign in with Google. A workspace is made for you, and no card is asked for.' },
@@ -216,7 +216,7 @@ function LimitBand(): ReactNode {
         <p className={styles.limitBody}>
           Three things are further along in the code than in your hands. There is no browser
           extension. It is deferred until web and Android are finished, and it is not cancelled.
-          Social publishing is built and switched off, because a wrong post under somebody&apos;s
+          Social publishing is built and switched off, because a wrong post under somebody’s
           name cannot be taken back. And custom domains verify but do not serve — you can add a
           host and prove you own it today; requests arriving there go nowhere.
         </p>

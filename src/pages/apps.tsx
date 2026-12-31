@@ -22,7 +22,7 @@ export default function Apps(): ReactNode {
                 <Heading as="h2" className={styles.title}>{platform.title}</Heading>
                 <p>{platform.text}</p>
                 {current
-                  ? <span className={styles.here}>You're reading it</span>
+                  ? <span className={styles.here}>You’re reading it</span>
                   : <ExternalLink className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={platform.href}>{platform.cta}</ExternalLink>}
               </article>
             );

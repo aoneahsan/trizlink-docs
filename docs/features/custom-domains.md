@@ -22,15 +22,14 @@ not switched on, so read the next section before you plan anything around it.
 ## What is not switched on {#not-live}
 
 **Trizlink does not answer on your own domain.** Every short link and every bio page is on `trizlink.com`,
-whatever you have set up here. Don't print a branded address on anything.
+whatever you have set up here. Don’t print a branded address on anything.
 
 **Add the TXT record now, and leave the CNAME until serving is switched on.** The TXT record proves the domain is
-yours and is safe to add today. The CNAME sends your address to our edge, which does not answer for your
+yours and is safe to add today. The CNAME sends your address to our servers, which do not answer for your
 domain, so with it in place your own address would stop working for everyone.
 
-That has one effect you will notice. The check wants both records, so today it finds the TXT, names the CNAME as
-missing and leaves the domain at **Not found yet**. Nothing is wrong. The domains page will say so on the day
-serving starts, and what you have set up stays as it is.
+The check needs only the TXT record. Once it is there, the domain is **Verified**, and the two CNAME rows on the page
+say **For later**. The domains page will say so on the day serving starts, and what you have set up stays as it is.
 
 The rest of this page describes the whole setup, so you know what comes next.
 
@@ -41,10 +40,10 @@ Choose **Domains** in the sidebar, then **Add a domain**, and type the host: no 
 Two refusals surprise people:
 
 - **It has to be a subdomain.** `links.example.com` works and `example.com` does not. The setup needs a CNAME, and
-  a bare domain cannot carry one. It also keeps your main site out of harm's way.
+  a bare domain cannot carry one. It also keeps your main site out of harm’s way.
 - **A domain belongs to one workspace.** One that is already registered in Trizlink cannot be added a second time.
 
-Removing a domain has an **Undo**, for the moment after you press the wrong button.
+Removing a domain has an **Undo** for eight seconds.
 
 ## The three DNS records {#records}
 
@@ -60,18 +59,18 @@ The TTL is 3600, which is one hour. Leave every other record alone.
 
 ## What the check tells you {#verification}
 
-**Check DNS now** looks the names up and marks each record as found or not visible yet. The domain then shows one
-of four states:
+**Check DNS now** looks the names up and marks each record as found, not visible yet or for later. The domain then
+shows one of four states:
 
 | State | Meaning |
 |---|---|
 | Waiting for DNS | Added, and not checked yet |
 | Checking | A lookup is running |
-| Not found yet | A record it needs was not there. The page names which one |
-| Live | Every record it needs was found |
+| Not found yet | The TXT record was not there |
+| Verified | The TXT record was found, so the domain is yours |
 
-**Live** means that the records are right. It does not mean that links work on the domain: until serving is
-switched on, they don't.
+**Verified** does not mean that links work on the domain. Until serving is switched on, they don’t. A domain that was
+verified once stays verified.
 
 A new record can take a few minutes to spread, and sometimes longer. If the TXT stays missing, compare the value
 letter by letter, the `trizlink-site-verification=` in front included.
@@ -87,7 +86,7 @@ They apply to visits arriving on that domain, so they do nothing until serving i
 | Count clicks arriving here | Off means that the link still works and nothing is recorded |
 | Make this the primary | New links start on this domain unless you choose another |
 
-One domain in a workspace can be the primary.
+One domain in a workspace can be the primary, once serving is switched on.
 
 ## Limits {#limits}
 
@@ -101,10 +100,10 @@ One domain in a workspace can be the primary.
 
 No. You can add it and prove it is yours, and serving is not switched on. Every short link is on `trizlink.com`.
 
-### Why does my domain say "Not found yet"?
+### Why does my domain say “Not found yet”?
 
-Because the check wants the CNAME as well as the TXT, and you should leave the CNAME out for now. If it names the
-TXT as missing too, look at that record's value again.
+Because the TXT record was not there when Trizlink looked. A new record can take a few minutes to spread, and
+sometimes longer. If it stays missing, look at its name and its value again.
 
 ### Why was my bare domain refused?
 
@@ -113,7 +112,7 @@ The setup needs a CNAME, and a bare domain such as `example.com` cannot carry on
 
 ### Can I delete the TXT record later?
 
-Yes, once the domain has reached **Live**. It proves ownership once.
+Yes, once the domain is **Verified**. It proves ownership once.
 
 ### Can two workspaces share a domain?
 

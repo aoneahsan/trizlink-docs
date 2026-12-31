@@ -1,20 +1,21 @@
 ---
 title: AI features
 title_meta: "AI suggestions with your own key"
-description: "What Trizlink's AI suggests and what it costs: a monthly allowance on every plan, and your own Anthropic or OpenAI key to lift it, the Free plan included."
+description: "What Trizlink’s AI suggests and what it costs: a monthly allowance on every plan, and your own Anthropic or OpenAI key to lift it, the Free plan included."
 sidebar_position: 11
 keywords: [ai requests, bring your own key, byok, openai key, anthropic key, ai allowance, ai settings]
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
 ---
 
 Trizlink can write a first version for you in four places. You change it, use it or throw it away. It runs on our credit,
-within your plan's monthly allowance, and a key of your own from Anthropic or OpenAI **lifts that allowance on every plan,
+within your plan’s monthly allowance, and a key of your own from Anthropic or OpenAI **lifts that allowance on every plan,
 Free included**.
 
 ## On this page
 
 - [Where you find it](#where)
+- [You don’t have to wait](#background)
 - [The monthly allowance](#allowance)
 - [Your own key](#byok)
 - [What happens to your key](#key-handling)
@@ -27,11 +28,22 @@ Free included**.
 | Where | What you get |
 |---|---|
 | [**Bio page**](./link-in-bio.md) | **Suggest three** writes three taglines, each at most 160 characters |
-| [**Post**](./social-media.md) | A first draft from one sentence about what the post should say |
+| [**Post**](./social-media.md) | A first draft from one sentence about what the post should say, as an announcement, a thread, or short enough for X |
 | [**Analytics**](./analytics.md) | A few sentences on what stands out in your figures, each with the number it came from |
 | **By voice** | You say what you want on a post, a bio page or a new link, and check what comes back. See [AI levels and voice](./ai-levels-and-voice.md#how-does-voice-work) |
 
-None of the four publishes, saves or changes anything by itself.
+None of the four publishes or saves anything by itself. A draft goes into the post you are writing, and **Undo** brings
+back both your own text and the request.
+
+## You don’t have to wait {#background}
+
+A draft or a set of taglines can take half a minute. Go on with your work, or leave the page: it is written without you.
+When you come back it stands where you asked for it, and also under
+[**Background tasks**](./link-organization.md#background) for seven days.
+
+If you changed your post in the meantime, the draft doesn’t touch it. It waits below, with **Put it in the post**.
+
+**Stop** ends it early. A request you stop is not counted.
 
 ## The monthly allowance {#allowance}
 
@@ -40,9 +52,11 @@ None of the four publishes, saves or changes anything by itself.
 | AI requests a month | 50 | 500 | 2,000 |
 | Voice requests a month | 10 | 100 | 150 |
 
-One draft is one request. So is a set of three taglines, and so is each reading of your figures. What you have left is shown
-beside the button **before** you press it, and it starts again on the first of the month. A request that fails is not
-counted.
+One draft is one request, and so is a set of three taglines. **Insights** shows you the last reading of your figures for
+nothing. The first one for a period counts as one request, and so does **Look again**.
+
+What you have left is shown beside the button **before** you press it, and it starts again on the first of the month. A
+request that fails is not counted.
 
 When it is used up, the panel says so. You can wait for the first, take a larger plan or add a key of your own.
 
@@ -58,10 +72,10 @@ How good the answers are depends on your [AI level](./ai-levels-and-voice.md), a
 From then on that company bills you for your AI requests, and Trizlink no longer limits them. Your voice requests are not
 limited either. It works the same on Free as on Team.
 
-The key is yours and not the workspace's. It works in every workspace you are in and on every device you sign in on, and
+The key is yours and not the workspace’s. It works in every workspace you are in and on every device you sign in on, and
 nobody else can use it.
 
-**Remove key** takes it away again, with an **Undo**. Your requests then run on our credit, inside your plan's allowance.
+**Remove key** takes it away again, with an **Undo**. Your requests then run on our credit, inside your plan’s allowance.
 
 ## What happens to your key {#key-handling}
 
@@ -78,8 +92,9 @@ microphone anywhere in Trizlink. It is your own setting, so it changes nothing f
 ## Limits {#limits}
 
 - **Check what you get.** A suggestion can be wrong and still sound sure of itself.
-- **Only what a feature needs is sent:** what you typed, the page's name and tagline, the workspace's totals and busiest
-  links, or the words of a recording. We add no email address, no payment details and nothing from another workspace.
+- **Only what a feature needs is sent:** what you typed, the name and tagline your page shows, the workspace’s totals and
+  busiest links, or the words of a recording. We add no email address, no payment details and nothing from another
+  workspace.
 - **Nothing happens on its own.** Trizlink asks the AI when you open or press something, and at no other time.
 - **No pictures, no hashtags and no forecasts.**
 
@@ -91,16 +106,19 @@ No. AI works on every plan without one. A key only lifts the monthly limits.
 
 ### Which companies can the key be from?
 
-Anthropic or OpenAI. You can store one from each, and Trizlink then uses the one from Anthropic.
+Anthropic or OpenAI, one at a time. To change over, remove the key you have and save the other one.
 
 ### Can other people in my workspace use my key?
 
-No. It pays for your requests and for nobody else's.
+No. It pays for your requests and for nobody else’s.
 
 ### Is what I type kept?
 
-No. We keep a record that a request was made, with the time, the feature and how much it used, for 13 months. The words are
-not in it. The [privacy policy](https://trizlink.com/privacy-policy) lists what each feature sends.
+For seven days. A draft stays under **Background tasks** that long, and the start of what you typed is its name there.
+
+After that there is only a record that a request was made, with the time, the feature and how much it used. It is kept for
+13 months, and the words are not in it. The [privacy policy](https://trizlink.com/privacy-policy) lists what each feature
+sends.
 
 ## Related
 

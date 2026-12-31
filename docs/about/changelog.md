@@ -5,6 +5,7 @@ description: "Every notable change to Trizlink and to these docs, newest first. 
 sidebar_position: 2
 keywords:
   - trizlink changelog
+  - trizlink 2.21.0
   - trizlink 2.13.0
   - trizlink rebuild
   - data reset
@@ -16,6 +17,7 @@ Changes to this site are [at the end](#docs-2026-12).
 
 ## On this page
 
+- [2.21.0, 31 December 2026](#v2-21-0)
 - [2.20.0, 22 December 2026](#v2-20-0)
 - [2.19.1, 21 November 2026](#v2-19-1)
 - [2.19.0, 19 November 2026](#v2-19-0)
@@ -25,6 +27,69 @@ Changes to this site are [at the end](#docs-2026-12).
 - [2.14.0, 5 October 2026](#v2-14-0)
 - [2.13.0, the rebuild](#v2-13-0)
 - [These docs](#docs-2026-12)
+
+## 2.21.0, 31 December 2026 {#v2-21-0}
+
+- **Speak is on every page.** Press it in [the bar at the foot](../getting-started/the-dashboard.md#toolbar) and say the
+  link or the post you want.
+- **[Many links at once](../features/link-organization.md#many).** Select everything a filter finds, then organise, copy, pause
+  or delete it. One **Undo** brings back what you paused or deleted.
+- **Long work goes on without you.** Leave the page while an export, an import, a report or an AI draft is made. The bell
+  tells you when it is done, and [**Background tasks**](../features/link-organization.md#background) keeps it for seven days.
+- **[An import](../features/link-organization.md#import) shows you everything first.** You see every link before it is made
+  and every row that can’t come in. An import can be taken back too.
+- **On Android, a link to trizlink.com opens in [the app](../getting-started/install-trizlink.md#android).** **Back** closes
+  what is open first, notifications arrive, and you stay signed in until you sign out. The app goes from 2.18.0 straight to
+  this version, so what 2.19.0 and 2.20.0 say about Android is in it as well.
+
+### Links and bio pages
+
+- **The Links list** has a small line for the last 14 days of each link, and says how many links stand behind each filter.
+- **[The form](../features/short-links.md#the-form) shows what stops a save,** right at the field, and keeps what you typed.
+- **[Collections](../features/link-organization.md#structures) can be filled.** Before, no link could be put into one.
+- **[Rules for links](../features/workspaces-and-teams.md#link-rules).** A workspace can switch off passwords, end dates or
+  codes of your own, and have an owner or an admin look at a link before it opens.
+- **A bio page you share shows its own title and description.** Until now it showed ours.
+- **Your logo and colours** are on your bio pages, on the pages in front of a link and in the invitations you send.
+- **A visit through a link with a password** keeps its campaign tags and the mark of a scanned QR code.
+- **[A domain of your own](../features/custom-domains.md#verification) can be verified with the TXT record alone.** The check asked for
+  the CNAME as well, which you should leave out for now, so it never passed.
+
+### Posts
+
+- **[A saved post](../features/social-media.md#posts) opens with everything it held:** the text for each network, the
+  pictures, the link, the accounts and the time. The search and the calendar find the old ones.
+
+### Figures
+
+- **[Funnels and segments](../features/funnels-and-attribution.md) count people.** Both stood at zero before.
+- **Attribution** has a fifth model, in which you set the shares yourself.
+- **[Dashboards](../features/custom-dashboards.md)** draw areas, bars and doughnuts, and you choose what each widget reads.
+- **[Reports](../features/reports.md)** hold the sections you pick and go to the people you pick.
+- **[Alerts](../features/traffic-alerts.md)** can watch a single link. Each tells you once when it starts.
+- **A visit your link turned away is no longer counted as a click.**
+- **[A workspace can keep less](../features/analytics.md#what-is-recorded)** about each visit, or keep it for fewer days.
+
+### Your account and your team
+
+- **[Notifications](../account/settings.md#notifications) do what their switches say.** Most of them did nothing before.
+- **[Members & teams](../features/workspaces-and-teams.md#people)** has a search. An invitation can be sent again, and leaving
+  or removing somebody can be undone.
+- **[Export everything](../account/settings.md#export)** works again, and holds up to 50,000 records of a kind. It used to
+  stop at 1,000.
+- **What you have used of [your plan](../account/plans-and-payment.md#counting)** is the same figure on every page.
+- **[Achievements](../account/public-profile-and-achievements.md#achievements)** say how far you are with each one.
+- **[A month of Pro you earned](../features/referrals.md#cap-and-banking)** waits until your own plan is over, then starts.
+- **[Two-step sign-in](../developers/two-step-sign-in.md)** remembers a browser for 30 days. It was seven.
+
+### Everywhere
+
+- **What you delete is gone, also when you close the tab.** You have eight seconds for **Undo**, and then it happens.
+- **The question before a deletion lists what goes with it.**
+- **Back brings you to the place on the page you came from,** and a form asks before you leave it half filled.
+- **The contact page says whether your copy was sent.**
+- **Access rules were tightened:** the public can no longer read a profile you switched off, or the name you gave a bio page
+  for yourself.
 
 ## 2.20.0, 22 December 2026 {#v2-20-0}
 
@@ -79,7 +144,7 @@ Two days later the comparison pages opened, on [trizlink.com](https://trizlink.c
 ## 2.14.0, 5 October 2026 {#v2-14-0}
 
 - **You can pay by card**, since 6 October. See [Plans and payment](../account/plans-and-payment.md#pay).
-- **The dashboard compares** this month's clicks with last month's up to the same day.
+- **The dashboard compares** this month’s clicks with last month’s up to the same day.
 - **The Android app got its own icon and opening screen.**
 
 ## 2.13.0, the rebuild {#v2-13-0}
@@ -120,6 +185,9 @@ This has not changed since:
   [Social publishing](../features/social-media.md#not-live).
 
 ## These docs {#docs-2026-12}
+
+**31 December 2026.** Every page was read against version 2.21.0 and corrected. The pages about links, importing, figures,
+AI, posts and your account changed most.
 
 **23 December 2026.** Every page was read against the app again and corrected. New pages: finding your way around,
 installing Trizlink, settings, plans and payment, public profile and achievements, traffic alerts, funnels and attribution,

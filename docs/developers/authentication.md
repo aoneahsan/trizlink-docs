@@ -16,10 +16,12 @@ keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]
 
 1. **Settings → Other apps**, then pick the workspace.
 2. **Make a key**, named after where it will live.
-3. Tick what it may do. *Read* is ticked; *Change* and *Delete* are offered to owners and admins only, and start
-   unticked.
+3. Tick what it may do. *Read* for short links is ticked to start with. *Change* and *Delete* are offered to owners and
+   admins only.
 4. Choose 30 days, 90 days or a year. A key that can only read may also never run out.
 5. Copy it. Trizlink shows it in full this once.
+
+If you signed in more than ten minutes ago, Trizlink asks you to sign in again before it makes the key.
 
 ## Can you see a key again? {#can-you-see-a-key-again}
 
@@ -44,11 +46,14 @@ code; then it takes you back to the same key.
 
 ## Replace and remove {#replace-and-remove}
 
-**Replace** gives a new key and keeps the old one working for 24 hours. **Remove** stops it at once.
+**Replace** gives a new key that may do the same, and keeps the old one working for 24 hours. The new one runs for 90
+days, or without an end if the old one had none. **Remove** stops a key at once.
+
+A week before a key runs out, Trizlink tells you in the bell and by email.
 
 ## Rate limits and errors {#rate-limits-and-errors}
 
-120 requests a minute per key, plus the account's daily total from its plan. `RateLimit-*` headers say where you
+120 requests a minute per key, plus the account’s daily total from its plan. `RateLimit-*` headers say where you
 stand; past a limit you get `429` with `Retry-After`. Every error has one shape:
 
 ```json
@@ -60,10 +65,11 @@ stand; past a limit you get `429` with `Retry-After`. Every error has one shape:
 | `400` | `invalid_request` | Correct what `message` and `details.issues` name |
 | `401` | `invalid_token` | The key is missing, mistyped, removed or has run out |
 | `403` | `scope_required` | Make a key with the scope in `details` |
-| `404` | `not_found` | Nothing with that id in this key's workspace |
-| `409` | `conflict` | A Trizlink rule said no, such as your plan's link limit. The rule is in `message` |
+| `404` | `not_found` | Nothing with that id in this key’s workspace |
+| `409` | `conflict` | A Trizlink rule said no, such as your plan’s link limit. The rule is in `message` |
 | `413` | `payload_too_large` | Send less in one request |
 | `429` | `rate_limited` | Wait for the seconds in `Retry-After` |
 | `500` | `internal` | Something broke on our side. Try again, and write to us if it stays |
+| `503` | `service_disabled` | We have switched the API off for a while. Your key is fine. Try again after `Retry-After` |
 
 Send us the `correlation_id` when you ask for help.

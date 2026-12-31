@@ -16,8 +16,8 @@ Trizlink is a link management platform for creators, marketers and small teams, 
 reports in one workspace. You shorten an address, share it, and see how many people followed it, when, from which country, on
 which device and from which site.
 
-These pages say what Trizlink does and, just as plainly, what it does not do. Every page was read against the app on
-23 December 2026.
+These pages say what Trizlink does and, just as plainly, what it does not do. They were last read against version 2.21.0 of
+the app.
 
 ## On this page
 
@@ -39,7 +39,7 @@ Trizlink tells you which one people came from.
   for the one line a social profile gives you.
 - **[QR codes](./features/qr-codes.md)** put any short link on paper.
 - **[Analytics](./features/analytics.md)** shows the clicks on all of them.
-- **[Workspaces](./features/workspaces-and-teams.md)** keep one client's links and figures away from another's.
+- **[Workspaces](./features/workspaces-and-teams.md)** keep one client’s links and figures away from another’s.
 
 ## What it can do, and where each part stands {#feature-areas}
 
@@ -52,9 +52,9 @@ Trizlink tells you which one people came from.
 | [Traffic alerts](./features/traffic-alerts.md) | Get told when clicks jump, drop or stop | Works |
 | [Reports](./features/reports.md) | Put your figures in a PDF, CSV or JSON file | Works |
 | [Custom dashboards](./features/custom-dashboards.md) | Keep the figures you look at most on one page | Works |
-| [Attribution](./features/funnels-and-attribution.md) | See which channel brought the people who bought or signed up | Works. Funnels and segments count nobody today |
+| [Funnels and attribution](./features/funnels-and-attribution.md) | See which channel brought the people who bought or signed up, and where the others stopped | Works |
 | [Link organisation](./features/link-organization.md) | Use folders and labels, and bring links in and out as CSV | Works |
-| [Tracking and UTM](./features/tracking-and-utm.md) | Add your ad platforms' pixels and save campaign tags | Works |
+| [Tracking and UTM](./features/tracking-and-utm.md) | Add your ad platforms’ pixels and save campaign tags | Works |
 | [Custom domains](./features/custom-domains.md) | Add your own domain and prove that it is yours | **Serving links from it is not switched on** |
 | [Workspaces and teams](./features/workspaces-and-teams.md) | Invite people and give each a role | Works. Teams and the audit log are part of the Team plan |
 | [Social publishing](./features/social-media.md) | Write posts, see how seven networks would show them, and keep them as drafts | **Sending them is built and switched off** |
@@ -76,7 +76,7 @@ There are three. Free costs nothing and asks for no card.
 | Price by the month | $0 | $9.99 | $8.99 a seat, from three seats |
 | Price by the year | $0 | $99.90 | $89.90 a seat |
 | Workspaces | 5 | 25 | 100 |
-| Members besides the owner | 30 | 100 | One for each seat but the owner's, and never under 30 |
+| Members besides the owner | 30 | 100 | One for each seat but the owner’s, and never under 30 |
 | Short links | 1,000 | 50,000 | Fair use |
 | Published bio pages | 30 | 100 | 500 |
 | Tracked clicks a month | 50,000 | 500,000 | 2,000,000 |
@@ -92,7 +92,7 @@ There are three. Free costs nothing and asks for no card.
 
 - **You sign in with Google.** On an Android phone you pick one of the accounts it already knows. You can add
   [a second step](./developers/two-step-sign-in.md).
-- **Short links are answered at the edge,** close to the person who follows them. Your own computer has nothing to do with
+- **Short links are answered by a server close to the person who follows them.** Your own computer has nothing to do with
   it.
 - **Clicks are counted by the server** when somebody follows a link. Nobody in a workspace can edit a number, and that
   includes you.

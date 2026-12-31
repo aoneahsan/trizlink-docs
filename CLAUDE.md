@@ -1,6 +1,6 @@
 # CLAUDE.md — trizlink-docs
 
-**Last Updated:** 2026-12-23
+**Last Updated:** 2026-12-31
 **Mirror of `AGENTS.md`** — identical except this header. Update one, update the other.
 
 | Context Budget Last Verified | 2026-10-21 — root and docs ancestor chain is under 32 KiB. Re-check due 2026-11-20. This maintenance pass changed no approved page copy. |
@@ -8,8 +8,8 @@
 
 Public Docusaurus documentation site for **Trizlink** (https://trizlink.com), a link-management platform.
 
-✅ **Every page describes the REBUILT app.** 52 docs pages and 38 comparison pages; the 52 were read against
-`../trizlink/src` on 2026-12-23 (`docs/tracking/trizlink-docs-content-tracker.json` holds the date per page). 🔴 Derive from `../trizlink/src`, never from `../trizlink-old/` and never from
+✅ **Every page describes the REBUILT app.** 52 docs pages and 38 comparison pages. The day each of the 52
+was last read against `../trizlink/src` is in `docs/tracking/trizlink-docs-content-tracker.json` (newest: 2027-01-01). 🔴 Derive from `../trizlink/src`, never from `../trizlink-old/` and never from
 memory — the legacy tree is read-only reference material and has not been a source for these docs since 2026-08-31.
 
 Fleet law auto-loads from `~/.claude/rules/` at session start — **never restate a global rule here.** This

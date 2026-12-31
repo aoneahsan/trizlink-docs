@@ -5,7 +5,7 @@
   "liveUrl": "https://docs.trizlink.com",
   "product": "https://trizlink.com",
   "createdAt": "2026-06-22",
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2027-01-01",
   "author": "Ahsan Mahmood",
   "seoFloorPerPage": "definition-first intro, use cases, how-it-works steps, tips, 5-7 FAQ, distinct title + meta description, ~700-1000 unique words",
   "totalPages": 52,
@@ -16,25 +16,25 @@
       "path": "intro",
       "title": "Introduction to Trizlink",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "getting-started/create-account",
       "title": "Create your account",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "getting-started/quick-start",
       "title": "Quick start",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/short-links",
       "title": "Short links",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/link-in-bio",
@@ -46,217 +46,217 @@
       "path": "features/qr-codes",
       "title": "QR codes",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/analytics",
       "title": "Analytics",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/custom-domains",
       "title": "Custom domains",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/link-organization",
       "title": "Link organisation",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/tracking-and-utm",
       "title": "Tracking and UTM",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/workspaces-and-teams",
       "title": "Workspaces and teams",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/social-media",
       "title": "Social publishing",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/widgets",
       "title": "Widgets",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/ai-features-byok",
       "title": "AI features",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/api-access",
       "title": "Public API",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/utility-tools",
       "title": "Utility tools",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/browser-extension",
       "title": "Browser extension",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/theme-customizer",
       "title": "Appearance",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/sharing",
       "title": "Share a link",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "guides/faq",
       "title": "Frequently asked questions",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "about/privacy-and-data",
       "title": "Privacy and data",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2027-01-01"
     },
     {
       "path": "about/changelog",
       "title": "Changelog",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "about/about-the-author",
       "title": "About the Trizlink team",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "account/plans-and-payment",
       "title": "Plans and payment",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "account/public-profile-and-achievements",
       "title": "Public profile and achievements",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "account/settings",
       "title": "Settings",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "developers/api",
       "title": "The Trizlink API",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "developers/authentication",
       "title": "Trizlink Access Keys: Scopes, Roles and Limits",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "developers/calendar-feed",
       "title": "Trizlink Calendar Feeds",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "developers/changelog",
       "title": "Trizlink Developer Changelog",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "developers/index",
       "title": "Trizlink for developers",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "developers/mcp",
       "title": "Connect Claude, ChatGPT, Claude Code or Cursor to Trizlink",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "developers/two-step-sign-in",
       "title": "Two-Step Sign-In for Trizlink",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "developers/webhooks",
       "title": "Trizlink Webhooks: Events, Signatures and Retries",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/ai-levels-and-voice",
       "title": "AI levels and voice",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/app-updates",
       "title": "Update Trizlink when a release is ready",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/custom-dashboards",
       "title": "Custom dashboards",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/funnels-and-attribution",
       "title": "Funnels and attribution",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/page-tours-and-walkthrough",
       "title": "Page tours and the product walkthrough",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/phone-app-view",
       "title": "Use Trizlink on your phone",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/referrals",
       "title": "Referrals",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/release-management",
@@ -268,61 +268,61 @@
       "path": "features/reports",
       "title": "Reports",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "features/traffic-alerts",
       "title": "Traffic alerts",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "getting-started/install-trizlink",
       "title": "Install Trizlink",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "getting-started/the-dashboard",
       "title": "Find your way around",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2026-12-31"
     },
     {
       "path": "white-label/faq",
       "title": "White-label questions",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2027-01-01"
     },
     {
       "path": "white-label/index",
       "title": "White-label and licensing",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2027-01-01"
     },
     {
       "path": "white-label/platform-groups",
       "title": "What each platform group delivers",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2027-01-01"
     },
     {
       "path": "white-label/setup",
       "title": "From payment to a running deployment",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2027-01-01"
     },
     {
       "path": "white-label/updates-and-renewals",
       "title": "Updates and renewals",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2027-01-01"
     },
     {
       "path": "white-label/verify-a-licence",
       "title": "Verifying a licence",
       "status": "complete",
-      "lastDerived": "2026-12-23"
+      "lastDerived": "2027-01-01"
     }
   ],
   "runHistory": [
@@ -345,9 +345,14 @@
     {
       "date": "2026-09-04",
       "summary": "Batch 3 of 3: faq, privacy-and-data, changelog, about-the-author (4,020 words). privacy-and-data claimed two permissions the app does not hold - camera for QR scanning and optional approximate location; it declares INTERNET and AD_ID only. The 2.13.0 entry leads the changelog with the data reset as its FIRST subsection, not a footnote. Main session also rewrote static/llms.txt, which was hand-written and still carried every claim the pages had just lost, and replaced the JSON-LD offers - a bare price 0 told every rich-result consumer the product is free - with the real three-tier AggregateOffer. 23/23 complete."
+    },
+    {
+      "date": "2027-01-01",
+      "summary": "Release 2.21.0. Every page was read against the app's source on main, sentence by sentence, with button and page names taken from the app's English words. Corrected where the app has moved on: roles and what each may do, links that wait for an owner's or admin's yes, imports with matched columns, background tasks, undo for eight seconds, ranges up to 365 days, the bar at the foot with Speak in the middle, reports kept as files, alerts, funnels and segments, what a widget can point at, what the Android app asks for, two-step sign-in remembered for 30 days, access keys that warn a week ahead, failed webhook deliveries sent again together, and what is stored about whom. New: the changelog entry for 2.21.0. The home page and llms.txt follow. Printed apostrophes and quotation marks throughout. Still to read: features/link-in-bio, features/release-management, whose code was not on main yet."
     }
   ],
   "nextSteps": [
-    "All 23 pages re-derived against the rebuilt app on 2026-09-04. Next: keep them true — a page is re-checked when the feature it describes changes, not on a calendar."
+    "Read against main as soon as their code is there: features/link-in-bio, features/release-management.",
+    "A page is read again when the feature it describes changes, not on a calendar. For a release, start with the pages of the changed features, then the changelog, then a quick read of the rest."
   ]
 }

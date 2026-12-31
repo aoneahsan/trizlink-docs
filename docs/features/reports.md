@@ -1,20 +1,21 @@
 ---
 title: Reports
 title_meta: "Click reports as PDF, CSV or JSON"
-description: "Put a workspace's clicks and bio page views in a PDF, CSV or JSON file, once or on a schedule. Every file stays as it was made, and you can download it later."
+description: "Put a workspace’s clicks and bio page views in a PDF, CSV or JSON file, once or on a schedule. Every file stays as it was made, and you can download it later."
 sidebar_position: 25
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
 keywords: [click report, link report, scheduled report, export analytics, csv report, pdf report]
 ---
 
-A report puts your workspace's figures in a file. It is for the moment when somebody who does not use Trizlink needs the
-numbers, or when you want this month's to be readable next year. Reports are on every plan.
+A report puts your workspace’s figures in a file. It is for the moment when somebody who does not use Trizlink needs the
+numbers, or when you want this month’s to be readable next year. Reports are on every plan.
 
 ## On this page
 
 - [Make a report](#make)
 - [What goes in](#sections)
+- [Who gets it](#people)
 - [Look before you run it](#preview)
 - [Run it](#run)
 - [The files](#files)
@@ -23,51 +24,63 @@ numbers, or when you want this month's to be readable next year. Reports are on 
 
 ## Make a report {#make}
 
-Open **Reports** under Analytics in the sidebar and choose **New report**. The form asks for four things:
+Open **Reports** under Analytics in the sidebar and choose **New report**:
 
 | Field | Choices |
 |---|---|
-| **Name** | Up to 60 characters |
+| **Name** | Up to 60 characters. It is also the subject of the email |
 | **File** | PDF for reading, CSV for a spreadsheet, JSON for another program |
 | **How often** | Only when you ask, every day, every week, every two weeks, every month or every quarter |
 | **Covering** | The last 7, 30 or 90 days, or the previous calendar month |
+| **What goes in it** | The figures you tick. See [What goes in](#sections) |
+| **Who gets it** | Up to twenty people of your workspace. See [Who gets it](#people) |
 
-Choose **Create it**. The report starts as a **draft**, because there is nothing in it yet.
+Choose **Create the report**. **Edit** on its page changes any of it later.
 
 ## What goes in {#sections}
 
-A report is made of sections.
+Tick what you want to read. Each tick is one section of the file, in the order of the form.
 
-- **Add a headline section** puts in the clicks and the bio page views, day by day.
-- **Add a section** after that puts in the referrers, which is where the clicks came from.
+| Section | What stands in the file |
+|---|---|
+| **Link clicks**, **Bio page views**, **Links created** | The number for each day, and the total |
+| **Referrers**, **Devices**, **Locations** | Where the clicks came from, what they were made on, and the countries |
+| **Busiest links**, **Busiest bio pages** | The eight with the most clicks or views |
+| **Recent activity** | The last ten links made and bio pages published |
+| **Team activity** | The last ten people who joined or were invited |
 
-As soon as it has one section, a report with a schedule goes from **Draft** to **Scheduled**. Take the last section out and
-it is a draft again. You cannot choose other figures for a section. For those, use the
-[breakdowns](./analytics.md#breakdowns) or a [custom dashboard](./custom-dashboards.md).
+## Who gets it {#people}
+
+You are on the list of a new report, and **Add somebody** puts others on it. When a file is ready, each of them gets an
+email and a line under the bell, and opens the file from their own account.
+
+The list only takes people who are in the workspace. For anybody else, download the file and send it to them yourself.
+With nobody on the list, the files wait on the page.
 
 ## Look before you run it {#preview}
 
-**What this run would say** shows the headline figures for the period you chose, beside the same figures for the period
-before, with the change in percent. They are the figures of the [Analytics](./analytics.md) page, so the two agree.
+**What it would say now** shows the figures a file made this minute would hold, section by section. A total stands beside
+the change from the period before. They are the figures of the [Analytics](./analytics.md) page, so the two agree.
 
 ## Run it {#run}
 
 **Run it now** makes a file straight away, whatever the schedule says.
 
-With a schedule, Trizlink makes the next file by itself, counted from the one before: a weekly report comes a week later.
-You choose how often, and not the day or the hour.
+With a schedule, the first file is made within five minutes of saving, and the next ones at that time of day. There is no
+field for the hour, so save the report at the hour you want it.
 
 ## The files {#files}
 
-Every run leaves a file, with the days it covers, its size and a **Download** button. You find the files of one report at
-the foot of its page, and everybody's together under **Outputs**, newest first.
+Every run leaves a file, with the days it covers, its size and a **Download** button. You find the files of one report
+under **Its files** on its page. The tab **Files** has those of every report, newest first.
 
 **A file never changes.** If you edit the report, the next file is different and the ones you have stay as they were. A
 number you sent to somebody in March still says the same in June.
 
-A run can fail. Then it is listed with the reason and a **Try again** button, and **Outputs** has a filter for those.
+A run can fail. Then it is listed with the reason, and the report’s page offers **Try again**. A scheduled one is tried
+three times before its turn is skipped. The tab **Files** has a filter for the ones that failed.
 
-Deleting a report deletes its files too, so download what you want to keep first.
+Deleting a report deletes its files too. **Undo** is there for eight seconds.
 
 ## Limits {#limits}
 
@@ -75,7 +88,7 @@ Deleting a report deletes its files too, so download what you want to keep first
 - **It goes back as far as your plan does.** A report over 90 days fits every plan. See
   [ranges and history](./analytics.md#ranges).
 - **It holds totals, and never single visits.** Nobody can read a visitor out of it.
-- **Name, file, schedule and period are fixed** once the report exists. To change one, make a new report.
+- **It tells people once an hour at most**, however often somebody chooses **Run it now**.
 
 ## FAQ {#faq}
 
@@ -87,6 +100,11 @@ PDF for a person, CSV when you want to add the numbers up yourself, JSON when a 
 
 Everybody who can see analytics in the workspace, viewers included. See
 [the four roles](./workspaces-and-teams.md#roles).
+
+### Can it go to somebody outside my workspace?
+
+Not by itself. Download the file and send it to them, or [invite them as a viewer](./workspaces-and-teams.md#inviting) if
+they should have every one.
 
 ### Can I get every link with its clicks in one file?
 

@@ -4,7 +4,7 @@ title_meta: "Public profile and achievements"
 description: "Choose a handle and get a public Trizlink page with your name, bio pages and badges. Switch each part off, and earn extra links from nine achievements."
 sidebar_position: 3
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
 keywords: [public profile, trizlink handle, achievements, badges, bonus capacity, followers]
 ---
 
@@ -43,11 +43,17 @@ start with:
 | Switch | What it decides |
 |---|---|
 | **Publish my profile** | Off, and your address says there is no profile |
-| **Show my published bio pages** | The list of your published [bio pages](../features/link-in-bio.md). Drafts are never in it |
+| **Show my published bio pages** | The list of the [bio pages](../features/link-in-bio.md) you made, and their number |
 | **Show my achievements** | The badges you have, without your progress on the others |
-| **Let people follow me** | The follow button and the number of followers |
+| **Let people follow me** | The number of followers. Off, the **Follow** button stays but doesn’t work, and the page says why |
 
-A line above the switches always says what a visitor sees right now, and **View my profile** opens the page.
+A line under the switches always says what a visitor sees right now, and **View my profile** opens the page.
+
+**A bio page is in the list** when it is published, has no password, and belongs to a workspace you are still in. It
+stands there under the name its visitors see, never under the private name you gave it.
+
+**With your profile off,** your address says the same as one nobody has ever chosen, and strangers can’t look up your name
+or your bio. The people in your workspaces still see your name.
 
 ## What is never on it {#never}
 
@@ -60,23 +66,27 @@ The picture on the page is made from your initials. You cannot upload one.
 Somebody with an account can follow you from your page, and you see how many do. Trizlink has no page that lists what
 the people you follow have published, so today a follow is a number and nothing more.
 
-**Block**, on somebody's page, removes any follow between you and stops them from following you again. They are not told.
-They can still open what you have published. To take a page away from everybody, unpublish it. Your blocked accounts are
-listed under **Settings → Public profile**.
+**Block**, on somebody’s page, removes any follow between you and stops them from following you again. They are not told.
+They can still open what you have published. To take a page away from everybody, unpublish it.
+
+Your blocked accounts are listed under **Settings → Public profile**, with **Unblock** beside each one. Unblocking doesn’t
+bring the follow back.
 
 ## The nine achievements {#achievements}
 
-Open **Achievements** in the sidebar. What you earn is added **on top of your plan's limits**, on every plan. It stays
+Open **Achievements** in the sidebar. What you earn is added **on top of your plan’s limits**, on every plan. It stays
 when your plan changes, and it is not taken away when you later delete the link or page that earned it.
+
+Each card shows how far you are, such as 4 of 10. **Still to do** at the top hides the ones you have.
 
 | Achievement | What it takes | What it adds |
 |---|---|---|
 | **First link** | Make a short link | 10 short links |
 | **Ten in the wild** | Have ten short links at once | 25 short links |
-| **Organised** | Use three labels | 10 short links |
+| **Organised** | Make three labels | 10 short links |
 | **Bio page live** | Publish a bio page | 1 bio page |
 | **Better together** | Invite somebody to a workspace | 1 member |
-| **Two workspaces** | Run a second workspace | 1 workspace |
+| **Two workspaces** | Make a second workspace, or join somebody else’s | 1 workspace |
 | **Connected** | Connect a social account | 25 short links |
 | **Ready to brand** | Ten short links and a published bio page | 1 custom domain |
 | **Own domain** | Verify a custom domain | 1 custom domain |
@@ -85,7 +95,7 @@ Two of them cannot be earned today. **Connected** needs a social account, and co
 [built and switched off](../features/social-media.md#not-live). **Own domain** needs a DNS record that you should
 [leave out for now](../features/custom-domains.md#not-live).
 
-Under the badges, **What you have earned** shows each limit with your plan's number, your bonus and the total.
+Under the badges, **What you have earned** shows each limit with your plan’s number, your bonus and the total.
 
 ## The streak and the calendar {#streak}
 
@@ -102,6 +112,11 @@ Yes. If you never choose a handle, you have no page. Your short links and bio pa
 ### Does turning my profile off hide my bio pages?
 
 No. Each bio page has an address of its own and stays public until you unpublish it.
+
+### Why is one of my bio pages not on my profile?
+
+It is a draft, it asks for a password, a colleague made it, or it belongs to a workspace you have left. Those are never
+listed.
 
 ### Are referral badges in this list?
 

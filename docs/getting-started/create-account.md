@@ -40,7 +40,7 @@ card.
 In the [Android app](https://play.google.com/store/apps/details?id=com.trizlink.app), the same button shows the Google
 accounts your phone already knows, and you pick one.
 
-You only ever type your Google password on Google's own page. Trizlink never sees it.
+You only ever type your Google password on Google’s own page. Trizlink never sees it.
 
 ## The workspace you start with {#your-first-workspace}
 
@@ -60,8 +60,8 @@ Trizlink asks for after Google. It takes two minutes to set up, on every plan. S
 ## Your settings {#settings}
 
 **Settings** in the sidebar has seven parts: Profile, Public profile, Account, Notifications, Security, Preferences and AI.
-Beside them are **Other apps**, your **Plans** and the **Danger zone**. [Settings](../account/settings.md) goes through them
-one by one.
+The **Danger zone** is a page of its own under it, and your **Plans** are above it. [Settings](../account/settings.md) goes
+through them one by one.
 
 ## If you want to leave again {#deletion}
 
@@ -73,7 +73,7 @@ If you cannot get into your account, ask for the deletion at
 [trizlink.com/data-deletion](https://trizlink.com/data-deletion).
 
 One thing to know before you start: the terms allow us to use what is made on a **free** account to improve and train
-Trizlink's features. Recordings, their transcripts and AI texts are never part of that, and you can object at any time by
+Trizlink’s features. Recordings, their transcripts and AI texts are never part of that, and you can object at any time by
 writing to us. What is made on a paid plan is not used that way without your consent. The
 [privacy policy](https://trizlink.com/privacy-policy) has the exact words.
 

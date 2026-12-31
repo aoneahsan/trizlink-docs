@@ -6,7 +6,7 @@ sidebar_position: 10
 keywords: [embed widget, embed short link, embed bio page, iframe embed, popup widget, qr widget, embed snippet]
 ---
 
-A widget puts one of your links or bio pages on a website: your own, a partner's, a help page. You choose what it
+A widget puts one of your links or bio pages on a website: your own, a partner’s, a help page. You choose what it
 points at and what shape it has, copy a piece of code and paste it into that site. Its views and clicks are counted in
 Trizlink.
 
@@ -14,7 +14,7 @@ Trizlink.
 
 - [Make one](#make)
 - [The four shapes](#shapes)
-- [What it can point at](#targets)
+- [What it points at](#targets)
 - [The code you paste](#snippet)
 - [What is counted](#counting)
 - [Limits](#limits)
@@ -23,8 +23,8 @@ Trizlink.
 ## Make one {#make}
 
 1. Open **Widgets** in the sidebar and choose **New widget**.
-2. Give it a name you will recognise. It is also the frame's title, which a screen reader reads out.
-3. Pick a shape and what it points at, then press **Create the widget**.
+2. Give it a name you will recognise. It is also the frame’s title, which a screen reader reads out.
+3. Pick a shape and what it points at, then press **Create the widget**. You can change both later.
 4. Press **Copy the snippet** and paste it into the page, where the widget should appear.
 
 A preview shows the widget on a plain page that is not yours, because that is where it will live. You need to be able
@@ -35,25 +35,33 @@ to edit links in the workspace; a viewer sees the widgets and their numbers.
 | Shape | What it is | Good for |
 |---|---|---|
 | **Inline** | A framed list in the flow of the page | A sidebar, a post, a help page |
-| **Button** | A plain link, which takes the site's own style | A call to action in text that is already there |
+| **Button** | A plain link, which takes the site’s own style | A call to action in text that is already there |
 | **Popup** | A small frame fixed to the bottom right corner | Something every page of a site should show |
 | **QR** | A framed code | A screen or a slide people photograph |
 
-You can change the shape later. Copy the snippet again when you do, because each shape has its own.
+When you change the shape, copy the snippet again, because each shape has its own.
 
 Options: the text on the button, a QR code inside the inline and popup shapes, and the small line *Powered by
 Trizlink*, which you can turn off on every plan.
 
-## What it can point at {#targets}
+## What it points at {#targets}
 
-One thing: a **short link** or a **bio page**. The list holds your twelve newest active short links and twenty newest bio
-pages. It also offers collections. Nothing puts a link into a collection today, so a widget on one would be empty.
+One of three things:
 
-What it points at is fixed when you make it. To send people somewhere else, change the destination of the short link, and
-the widget follows. To show a different link or page, make a new widget.
+- **A short link.**
+- **A bio page.** It has to be published.
+- **A collection.** The widget lists the first twelve links in it. See
+  [collections](./link-organization.md#structures).
 
-If you pause or delete what a widget points at, the widget stays on the other site with nothing in it, and it is back
-when the link is. If you delete the widget itself, it says it is no longer available.
+Search for the one you want by its name or address. A collection has no address of its own, so give it the **Inline** or
+the **Popup** shape. A button or a QR code needs a link or a bio page to go to.
+
+**You can point it at something else later,** and the code on the other site stays as it is. Choose it under
+**Points at**, and the widget there follows.
+
+If you pause a link or unpublish a page, its widget stays on the other site with nothing in it, until the link or the page
+is back. If you delete it, choose something else for the widget. If you delete the widget itself, it says it is no longer
+available.
 
 ## The code you paste {#snippet}
 
@@ -85,25 +93,25 @@ loaded shows zero. A **button** has clicks and no views: until somebody presses 
 Trizlink cannot see.
 
 A click also counts on the short link itself, marked as coming from a widget. In [Analytics](./analytics.md) it is one of
-the link's clicks like any other, and in [attribution](./funnels-and-attribution.md) it counts as a referral.
+the link’s clicks like any other, and in [attribution](./funnels-and-attribution.md) it counts as a referral.
 
 ## Limits {#limits}
 
 - **A widget is public.** Anybody who has its address can open it. Do not point one at something private.
 - **You cannot style the inside of a framed widget.** Use the button when it has to look like the site around it.
 - **Some sites do not allow scripts.** The popup needs one. The other three do not.
-- One widget points at one thing.
+- One widget points at one thing, and a workspace has room for fifty widgets.
 
 ## FAQ {#faq}
 
 ### Do I have to paste the code again after a change?
 
-Only when you change the shape or the text on a button. A new destination, a QR code or the line at the bottom reaches
-the page by itself.
+Only when you change the shape or the text on a button. Another link, a new destination, a QR code or the line at the
+bottom reaches the page by itself.
 
 ### Do people have to be signed in to use a widget?
 
-No. It is made for strangers on somebody else's site.
+No. It is made for strangers on somebody else’s site.
 
 ### Is a widget view a click on my link?
 

@@ -11,8 +11,8 @@ keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]
 
 **Trizlink tells your server when something happens in a workspace, signed so you can check it came from us.**
 
-An owner or an admin adds the address under **Settings → Other apps → Webhooks**: where to send, what it is for, and
-which events. Copy the signing secret it shows you, then press **Send a test event**.
+An owner or an admin presses **Add an address** under **Settings → Other apps → Webhooks** and says where to send, what it
+is for, and which events. Copy the signing secret it shows you, then press **Send a test event**.
 
 ## Events {#events}
 
@@ -28,9 +28,9 @@ which events. Copy the signing secret it shows you, then press **Send a test eve
 | `webhook.test` | You press **Send a test event** |
 
 You choose from the first ten. `alert.fired` goes to every active address in the workspace, whichever events it chose,
-because the alert's own box is what switches it on.
+because the alert’s own box is what switches it on.
 
-Clicks and views are sent one by one. A click that only moves a link's counter does not send `link.updated`.
+Clicks and views are sent one by one. A click that only moves a link’s counter does not send `link.updated`.
 
 ## What each request carries {#what-each-request-carries}
 
@@ -57,15 +57,22 @@ Clicks and views are sent one by one. A click that only moves a link's counter d
 ```
 
 `data` has exactly the fields the [API](./api.md) gives for that record, so a `link.created` carries a whole link. It
-never has a visitor's hash, a link's notes or a password hash.
+never has a visitor’s hash, a link’s notes or a password hash.
 
 ## Addresses {#addresses}
 
-`https://` only, on 443 or 8443; private, local and cloud metadata addresses are refused. One workspace can use an
-address once. Webhook addresses count against the workspace owner's plan.
+`https://` only, on 443 or 8443. Private, local and cloud metadata addresses are refused, and so are Trizlink’s own
+domains. One workspace can use an address once.
 
-An address belongs to the person who added it. If they stop being an owner or an admin of the workspace, it stops
-receiving at once.
+Addresses count against the workspace owner’s plan, over all the workspaces they own. One that is paused or turned off
+still counts, because one press starts it again. **Remove** makes room.
+
+An address belongs to the person who added it, and only they can test, pause or remove it and see its secret. Everybody
+else in the workspace sees where it sends, its events and its log. If that person stops being an owner or an admin of the
+workspace, it stops receiving at once.
+
+**Pause** stops an address until you press **Resume**. What happens in between is not sent later. To choose other events,
+remove the address and add it again.
 
 ## Checking a request {#checking-a-request}
 
@@ -103,8 +110,11 @@ Any `2xx` within ten seconds is delivered. Anything else is tried seven more tim
 minutes, 2, 5, 10 and 10 hours. An address is turned off only by `410 Gone` or after five days of failing, and the
 owners and admins get an email. **Turn back on** starts it again.
 
-The **Delivery log** beside each address shows what was sent, when, and what your server answered. **Send again**
-sends one more time with the same id.
+The **Delivery log** beside each address shows the last eight deliveries: the event, when, which try it was, what your
+server answered and how fast. **Send again** sends one more time with the same id.
+
+Was your server down for an evening? Above the log stands how many deliveries have failed, and **Send all … again** puts
+them back in the queue, the oldest first and up to 1,000 at once. Deliveries are kept for 30 days.
 
 ## Changing the secret {#changing-the-secret}
 

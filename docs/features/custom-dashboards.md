@@ -1,10 +1,10 @@
 ---
 title: Custom dashboards
 title_meta: "Build your own link dashboard"
-description: "Arrange your workspace's clicks, bio page views and busiest links on a board of your own. Eight kinds of widget, moved by hand or by keyboard, saved at once."
+description: "Arrange your workspace’s clicks, bio page views and busiest links on a board of your own. Eight kinds of widget, moved by hand or by keyboard, saved at once."
 sidebar_position: 26
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
 keywords: [custom dashboard, analytics dashboard, dashboard builder, click dashboard, dashboard widgets]
 ---
 
@@ -28,66 +28,80 @@ A custom dashboard is a board you fill with the figures you look at most. It sho
 3. Choose **Create it**, then **Open it** in the message that follows. The board is empty.
 4. Pick a widget from **Add a widget**.
 
-There is no save button. Every change is stored as you make it.
+There is no save button. Every change is stored as you make it. **Rename** at the top gives the dashboard another name.
 
 ## The eight kinds of widget {#kinds}
 
-| Kind | What it shows | Let it read |
+| Kind | What it shows | What it can read |
 |---|---|---|
 | **Number** | One figure, and how it changed against the period before | Link clicks, bio page views, links created |
-| **Chart** | The same figure as a line, day by day | Link clicks, bio page views, links created |
-| **Progress** | How far through your plan's tracked clicks for a month you are | Link clicks, over **This month** |
-| **Table** | The first four rows with their exact figures | Referrers, devices, locations |
-| **List** | The first four, ranked | Referrers, busiest links |
-| **Places** | The first four countries, as a list and not a map | Locations |
-| **Leaderboard** | The first five, each with its share of the busiest | Busiest links, busiest bio pages |
+| **Chart** | The figure day by day, or a list as bars or a doughnut | The same three, and everything a table can read |
+| **Table** | Rows with their exact figures | Referrers, devices, locations, busiest links, busiest bio pages |
+| **List** | The same rows with their rank | As for a table |
+| **Progress** | How far through the plan’s tracked clicks for a month you are | Link clicks |
+| **Places** | The countries clicks came from, as a list and not a map | Locations |
 | **Activity** | What happened last | Recent activity, team activity |
-
-The last column matters. Every kind lets you choose every source, and a table that reads link clicks has no rows to show.
-When a widget is empty, look there first.
+| **Leaderboard** | The rows with a bar each, against the busiest | As for a table |
 
 **Recent activity** is new links and published bio pages. **Team activity** is who joined the workspace and who was
 invited.
 
+A list holds up to eight rows, and the widget shows as many as fit. Make it taller to see the rest.
+
 ## Set up a widget {#settings}
 
-Click a widget, or move to it with Tab, and its settings appear beside the board:
+Press a widget and its settings open: beside the board on a wide screen, behind **Settings** above the board on a smaller
+one, and in the widget itself on a phone.
 
-- **Title**, up to 40 characters.
+- **Title**, up to 60 characters.
 - **Kind**, which you can change at any time.
 - **Reads**, the figures behind it.
-- **Over**, the period: today, yesterday, the last 7, 30 or 90 days, this month, last month or this year.
-- **Combined by**, for a number or a chart: the total, the average day, the lowest or highest day, how many days, or how
-  many clicks were unique.
+- **Over**, the period: today, yesterday, the last 7, 14, 30 or 90 days, this month, last month or this year.
+- **Drawn as**, for a chart: a line, an area or bars for days, and bars or a doughnut for referrers, devices and
+  locations.
+- **Combined by**, for a figure counted by the day: the total, the average, the lowest day, the highest day, or how many
+  were unique.
+
+You are only offered what the widget can show. A chart by the day has no **Today**, for example, because one day has no
+line, and **Progress** covers this month or last month.
 
 ## Move things around {#moving}
 
-The board is twelve columns wide and eight rows deep. There are three ways to move a widget, and they do the same thing:
+The board is twelve columns wide. There are three ways to move a widget, and they do the same thing:
 
 - **Drag it.**
-- **Use the arrow keys** when it has the focus. Hold Shift with an arrow to change its size.
-- **Use the buttons** on the widget, for moving and for size.
+- **Use the arrow keys** when its title has the focus. Hold Shift with an arrow to change its size.
+- **Use the buttons** under **Move** and **Size**, which appear when you press the widget.
 
-**Tidy up** closes the gaps by packing everything to the top left. If you remove a widget by mistake, choose **Undo** in
-the message that appears.
+**Tidy up** closes the gaps by packing everything to the top left. Did you remove a widget by mistake? Choose **Undo** in
+the message that appears, within eight seconds.
+
+On a phone the widgets stand one under another, and dragging is off. The places you gave them on a wide screen stay as
+they are.
 
 ## Who sees it {#who}
 
 Everybody who can see analytics in the workspace, and that is all four [roles](./workspaces-and-teams.md#roles). They can
-change it too. There is no private dashboard, whatever the filter above the list says.
+change it too. There is no private dashboard.
 
 From the list you can **Duplicate** a dashboard, which is the safe way to try something with one your colleagues use.
-Deleting one can be undone from the message that follows.
+**Delete** has an **Undo** for eight seconds.
 
 ## Limits {#limits}
 
-- **A chart is always a line.** The other shapes under **Drawn as** change its label and not the picture.
-- **A range you pick is the last 14 days.** There is no place to choose other dates.
-- **It goes back as far as your plan keeps history.** See [ranges and history](./analytics.md#ranges).
+- **Fifty dashboards in a workspace, and fifty widgets on each.**
+- **You cannot choose dates of your own.** The periods under **Over** are the ones there are.
+- **It goes back as far as your plan keeps history.** Where that is less than the period asks for, the widget says from
+  which day to which it counted. See [ranges and history](./analytics.md#ranges).
 - **It is not live.** Figures are read when you open the board.
 - **It cannot be sent to somebody outside the workspace.** For them, make a [report](./reports.md).
 
 ## FAQ {#faq}
+
+### Why does a widget ask me to choose what it reads?
+
+It is an older one whose kind and figures do not go together, such as a table of daily clicks. Press it and pick something
+under **Reads**.
 
 ### Is a dashboard widget the same as a website widget?
 

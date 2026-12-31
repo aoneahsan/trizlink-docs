@@ -1,6 +1,6 @@
 ---
 title: "The Trizlink API"
-description: "Trizlink's REST API: the base address, a first request, the OpenAPI 3.1 file, what each resource can do, workspace scoping and paging through results."
+description: "Trizlink’s REST API: the base address, a first request, the OpenAPI 3.1 file, what each resource can do, workspace scoping and paging through results."
 slug: /developers/api-reference
 sidebar_position: 3
 keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]
@@ -59,10 +59,12 @@ made in the app.
 
 These are set in the app:
 
-- A link's password, targeting, split test, UTM tags, social card, pixels and QR code. `has_password` tells you
+- A link’s password, targeting, split test, UTM tags, social card, pixels and QR code. `has_password` tells you
   whether there is one.
-- A bio page's design, password and search settings, and blocks of your own HTML.
+- A bio page’s design, password and search settings, and blocks of your own HTML.
 - Which links are in a collection.
+- Approving a link, in a workspace that [looks at new links first](../features/workspaces-and-teams.md#link-rules).
+  `approval` says whether it is `approved`, `pending` or `declined`; only an approved link opens.
 - Which accounts a social post goes to. Social publishing is built and switched off, so a post you give a date stays
   a draft and is not sent.
 

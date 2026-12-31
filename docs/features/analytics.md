@@ -6,9 +6,9 @@ sidebar_position: 4
 keywords: [click analytics, link analytics, referrer breakdown, country breakdown, unique clicks, analytics privacy]
 ---
 
-Trizlink analytics are click reports built from one append-only row per visit. When somebody follows a short
-link, the edge writes a row, and the database adds up the total you see on the link. No browser sends a total,
-so nobody can push a number up by hand, you included.
+Analytics shows how often your short links are opened, when, and from where: the country, the device, the browser and the
+site people came from. The views of your bio pages stand beside them. We count each visit on our side as it happens, so
+nobody can type in a number, and that includes you.
 
 ## On this page
 
@@ -26,7 +26,7 @@ so nobody can push a number up by hand, you included.
 
 **One link.** Choose **Open analytics** in its menu on the Links list. You get its clicks, its busiest day, a
 daily average and its age, then a chart and the four breakdowns. The table under the chart has a column for
-unique clicks.
+unique clicks. The page also counts the visits the link [turned away](#outcomes), and shows how it is set up.
 
 **The whole workspace.** Choose **Analytics** in the sidebar. It has four views:
 
@@ -40,7 +40,7 @@ unique clicks.
   numbers.
 - **Alerts** sums up your [traffic alerts](./traffic-alerts.md).
 
-The view and the range are part of the page's address, so you can bookmark one or send it to somebody in the
+The view and the range are part of the page’s address, so you can bookmark one or send it to somebody in the
 workspace. All four [workspace roles](./workspaces-and-teams.md#roles) can read analytics.
 
 ## What is recorded {#what-is-recorded}
@@ -55,7 +55,7 @@ One row per visit, carrying:
 | Operating system and browser | Read from what the browser says about itself |
 | Referrer host | The host only, never the full address |
 | Variant | Which side of an A/B split the visitor was sent to |
-| Visitor hash | A salted hash that answers "same person again?", never an address |
+| Visitor hash | A salted hash that answers “same person again?”, never an address |
 | Unique | Whether this visitor was new to this link |
 | Outcome | Redirected, or the reason it was refused |
 | Source | Direct, a QR scan or a widget |
@@ -64,9 +64,16 @@ One row per visit, carrying:
 
 A visit to a bio page is kept in a log of its own, and so is a press on one of its buttons.
 
+**A workspace can keep less.** An owner or an admin sets it under **Workspace settings**, in **Analytics**:
+
+- With **Keep device, referrer and location detail** off, new visits are counted without their country, device,
+  system, browser and referrer. What was noted before stays.
+- **How long the detail is kept** takes a number of days. Once a day, detail older than that is removed for good. The
+  click counts and the unique visitors stay.
+
 ## The privacy model, and why it is built this way {#privacy}
 
-**No visitor's IP address is stored anywhere.** What is stored is a SHA-256 hash of the address, the browser's
+**No visitor’s IP address is stored anywhere.** What is stored is a SHA-256 hash of the address, the browser’s
 description of itself and a **secret salt**. The salt lives with the server and never in the database.
 
 That last detail is the whole design. There are only about four billion IPv4 addresses, few enough for an
@@ -74,12 +81,11 @@ ordinary computer to hash every one of them, so an unsalted hash is an address w
 salt, nobody holding the table can work backwards. If the salt were ever missing, Trizlink would store no hash
 at all and count every click as non-unique, which is a worse number and not a privacy problem.
 
-**The country comes from the edge**, which works it out from the network the visitor is on. A VPN or a company
-network gets it wrong. When the edge does not know, the country stays empty, and a country rule on the link
-does not match. Making one up would send real people to the wrong page.
+**The country comes from the network the visitor is on,** so a VPN or a company network gets it wrong. When it cannot be
+told, it stays empty, and a country rule on the link does not match. Making one up would send real people to the wrong page.
 
-**Only the referrer's host is kept.** A full address can carry somebody else's session token in it, and the host
-is enough to answer where the traffic came from.
+**Of the page somebody came from, only the site’s name is kept,** such as `instagram.com`. The full address can hold private
+details, and the name is enough to see where a visit came from.
 
 ## The four breakdowns {#breakdowns}
 
@@ -91,38 +97,51 @@ figures and not only the picture. Each is unreliable in its own way:
 - **Referrer** is missing from most visits. That is what **Direct** means.
 - **Browser** comes from the same description as the device.
 
-The operating system is recorded on every click, but no page shows it.
+The operating system is recorded too. No page draws it, but a
+[segment](./funnels-and-attribution.md#segments) can go by it.
+
+One link’s page names the eight largest in each list and adds up the rest.
 
 ## Ranges and history {#ranges}
 
-- **For the workspace:** today, 7, 14, 30 or 91 days. It opens on 14.
-- **For one link:** 7, 30 or 90 days. It opens on 30.
+- **For the workspace:** today, 7, 14, 30, 90 or 365 days. It opens on 14.
+- **For one link:** 7, 30, 90 or 365 days. It opens on 30.
 
 The comparison beside a workspace figure is with the same number of days straight before, so you can check it
 yourself. Days run from midnight to midnight UTC, whatever time zone your account is in.
 
-How far back you can look depends on your plan: **90 days** on Free, **365** on Pro and **730** on Team. On Free
-the 91-day range is shown and refuses, with the reason. Typing a longer range into the address does not get
-round it: the page narrows it to what your plan keeps, and says so.
+How far back you can look depends on the plan of the workspace’s owner:
+
+| Plan | History kept | Longest range you can see |
+|---|---|---|
+| Free | 90 days | 90 days |
+| Pro | 365 days | 365 days |
+| Team | 730 days | 365 days |
+
+On Free the workspace’s 365-day range is there and refuses, with the reason. One link’s page lets you choose it,
+shows the 90 days the plan keeps, and says so. Typing a longer range into the address does not get round either.
+
+Older days are hidden and not deleted. Move to a plan that keeps more, and you see them again.
 
 ## Refused visits are data too {#outcomes}
 
-A visit that did not end in a redirect still writes a row, tagged with why:
+A visit that did not reach the destination is kept as well, with the reason:
 
 | Outcome | Meaning |
 |---|---|
 | `redirected` | The visitor reached the destination |
 | `password` | They were asked for a password |
-| `expired` | The link's date had passed |
-| `capped` | The link's click limit was reached |
-| `inactive` | The link was switched off |
+| `expired` | The link’s date had passed |
+| `capped` | The link’s click limit was reached |
+| `inactive` | The link was paused, waited for approval, or had been declined or taken down |
 | `sign_in` | The link required a Trizlink account |
 
-Only redirected rows move a link's click total. The rest are what makes an error rate a real measurement
-rather than an invented zero, and they answer questions a success-only log cannot: whether people are hitting
-your password screen at all, or arriving at a link that stopped last week.
+Only `redirected` counts as a click. The others tell you how many people came to your password page, or to a link that
+had stopped.
 
-The analytics pages do not list the refused visits on their own.
+You find them on the link’s own page, under its figures: how many came after the end date, past the click limit or
+while the link was switched off, and how often the password or the sign-in screen came up. The pages for the whole
+workspace leave them out.
 
 ## The other analytics pages {#other-surfaces}
 
@@ -140,22 +159,22 @@ The analytics pages do not list the refused visits on their own.
   not to choose 09:00 over 10:00.
 - **Not unlimited.** Tracked clicks per month are **50,000** on Free, **500,000** on Pro and **2,000,000** on
   Team, counted from the first of the month. Past the allowance nothing new is recorded and every link keeps
-  working, because a limit on storage must not break somebody's live links.
+  working, because a limit on storage must not break somebody’s live links.
 - **Not about a person.** There is no visitor profile, nothing that follows somebody from site to site, and no
   way to ask who somebody was.
 
 ## FAQ {#faq}
 
-### Do you store my visitors' IP addresses?
+### Do you store my visitors’ IP addresses?
 
 No. A salted hash is stored so that repeat visits can be recognised. The salt stays on the server and is never
 in the database, so the hash cannot be turned back into an address.
 
 ### How is the country worked out?
 
-The edge works it out from the network the visitor is on. When it does not know, the country is left empty.
+From the network the visitor is on, so a VPN can make it wrong. When it cannot be told, it is left empty.
 
-### Why do so many clicks say "Direct"?
+### Why do so many clicks say “Direct”?
 
 Because most of them arrive without a referrer. It does not mean that somebody typed the address.
 
@@ -170,7 +189,7 @@ Yes, as clicks. See [QR codes](./qr-codes.md#counting-scans).
 
 ### Why did my numbers stop rising?
 
-Check your plan's tracked clicks for the month. Past the allowance clicks stop being recorded, while the links
+Check your plan’s tracked clicks for the month. Past the allowance clicks stop being recorded, while the links
 keep working. Counting starts again on the first of the month.
 
 ### Can I export the raw click rows?

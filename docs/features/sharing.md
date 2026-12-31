@@ -4,7 +4,7 @@ title_meta: "Share a link and set its preview"
 description: "Copy a Trizlink short link, choose the title and picture a social app shows with it, and find your own referral link. Three kinds of sharing on one page."
 sidebar_position: 16
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
 keywords: [share a short link, copy short link, social card, link preview, share referral link]
 ---
 
@@ -21,7 +21,7 @@ import Head from '@docusaurus/Head';
       url: 'https://docs.trizlink.com/features/sharing/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-31',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>
@@ -34,20 +34,20 @@ import Head from '@docusaurus/Head';
 Copy it and paste it where you want it. Every link on the **Links** page has a copy button, and a link you have just
 made is on that page too. A short link has no share button, because a pasted address works everywhere.
 
-For a poster, a card or a slide, use the link's [QR code](./qr-codes.md) instead.
+For a poster, a card or a slide, use the link’s [QR code](./qr-codes.md) instead.
 
-A bio page is shared the same way: copy its address, `trizlink.com/<name>`, once the page is published. See
-[Bio pages](./link-in-bio.md#publishing).
+A bio page is shared the same way: copy its address, `trizlink.com/<name>`, once the page is published. A chat app
+then shows the page’s own title and text, without a picture. See [Bio pages](./link-in-bio.md#sharing).
 
 ## How do I choose the preview people see? {#how-do-i-choose-the-preview-people-see}
 
-Paste a short link into a chat and the app normally shows the page it leads to: that page's title, its text and its
+Paste a short link into a chat and the app normally shows the page it leads to: that page’s title, its text and its
 picture. To show something else, fill in **Social card** when you make or edit the link.
 
 | Field | What it does |
 |---|---|
-| Title and description | The headline and the line under it. Without a title of its own, the card uses the link's |
-| Page type | What kind of page it is, such as an article or a product |
+| Title and description | The headline and the line under it. Without a title of its own, the card uses the link’s |
+| Kind of thing | A website, an article, a product, a video or a profile. It does not change how the card looks |
 | Image address | The picture. **1200 × 630** suits most apps |
 | Where X differs | A different card for X: a large image, a small thumbnail, a player or an app, with its own title, text and picture |
 | Site and author accounts | The X accounts named on the card |
@@ -77,7 +77,7 @@ Open **Referrals** and press **Share** beside your link.
 
 - **On the web** a small window offers X, LinkedIn, email and **Copy link**. Nothing is posted by itself: each one opens
   with your link filled in, and you decide.
-- **In the Android app** your phone's own share list opens, with every app on it that takes a link.
+- **In the Android app** your phone’s own share list opens, with every app on it that takes a link.
 
 [Referrals](./referrals.md) has what a referral earns.
 

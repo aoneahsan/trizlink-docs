@@ -44,7 +44,7 @@ The admin page has one as well, for whoever runs Trizlink.
 
 ## How do I start a page tour? {#how-do-i-start-a-page-tour}
 
-Press **Tour this page**, beside the page's title. On a phone or in a narrow window it is only the compass icon. A card
+Press **Tour this page**, beside the page’s title. On a phone or in a narrow window it is only the compass icon. A card
 opens and points at the first part, and the rest of the screen goes dim.
 
 Press the button again to close the tour, and once more to start from the beginning.

@@ -4,13 +4,13 @@ title_meta: "Account settings and your data"
 description: "Every Trizlink account setting: profile, sign-in, notifications, security, appearance and AI. Plus how to export your data, leave a workspace or delete it all."
 sidebar_position: 1
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
 keywords: [account settings, export my data, delete my account, notifications, time zone, signed in devices]
 ---
 
 **Settings**, under Account in the sidebar, holds everything about you as a person. What belongs to a workspace, such as its
 name and its members, is in the
-[workspace's own settings](../features/workspaces-and-teams.md#settings).
+[workspace’s own settings](../features/workspaces-and-teams.md#settings).
 
 ## On this page
 
@@ -35,43 +35,59 @@ Both are explained on [their own page](./public-profile-and-achievements.md).
 
 - **How you sign in.** With Google, and only with Google. Trizlink has no password of yours, so there is none to change or
   reset here. That happens in your Google account.
-- **Region and language.** Dates and numbers follow the language and time zone you choose. Analytics is the exception: its
-  days run from midnight to midnight UTC.
+- **Region and language.** Dates and numbers follow the language and time zone you choose, and reminders come around eight
+  in the morning there. The words of Trizlink are English only, for now. Analytics is the exception with its days: they run
+  from midnight to midnight UTC.
 - **Your data.** The [export](#export), and the way to [delete your account](#delete).
 
 ## Notifications {#notifications}
 
-There is a row for each kind of event and a switch for each way to hear about it:
+Each row has two switches, and both are on until you switch them off. **In-app** is the inbox behind
+[the bell](../getting-started/the-dashboard.md#top-bar). **Email** goes to the address of your Google account.
 
-| Channel | To start with | Where it arrives |
-|---|---|---|
-| **Email** | On | The address of your Google account |
-| **In-app** | On | The inbox behind the bell, at the top of the dashboard |
-| **Push** | Off | The Android app, once you allow notifications there |
+| What happens | When you hear about it |
+|---|---|
+| **Weekly summary** | We have not started sending it. What you choose here counts from the first one |
+| **A link is about to expire** | In the morning, up to three days before. Once for each link you made |
+| **A link needs approval** | If you are an owner or an admin: one is waiting, with at most one email a day for each workspace. If you made it: the answer |
+| **Someone accepts an invitation** | As soon as they join a workspace you own |
+| **A traffic alert fires** | As soon as [an alert](../features/traffic-alerts.md#channels) you made fires. The email comes only if that alert sends one |
+| **A report is ready** | Each time [a report](../features/reports.md#people) with you on its list has run, at most once an hour |
+| **A scheduled post fails** | As soon as a post you made does not go out |
+| **Your plan changes** | At once. Also up to three days before a plan ends that does not renew by itself |
 
-**Product updates by email** has a switch of its own under the table. They come about six times a year, and the
-unsubscribe link in one of them turns off the same switch.
+A few things reach you whatever you choose here: work you started has finished, something of yours was taken down or put
+back, an access key was made or is about to run out, or another app was connected to your account.
+
+### News about Trizlink {#news}
+
+- **Product updates by email** come about six times a year. The unsubscribe link in one of them turns off the same switch.
+- **Product news on this device** is the same news as a push notification. It is off until you switch it on, and every
+  browser and phone has a switch of its own. On an iPhone or iPad, put Trizlink on the home screen first.
+
+That is the only push we send. What happens in your workspaces comes in the app and by email.
 
 ## Security {#security}
 
 - **Two-step sign-in.** A code from an app on your phone, asked for after Google. How to set it up, and what to do with a
   new phone: [Two-step sign-in](../developers/two-step-sign-in.md).
-- **Where you are signed in.** Every browser and app with your account open, with the time it was last seen. **End it** signs
-  one out, and **Sign out everywhere else** leaves only the one you are using.
+- **Where you are signed in.** Every browser and app with your account open, with its IP address and the time it was last
+  seen. **End it** signs one out, and **Sign out everywhere else** leaves only the one you are using.
 
-Look here first if you left yourself signed in on somebody else's computer.
+Look here first if you left yourself signed in on somebody else’s computer.
 
 ## Preferences {#preferences}
 
-- **Appearance** opens the panel with light and dark, text size and the rest. See
+- **Appearance.** **Open appearance settings** shows the panel with light and dark, text size and the rest. See
   [Appearance](../features/theme-customizer.md).
 - **This app on this device** installs Trizlink on your phone or computer. See
   [Install Trizlink](../getting-started/install-trizlink.md).
-- **Defaults for new links.** A default expiry, which you can still change on each link. The default domain is
-  trizlink.com, because [serving links from your own domain](../features/custom-domains.md#not-live) is not switched on.
-- **Dense tables** puts more rows on a screen.
-- **Confirm before deleting a link.** With this off, a deleted link goes at once and you get an **Undo** instead of a
-  question.
+- **Defaults for new links.** A default expiry of 7, 30 or 90 days, or never. You can still change it on each link. The
+  default domain is trizlink.com, because [serving links from your own domain](../features/custom-domains.md#not-live) is
+  not switched on. Choose **Save defaults** when you are done.
+- **Dense tables**, under **Your lists**, puts more rows on the screen of a tablet or a computer.
+- **Confirm before deleting a link**, also there. With this off, a deleted link goes at once and you have eight seconds for
+  **Undo**. Deleting several at once always asks first.
 
 ## AI {#ai}
 
@@ -86,40 +102,52 @@ addresses. You can end each one there. See the [developer pages](../developers/i
 
 ## Take a copy of your data {#export}
 
-**Export everything**, under Account, makes one JSON file. It holds your profile and what is in every workspace you are in:
+**Export everything**, under Account and in the danger zone, makes one JSON file. It holds your profile and what is in every
+workspace you are in, also the ones that are not yours:
 
-- short links, labels, folders and collections;
+- short links with their click counts, labels, folders and collections;
 - bio pages with their blocks;
+- posts, the social accounts they are for, and where each one went;
 - pixels, UTM templates, widgets, domains and webhook addresses;
-- post drafts, and what was said in your voice recordings.
+- what was said in your own voice recordings, and which AI keys of yours we store, by their last four characters.
 
-It has no visits in it, and no passwords or secrets. There are at most 5,000 of each kind, and the file says so when one was
-cut. Every link with its click count comes from the
-[**Export**](../features/link-organization.md#export) button on the Links list instead.
+It is made without you, so you can leave the page. The file waits under
+[**Background tasks**](../features/link-organization.md#background) for seven days.
+
+**What is not in it:** the single visits, your dashboards, funnels, segments, alerts and reports, and anything secret, such
+as passwords and signing secrets. A file holds at most 50,000 records of a kind and 5,000 recordings. If you have more, it
+says what was cut.
+
+For a table that opens in a spreadsheet, use [**Export**](../features/link-organization.md#export) on the Links list.
 
 ## Leave or hand over a workspace {#leave}
 
-**Danger zone**, at the end of the settings, lists the workspaces you are in.
+**Danger zone**, under Settings in the sidebar, lists the workspaces you are in. Beside each one is a button that takes you to
+the page where you do it:
 
-- **Leave** a workspace that is not yours. You lose access at once, and what you made stays there.
-- **Transfer** one that is yours to another member. They become the owner and you stay in it as an admin.
+- **Leave**, for a workspace that is not yours. You lose access at once, and what you made stays there.
+- **Transfer**, for one that is yours and has other people in it. The person you choose becomes the owner, and you stay in it
+  as an admin.
 
-To delete a workspace, open its own settings.
+To delete a workspace, open [its own settings](../features/workspaces-and-teams.md#settings).
 
 ## Delete your account {#delete}
 
-Also in the danger zone. Type `delete my account`, and Trizlink sets a date **30 days** ahead. Until then nothing is
-removed, you can go on working, and **Cancel the deletion** takes it back.
+Also in the danger zone. Choose **Schedule deletion** and type `delete my account`. Trizlink sets a date **30 days** ahead.
+Until then nothing is removed, you can go on working, and **Cancel the deletion** takes it back.
 
-On that day:
+On that day your profile goes, and the workspaces you own go with everything in them:
 
-- your short links stop working for everybody who has them, printed codes included;
-- your bio pages come down;
-- your click history and your uploaded images are deleted;
-- the workspaces you own are deleted, and their members lose access.
+- their short links stop working for everybody who has them, printed codes included;
+- their bio pages come down;
+- their click history and the images you uploaded there are deleted;
+- the people in them lose access.
 
-What you made in somebody else's workspace stays there. Posts already on a social network stay there too, because we cannot
-reach them. A record that an AI request was made is kept for up to 13 months, without your name on it.
+Your recordings, AI keys, access keys, webhook addresses and calendar feeds are deleted too.
+
+What you made in somebody else’s workspace stays there, and its log keeps what you did, without your name. Posts already on a
+social network stay there, because we cannot reach them. A record that an AI request was made is kept for up to 13 months,
+also without your name.
 
 If you pay by card, renewal stops when you set the date. It does not start again by itself if you cancel the deletion. You
 switch it back on under [Your subscription](./plans-and-payment.md#subscription).
@@ -134,7 +162,7 @@ It comes from the Google account you sign in with, and you cannot change it in T
 
 ### Do my settings follow me to another device?
 
-Everything on this page does, except the appearance, which is kept on each device.
+Yes, except the appearance and **Product news on this device**. Each device keeps its own.
 
 ### Can I get my account back after the 30 days?
 

@@ -1,23 +1,23 @@
 ---
 title: Funnels and attribution
 title_meta: "Attribution, funnels and segments"
-description: "See which channel brought the people who bought or signed up: four ways to share out the credit, how a click gets its channel, and what funnels cannot do."
+description: "See which channel brought the people who bought or signed up, where people stop on the way, and how many of them have something in common."
 sidebar_position: 24
 last_update:
-  date: 2026-12-23
+  date: 2026-12-31
 keywords: [attribution model, first touch, last touch, conversion attribution, marketing funnel, visitor segments]
 ---
 
 Attribution answers one question: of the people who bought or signed up, which channel brought them? Trizlink takes each
 conversion, looks at the short links that person followed before it, and shares the credit between them.
 
-You find it under **Funnels & attribution** in the sidebar. The page has three tabs, and only one of them does its job
-today:
+You find it under **Funnels & attribution** in the sidebar. The page has three tabs:
 
-- **Attribution** works as soon as your website carries the
-  [conversion tag](./tracking-and-utm.md#beacon).
-- **Funnels** can be made, but not pointed at your links, so every funnel stays at zero.
-- **Segments** can be made, but not given their rule, so every segment stays empty.
+- **Funnels** follow people from step to step and show where they stop.
+- **Attribution** shares out the credit between channels.
+- **Segments** count the people who have something in common, such as everybody on a phone.
+
+All three read the visits you already have, so there is something to see at once.
 
 ## On this page
 
@@ -36,7 +36,8 @@ A conversion is something that happens on your own website: an order, a sign-up,
 it when your site says so. Copy the conversion tag from **Pixels & UTM** and put it on the page people reach afterwards,
 such as your thank-you page.
 
-Until the first conversion arrives there is nothing to share out, and the chart is empty.
+Until the first conversion arrives, Attribution counts everybody who followed one of your links instead, and says so. That
+shows which channels bring people. Which ones bring customers it only knows from the tag.
 
 ## The five models {#models}
 
@@ -49,12 +50,14 @@ conversion between its touches.
 | **Last touch** | The last link before the conversion | What makes them decide? |
 | **Linear** | Every link, in equal parts | What was there along the way? |
 | **Time decay** | Every link, and half as much for each week further back | What helped lately? |
-| **Custom** | Nobody. It needs weights of your own, and there is no place to set them | |
+| **Custom** | The first and the last link get the shares you type, and the links in between share the rest | What if the first and the last count most? |
 
 Somebody finds you through a post on a Monday, opens your newsletter on the Thursday and buys. First touch gives that sale
 to social, last touch gives it to email, and linear gives each of them half.
 
-Changing the model moves the same conversions to other channels. None of the four is the right one. When two of them
+**Custom** starts at 40% for the first and 40% for the last, which leaves 20% for the links in between.
+
+Changing the model moves the same conversions to other channels. None of the five is the right one. When two of them
 disagree about a channel, that channel does one job well and not the other.
 
 ## How a click gets its channel {#channels}
@@ -89,36 +92,66 @@ A tag on the short address is also passed on to your website. See
 ## Reading the result {#reading}
 
 The chart has one column for each channel. The table under it gives the share of the credit and the number of conversions
-that comes to. Above them are the model, the conversions, how far back a click counts, and how many channels got any
-credit at all.
+that comes to. Above them are the model, the conversions, how many days were counted, and how many channels got any credit
+at all.
 
-Trizlink looks back **30 days**. A click older than that gets no credit, and one person counts as one conversion, however
-often they bought in that time.
+Trizlink counts the conversions of the last **30 days**, each with the links followed in the 30 days before it. An older
+click gets no credit, and one person counts as one conversion, however often they bought in that time.
 
 ## Funnels {#funnels}
 
-A funnel is a row of steps: **Saw it**, **Clicked it**, **Converted**. It is meant to show how many people reach each step,
-and how many of them go on to the next.
+A funnel shows how many people reach each step, and how many of them go on to the next. There are three steps to choose
+from:
 
-You can make a funnel, add its steps, put them in order, switch it on and delete it. What the page cannot do is let you
-choose the links the funnel follows. Without them it has nobody to count, and it reports that nobody has entered.
+| Step | When it counts somebody |
+|---|---|
+| **Saw it** | They opened one of your bio pages with a button that leads to one of the links. Nobody can tell who saw a link in a post or an email |
+| **Clicked it** | They followed one of the links |
+| **Converted** | They reached the page with your [conversion tag](./tracking-and-utm.md#beacon) |
 
-Until then, two pages answer most of the question. A [widget](./widgets.md#counting) shows how many people saw it and how
-many clicked, and Attribution on this page shows how many converted.
+To make one:
+
+1. Choose **New funnel**, and give it a name.
+2. Keep the steps you want. You can rename them, move them and take them out.
+3. Under **Which links**, choose **Every short link**, or **Only the ones I choose** and add up to fifty.
+4. Choose **Create the funnel**.
+
+The page shows how many people entered, how many finished, and two rates for each step. **Step rate** is out of the people
+who reached that step. **Of everyone** is out of those who entered at the top.
+
+Each person counts once, and only when the steps happened in that order in the last 30 days. If your links are not on a
+bio page, start the funnel with **Clicked it**, or nobody enters it.
+
+**Edit** changes a funnel and counts it again. **Delete** has an **Undo** for eight seconds.
 
 ## Segments {#segments}
 
-A segment is a rule that groups visitors, such as everybody on a phone. You can make one, but the page has no place to
-write its rule, so it counts nobody.
+A segment is a rule, and it tells you how many people it fits. Choose **New segment**, and say what they have in common:
 
-To split your traffic by country, device, browser or referrer, use the
-[four breakdowns](./analytics.md#breakdowns).
+| Kind | The rule |
+|---|---|
+| **Activity** | At least so many clicks |
+| **Recency / frequency** | At least so many clicks, and the last one newer or older than so many days |
+| **Device** | A phone, a tablet or a computer |
+| **Location** | One country |
+| **Time pattern** | Between two hours of the day, in the time zone of whoever owns the workspace |
+| **Feature usage** | On a bio page, on a QR code or in a widget |
+| **Custom rule** | One country, device, browser, operating system, or site they came from |
+
+It is counted when you save it and again every day, always over the last 30 days. The arrow beside it counts it now, and
+**Pause** keeps the number as it is.
+
+A segment is a number, and never a list of people. To see all your traffic split by country, device, browser or referrer,
+use the [breakdowns](./analytics.md#breakdowns).
 
 ## Limits {#limits}
 
+- **A workspace has room for fifty funnels and fifty segments.**
+- **It goes no further back than your workspace keeps details.** If an owner or an admin set that to fewer than 30 days,
+  the page says how many it counted.
 - **A person is a browser on a network.** Somebody who clicks on their phone and buys on a laptop is two people here, and
   the sale gets no credit from the first click. Trizlink sets no cookie to join them up.
-- **It only sees your short links.** An advert that goes straight to your site, or a friend's word, is not in it.
+- **It only sees your short links.** An advert that goes straight to your site, or a friend’s word, is not in it.
 - **A blocker can stop the tag.** Then the conversion never arrives.
 - **It is a way of looking at the figures, and not proof.** It cannot tell you what would have happened without a link.
 
@@ -127,6 +160,11 @@ To split your traffic by country, device, browser or referrer, use the
 ### Which model should I start with?
 
 Last touch, because you can check it by hand. Then look at first touch, and ask about the channels that move.
+
+### Why has nobody entered my funnel?
+
+Look at its first step. **Saw it** only counts on your bio pages, so a funnel for links in posts or emails has to start
+with **Clicked it**. If the links it followed were deleted, the funnel says so and lets you choose others.
 
 ### Why are there fewer conversions here than orders in my shop?
 

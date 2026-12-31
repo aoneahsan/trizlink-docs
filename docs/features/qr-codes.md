@@ -22,7 +22,7 @@ short address, so you can change where it leads after the poster is on the wall.
 
 ## How it is produced {#how-it-works}
 
-Choose **QR code** in a link's menu on the Links list, or open the **QR** section of the link form. The code
+Choose **QR code** in a link’s menu on the Links list, or open the **QR** section of the link form. The code
 holds `https://trizlink.com/<code>`, exactly as you would share it, and any phone camera reads it.
 
 It is drawn from the link and not saved beside it, so the two can never disagree. A code you printed last year
@@ -52,17 +52,22 @@ each scan is recorded as a scan. Left off, the code holds exactly the address yo
 
 Two things to know before you print:
 
-- **Take the file from the form.** Only the code in the form's **QR** section carries the marker. The one in the
-  list's menu always holds the plain address.
+- **Take the file from the form.** Only the code in the form’s **QR** section carries the marker. The one in the
+  list’s menu always holds the plain address.
 - **A printed code cannot be changed.** Decide about the switch first.
 
 On the [analytics](./analytics.md) pages a scan is a click among the others. The totals and the four breakdowns
-do not show scans on their own. A [traffic alert](./traffic-alerts.md) can watch them, and
-[attribution](./funnels-and-attribution.md#channels) counts them as a channel of their own.
+do not show scans on their own.
+
+To read how many people scanned your codes, make a [segment](./funnels-and-attribution.md#segments): choose
+**Feature usage**, and then **On a QR code**. It covers the last 30 days, and every code in the workspace that carries
+the marker. A [traffic alert](./traffic-alerts.md) can watch the scans of a single link, and
+[attribution](./funnels-and-attribution.md#channels) counts QR codes as a channel of their own.
 
 ## Downloading it {#download}
 
-Two buttons under the code draw the file in your browser. Nothing is uploaded and nothing is kept.
+Two buttons under the code draw the file in your browser. Nothing is uploaded and nothing is kept. In the Android app
+your phone asks where the file should go.
 
 - **PNG** is 1,024 pixels square. Its margin is painted white, because a transparent one on a dark background is
   a code no scanner will read, and you would only find that out after printing.
@@ -105,12 +110,12 @@ No. The only control is the error-correction level.
 
 ### Do scans appear in my analytics?
 
-Yes, as clicks. With **Count scans separately** on, each scan is also recorded as a scan, but the analytics pages
-do not split them out.
+Yes, as clicks, and the analytics pages do not split them out. With **Count scans separately** on, there are
+[other places](#counting-scans) that do.
 
 ### Will I see who scanned it?
 
-No. You see what you see for any click: country, device, referrer and browser, and never a person. No visitor's
+No. You see what you see for any click: country, device, referrer and browser, and never a person. No visitor’s
 IP address is stored. See [Analytics](./analytics.md#privacy).
 
 ### The code stopped scanning after I reprinted it smaller. Why?

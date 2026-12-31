@@ -6,8 +6,8 @@ keywords: [workspace, workspace roles, team members, permissions matrix, invite 
 ---
 
 A workspace holds its own links, bio pages, domains, people and click history, and everything you see in Trizlink
-belongs to the one you are in. Switch, and the whole dashboard switches with you, so one client's work and numbers
-never mix with another's.
+belongs to the one you are in. Switch, and the whole dashboard switches with you, so one client’s work and numbers
+never mix with another’s.
 
 ## On this page
 
@@ -38,8 +38,10 @@ There are four, strongest first:
 
 - **Owner**: everything, including deleting the workspace and handing it to somebody else.
 - **Admin**: everything except those two and the plan.
-- **Member**: creates and edits links and bio pages. Cannot change people or settings.
-- **Viewer**: reads links and analytics. Changes no link, page, person or setting.
+- **Member**: creates and edits links, bio pages and posts. Cannot delete a link or a page, and cannot change people or
+  settings.
+- **Viewer**: reads links and analytics, and can set up dashboards, funnels, segments, alerts and reports. Changes no
+  link, bio page, post, folder, person or setting.
 
 | | Owner | Admin | Member | Viewer |
 |---|---|---|---|---|
@@ -54,13 +56,14 @@ There are four, strongest first:
 The same table is in the app, under **Members & teams → Permissions**, with your own column picked out. Some
 things it does not spell out:
 
-- **Folders, labels, collections, pixels, UTM templates, widgets and social posts** go with editing links, so a
-  member can do them.
-- **Alerts, reports, funnels and custom dashboards** go with seeing analytics, so everybody can make them, a viewer
-  included.
-- **Custom domains and webhook addresses** are for owners and admins. Anybody can make an access key, and only an
-  owner's or an admin's key can change or delete anything.
-- **The plan is the owner's.** A workspace has the limits of its owner's plan, whatever plan the others are on.
+- **Folders, labels and collections** go with editing links, so a member makes and renames them. Only an owner or an
+  admin deletes one.
+- **Pixels, UTM templates, widgets and social posts** go with editing links too, and a member can also delete those.
+- **Dashboards, funnels, segments, alerts and reports** go with seeing analytics, so everybody can make, change and
+  delete them, a viewer included. The whole workspace shares them.
+- **Custom domains, webhook addresses and connecting a social account** are for owners and admins. Anybody can make an
+  access key, and only an owner’s or an admin’s key can change or delete anything.
+- **The plan is the owner’s.** A workspace has the limits of its owner’s plan, whatever plan the others are on.
 
 The server checks every one of these again when you press the button. A role cannot be talked round by a changed
 page in a browser.
@@ -70,32 +73,66 @@ page in a browser.
 Choose **Members & teams**, then **Invite someone**, type an email address and pick a role. They get an email with
 a link, and nothing changes in your workspace until they accept.
 
-- **An invitation lasts seven days.** Sending it again starts the seven days over, and **Revoke** stops the link at
-  once.
+- **An invitation lasts seven days.** After that it says **Expired**, and its link no longer works.
 - **It works only for the address you wrote to.** Everybody signs in with Google, so that has to be the address of
   a Google account.
 - **They need no Trizlink account first.** Accepting makes one.
+- **It holds a seat** until it is answered or runs out.
+
+Every invitation stays in the list under **Invitations**, with what became of it:
+
+- **Waiting:** **Resend** sends a new link and starts the seven days over. **Revoke** stops the link at once, and
+  **Undo** makes it work again.
+- **Expired** or **Declined:** **Send again** sends a new one to the same address.
 
 Give the lowest role that lets somebody do their job. A person who only wants the numbers is a viewer.
 
+### Changing a role, removing somebody, leaving {#people}
+
 You can change a role later, and it takes effect at once, even for somebody who is signed in. **Remove** takes
-somebody out, and anybody but the owner can **Leave** by themselves.
+somebody out, and anybody but the owner can **Leave** by themselves. Each of these has an **Undo** for a few seconds.
+**Search people** finds somebody by name or username.
 
 ## Workspace settings {#settings}
 
 Open **Workspaces → Workspace settings**. Owners and admins can change these for everybody in the workspace:
 
-- **General**: the name people see in the switcher and on invitations, the workspace's address, and a description
-  that only the people in it see.
-- **Email domains that may join**, under **Security**: list `example.com`, and an invitation to an address outside
-  it is refused. An empty list allows everybody.
-- **Branding**: a logo, a small icon and two colours, saved with the workspace. No page and no email uses them,
-  so your bio pages look the same with or without them.
-- **Danger zone**: hand the workspace to somebody who is already in it, or delete it. Only the owner can do either.
-  Handing it over leaves you in it as an admin.
+| Section | What you decide there |
+|---|---|
+| **General** | The name people see in the switcher and on invitations, the workspace’s address, and a description that only the people in it see |
+| **Links** | [Rules for every link](#link-rules) made here |
+| **Analytics** | [How much of a visit is kept](./analytics.md#what-is-recorded), and for how long |
+| **Security** | Which email addresses may join, and two-step sign-in for everybody |
+| **Branding** | A logo, the small icon in the browser’s tab, and two colours |
+| **Danger zone** | Handing the workspace to somebody else, or deleting it |
 
-Deleting a workspace takes everything in it along. Its short links stop working for everybody who has them, its bio
-pages go offline, and it cannot be undone. You type the workspace's name first, so it cannot happen by a slip.
+**Email domains that may join.** List `example.com`, and an address outside it is refused when you invite it, and again
+when it accepts. The people already here stay. An empty list allows everybody.
+
+**Everyone here must use two-step sign-in** is part of the **Team** plan, and you switch it on for your own account
+first. Whoever doesn’t have it is asked to set it up before the workspace opens for them again.
+
+**Branding** goes on what other people see: your bio pages, the pages that ask for a link’s password or say it has
+stopped, and two emails, the invitation and the one that asks a visitor to confirm an address. The dashboard keeps the
+look each person chose. **Custom CSS** for bio pages is part of the **Team** plan.
+
+- **Logo:** PNG or SVG, up to 512 KB, and at least 240 × 240 pixels. Emails show a PNG and not an SVG.
+- **Favicon,** the small icon in the browser’s tab: PNG or SVG, up to 64 KB, square, and at least 64 × 64 pixels.
+
+**The danger zone is the owner’s.** You can hand the workspace to somebody who is already in it, and you stay in it as an
+admin. Deleting it takes everything in it along: its short links stop working for everybody who has them, and its bio
+pages go offline. That can’t be undone, so you type the workspace’s name first.
+
+### Rules for links {#link-rules}
+
+They hold for every link made or changed from now on, by hand, by import and through the API. The links you already have
+stay as they are.
+
+- **Let people choose their own short code.** Off, Trizlink makes every code.
+- **The owner or an admin approves links before they go live.** A link that somebody else makes, or points somewhere new,
+  opens nothing until one of them chooses **Approve** on the Links list. **Decline** tells whoever made it.
+- **Allow password-protected links**
+- **Allow links that expire,** on a date or after a number of clicks
 
 ## Teams {#teams}
 
@@ -108,8 +145,8 @@ Teams are part of the **Team** plan.
 ## The audit log {#audit}
 
 **Workspace audit log** shows who was added to what and when: every change to people, teams, invitations and
-settings, as it happens. You can search it, narrow it to one kind of change, and look at seven days, thirty days or
-all of it.
+settings, and every link approved or declined, as it happens. You can search it, narrow it to one kind of change, and
+look at seven days, thirty days or all of it.
 
 - **Nothing is ever taken out.** Nobody can edit or delete a row, the owner included.
 - **The name on a row comes from the signed-in session** on the server, so nobody can write under another name.
@@ -157,6 +194,15 @@ own as many workspaces as their plan allows.
 ### What happens to the links when I remove somebody?
 
 Nothing. The links belong to the workspace and not to the person who made them.
+
+### Why does my workspace ask for two-step sign-in?
+
+Its owner or an admin asked everybody here to use it. Nothing is gone. Choose **Set up two-step sign-in**, and the
+workspace opens again. See [Two-step sign-in](../developers/two-step-sign-in.md).
+
+### The person I invited says the link has run out
+
+Open **Members & teams → Invitations** and choose **Send again** beside their address. The new link lasts seven days.
 
 ## Related
 

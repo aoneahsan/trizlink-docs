@@ -31,7 +31,7 @@ You find your plan under **Plans** in the sidebar, with how much of it you have 
 | Price by the month | $0 | $9.99 | $8.99 a seat |
 | Price by the year | $0 | $99.90 | $89.90 a seat |
 | Workspaces | 5 | 25 | 100 |
-| Members besides the owner | 30 | 100 | One for each seat but the owner's, and never under 30 |
+| Members besides the owner | 30 | 100 | One for each seat but the owner’s, and never under 30 |
 | Short links | 1,000 | 50,000 | Fair use |
 | Published bio pages | 30 | 100 | 500 |
 | Tracked clicks a month | 50,000 | 500,000 | 2,000,000 |
@@ -62,7 +62,7 @@ Two things need a word:
 
 ## How the limits are counted {#counting}
 
-- **The owner's plan counts.** A workspace has the limits of the person who owns it, whatever plan the other members have.
+- **The owner’s plan counts.** A workspace has the limits of the person who owns it, whatever plan the other members have.
 - **Links, published bio pages and domains** are counted over all the workspaces you own. Drafts do not count.
 - **Clicks, AI requests and voice requests** start again on the first of each month. Past your tracked clicks nothing new is
   recorded, and every link goes on working.
@@ -114,7 +114,7 @@ No.
 
 ### Can I pay another way than by card?
 
-No. Polar's page takes cards.
+No. Polar’s page takes cards.
 
 ### Does everybody in my team need to pay?
 

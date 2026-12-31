@@ -29,8 +29,14 @@ Each one signs you in once without your phone, and Trizlink emails you when one 
 and only the code is skipped. The browsers you have remembered are listed under **Settings → Security**, and you can
 **Forget** any of them.
 
+**Sign out** forgets the browser as well, so the next sign-in there asks for a code. So does clearing your cookies, because
+that is where it is kept.
+
 A code is asked for every time you show an access key or a signing secret, or change two-step sign-in, whatever the
 browser.
+
+The Android app keeps you signed in until you sign out, so there is nothing to remember: it asks for one code each time
+you sign in.
 
 ## If something goes wrong {#if-something-goes-wrong}
 
@@ -39,4 +45,4 @@ browser.
 - **Lost your phone and your codes?** [Write to us](mailto:support@trizlink.com). After two independent checks support
   turns two-step sign-in off, quotes a reference, and Trizlink emails you.
 
-Trizlink's own staff need a code in the same sign-in before any admin page.
+Trizlink’s own staff need a code in the same sign-in before any admin page.

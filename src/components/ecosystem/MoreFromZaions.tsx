@@ -140,7 +140,7 @@ export default function MoreFromZaions(): ReactNode {
           <div className={styles.heading}>
             {/* Plain headings: the theme's Heading adds a permalink anchor, which belongs on a guide, not on a carousel. */}
             <h2 id="more-from-zaions-title">More from Zaions</h2>
-            <p>The people who make Trizlink make these too. Each card opens the product&apos;s own site.</p>
+            <p>The people who make Trizlink make these too. Each card opens the product’s own site.</p>
           </div>
           <div className={styles.controls}>
             <p className={styles.position} aria-live={moving ? 'off' : 'polite'}>{at + 1} of {count}</p>

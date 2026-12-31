@@ -99,7 +99,7 @@ export default function ProductPage({ page }: { readonly page: ProductPageData }
               <p>{section.body}</p>
             </section>
           ))}
-          <Heading as="h2" id="facts">What {product.name}&apos;s own pages say</Heading>
+          <Heading as="h2" id="facts">What {product.name}’s own pages say</Heading>
           <ol className={styles.facts}>
             {page.facts.map((fact) => <li key={fact.id}>{factSentence(fact.text)}</li>)}
           </ol>

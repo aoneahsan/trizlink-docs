@@ -30,9 +30,9 @@ curl -H "Authorization: Bearer $TRIZLINK_KEY" "https://api.trizlink.com/v1/links
 ```
 
 An empty list means the key works and the workspace has no links yet. Anything else comes back with a `code` and a
-sentence that names the problem, such as a permission the key doesn't have.
+sentence that names the problem, such as a permission the key doesn’t have.
 
-## What it won't do {#limits}
+## What it won’t do {#limits}
 
 - A key reaches one workspace. Use a second key for a second workspace.
 - A link made through the API counts towards your plan like one made in the app.

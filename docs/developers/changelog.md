@@ -1,12 +1,22 @@
 ---
 title: "Trizlink Developer Changelog"
-description: "What changed for developers, newest first: Trizlink's API, the MCP connection, webhooks, calendar feeds and two-step sign-in, each with its own date."
+description: "What changed for developers, newest first: Trizlink’s API, the MCP connection, webhooks, calendar feeds and two-step sign-in, each with its own date."
 slug: /developers/changelog
 sidebar_position: 8
 keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]
 ---
 
 # Developer changelog
+
+## 31 December 2026
+
+- **Webhooks:** the [delivery log](./webhooks.md#retries) says how many deliveries have failed and sends all of them again
+  with one press. An address on one of Trizlink’s own domains is refused. A paused or turned-off address counts against the
+  plan.
+- **Links** carry `approval`, with a filter for it: whether an owner or an admin has said yes to the link, in a workspace
+  that asks for that.
+- **Access keys:** Trizlink tells you a week before one runs out.
+- **Two-step sign-in:** a remembered browser lasts 30 days, since 29 December. It was seven.
 
 ## 26 November 2026
 
@@ -15,7 +25,7 @@ keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]
 
 ## 20 November 2026
 
-- The API, keys and webhooks move to Trizlink's new open platform. The address stays `https://api.trizlink.com/v1`.
+- The API, keys and webhooks move to Trizlink’s new open platform. The address stays `https://api.trizlink.com/v1`.
 - New: the MCP connection for AI assistants, calendar feeds and two-step sign-in.
 - The API is now on every plan, Free included. Owners and admins may give change and delete; members give read only.
 - Keys made before today were already revoked. Webhook addresses moved over with a new secret and arrive paused.
