@@ -104,22 +104,22 @@ One link’s page names the eight largest in each list and adds up the rest.
 
 ## Ranges and history {#ranges}
 
-- **For the workspace:** today, 7, 14, 30, 90 or 365 days. It opens on 14.
-- **For one link:** 7, 30, 90 or 365 days. It opens on 30.
+- **For the workspace:** today, 7, 14, 30, 90, 365 or 730 days. It opens on 14.
+- **For one link:** 7, 30, 90, 365 or 730 days. It opens on 30.
 
 The comparison beside a workspace figure is with the same number of days straight before, so you can check it
 yourself. Days run from midnight to midnight UTC, whatever time zone your account is in.
 
 How far back you can look depends on the plan of the workspace’s owner:
 
-| Plan | History kept | Longest range you can see |
-|---|---|---|
-| Free | 90 days | 90 days |
-| Pro | 365 days | 365 days |
-| Team | 730 days | 365 days |
+| Plan | Longest range |
+|---|---|
+| Free | 90 days |
+| Pro | 365 days |
+| Team | 730 days |
 
-On Free the workspace’s 365-day range is there and refuses, with the reason. One link’s page lets you choose it,
-shows the 90 days the plan keeps, and says so. Typing a longer range into the address does not get round either.
+For the workspace, a range past that is there and refuses, with the reason. One link’s page lets you choose it, shows
+the days the plan keeps, and says so. Typing a longer range into the address does not get round either.
 
 Older days are hidden and not deleted. Move to a plan that keeps more, and you see them again.
 

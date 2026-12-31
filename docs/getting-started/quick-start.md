@@ -66,8 +66,8 @@ can see. More: [Bio pages](../features/link-in-bio.md).
 Follow your own link once, then choose **Open analytics** in its menu. You see clicks by day, and where they came from: the
 country, the device, the site and the browser.
 
-**Analytics** in the sidebar shows the same for the whole workspace, over today or the last 7, 14, 30, 90 or 365 days. Free
-goes back 90.
+**Analytics** in the sidebar shows the same for the whole workspace, over today or the last 7, 14, 30, 90, 365 or 730
+days. Free goes back 90.
 
 Two things to know before you read a number:
 

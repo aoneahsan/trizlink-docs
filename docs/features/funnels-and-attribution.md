@@ -105,7 +105,7 @@ from:
 
 | Step | When it counts somebody |
 |---|---|
-| **Saw it** | They opened one of your bio pages with a button that leads to one of the links. Nobody can tell who saw a link in a post or an email |
+| **Saw it** | They opened one of your bio pages with a button that leads to one of the links, or a page with a [widget](./widgets.md) that showed one. Nobody can tell who saw a link in a post or an email |
 | **Clicked it** | They followed one of the links |
 | **Converted** | They reached the page with your [conversion tag](./tracking-and-utm.md#beacon) |
 
@@ -119,8 +119,8 @@ To make one:
 The page shows how many people entered, how many finished, and two rates for each step. **Step rate** is out of the people
 who reached that step. **Of everyone** is out of those who entered at the top.
 
-Each person counts once, and only when the steps happened in that order in the last 30 days. If your links are not on a
-bio page, start the funnel with **Clicked it**, or nobody enters it.
+Each person counts once, and only when the steps happened in that order in the last 30 days. If your links are
+neither on a bio page nor in a widget, start the funnel with **Clicked it**, or nobody enters it.
 
 **Edit** changes a funnel and counts it again. **Delete** has an **Undo** for eight seconds.
 
@@ -163,8 +163,8 @@ Last touch, because you can check it by hand. Then look at first touch, and ask 
 
 ### Why has nobody entered my funnel?
 
-Look at its first step. **Saw it** only counts on your bio pages, so a funnel for links in posts or emails has to start
-with **Clicked it**. If the links it followed were deleted, the funnel says so and lets you choose others.
+Look at its first step. **Saw it** only counts on your bio pages and in your widgets, so a funnel for links in posts or
+emails has to start with **Clicked it**. If the links it followed were deleted, the funnel says so and lets you choose others.
 
 ### Why are there fewer conversions here than orders in my shop?
 

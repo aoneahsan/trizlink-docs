@@ -62,7 +62,11 @@ Changes to this site are [at the end](#docs-2026-12).
 
 ### Figures
 
-- **[Funnels and segments](../features/funnels-and-attribution.md) count people.** Both stood at zero before.
+- **[Team can look at two years](../features/analytics.md#ranges).** The clicks were kept that long, and no page went back
+  further than one.
+- **[Funnels and segments](../features/funnels-and-attribution.md) count people.** Both stood at zero before. Who saw a link
+  in a [widget](../features/widgets.md) counts too.
+- **A [widget](../features/widgets.md#targets) on a collection** opens the list of its links, also as a button or a QR code.
 - **Attribution** has a fifth model, in which you set the shares yourself.
 - **[Dashboards](../features/custom-dashboards.md)** draw areas, bars and doughnuts, and you choose what each widget reads.
 - **[Reports](../features/reports.md)** hold the sections you pick and go to the people you pick.

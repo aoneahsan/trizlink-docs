@@ -53,8 +53,8 @@ One of three things:
 - **A collection.** The widget lists the first twelve links in it. See
   [collections](./link-organization.md#structures).
 
-Search for the one you want by its name or address. A collection has no address of its own, so give it the **Inline** or
-the **Popup** shape. A button or a QR code needs a link or a bio page to go to.
+Search for the one you want by its name or address. A link and a bio page have an address of their own, so a button goes
+straight there and a QR code holds it. A collection has none: its button and its QR code open a page of ours with the list.
 
 **You can point it at something else later,** and the code on the other site stays as it is. Choose it under
 **Points at**, and the widget there follows.
@@ -90,7 +90,9 @@ Every widget has a public address too, `trizlink.com/widget/<id>`. Search engine
 
 The panel shows both for the last fourteen days, and the share of views that led to a click. A widget that has never
 loaded shows zero. A **button** has clicks and no views: until somebody presses it, it is an ordinary link on a page
-Trizlink cannot see.
+Trizlink cannot see. On a collection, pressing it counts as a view of the list, and following a link there as a click.
+
+A view also counts as **Saw it** in a [funnel](./funnels-and-attribution.md), for each link the widget showed.
 
 A click also counts on the short link itself, marked as coming from a widget. In [Analytics](./analytics.md) it is one of
 the link’s clicks like any other, and in [attribution](./funnels-and-attribution.md) it counts as a referral.
