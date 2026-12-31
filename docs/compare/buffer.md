@@ -3,11 +3,11 @@ title: "Moving from Buffer to Trizlink"
 description: "Buffer keeps posting, because Trizlink's publishing is switched off. Move the Start Page and the links. Buffer's prices, with the date read."
 sidebar_label: "Buffer"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["buffer alternative", "move from buffer", trizlink]
 ---
 
-Buffer schedules posts and prices them per connected channel, with a free plan for three channels and a Team tier for approvals. It is the better fit if you want to pay for exactly the channels you use and drop one when a client leaves, or if approvals and a community inbox are must-haves today. Trizlink is for someone whose Buffer Start Page needs a new home before Buffer takes it down, and who wants short links with their own reports beside it, at one price for the workspace. [Trizlink and Buffer](https://trizlink.com/compare/buffer) goes further.
+Buffer schedules posts and prices them per connected channel, with a free plan for three channels and a Team tier for approvals. It is the better fit if you want to pay for exactly the channels you use and drop one when a client leaves, or if approvals and a community inbox are must-haves today. Trizlink is for someone whose Buffer Start Page needs a new home before Buffer takes it down, and who wants short links with their own reports beside it, at a price that does not grow with each channel. [Trizlink and Buffer](https://trizlink.com/compare/buffer) goes further.
 
 ## Next to Buffer, not instead of it {#steps}
 
@@ -24,9 +24,9 @@ Buffer schedules posts and prices them per connected channel, with a free plan f
 - **Approvals.** Trizlink has no approval step before a post.
 - **TikTok, YouTube and Pinterest.** They cannot be connected here; see [platforms](/features/social-media#platforms).
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 31 December 2026 {#facts}
 
-Buffer's pricing page, read that day, is the source for each row but one: the link-in-bio row comes from Buffer's own notice that it is retiring Start Page. <a href="https://buffer.com" target="_blank" rel="noopener noreferrer nofollow">Check Buffer on its own site</a>. It did not state best-time suggestions or a phone app, so those two rows are left out.
+Buffer's pricing page, read that day, is the source for each row but two. The link-in-bio row comes from Buffer's own notice that it is retiring Start Page, read on 22 December, and the phone app from its page on Google Play. <a href="https://buffer.com" target="_blank" rel="noopener noreferrer nofollow">Check Buffer on its own site</a>. It did not state best-time suggestions, so that row is left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -45,5 +45,6 @@ Buffer's pricing page, read that day, is the source for each row but one: the li
 | Post approval before publishing | No | Yes (Team) | <a href="https://buffer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A content calendar | Yes | Yes | <a href="https://buffer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | AI drafts and captions | Yes | Yes | <a href="https://buffer.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A phone app | Partly (Android only; no iOS app) | Yes (On Google Play) | <a href="https://play.google.com/store/apps/details?id=org.buffer.android" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Per channel on Buffer, per plan on Trizlink: see the [pricing section](https://trizlink.com/#pricing).

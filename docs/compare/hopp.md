@@ -3,7 +3,7 @@ title: "Moving from Hopp by Wix to Trizlink"
 description: "Move Hopp's shortener links by CSV first, then rebuild the page. Email marketing stays with Wix. Hopp's prices and features, with the date read."
 sidebar_label: "Hopp by Wix"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["hopp by wix alternative", "move from hopp by wix", trizlink]
 ---
 
@@ -13,7 +13,7 @@ Hopp is Wix's link-in-bio page, free to start, with forms, email marketing and a
 
 1. **Move the shortener links first.** Hopp includes a branded link shortener. Export or list those links and bring them through the [CSV importer](/features/link-organization#import) with a `target_url` column.
 2. **[Sign in to Trizlink](/getting-started/create-account).**
-3. **Rebuild the page.** Pick a [layout](/features/link-in-bio#layouts), then add Link blocks, plus the Email collection and Contact form blocks if your Hopp page had forms.
+3. **Rebuild the page.** Pick a [layout](/features/link-in-bio#layouts), then add Link blocks. If your Hopp page had forms, link back to them: Trizlink's own [two](/features/link-in-bio#blocks) are built and not taking submissions yet.
 4. **Use the new short links on the page.** Point Link blocks at them, so a tap and the click that follows are both counted.
 5. **[Publish](/features/link-in-bio#publishing)** and change your bio link.
 
@@ -30,7 +30,7 @@ Hopp's old address, hopp.bio, now forwards to hopp.co, and the pricing page ther
 | Plan | Price | Note | Source |
 |---|---|---|---|
 | Standard | $0 a month | The home page offers Start For Free | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Paid plan | Quote only | Its pricing page asks for a password; the home page mentions a yearly plan and no price | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Paid plan | No figure | Its pricing page asks for a password; the home page mentions a yearly plan and no price | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Hopp by Wix | Source |
 |---|---|---|---|
@@ -38,8 +38,8 @@ Hopp's old address, hopp.bio, now forwards to hopp.co, and the pricing page ther
 | A link-in-bio page | Yes | Yes | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Yes | Yes | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Yes | Yes | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Partly (Built; not taking submissions yet) | Yes | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Partly (Built; not taking submissions yet) | Yes | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes | <a href="https://www.hopp.co/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Trizlink prints its paid prices before sign-up, on the [pricing section](https://trizlink.com/#pricing).

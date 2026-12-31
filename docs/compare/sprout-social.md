@@ -3,11 +3,11 @@ title: "Moving from Sprout Social to Trizlink"
 description: "Sprout Social keeps publishing and reports; link-making moves to a Trizlink workspace. Sprout's per-seat prices, with sources and the day read."
 sidebar_label: "Sprout Social"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["sprout social alternative", "move from sprout social", trizlink]
 ---
 
-Sprout Social is a per-seat enterprise platform, with reporting, listening add-ons and an AI agent on every plan. If the brief is executive-ready reports and listening across millions of conversations, or you will use employee advocacy and the premium analytics add-ons, Sprout is the fit. If the budget is nearer ten dollars a month than two hundred and fifty a seat, and you want the links and bio page in the same place as the posts, look at Trizlink. [Trizlink and Sprout Social](https://trizlink.com/compare/sprout-social).
+Sprout Social is a per-seat enterprise platform, with reporting, listening add-ons and an AI agent on every plan. If the brief is executive-ready reports and listening across millions of conversations, or you will use employee advocacy and the premium analytics add-ons, Sprout is the fit. If the budget is nearer ten dollars a month than ninety-nine a seat, and you want the links and bio page in the same place as the posts, look at Trizlink. [Trizlink and Sprout Social](https://trizlink.com/compare/sprout-social).
 
 ## Where Trizlink sits beside Sprout {#steps}
 

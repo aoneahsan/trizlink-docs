@@ -3,7 +3,7 @@ title: "Moving from Short.io to Trizlink"
 description: "Move links off Short.io while its custom domains keep serving the old ones, and set device rules again. Short.io's prices and features, dated."
 sidebar_label: "Short.io"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["short.io alternative", "move from short.io", trizlink]
 ---
 
@@ -23,9 +23,9 @@ Short.io puts custom domains and click reports on every plan, the free one inclu
 - **Short.io "posts".** They are its bio feature; rebuild one as a [bio page](/features/link-in-bio#blocks) if you used it.
 - **Past clicks.** They stay in Short.io's reports.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 31 December 2026 {#facts}
 
-Prices and features as Short.io's own pages showed them that day, one source link per row. <a href="https://short.io" target="_blank" rel="noopener noreferrer nofollow">Check Short.io on its own site</a>. Its pages did not mention scheduled posts, a UTM builder or a phone app, so those rows are dropped.
+Prices and features as Short.io's own pages showed them that day, one source link per row. <a href="https://short.io" target="_blank" rel="noopener noreferrer nofollow">Check Short.io on its own site</a>. The phone app comes from its page on Google Play. Nothing there mentioned scheduled posts, so that row is dropped.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -47,5 +47,7 @@ Prices and features as Short.io's own pages showed them that day, one source lin
 | Links that expire | Yes | Yes (From Pro) | <a href="https://short.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Public API | Yes | Yes | <a href="https://short.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Bulk import from a file | Yes | Yes | <a href="https://short.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| UTM builder | Yes | Yes | <a href="https://short.io/features" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A phone app | Partly (Android only; no iOS app) | Yes (Android app on Google Play) | <a href="https://play.google.com/store/apps/details?id=app.shortio.twa" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Trizlink's own numbers are on [its pricing section](https://trizlink.com/#pricing).

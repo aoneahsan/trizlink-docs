@@ -3,11 +3,11 @@ title: "Moving from T2M to Trizlink"
 description: "Leave T2M's lifetime links alone and move the rest, passwords and expiry included. T2M's prices and features, with sources and the day read."
 sidebar_label: "T2M"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["t2m alternative", "move from t2m", trizlink]
 ---
 
-T2M sells a lifetime Basic tier for five dollars and monthly plans that add domains, passwords, QR codes and an API. For a handful of links that never expire, or for a dedicated or white-label instance under your own brand, T2M does something Trizlink does not. If the API should not cost ninety dollars a month, Trizlink's comes with Pro, and the bio page and social drafts share the account with the links. Read [Trizlink and T2M](https://trizlink.com/compare/t2m).
+T2M sells a lifetime Basic tier for five dollars and monthly plans that add domains, passwords, QR codes and an API. For a handful of links that never expire, or for a dedicated or white-label instance under your own brand, T2M does something Trizlink does not. If the API should not cost ninety dollars a month, Trizlink's comes with every plan, Free included, and the bio page and social drafts share the account with the links. Read [Trizlink and T2M](https://trizlink.com/compare/t2m).
 
 ## Moving links off T2M {#steps}
 

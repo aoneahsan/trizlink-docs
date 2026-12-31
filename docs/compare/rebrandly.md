@@ -3,7 +3,7 @@ title: "Moving from Rebrandly to Trizlink"
 description: "Bring Rebrandly links across with passwords and end dates intact, and rebuild the link gallery as a bio page. Rebrandly's prices, with the date read."
 sidebar_label: "Rebrandly"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["rebrandly alternative", "move from rebrandly", trizlink]
 ---
 
@@ -25,7 +25,7 @@ Rebrandly is a branded-link platform. It prices by links and QR codes a month, a
 
 ## The facts, as of 22 December 2026 {#facts}
 
-The rows come from Rebrandly's pricing page as it read that day, each with its link. Its prices rose after 7 November: on yearly billing Essentials went from $8 to $11 a month, Professional from $22 to $32 and Growth from $104 to $149, and the site now says Rebrandly and IntelligenceBank merge to form Radiate. <a href="https://www.rebrandly.com" target="_blank" rel="noopener noreferrer nofollow">Check Rebrandly on its own site</a>. That page said nothing about scheduled posts, bulk import, a UTM builder or a phone app, so those rows are not shown.
+The rows come from Rebrandly's pricing page as it read that day, each with its link. Its prices rose after 7 November: on yearly billing Essentials went from $8 to $11 a month, Professional from $22 to $32 and Growth from $104 to $149, and the site now says Rebrandly and IntelligenceBank merge to form Radiate. <a href="https://www.rebrandly.com" target="_blank" rel="noopener noreferrer nofollow">Check Rebrandly on its own site</a>. The features were read again on 31 December, when the page also listed bulk import. It said nothing about scheduled posts, a UTM builder or a phone app, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -46,5 +46,6 @@ The rows come from Rebrandly's pricing page as it read that day, each with its l
 | Password on a link | Yes | Yes (50 on Professional) | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Links that expire | Yes | Yes | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Public API | Yes | Yes | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Bulk import from a file | Yes | Yes (Bulk link edit and import, from Professional) | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 For what Trizlink costs, see the [pricing section](https://trizlink.com/#pricing).

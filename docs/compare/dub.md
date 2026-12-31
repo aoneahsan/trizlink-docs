@@ -3,7 +3,7 @@ title: "Moving from Dub to Trizlink"
 description: "Keep Dub's partner payouts, move the other links through its API and a CSV, and switch your scripts to Trizlink's API. Dub's prices, with the date read."
 sidebar_label: "Dub"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["dub alternative", "move from dub", trizlink]
 ---
 
@@ -23,9 +23,9 @@ Dub is a developer-first link platform, and its distinguishing part is partner a
 - **Click history.** Dub's retention is its own; Trizlink keeps [90 days on Free, 365 on Pro, 730 on Team](/features/analytics#ranges), counted from the first click on the new link.
 - **Partner and affiliate data.** It has no place to land here.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 31 December 2026 {#facts}
 
-Each row comes from Dub's own pricing page as read that day. <a href="https://dub.co" target="_blank" rel="noopener noreferrer nofollow">Check Dub on its own site</a>. The page did not state a bio page, scheduled posts, a free plan, bulk import, a UTM builder or a phone app, so those rows are omitted.
+Each row comes from Dub's own pricing page as read that day. <a href="https://dub.co" target="_blank" rel="noopener noreferrer nofollow">Check Dub on its own site</a>. The page did not state a bio page, scheduled posts, a free plan, bulk import or a phone app, so those rows are omitted.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -42,5 +42,6 @@ Each row comes from Dub's own pricing page as read that day. <a href="https://du
 | Password on a link | Yes | Yes | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Links that expire | Yes | Yes | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Public API | Yes | Yes | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| UTM builder | Yes | Yes (UTM builder and templates) | <a href="https://dub.co/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Dub's paid plans start with a 14-day trial; Trizlink's free plan and prices are on its [pricing section](https://trizlink.com/#pricing).

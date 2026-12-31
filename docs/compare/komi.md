@@ -3,7 +3,7 @@ title: "Moving from Komi to Trizlink"
 description: "Products and campaigns stay on Komi; the page, YouTube and Spotify blocks move to Trizlink. Komi's prices and features, dated, with sources."
 sidebar_label: "Komi"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["komi alternative", "move from komi", trizlink]
 ---
 
@@ -39,7 +39,7 @@ Rows come from Komi's pricing page as read that day. <a href="https://www.komi.i
 | A link-in-bio page | Yes | Yes | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (Pro) | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Yes | Yes (Fan contacts on Starter, campaigns on Pro) | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Partly (Built; not taking submissions yet) | Yes (Fan contacts on Starter, campaigns on Pro) | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes | <a href="https://www.komi.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Trizlink starts free; its paid prices are on the [pricing section](https://trizlink.com/#pricing).

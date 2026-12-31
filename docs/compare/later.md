@@ -3,7 +3,7 @@ title: "Moving from Later to Trizlink"
 description: "Keep posting from Later and move its bio page to Trizlink, with expiring links for offers. Later's prices and features, dated, with sources."
 sidebar_label: "Later"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["later alternative", "move from later", trizlink]
 ---
 
@@ -13,7 +13,7 @@ Later is a visual scheduler priced by social sets, with a link-in-bio page and b
 
 **Keep posting from Later.** Trizlink cannot publish today; its publishing is [built and switched off](/features/social-media#not-live), and TikTok and Pinterest cannot be connected at all.
 
-1. **Rebuild the Later bio page.** Go through its links and recreate them as Link blocks on a [Trizlink bio page](/features/link-in-bio#blocks). An Instagram feed block can sit above them.
+1. **Rebuild the Later bio page.** Go through its links and recreate them as Link blocks on a [Trizlink bio page](/features/link-in-bio#blocks). An Instagram profile block can sit above them: a card with your handle that opens your posts there.
 2. **[Sign in](/getting-started/create-account)** and [publish](/features/link-in-bio#publishing) the page at `trizlink.com/<slug>`.
 3. **Swap the link in your Instagram bio** once the page looks right on your phone.
 4. **Use passwords and expiry where Later had none.** A link for a limited offer can [stop on a date or after a number of clicks](/features/short-links#expiry).
@@ -24,7 +24,7 @@ Later is a visual scheduler priced by social sets, with a link-in-bio page and b
 - **Affiliate links Later generated.** Keep them where they are paid out.
 - **Approvals on Growth.** Trizlink has no approval step.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 31 December 2026 {#facts}
 
 Rows come from Later's pricing page as read that day. <a href="https://later.com" target="_blank" rel="noopener noreferrer nofollow">Check Later on its own site</a>. It did not state short links, a free plan or an API, so those rows are dropped.
 

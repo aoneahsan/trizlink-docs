@@ -3,7 +3,7 @@ title: "Moving from Metricool to Trizlink"
 description: "Metricool keeps posting and competitor reports; its paid-tier bio page moves to Trizlink's free one. Metricool's prices, with the date read."
 sidebar_label: "Metricool"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["metricool alternative", "move from metricool", trizlink]
 ---
 
@@ -26,9 +26,9 @@ Copy last month's bio page numbers out of Metricool before you switch. Trizlink 
 - **Scheduled posts, brands and connected accounts.**
 - **The approval step on its Advanced plan.**
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 31 December 2026 {#facts}
 
-Rows come from Metricool's pricing page as read that day. <a href="https://metricool.com" target="_blank" rel="noopener noreferrer nofollow">Check Metricool on its own site</a>. It did not state short links, team roles, an API, a calendar, AI captions, best-time suggestions or a phone app, so more than half our usual rows are not shown.
+Rows come from Metricool's pricing page as read that day, and the phone app from its page on Google Play. <a href="https://metricool.com" target="_blank" rel="noopener noreferrer nofollow">Check Metricool on its own site</a>. It did not state short links, so that row is not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -40,7 +40,13 @@ Rows come from Metricool's pricing page as read that day. <a href="https://metri
 |---|---|---|---|
 | A link-in-bio page | Yes | Yes (Starter) | <a href="https://metricool.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://metricool.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Team members with roles | Yes | Yes (Team and client management with roles on Advanced) | <a href="https://metricool.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://metricool.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Public API | Yes | Yes (Advanced) | <a href="https://metricool.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Post approval before publishing | No | Yes (Advanced) | <a href="https://metricool.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A content calendar | Yes | Yes (Called the Planner) | <a href="https://metricool.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| AI drafts and captions | Yes | Yes (AI social media assistant on Free) | <a href="https://metricool.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Best time to post | Yes | Yes | <a href="https://metricool.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A phone app | Partly (Android only; no iOS app) | Yes (On Google Play) | <a href="https://play.google.com/store/apps/details?id=com.ionicframework.metricool185346" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Metricool scales by brand; Trizlink's plans are on its [pricing section](https://trizlink.com/#pricing).

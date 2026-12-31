@@ -3,18 +3,18 @@ title: "Moving from Pillar to Trizlink"
 description: "Pillar keeps the store; Trizlink takes the links page and the contact form. Pillar's prices and the rows its page left out, with the date read."
 sidebar_label: "Pillar"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["pillar alternative", "move from pillar", trizlink]
 ---
 
-Pillar is a creator storefront and media kit with a free tier and three monthly plans aimed at selling. It is the right home when the page is a store first: courses, bookings, invoices and brand-deal reports, and maybe a branded app for subscribers. If what you want first is 30 bio pages and a contact inbox before any payment, with tap counts, short links and a social calendar rather than a storefront, Trizlink fits. [The comparison](https://trizlink.com/compare/pillar).
+Pillar is a creator storefront and media kit with a free tier and three monthly plans aimed at selling. It is the right home when the page is a store first: courses, bookings, invoices and brand-deal reports, and maybe a branded app for subscribers. If what you want first is 30 bio pages before any payment, with tap counts, short links and a social calendar rather than a storefront, Trizlink fits. [The comparison](https://trizlink.com/compare/pillar).
 
 ## When the store stays and the links move {#steps}
 
 1. **Keep selling on Pillar.** Courses, bookings and invoices have no counterpart here. A Link block can send visitors to your Pillar store.
 2. **[Sign in to Trizlink](/getting-started/create-account)** and start a draft page.
 3. **Choose Spotlight if one thing comes first.** The [Spotlight layout](/features/link-in-bio#layouts) puts a single item at the top, such as the course you are launching.
-4. **Add a Contact form block** so enquiries land in Trizlink's inbox instead of your email.
+4. **Send enquiries back to Pillar** with another Link block. Trizlink's Contact form [block](/features/link-in-bio#blocks) is built and not taking messages yet.
 5. **[Publish](/features/link-in-bio#publishing)**, and watch the per-block tap counts for a week before deciding what else to move.
 
 ## What stays on Pillar {#stays}
