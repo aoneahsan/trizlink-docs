@@ -30,7 +30,8 @@ This file follows [llmstxt.org](https://llmstxt.org). It changes together with t
 - **There is no browser extension, no iPhone app and no desktop download.** The website can be installed from the
   browser, and there is an Android app. The extension is deferred, not cancelled.
 - **There is no sign-up with an email address and password.** Google is the only way in. A second step is optional.
-- **Funnels and segments count nobody today.** Attribution counts once the conversion tag is on the customer's website.
+- **Purchases and sign-ups are counted only with the conversion tag** on the customer's own website. Attribution, and a
+  funnel that ends in one, need it.
 - **AI has a monthly allowance on every plan.** A person's own Anthropic or OpenAI key lifts it.
 - **The 48 utility tools listed in Trizlink are on another site,** ZTools.
 - **It does not work offline.**
@@ -40,7 +41,7 @@ This file follows [llmstxt.org](https://llmstxt.org). It changes together with t
 - [Introduction](https://docs.trizlink.com/intro/): What Trizlink is for, where each part stands, the plans in one table, and what it does not do.
 - [Create your account](https://docs.trizlink.com/getting-started/create-account/): Sign in with Google, on the web or on Android, and your first workspace.
 - [Quick start](https://docs.trizlink.com/getting-started/quick-start/): A short link, its QR code, a bio page and a first look at the figures.
-- [Find your way around](https://docs.trizlink.com/getting-started/the-dashboard/): The dashboard, the groups in the sidebar, the workspace switcher and the inbox.
+- [Find your way around](https://docs.trizlink.com/getting-started/the-dashboard/): The dashboard, the groups in the sidebar, the bar at the foot, the workspace switcher and the bell.
 - [Install Trizlink](https://docs.trizlink.com/getting-started/install-trizlink/): From the browser on a computer, on an iPhone's home screen, or from Google Play.
 
 ## Features
@@ -51,11 +52,11 @@ This file follows [llmstxt.org](https://llmstxt.org). It changes together with t
 - [QR codes](https://docs.trizlink.com/features/qr-codes/): PNG or SVG, four error-correction levels, scans counted separately.
 - [Analytics](https://docs.trizlink.com/features/analytics/): Clicks by day, country, device, browser and site, with no IP address stored.
 - [Traffic alerts](https://docs.trizlink.com/features/traffic-alerts/): Get told when clicks jump, drop or stop.
-- [Funnels and attribution](https://docs.trizlink.com/features/funnels-and-attribution/): Which channel brought the people who bought or signed up, and what cannot count yet.
+- [Funnels and attribution](https://docs.trizlink.com/features/funnels-and-attribution/): Which channel brought the people who bought or signed up, where others stop on the way, and segments.
 - [Reports](https://docs.trizlink.com/features/reports/): Your figures as a PDF, CSV or JSON file, now or on a schedule.
 - [Custom dashboards](https://docs.trizlink.com/features/custom-dashboards/): The figures you look at most, on one page.
 - [Custom domains](https://docs.trizlink.com/features/custom-domains/): Add a domain and prove it is yours. Serving links from it is not switched on.
-- [Link organisation](https://docs.trizlink.com/features/link-organization/): Folders, labels, and links in and out as CSV.
+- [Link organisation](https://docs.trizlink.com/features/link-organization/): Folders, labels, collections, changing many links at once, and links in and out as CSV.
 - [Tracking and UTM](https://docs.trizlink.com/features/tracking-and-utm/): Campaign tags, templates, ad platforms' pixels and the conversion tag.
 - [Workspaces and teams](https://docs.trizlink.com/features/workspaces-and-teams/): Four roles, invitations, teams and the audit log.
 - [Social media](https://docs.trizlink.com/features/social-media/): Write a post, see how seven networks would show it, and keep it as a draft. Sending is switched off.
@@ -68,7 +69,7 @@ This file follows [llmstxt.org](https://llmstxt.org). It changes together with t
 - [Appearance](https://docs.trizlink.com/features/theme-customizer/): Nine settings in one panel, kept on each device.
 - [Sharing](https://docs.trizlink.com/features/sharing/): Copy a link, choose the preview it shows, and share a referral link.
 - [Referrals](https://docs.trizlink.com/features/referrals/): A month of Pro for every five friends who join.
-- [Trizlink on your phone](https://docs.trizlink.com/features/phone-app-view/): The four tabs, the menu and New link.
+- [Trizlink on your phone](https://docs.trizlink.com/features/phone-app-view/): The bar at the foot with Speak in its middle, the menu and New link.
 - [Page tours and the walkthrough](https://docs.trizlink.com/features/page-tours-and-walkthrough/): Two ways to be shown around.
 - [Updates](https://docs.trizlink.com/features/app-updates/): What an update notice means and what the button does.
 - [Publish a release](https://docs.trizlink.com/features/release-management/): For whoever runs Trizlink.
@@ -98,7 +99,7 @@ This file follows [llmstxt.org](https://llmstxt.org). It changes together with t
 
 ## More from the same team
 
-- [Products from Zaions](https://docs.trizlink.com/ecosystem/): The other 24 products from Trizlink's team at Zaions, as cards, a list or a table.
+- [Products from Zaions](https://docs.trizlink.com/ecosystem/): The other 25 products from Trizlink's team at Zaions, as cards, a list or a table.
 - [About the developer](https://docs.trizlink.com/about-developer/): Who builds Trizlink and how these docs are checked.
 
 ## Products from Zaions
@@ -126,9 +127,10 @@ Each page says what one of the other products does, from the angle of someone wh
 - [Waylock: what to share while it is tested](https://docs.trizlink.com/ecosystem/waylock/): A route planner for Android, still with internal testers, so there is nothing public to install yet. Its guides can be read today. What to share meanwhile.
 - [Capacitor Auth Manager: sign-in, no Firebase](https://docs.trizlink.com/ecosystem/capacitor-auth-manager/): A Capacitor plugin with one Google sign-in call for the browser, Android and iOS, and no Firebase in the app. In version 4.x, Google is its only provider.
 - [Eat This: for someone watching one nutrient](https://docs.trizlink.com/ecosystem/eatthis/): Look food up by the nutrient you need and see what a single serving supplies; Eat This also says when a question is one for a doctor. Who to send it to.
+- [LearnQuest: what a child learned this week](https://docs.trizlink.com/ecosystem/learnquest/): Short quests for children aged 1 to 15 and a weekly journal for the parents. Which LearnQuest address to send, and who in a family or a school it suits.
 - [SlackVault: a team's Slack history as files](https://docs.trizlink.com/ecosystem/slackvault/): Turn a Slack workspace's history into files the team keeps, one channel or all of it, while SlackVault only ever reads from Slack. Who to send it to.
 - [SMS App: text a whole list from your phone](https://docs.trizlink.com/ecosystem/smsapp/): Texts one message to a long list of Pakistani mobile numbers, sent by your own Android phone and paced so it never goes out all at once. Who it suits.
-- [Strata Storage: for secrets kept on a phone](https://docs.trizlink.com/ecosystem/strata-storage/): A single API for the browser's storage and the phone's, with secrets kept in the Keychain on iOS and in encrypted preferences on Android. Who to send it to.
+- [Strata Storage: for secrets kept on a phone](https://docs.trizlink.com/ecosystem/strata-storage/): One API for the browser's storage and the phone's, with secrets kept in the Keychain on iOS and encrypted with a Keystore key on Android. Who to send it to.
 
 ## Guides
 
