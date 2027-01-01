@@ -11,11 +11,11 @@ Hootsuite is the large enterprise suite, priced per user, with inbox automation,
 
 ## Taking the links out of Hootsuite {#steps}
 
-**Hootsuite stays in charge of publishing, the inbox and listening.** Trizlink's publishing is built and switched off; [that page](/features/social-media#not-live) says why.
+**Hootsuite stays in charge of publishing, the inbox and listening.** Trizlink’s publishing is built and switched off; [that page](/features/social-media#not-live) says why.
 
 1. **List the seats that only ever touched links.** People who made campaign links and read click reports do not need a Hootsuite seat for that.
 2. **[Create a Trizlink workspace](/getting-started/create-account)** and invite them as members, or viewers if they only read numbers. [Roles](/features/workspaces-and-teams#roles) come with every plan.
-3. **Make links in Trizlink rather than relying on Hootsuite's automatic shortening.** Each link gets its own report, its own UTM defaults and, if you need it, a password or an expiry date.
+3. **Make links in Trizlink rather than relying on Hootsuite’s automatic shortening.** Each link gets its own report, its own UTM defaults and, if you need it, a password or an expiry date.
 4. **Save your campaign tags as [UTM templates](/features/tracking-and-utm#utm)** so every person tags the same way.
 
 ## What stays on Hootsuite {#stays}
@@ -27,7 +27,7 @@ Hootsuite is the large enterprise suite, priced per user, with inbox automation,
 
 ## The facts, as of 1 January 2027 {#facts}
 
-Each row comes from Hootsuite's plans page as read that day. <a href="https://www.hootsuite.com" target="_blank" rel="noopener noreferrer nofollow">Check Hootsuite on its own site</a>. It did not state a free plan, an API or a phone app, so those rows are left out.
+Each row comes from Hootsuite’s plans page as read that day. <a href="https://www.hootsuite.com" target="_blank" rel="noopener noreferrer nofollow">Check Hootsuite on its own site</a>. It did not state a free plan, an API or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|

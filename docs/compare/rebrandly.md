@@ -1,13 +1,13 @@
 ---
 title: "Moving from Rebrandly to Trizlink"
-description: "Bring Rebrandly links across with passwords and end dates intact, and rebuild the link gallery as a bio page. Rebrandly's prices, with the date read."
+description: "Bring Rebrandly links across with passwords and end dates intact, and rebuild the link gallery as a bio page. Rebrandly’s prices, with the date read."
 sidebar_label: "Rebrandly"
 last_update:
   date: 2027-01-01
 keywords: ["rebrandly alternative", "move from rebrandly", trizlink]
 ---
 
-Rebrandly is a branded-link platform. It prices by links and QR codes a month, and the free plan comes with a .bio domain and a link gallery under it. If that bundled domain matters, or you need thousands of QR codes a month billed the way links are, stay with Rebrandly. Ten links a month is a small amount to try a product with; Trizlink's free plan is larger, and its social calendar sits next to the links rather than in another tool. [How the two compare](https://trizlink.com/compare/rebrandly).
+Rebrandly is a branded-link platform. It prices by links and QR codes a month, and the free plan comes with a .bio domain and a link gallery under it. If that bundled domain matters, or you need thousands of QR codes a month billed the way links are, stay with Rebrandly. Ten links a month is a small amount to try a product with; Trizlink’s free plan is larger, and its social calendar sits next to the links rather than in another tool. [How the two compare](https://trizlink.com/compare/rebrandly).
 
 ## From Rebrandly to Trizlink {#steps}
 
@@ -25,7 +25,7 @@ Rebrandly is a branded-link platform. It prices by links and QR codes a month, a
 
 ## The facts, as of 1 January 2027 {#facts}
 
-The rows come from Rebrandly's pricing page as it read that day, each with its link. Its prices rose after 7 November: on yearly billing Essentials went from $8 to $11 a month, Professional from $22 to $32 and Growth from $104 to $149, and the site now says Rebrandly and IntelligenceBank merge to form Radiate. <a href="https://www.rebrandly.com" target="_blank" rel="noopener noreferrer nofollow">Check Rebrandly on its own site</a>. Its table also lists bulk import, a UTM builder and phone apps now. It said nothing about scheduled posts, so that row is not shown.
+The rows come from Rebrandly’s pricing page as it read that day, each with its link. Its prices rose after 7 November: on yearly billing Essentials went from $8 to $11 a month, Professional from $22 to $32 and Growth from $104 to $149, and the site now says Rebrandly and IntelligenceBank merge to form Radiate. <a href="https://www.rebrandly.com" target="_blank" rel="noopener noreferrer nofollow">Check Rebrandly on its own site</a>. Its table also lists bulk import, a UTM builder and phone apps now. It said nothing about scheduled posts, so that row is not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|

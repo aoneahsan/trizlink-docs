@@ -1,6 +1,6 @@
 ---
 title: "Moving from Lnk.Bio to Trizlink"
-description: "Keep Lnk.Bio for scheduled Instagram and TikTok posts and move the page to Trizlink. Lnk.Bio's prices and features, with sources and the day read."
+description: "Keep Lnk.Bio for scheduled Instagram and TikTok posts and move the page to Trizlink. Lnk.Bio’s prices and features, with sources and the day read."
 sidebar_label: "Lnk.Bio"
 last_update:
   date: 2027-01-01
@@ -12,7 +12,7 @@ Lnk.Bio is a bio-link page with a free plan, a very cheap monthly tier, a one-ti
 ## Leaving Lnk.Bio {#steps}
 
 1. **Weigh the Unique purchase.** If you paid once, there is no renewal to escape. Moving makes more sense for a second page, or for links you want measured with the rest.
-2. **Keep scheduled posts on Lnk.Bio.** Its Unique tier has a scheduler; Trizlink's publishing is built and switched off, so nothing goes out from here.
+2. **Keep scheduled posts on Lnk.Bio.** Its Unique tier has a scheduler; Trizlink’s publishing is built and switched off, so nothing goes out from here.
 3. **[Sign in to Trizlink](/getting-started/create-account)** and rebuild the page from [blocks](/features/link-in-bio#blocks). An Instagram profile block is a card with your handle that opens your posts there. It does not mirror the grid as Lnk.Bio does.
 4. **Use short links inside the page.** A Link block can point at a Trizlink [short link](/features/short-links), so the tap is counted on the page and the click on the link.
 5. **[Publish](/features/link-in-bio#publishing)** and swap the address in your bio.
@@ -21,11 +21,11 @@ Lnk.Bio is a bio-link page with a free plan, a very cheap monthly tier, a one-ti
 
 - **Newsletter subscribers and contact messages** collected on Unique.
 - **Scheduled posts.**
-- **The page's history.** Views on the new page count from zero.
+- **The page’s history.** Views on the new page count from zero.
 
 ## The facts, as of 1 January 2027 {#facts}
 
-Rows come from Lnk.Bio's home page as read that day. <a href="https://lnk.bio" target="_blank" rel="noopener noreferrer nofollow">Check Lnk.Bio on its own site</a>. The page did not state short links or team roles, so those rows are left out.
+Rows come from Lnk.Bio’s home page as read that day. <a href="https://lnk.bio" target="_blank" rel="noopener noreferrer nofollow">Check Lnk.Bio on its own site</a>. The page did not state short links or team roles, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|

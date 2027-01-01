@@ -1,6 +1,6 @@
 ---
 title: "Moving from Switchy to Trizlink"
-description: "Moving from Switchy starts with your pixels, and the redirect trade-off a pixel brings on Trizlink. Switchy's prices and features, with the date read."
+description: "Moving from Switchy starts with your pixels, and the redirect trade-off a pixel brings on Trizlink. Switchy’s prices and features, with the date read."
 sidebar_label: "Switchy"
 last_update:
   date: 2026-12-22
@@ -11,7 +11,7 @@ Switchy customises links for social sharing and prices by tracked clicks, with r
 
 ## From Switchy, pixels first {#steps}
 
-1. **Write down your pixel IDs.** Switchy's value is in the pixels, so list each one with its provider before touching the links.
+1. **Write down your pixel IDs.** Switchy’s value is in the pixels, so list each one with its provider before touching the links.
 2. **[Sign in to Trizlink](/getting-started/create-account)** and add them under [tracking pixels](/features/tracking-and-utm#pixels). Meta, Google Analytics 4, Google Ads, TikTok, X, LinkedIn, Pinterest and Snapchat are supported, and each ID is checked for the right shape when you save it.
 3. **Read the redirect trade-off before attaching them.** A link carrying an active pixel returns a short [interstitial page](/features/tracking-and-utm#interstitial) instead of a `301`, because a tag needs somewhere to render. Attach pixels to the links you measure, not to every link.
 4. **Export the links from Switchy, or list them, and [import the CSV](/features/link-organization#import)** at `/dashboard/links/bulk-import`.
@@ -25,7 +25,7 @@ Switchy customises links for social sharing and prices by tracked clicks, with r
 
 ## The facts, as of 1 January 2027 {#facts}
 
-Switchy's pricing page that day gave the prices and three of the features below, each linked; the prices were the same as on 7 November. <a href="https://www.switchy.io" target="_blank" rel="noopener noreferrer nofollow">Check Switchy on its own site</a>. It said nothing about a bio page, scheduled posts, a free plan, QR codes, passwords, expiry, an API, bulk import, a UTM builder or a phone app, so those rows are not shown.
+Switchy’s pricing page that day gave the prices and three of the features below, each linked; the prices were the same as on 7 November. <a href="https://www.switchy.io" target="_blank" rel="noopener noreferrer nofollow">Check Switchy on its own site</a>. It said nothing about a bio page, scheduled posts, a free plan, QR codes, passwords, expiry, an API, bulk import, a UTM builder or a phone app, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|

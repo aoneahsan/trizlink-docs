@@ -1,6 +1,6 @@
 ---
 title: "Moving from Komi to Trizlink"
-description: "Products and campaigns stay on Komi; the page, YouTube and Spotify blocks move to Trizlink. Komi's prices and features, dated, with sources."
+description: "Products and campaigns stay on Komi; the page, YouTube and Spotify blocks move to Trizlink. Komi’s prices and features, dated, with sources."
 sidebar_label: "Komi"
 last_update:
   date: 2027-01-01
@@ -17,7 +17,7 @@ Komi is a creator mini-site with a free Starter tier and a Pro tier for digital 
 4. **Check embeds on your own network.** Spotify and YouTube blocks depend on those services loading for each visitor, and Trizlink cannot make a blocked embed appear.
 5. **[Publish](/features/link-in-bio#publishing)** and put the new address in your bio.
 
-Keep the Komi page up for a week after you change the address. When its views stop and the new page's climb, the people who had the old link have found the new one. Until then, put the new address at the top of the Komi page, so nobody lands on a list you've stopped updating.
+Keep the Komi page up for a week after you change the address. When its views stop and the new page’s climb, the people who had the old link have found the new one. Until then, put the new address at the top of the Komi page, so nobody lands on a list you’ve stopped updating.
 
 ## What stays on Komi {#stays}
 
@@ -27,7 +27,7 @@ Keep the Komi page up for a week after you change the address. When its views st
 
 ## The facts, as of 22 December 2026 {#facts}
 
-Rows come from Komi's pricing page as read that day. <a href="https://www.komi.io" target="_blank" rel="noopener noreferrer nofollow">Check Komi on its own site</a>. It did not mention short links, scheduled posts, team roles, a contact form or a phone app, so those rows are left out.
+Rows come from Komi’s pricing page as read that day. <a href="https://www.komi.io" target="_blank" rel="noopener noreferrer nofollow">Check Komi on its own site</a>. It did not mention short links, scheduled posts, team roles, a contact form or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|

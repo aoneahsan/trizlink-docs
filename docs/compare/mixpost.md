@@ -1,6 +1,6 @@
 ---
 title: "Moving from Mixpost to Trizlink"
-description: "Mixpost stays on your server for posting; hand Trizlink the links and bio page you no longer want to host. Mixpost's prices, with the date read."
+description: "Mixpost stays on your server for posting; hand Trizlink the links and bio page you no longer want to host. Mixpost’s prices, with the date read."
 sidebar_label: "Mixpost"
 last_update:
   date: 2026-12-22
@@ -11,7 +11,7 @@ Mixpost is a scheduler you can host yourself, free in its open-source Lite editi
 
 ## Mixpost stays on your server {#steps}
 
-**Keep Mixpost running for anything that has to post.** Trizlink's publishing is [built and switched off](/features/social-media#not-live), and nothing queued here is sent.
+**Keep Mixpost running for anything that has to post.** Trizlink’s publishing is [built and switched off](/features/social-media#not-live), and nothing queued here is sent.
 
 1. **Decide what you no longer want to host.** If Mixpost is only half of a self-hosted stack, the link shortener or bio page beside it may be the part worth handing over.
 2. **[Sign in](/getting-started/create-account)** and [import your links](/features/link-organization#import) from a CSV with a `target_url` column.
@@ -21,12 +21,12 @@ Mixpost is a scheduler you can host yourself, free in its open-source Lite editi
 ## What stays on Mixpost {#stays}
 
 - **Your server, its data and your licence.**
-- **White-label setups.** Mixpost's run on your server. [Trizlink's](/white-label) is hosted and run by us.
+- **White-label setups.** Mixpost’s run on your server. [Trizlink’s](/white-label) is hosted and run by us.
 - **Scheduled posts and connected accounts.**
 
 ## The facts, as of 1 January 2027 {#facts}
 
-Rows come from Mixpost's pricing page as read that day. <a href="https://mixpost.app" target="_blank" rel="noopener noreferrer nofollow">Check Mixpost on its own site</a>. It did not state short links, a bio page or a phone app, so those rows are left out.
+Rows come from Mixpost’s pricing page as read that day. <a href="https://mixpost.app" target="_blank" rel="noopener noreferrer nofollow">Check Mixpost on its own site</a>. It did not state short links, a bio page or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|

@@ -1,13 +1,13 @@
 ---
 title: "Moving from T2M to Trizlink"
-description: "Leave T2M's lifetime links alone and move the rest, passwords and expiry included. T2M's prices and features, with sources and the day read."
+description: "Leave T2M’s lifetime links alone and move the rest, passwords and expiry included. T2M’s prices and features, with sources and the day read."
 sidebar_label: "T2M"
 last_update:
   date: 2027-01-01
 keywords: ["t2m alternative", "move from t2m", trizlink]
 ---
 
-T2M sells a lifetime Basic tier for five dollars and monthly plans that add domains, passwords, QR codes and an API. For a handful of links that never expire, or a white-label shortener without the rest, T2M does something Trizlink does not. If the API should not cost ninety dollars a month, Trizlink's comes with every plan, Free included, and the bio page and social drafts share the account with the links. Read [Trizlink and T2M](https://trizlink.com/compare/t2m).
+T2M sells a lifetime Basic tier for five dollars and monthly plans that add domains, passwords, QR codes and an API. For a handful of links that never expire, or a white-label shortener without the rest, T2M does something Trizlink does not. If the API should not cost ninety dollars a month, Trizlink’s comes with every plan, Free included, and the bio page and social drafts share the account with the links. Read [Trizlink and T2M](https://trizlink.com/compare/t2m).
 
 ## Moving links off T2M {#steps}
 
@@ -15,17 +15,17 @@ T2M sells a lifetime Basic tier for five dollars and monthly plans that add doma
 2. **Export from a Standard plan or above.** T2M lists bulk tools from Standard. On Basic, write the list by hand.
 3. **[Sign in to Trizlink](/getting-started/create-account)** and build the CSV: `target_url`, plus `custom_code`, `password` and `expires_at` where T2M had them set.
 4. **Import** at `/dashboard/links/bulk-import`. Every problem row is named with its line number and the value read, and nothing is repaired silently.
-5. **Swap the API key in your scripts.** Trizlink's [API](/developers/access-keys) is on every plan, Free included. Make a key with only the scopes the script uses.
+5. **Swap the API key in your scripts.** Trizlink’s [API](/developers/access-keys) is on every plan, Free included. Make a key with only the scopes the script uses.
 
 ## What stays on T2M {#stays}
 
 - **Lifetime links and your T2M domains.** They resolve there. A domain can be [verified on Trizlink](/features/custom-domains#not-live) but not served.
-- **A white-label shortener on its own.** Trizlink's [white-label licence](/white-label) is the whole product under your name.
+- **A white-label shortener on its own.** Trizlink’s [white-label licence](/white-label) is the whole product under your name.
 - **Click counts so far.** They stay in T2M.
 
 ## The facts, as of 1 January 2027 {#facts}
 
-T2M's pricing page, read that day, is the source for every row. <a href="https://t2mio.com" target="_blank" rel="noopener noreferrer nofollow">Check T2M on its own site</a>. It did not state a bio page, scheduled posts or a phone app, so those rows are left out.
+T2M’s pricing page, read that day, is the source for every row. <a href="https://t2mio.com" target="_blank" rel="noopener noreferrer nofollow">Check T2M on its own site</a>. It did not state a bio page, scheduled posts or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -47,4 +47,4 @@ T2M's pricing page, read that day, is the source for every row. <a href="https:/
 | Bulk import from a file | Yes | Yes (From Standard) | <a href="https://t2mio.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | UTM builder | Yes | Yes (From Standard) | <a href="https://t2mio.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-T2M's lifetime tier has no counterpart here. Trizlink's plans are on the [pricing section](https://trizlink.com/#pricing).
+T2M’s lifetime tier has no counterpart here. Trizlink’s plans are on the [pricing section](https://trizlink.com/#pricing).

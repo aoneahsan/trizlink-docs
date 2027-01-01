@@ -1,6 +1,6 @@
 ---
 title: "Moving from Sprout Social to Trizlink"
-description: "Sprout Social keeps publishing and reports; link-making moves to a Trizlink workspace. Sprout's per-seat prices, with sources and the day read."
+description: "Sprout Social keeps publishing and reports; link-making moves to a Trizlink workspace. Sprout’s per-seat prices, with sources and the day read."
 sidebar_label: "Sprout Social"
 last_update:
   date: 2027-01-01
@@ -18,7 +18,7 @@ Sprout Social is a per-seat enterprise platform, with reporting, listening add-o
 3. **Make campaign links and a bio page here.** Clicks are reported by country, device, referrer and browser in [analytics](/features/analytics#breakdowns).
 4. **Let a [webhook](/features/tracking-and-utm#webhooks) tell your own systems when something happens,** if your reporting lives elsewhere.
 
-Start with one campaign that ends on a fixed date. You'll have a finished click report to judge, and nothing to undo if the team prefers Sprout.
+Start with one campaign that ends on a fixed date. You’ll have a finished click report to judge, and nothing to undo if the team prefers Sprout.
 
 ## What stays on Sprout Social {#stays}
 
@@ -28,7 +28,7 @@ Start with one campaign that ends on a fixed date. You'll have a finished click 
 
 ## The facts, as of 1 January 2027 {#facts}
 
-The rows are from Sprout Social's pricing page as read that day. <a href="https://sproutsocial.com" target="_blank" rel="noopener noreferrer nofollow">Check Sprout Social on its own site</a>. It did not state short links, a bio page or a free plan, so those rows are not shown.
+The rows are from Sprout Social’s pricing page as read that day. <a href="https://sproutsocial.com" target="_blank" rel="noopener noreferrer nofollow">Check Sprout Social on its own site</a>. It did not state short links, a bio page or a free plan, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -48,4 +48,4 @@ The rows are from Sprout Social's pricing page as read that day. <a href="https:
 | Best time to post | Yes | Yes | <a href="https://sproutsocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes | <a href="https://sproutsocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Seat prices on Sprout, plan prices on Trizlink's [pricing section](https://trizlink.com/#pricing).
+Seat prices on Sprout, plan prices on Trizlink’s [pricing section](https://trizlink.com/#pricing).

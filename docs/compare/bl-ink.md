@@ -7,7 +7,7 @@ last_update:
 keywords: ["bl.ink alternative", "move from bl.ink", "loftware digital link alternative", trizlink]
 ---
 
-BL.INK is now sold by Loftware as Loftware Digital Link: its old address forwards to Loftware's page, which calls it the product formerly named BL.INK. It earns its place on physical products: GS1 Digital Link QR codes printed from Loftware label templates, whose destinations stay editable after printing, bought through a talk with Loftware's team. Trizlink is for one person or a small team who wants a price on the page, a free plan to start on today, and the links, the bio page and the social drafts in one place. More on [who suits which](https://trizlink.com/compare/bl-ink).
+BL.INK is now sold by Loftware as Loftware Digital Link: its old address forwards to Loftware’s page, which calls it the product formerly named BL.INK. It earns its place on physical products: GS1 Digital Link QR codes printed from Loftware label templates, whose destinations stay editable after printing, bought through a talk with Loftware’s team. Trizlink is for one person or a small team who wants a price on the page, a free plan to start on today, and the links, the bio page and the social drafts in one place. More on [who suits which](https://trizlink.com/compare/bl-ink).
 
 ## When some links move off Loftware Digital Link {#steps}
 
@@ -25,7 +25,7 @@ BL.INK is now sold by Loftware as Loftware Digital Link: its old address forward
 
 ## The facts, as of 1 January 2027 {#facts}
 
-These rows come from Loftware's page for Loftware Digital Link, where BL.INK's address now forwards, read that day. It publishes no price, so the price row says quote only. <a href="https://www.loftware.com/products/connected-packaging" target="_blank" rel="noopener noreferrer nofollow">Check Loftware Digital Link on its own site</a>. It describes short links on a branded domain, QR codes, an API and link permissions. It did not state a bio page, scheduled posts, a free plan, passwords, expiry, bulk import, a UTM builder or a phone app, and its custom domains appear only in customer stories, so those rows are not shown.
+These rows come from Loftware’s page for Loftware Digital Link, where BL.INK’s address now forwards, read that day. It publishes no price, so the price row says quote only. <a href="https://www.loftware.com/products/connected-packaging" target="_blank" rel="noopener noreferrer nofollow">Check Loftware Digital Link on its own site</a>. It describes short links on a branded domain, QR codes, an API and link permissions. It did not state a bio page, scheduled posts, a free plan, passwords, expiry, bulk import, a UTM builder or a phone app, and its custom domains appear only in customer stories, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|

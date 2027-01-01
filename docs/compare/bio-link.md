@@ -1,6 +1,6 @@
 ---
 title: "Moving from Bio Link to Trizlink"
-description: "Rebuild a Bio Link page in Trizlink; the AI chat and collected emails stay behind. Bio Link's price and the rows its pages left out, with the date read."
+description: "Rebuild a Bio Link page in Trizlink; the AI chat and collected emails stay behind. Bio Link’s price and the rows its pages left out, with the date read."
 sidebar_label: "Bio Link"
 last_update:
   date: 2027-01-01
@@ -13,11 +13,11 @@ Bio Link is a bio page with one paid plan, and that plan adds an AI chat for vis
 
 1. **Write down every link and its label.** Nothing imports between bio products.
 2. **[Sign in with Google](/getting-started/create-account).** Free covers 30 published pages; the [limits](/features/link-in-bio#limits) list Pro and Team.
-3. **Build the page.** Link, Heading and Text blocks cover most Bio Link pages. Leave email collection where it is: Trizlink's [block for it](/features/link-in-bio#blocks) is built and not taking addresses yet.
+3. **Build the page.** Link, Heading and Text blocks cover most Bio Link pages. Leave email collection where it is: Trizlink’s [block for it](/features/link-in-bio#blocks) is built and not taking addresses yet.
 4. **Put a password on a page that should not be public.** A [password](/features/link-in-bio#privacy) is stored only as a hash and checked on the server.
 5. **[Publish](/features/link-in-bio#publishing)** and update your profile.
 
-Bio Link's view counts don't come across. Write down last month's number before you switch, or you'll have nothing to compare the new page with.
+Bio Link’s view counts don’t come across. Write down last month’s number before you switch, or you’ll have nothing to compare the new page with.
 
 ## What stays on Bio Link {#stays}
 
@@ -27,7 +27,7 @@ Bio Link's view counts don't come across. Write down last month's number before 
 
 ## The facts, as of 1 January 2027 {#facts}
 
-These rows come from Bio Link's home page as read that day; the price was the same as on 7 November. <a href="https://bio.link" target="_blank" rel="noopener noreferrer nofollow">Check Bio Link on its own site</a>. It did not state short links, scheduled posts, team roles, a free plan, a contact form or a phone app, so more than half of our usual rows are missing here.
+These rows come from Bio Link’s home page as read that day; the price was the same as on 7 November. <a href="https://bio.link" target="_blank" rel="noopener noreferrer nofollow">Check Bio Link on its own site</a>. It did not state short links, scheduled posts, team roles, a free plan, a contact form or a phone app, so more than half of our usual rows are missing here.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -40,4 +40,4 @@ These rows come from Bio Link's home page as read that day; the price was the sa
 | Collect emails on the page | Partly (Built; not taking submissions yet) | Yes | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes (Built-in analytics) | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-One plan on Bio Link; Trizlink's free and paid plans are on its [pricing section](https://trizlink.com/#pricing).
+One plan on Bio Link; Trizlink’s free and paid plans are on its [pricing section](https://trizlink.com/#pricing).

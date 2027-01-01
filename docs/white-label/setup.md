@@ -13,13 +13,13 @@ reference from that page. Nothing is issued by the redirect, and nothing by the 
 is issued once the Trizlink team has confirmed the transfer.
 
 1. **The licence email.** It carries the licence key and the certificate as a PDF, and goes to the address used on
-   the payment page. The thank-you page shows the order's status once; it does not need to stay open.
+   the payment page. The thank-you page shows the order’s status once; it does not need to stay open.
 2. **Domain and branding.** The Trizlink team writes to collect the domain, the name, the logo and the colours.
-   The buyer points the domain's DNS at the deployment; we issue its certificate.
-3. **The deployment.** We build and deploy it under the buyer's name. It serves its licence file at
+   The buyer points the domain’s DNS at the deployment; we issue its certificate.
+3. **The deployment.** We build and deploy it under the buyer’s name. It serves its licence file at
    `/.well-known/trizlink-white-label-license.json`, with the certificate beside it, so anyone can
    [verify it](/white-label/verify-a-licence).
-4. **Android, when licensed.** We build the app under the buyer's name and icon for upload from the buyer's
+4. **Android, when licensed.** We build the app under the buyer’s name and icon for upload from the buyer’s
    Google Play account.
 
 ## The check inside a deployment

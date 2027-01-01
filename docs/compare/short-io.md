@@ -1,6 +1,6 @@
 ---
 title: "Moving from Short.io to Trizlink"
-description: "Move links off Short.io while its custom domains keep serving the old ones, and set device rules again. Short.io's prices and features, dated."
+description: "Move links off Short.io while its custom domains keep serving the old ones, and set device rules again. Short.io’s prices and features, dated."
 sidebar_label: "Short.io"
 last_update:
   date: 2027-01-01
@@ -11,7 +11,7 @@ Short.io puts custom domains and click reports on every plan, the free one inclu
 
 ## Bringing Short.io links over {#steps}
 
-1. **Decide which domain's links to move.** On Short.io every link lives on one of your domains. Trizlink links live at `trizlink.com/<code>` for now, so a move means new addresses, and the old ones must keep working where they are.
+1. **Decide which domain’s links to move.** On Short.io every link lives on one of your domains. Trizlink links live at `trizlink.com/<code>` for now, so a move means new addresses, and the old ones must keep working where they are.
 2. **Export from Short.io.** Its pricing page lists bulk import; check your account for the matching export before you build a list by hand.
 3. **[Sign in with Google](/getting-started/create-account)** and keep the CSV open beside the [column list](/features/link-organization#import): `target_url` is required, and `custom_code`, `title`, `description`, `expires_at` and `password` are read if present.
 4. **Put the Pro-only settings back.** On Short.io, passwords and expiry start at Pro. Here they are columns in the file, so add them where you want them before importing.
@@ -20,12 +20,12 @@ Short.io puts custom domains and click reports on every plan, the free one inclu
 ## What stays on Short.io {#stays}
 
 - **Your custom domains and everything on them.** Trizlink can [prove you own a domain](/features/custom-domains#not-live) but cannot serve links from it yet, so the domain stays pointed at Short.io.
-- **Short.io "posts".** They are its bio feature; rebuild one as a [bio page](/features/link-in-bio#blocks) if you used it.
-- **Past clicks.** They stay in Short.io's reports.
+- **Short.io “posts”.** They are its bio feature; rebuild one as a [bio page](/features/link-in-bio#blocks) if you used it.
+- **Past clicks.** They stay in Short.io’s reports.
 
 ## The facts, as of 31 December 2026 {#facts}
 
-Prices and features as Short.io's own pages showed them that day, one source link per row. <a href="https://short.io" target="_blank" rel="noopener noreferrer nofollow">Check Short.io on its own site</a>. The phone app comes from its page on Google Play. Nothing there mentioned scheduled posts, so that row is dropped.
+Prices and features as Short.io’s own pages showed them that day, one source link per row. <a href="https://short.io" target="_blank" rel="noopener noreferrer nofollow">Check Short.io on its own site</a>. The phone app comes from its page on Google Play. Nothing there mentioned scheduled posts, so that row is dropped.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -50,4 +50,4 @@ Prices and features as Short.io's own pages showed them that day, one source lin
 | UTM builder | Yes | Yes | <a href="https://short.io/features" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes (Android app on Google Play) | <a href="https://play.google.com/store/apps/details?id=app.shortio.twa" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Trizlink's own numbers are on [its pricing section](https://trizlink.com/#pricing).
+Trizlink’s own numbers are on [its pricing section](https://trizlink.com/#pricing).

@@ -26,7 +26,7 @@ Beacons is a creator page builder: a link in bio plus a store, email tools, a me
 
 ## The facts, as of 31 December 2026 {#facts}
 
-Rows below are from Beacons' pricing page as read that day. It lists email collection and a contact form but does not mark which plan each starts on. <a href="https://beacons.ai" target="_blank" rel="noopener noreferrer nofollow">Check Beacons on its own site</a>. The page did not state short links, scheduled posts, team roles or a phone app, so those rows are dropped.
+Rows below are from Beacons’ pricing page as read that day. It lists email collection and a contact form but does not mark which plan each starts on. <a href="https://beacons.ai" target="_blank" rel="noopener noreferrer nofollow">Check Beacons on its own site</a>. The page did not state short links, scheduled posts, team roles or a phone app, so those rows are dropped.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -44,4 +44,4 @@ Rows below are from Beacons' pricing page as read that day. It lists email colle
 | Contact form on the page | Partly (Built; not taking submissions yet) | Yes (Listed; the plan it starts on is not marked) | <a href="https://beacons.ai/i/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes | <a href="https://beacons.ai/i/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Compare against Trizlink's [pricing section](https://trizlink.com/#pricing).
+Compare against Trizlink’s [pricing section](https://trizlink.com/#pricing).

@@ -1,6 +1,6 @@
 ---
 title: "Moving from Planable to Trizlink"
-description: "Client sign-off stays in Planable. Set up one Trizlink workspace per client for links and bio pages. Planable's prices, dated, with sources."
+description: "Client sign-off stays in Planable. Set up one Trizlink workspace per client for links and bio pages. Planable’s prices, dated, with sources."
 sidebar_label: "Planable"
 last_update:
   date: 2027-01-01
@@ -14,7 +14,7 @@ Planable is a collaboration-first planner priced per workspace and built around 
 **Client sign-off stays in Planable.** Trizlink has no approval step, and its publishing is built and switched off, so it cannot replace a review flow. Read [what is not live](/features/social-media#not-live) before planning.
 
 1. **Make one Trizlink [workspace](/features/workspaces-and-teams#what-it-owns) per client brand.** Links, bio pages and click data stay inside the workspace they belong to.
-2. **[Sign in](/getting-started/create-account) and invite each client's people as viewers.** A [viewer](/features/workspaces-and-teams#roles) reads links and analytics and can set up reports, and changes no link, page or post. There is no separate client role.
+2. **[Sign in](/getting-started/create-account) and invite each client’s people as viewers.** A [viewer](/features/workspaces-and-teams#roles) reads links and analytics and can set up reports, and changes no link, page or post. There is no separate client role.
 3. **Make the campaign links here.** Each [short link](/features/short-links) carries its own UTM tags and click report, which you can show a client without opening Planable.
 4. **Put those links into the posts your clients approve in Planable.**
 
@@ -26,7 +26,7 @@ Planable is a collaboration-first planner priced per workspace and built around 
 
 ## The facts, as of 1 January 2027 {#facts}
 
-Rows come from Planable's pricing page as read that day. <a href="https://planable.io" target="_blank" rel="noopener noreferrer nofollow">Check Planable on its own site</a>. It did not state short links or a bio page, so those rows are not shown.
+Rows come from Planable’s pricing page as read that day. <a href="https://planable.io" target="_blank" rel="noopener noreferrer nofollow">Check Planable on its own site</a>. It did not state short links or a bio page, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -46,4 +46,4 @@ Rows come from Planable's pricing page as read that day. <a href="https://planab
 | Best time to post | Yes | Yes (Analytics add-on, $12 a workspace a month on yearly billing, $14 on monthly) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes (Offered to visitors on a phone, with App Store and Google Play links) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Planable charges per workspace; Trizlink's plans are on the [pricing section](https://trizlink.com/#pricing).
+Planable charges per workspace; Trizlink’s plans are on the [pricing section](https://trizlink.com/#pricing).

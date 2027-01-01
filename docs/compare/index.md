@@ -8,7 +8,7 @@ last_update:
 keywords: [move to trizlink, bitly alternative, linktree alternative, buffer alternative]
 ---
 
-One guide per product you might be leaving: the steps, what does not come with you, and the prices and features from that product's own pages, dated. To decide first, start with [the comparisons on trizlink.com](https://trizlink.com/compare).
+One guide per product you might be leaving: the steps, what does not come with you, and the prices and features from that product’s own pages, dated. To decide first, start with [the comparisons on trizlink.com](https://trizlink.com/compare).
 
 We read each of the 37 on its own pages: 27 on 1 January 2027 and eight the day before. Komi and SocialBee were down for maintenance that day, so their facts are from 22 December 2026. Each guide has its own date above its tables. Two have moved: BL.INK is now sold as Loftware Digital Link, and Hopp lives at hopp.co. Rebrandly raised its prices, and Taplink shows different prices in different countries; both guides say so above their tables.
 

@@ -1,6 +1,6 @@
 ---
 title: "Moving from SocialBee to Trizlink"
-description: "Keep SocialBee's recycling categories and give each evergreen post a Trizlink short link. SocialBee's prices, with sources and the day read."
+description: "Keep SocialBee’s recycling categories and give each evergreen post a Trizlink short link. SocialBee’s prices, with sources and the day read."
 sidebar_label: "SocialBee"
 last_update:
   date: 2026-12-22
@@ -16,7 +16,7 @@ SocialBee schedules by content category, with unlimited AI drafting on every pla
 1. **Give each evergreen post a Trizlink link.** A post that recycles for a year is a link that gets clicked for a year. Make it a [short link](/features/short-links) and you can change the destination without editing the post.
 2. **[Sign in](/getting-started/create-account) and file those links in one [folder](/features/link-organization#structures) per category,** so the reports line up with the way you post.
 3. **Try AI drafting with a counted allowance.** The [composer](/features/social-media#composer) shows how many AI requests you have left beside the button.
-4. **Paste the new links into SocialBee's category posts.**
+4. **Paste the new links into SocialBee’s category posts.**
 
 ## What stays on SocialBee {#stays}
 
@@ -26,7 +26,7 @@ SocialBee schedules by content category, with unlimited AI drafting on every pla
 
 ## The facts, as of 22 December 2026 {#facts}
 
-Rows come from SocialBee's pricing page as read that day. <a href="https://socialbee.com" target="_blank" rel="noopener noreferrer nofollow">Check SocialBee on its own site</a>. It did not mention short links, a bio page, a free plan, an API, a calendar, best-time suggestions or a phone app, so more than half of our usual rows are missing.
+Rows come from SocialBee’s pricing page as read that day. <a href="https://socialbee.com" target="_blank" rel="noopener noreferrer nofollow">Check SocialBee on its own site</a>. It did not mention short links, a bio page, a free plan, an API, a calendar, best-time suggestions or a phone app, so more than half of our usual rows are missing.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -41,4 +41,4 @@ Rows come from SocialBee's pricing page as read that day. <a href="https://socia
 | Post approval before publishing | No | Yes (From Accelerate) | <a href="https://socialbee.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | AI drafts and captions | Yes | Yes (Unlimited on every plan) | <a href="https://socialbee.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-The AI allowance per plan, with the prices, is on Trizlink's [pricing section](https://trizlink.com/#pricing).
+The AI allowance per plan, with the prices, is on Trizlink’s [pricing section](https://trizlink.com/#pricing).

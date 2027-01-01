@@ -1,13 +1,13 @@
 ---
 title: "Moving from TinyURL to Trizlink"
-description: "Move the TinyURL links you still edit into Trizlink and leave the forgotten ones be. TinyURL's prices, and what its page did not say, dated."
+description: "Move the TinyURL links you still edit into Trizlink and leave the forgotten ones be. TinyURL’s prices, and what its page did not say, dated."
 sidebar_label: "TinyURL"
 last_update:
   date: 2026-12-22
 keywords: ["tinyurl alternative", "move from tinyurl", trizlink]
 ---
 
-TinyURL is one of the oldest shorteners on the web, with paid tiers for branded domains, editing and bulk links. Somebody making tens of thousands of links a month at a flat price, or who wants a name every reader recognises on the link, is well served there. If 125 links a month on the first paid tier is too tight, Trizlink's Pro gives 50,000, and the links can feed a bio page and a social calendar in the same account. [Trizlink and TinyURL, side by side](https://trizlink.com/compare/tinyurl).
+TinyURL is one of the oldest shorteners on the web, with paid tiers for branded domains, editing and bulk links. Somebody making tens of thousands of links a month at a flat price, or who wants a name every reader recognises on the link, is well served there. If 125 links a month on the first paid tier is too tight, Trizlink’s Pro gives 50,000, and the links can feed a bio page and a social calendar in the same account. [Trizlink and TinyURL, side by side](https://trizlink.com/compare/tinyurl).
 
 ## Leaving TinyURL {#steps}
 
@@ -25,7 +25,7 @@ TinyURL is one of the oldest shorteners on the web, with paid tiers for branded 
 
 ## The facts, as of 1 January 2027 {#facts}
 
-TinyURL's pricing page, read that day, is the source for each row; its prices had not moved since 7 November. <a href="https://tinyurl.com" target="_blank" rel="noopener noreferrer nofollow">Check TinyURL on its own site</a>. The page said nothing about a bio page, scheduled posts, team roles, passwords on links, a UTM builder or a phone app. Those rows are left out rather than filled with guesses.
+TinyURL’s pricing page, read that day, is the source for each row; its prices had not moved since 7 November. <a href="https://tinyurl.com" target="_blank" rel="noopener noreferrer nofollow">Check TinyURL on its own site</a>. The page said nothing about a bio page, scheduled posts, team roles, passwords on links, a UTM builder or a phone app. Those rows are left out rather than filled with guesses.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -44,4 +44,4 @@ TinyURL's pricing page, read that day, is the source for each row; its prices ha
 | Public API | Yes | Yes (A short-URL API, listed in its Features menu) | <a href="https://tinyurl.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Bulk import from a file | Yes | Yes (Bulk 50K plan) | <a href="https://tinyurl.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-TinyURL's first paid tier gives 125 links a month; Trizlink's limits and prices are on the [pricing section](https://trizlink.com/#pricing).
+TinyURL’s first paid tier gives 125 links a month; Trizlink’s limits and prices are on the [pricing section](https://trizlink.com/#pricing).

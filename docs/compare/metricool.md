@@ -1,6 +1,6 @@
 ---
 title: "Moving from Metricool to Trizlink"
-description: "Metricool keeps posting and competitor reports; its paid-tier bio page moves to Trizlink's free one. Metricool's prices, with the date read."
+description: "Metricool keeps posting and competitor reports; its paid-tier bio page moves to Trizlink’s free one. Metricool’s prices, with the date read."
 sidebar_label: "Metricool"
 last_update:
   date: 2027-01-01
@@ -11,14 +11,14 @@ Metricool is an analytics-led planner priced by brand, with a free plan and a li
 
 ## What moves from Metricool {#steps}
 
-**Metricool keeps posting and its competitor reports.** Trizlink's publishing is [built and switched off](/features/social-media#not-live).
+**Metricool keeps posting and its competitor reports.** Trizlink’s publishing is [built and switched off](/features/social-media#not-live).
 
-1. **Rebuild the Starter bio page.** Metricool's link-in-bio starts on a paid tier; a [Trizlink bio page](/features/link-in-bio) is on the free plan, up to 30 published.
+1. **Rebuild the Starter bio page.** Metricool’s link-in-bio starts on a paid tier; a [Trizlink bio page](/features/link-in-bio) is on the free plan, up to 30 published.
 2. **[Sign in](/getting-started/create-account)** and make one [workspace](/features/workspaces-and-teams#what-it-owns) per brand if you manage several.
 3. **Measure links on their own.** Each short link has its own [click report](/features/analytics), kept 90 days on Free, 365 on Pro and 730 on Team.
 4. **Use the new links in posts you still schedule from Metricool.**
 
-Copy last month's bio page numbers out of Metricool before you switch. Trizlink counts from the first visit to the new page and can't import older ones, so that note is the only way to compare the two pages later. A month is enough; a year of it won't change the decision.
+Copy last month’s bio page numbers out of Metricool before you switch. Trizlink counts from the first visit to the new page and can’t import older ones, so that note is the only way to compare the two pages later. A month is enough; a year of it won’t change the decision.
 
 ## What stays on Metricool {#stays}
 
@@ -28,7 +28,7 @@ Copy last month's bio page numbers out of Metricool before you switch. Trizlink 
 
 ## The facts, as of 31 December 2026 {#facts}
 
-Rows come from Metricool's pricing page as read that day, and the phone app from its page on Google Play. <a href="https://metricool.com" target="_blank" rel="noopener noreferrer nofollow">Check Metricool on its own site</a>. It did not state short links, so that row is not shown.
+Rows come from Metricool’s pricing page as read that day, and the phone app from its page on Google Play. <a href="https://metricool.com" target="_blank" rel="noopener noreferrer nofollow">Check Metricool on its own site</a>. It did not state short links, so that row is not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -49,4 +49,4 @@ Rows come from Metricool's pricing page as read that day, and the phone app from
 | Best time to post | Yes | Yes | <a href="https://metricool.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes (On Google Play) | <a href="https://play.google.com/store/apps/details?id=com.ionicframework.metricool185346" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Metricool scales by brand; Trizlink's plans are on its [pricing section](https://trizlink.com/#pricing).
+Metricool scales by brand; Trizlink’s plans are on its [pricing section](https://trizlink.com/#pricing).

@@ -1,6 +1,6 @@
 ---
 title: "Moving from Later to Trizlink"
-description: "Keep posting from Later and move its bio page to Trizlink, with expiring links for offers. Later's prices and features, dated, with sources."
+description: "Keep posting from Later and move its bio page to Trizlink, with expiring links for offers. Later’s prices and features, dated, with sources."
 sidebar_label: "Later"
 last_update:
   date: 2027-01-01
@@ -9,7 +9,7 @@ keywords: ["later alternative", "move from later", trizlink]
 
 Later is a visual scheduler priced by social sets, with a link-in-bio page and best-time suggestions built in. If Instagram, TikTok and Pinterest auto-publishing with a visual feed preview is your daily work, or you earn through affiliate links it generates, Later is the right tool. Trizlink suits someone who wants a standing free plan rather than a trial, with short links that carry passwords and expiry dates. [Trizlink and Later](https://trizlink.com/compare/later).
 
-## Moving Later's bio page {#steps}
+## Moving Later’s bio page {#steps}
 
 **Keep posting from Later.** Trizlink cannot publish today; its publishing is [built and switched off](/features/social-media#not-live), and TikTok and Pinterest cannot be connected at all.
 
@@ -26,7 +26,7 @@ Later is a visual scheduler priced by social sets, with a link-in-bio page and b
 
 ## The facts, as of 31 December 2026 {#facts}
 
-Rows come from Later's pricing page as read that day. <a href="https://later.com" target="_blank" rel="noopener noreferrer nofollow">Check Later on its own site</a>. It did not state short links, a free plan or an API, so those rows are dropped.
+Rows come from Later’s pricing page as read that day. <a href="https://later.com" target="_blank" rel="noopener noreferrer nofollow">Check Later on its own site</a>. It did not state short links, a free plan or an API, so those rows are dropped.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|

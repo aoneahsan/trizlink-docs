@@ -1,6 +1,6 @@
 ---
 title: "Moving from Buffer to Trizlink"
-description: "Buffer keeps posting, because Trizlink's publishing is switched off. Move the Start Page and the links. Buffer's prices, with the date read."
+description: "Buffer keeps posting, because Trizlink’s publishing is switched off. Move the Start Page and the links. Buffer’s prices, with the date read."
 sidebar_label: "Buffer"
 last_update:
   date: 2027-01-01
@@ -11,7 +11,7 @@ Buffer schedules posts and prices them per connected channel, with a free plan f
 
 ## Next to Buffer, not instead of it {#steps}
 
-**Buffer keeps posting.** Trizlink's social publishing is built and switched off, so nothing you queue here goes out. [What is not live yet](/features/social-media#not-live) explains why. What moves today is the part of Buffer that was never really about posting.
+**Buffer keeps posting.** Trizlink’s social publishing is built and switched off, so nothing you queue here goes out. [What is not live yet](/features/social-media#not-live) explains why. What moves today is the part of Buffer that was never really about posting.
 
 1. **Rebuild your Start Page as a [bio page](/features/link-in-bio), and do it before February.** Buffer is retiring Start Page: it stopped taking new ones on November 4, 2026, and says it will begin taking down pages that have not been moved on February 2, 2027. Here it is a page with its own view counts; Free covers 30 of them.
 2. **Stop letting Buffer shorten your links.** Make them in Trizlink instead, so each [short link](/features/short-links) records its own clicks, by country, device and referrer.
@@ -26,7 +26,7 @@ Buffer schedules posts and prices them per connected channel, with a free plan f
 
 ## The facts, as of 31 December 2026 {#facts}
 
-Buffer's pricing page, read that day, is the source for each row but two. The link-in-bio row comes from Buffer's own notice that it is retiring Start Page, read on 22 December, and the phone app from its page on Google Play. <a href="https://buffer.com" target="_blank" rel="noopener noreferrer nofollow">Check Buffer on its own site</a>. It did not state best-time suggestions, so that row is left out.
+Buffer’s pricing page, read that day, is the source for each row but two. The link-in-bio row comes from Buffer’s own notice that it is retiring Start Page, read on 22 December, and the phone app from its page on Google Play. <a href="https://buffer.com" target="_blank" rel="noopener noreferrer nofollow">Check Buffer on its own site</a>. It did not state best-time suggestions, so that row is left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|

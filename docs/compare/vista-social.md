@@ -1,6 +1,6 @@
 ---
 title: "Moving from Vista Social to Trizlink"
-description: "Vista Social keeps publishing; the Vista Page becomes a Trizlink bio page. Vista Social's prices and features, with sources and the day read."
+description: "Vista Social keeps publishing; the Vista Page becomes a Trizlink bio page. Vista Social’s prices and features, with sources and the day read."
 sidebar_label: "Vista Social"
 last_update:
   date: 2026-12-22
@@ -11,11 +11,11 @@ Vista Social is a profile-based planner with a link-in-bio page, approval workfl
 
 ## Vista Page to Trizlink {#steps}
 
-**Vista Social keeps publishing.** Trizlink's publishing is [built and switched off](/features/social-media#not-live), so queued posts stay pending.
+**Vista Social keeps publishing.** Trizlink’s publishing is [built and switched off](/features/social-media#not-live), so queued posts stay pending.
 
 1. **Recreate the Vista Page as a [bio page](/features/link-in-bio#blocks).** Choose a layout, add your links as blocks, publish.
 2. **[Sign in](/getting-started/create-account)** and invite the second person on the team as an admin or member.
-3. **Draft in the [composer](/features/social-media#composer)** if you want to see each network's preview, then copy the text to Vista Social to post.
+3. **Draft in the [composer](/features/social-media#composer)** if you want to see each network’s preview, then copy the text to Vista Social to post.
 4. **Change your bio link** to the new page.
 
 Check the new page on a phone before you change the address in your bio. Most people who tap that address are holding one, and a block order that looks right on a laptop can push your main link below the first screen.
@@ -28,7 +28,7 @@ Check the new page on a phone before you change the address in your bio. Most pe
 
 ## The facts, as of 1 January 2027 {#facts}
 
-Each row is from Vista Social's pricing page as read that day. <a href="https://vistasocial.com" target="_blank" rel="noopener noreferrer nofollow">Check Vista Social on its own site</a>. It did not state a free plan, so that row is left out.
+Each row is from Vista Social’s pricing page as read that day. <a href="https://vistasocial.com" target="_blank" rel="noopener noreferrer nofollow">Check Vista Social on its own site</a>. It did not state a free plan, so that row is left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -50,4 +50,4 @@ Each row is from Vista Social's pricing page as read that day. <a href="https://
 | Best time to post | Yes | Yes (Optimal time recommendation) | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes (iOS and Android listed under Apps) | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-For a two-person team, read Trizlink's [pricing section](https://trizlink.com/#pricing) before Vista's Advanced tier.
+For a two-person team, read Trizlink’s [pricing section](https://trizlink.com/#pricing) before Vista’s Advanced tier.

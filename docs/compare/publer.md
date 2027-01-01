@@ -1,6 +1,6 @@
 ---
 title: "Moving from Publer to Trizlink"
-description: "Publer keeps posting; rebuild Linkie as a Trizlink bio page you arrange yourself. Publer's prices and features, with sources and the day read."
+description: "Publer keeps posting; rebuild Linkie as a Trizlink bio page you arrange yourself. Publer’s prices and features, with sources and the day read."
 sidebar_label: "Publer"
 last_update:
   date: 2027-01-01
@@ -18,17 +18,17 @@ Publer schedules posts priced by social accounts and members, with a free plan a
 3. **Make links for your RSS-driven posts here,** with a password or an expiry date where an offer ends.
 4. **Point your bio at the new page.**
 
-Linkie updates itself, and this page won't. That is the real cost of the move: each time a post deserves a place, someone adds the block by hand. Give that job to whoever writes the post, as their last step. If nobody will do it, keep Linkie and make only your short links here.
+Linkie updates itself, and this page won’t. That is the real cost of the move: each time a post deserves a place, someone adds the block by hand. Give that job to whoever writes the post, as their last step. If nobody will do it, keep Linkie and make only your short links here.
 
 ## What stays on Publer {#stays}
 
 - **RSS automations, scheduled posts and connected accounts.**
 - **Approvals for additional members.** Trizlink has none.
-- **Linkie's view history.**
+- **Linkie’s view history.**
 
 ## The facts, as of 31 December 2026 {#facts}
 
-Publer's plans and features pages, read that day, are behind each row; the phone app comes from its page on Google Play. Its prices are set with sliders, and the figures are the ones it opens with. <a href="https://publer.com" target="_blank" rel="noopener noreferrer nofollow">Check Publer on its own site</a>. It did not state short links, so that row is left out.
+Publer’s plans and features pages, read that day, are behind each row; the phone app comes from its page on Google Play. Its prices are set with sliders, and the figures are the ones it opens with. <a href="https://publer.com" target="_blank" rel="noopener noreferrer nofollow">Check Publer on its own site</a>. It did not state short links, so that row is left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -50,4 +50,4 @@ Publer's plans and features pages, read that day, are behind each row; the phone
 | Best time to post | Yes | Yes (Business) | <a href="https://publer.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes (On Google Play) | <a href="https://play.google.com/store/apps/details?id=io.publer" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Trizlink's [pricing section](https://trizlink.com/#pricing) lists each plan's price.
+Trizlink’s [pricing section](https://trizlink.com/#pricing) lists each plan’s price.

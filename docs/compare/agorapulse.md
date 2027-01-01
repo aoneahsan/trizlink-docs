@@ -1,6 +1,6 @@
 ---
 title: "Moving from Agorapulse to Trizlink"
-description: "Agorapulse keeps the inbox and publishing; the link-in-bio and protected links move to Trizlink. Agorapulse's prices, each dated and sourced."
+description: "Agorapulse keeps the inbox and publishing; the link-in-bio and protected links move to Trizlink. Agorapulse’s prices, each dated and sourced."
 sidebar_label: "Agorapulse"
 last_update:
   date: 2026-12-22
@@ -13,7 +13,7 @@ Agorapulse is a per-user inbox and publishing suite with a free plan and a link-
 
 **The inbox and publishing stay in Agorapulse.** Trizlink has no inbox for social messages, and its publishing is [built and switched off](/features/social-media#not-live).
 
-1. **Rebuild the link-in-bio.** On Agorapulse it starts at Professional; [Trizlink's bio page](/features/link-in-bio) is on the free plan.
+1. **Rebuild the link-in-bio.** On Agorapulse it starts at Professional; [Trizlink’s bio page](/features/link-in-bio) is on the free plan.
 2. **[Sign in](/getting-started/create-account)** and invite the people who maintain it as members.
 3. **Protect links that should not travel.** A link with a [password](/features/short-links#gates) asks for it before resolving, and the password is checked on the server.
 4. **Paste the new links into posts you publish from Agorapulse.**
@@ -26,7 +26,7 @@ Agorapulse is a per-user inbox and publishing suite with a free plan and a link-
 
 ## The facts, as of 1 January 2027 {#facts}
 
-Rows come from Agorapulse's pricing page as read that day. <a href="https://www.agorapulse.com" target="_blank" rel="noopener noreferrer nofollow">Check Agorapulse on its own site</a>. It had an answer to every row we compare.
+Rows come from Agorapulse’s pricing page as read that day. <a href="https://www.agorapulse.com" target="_blank" rel="noopener noreferrer nofollow">Check Agorapulse on its own site</a>. It had an answer to every row we compare.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -50,4 +50,4 @@ Rows come from Agorapulse's pricing page as read that day. <a href="https://www.
 | Best time to post | Yes | Yes (Recommended publishing times in the composer) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes (iOS and Android) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Per-user maths on one side; Trizlink's [pricing section](https://trizlink.com/#pricing) on the other.
+Per-user maths on one side; Trizlink’s [pricing section](https://trizlink.com/#pricing) on the other.

@@ -1,6 +1,6 @@
 ---
 title: "Moving from Cuttly to Trizlink"
-description: "From Cuttly to Trizlink: export, map five roles onto four, keep your UTM tags and rebuild bio pages. Cuttly's prices and features, with the date read."
+description: "From Cuttly to Trizlink: export, map five roles onto four, keep your UTM tags and rebuild bio pages. Cuttly’s prices and features, with the date read."
 sidebar_label: "Cuttly"
 last_update:
   date: 2026-12-22
@@ -21,11 +21,11 @@ Cuttly is a shortener with link-in-bio pages, team plans and a detailed feature 
 
 - **cutt.ly addresses and your branded domains.** They keep resolving on Cuttly. Trizlink cannot [serve a custom domain](/features/custom-domains#not-live) yet.
 - **TRAI headers and the team chat.** Neither exists here.
-- **Click history.** It stays in Cuttly's reports.
+- **Click history.** It stays in Cuttly’s reports.
 
 ## The facts, as of 1 January 2027 {#facts}
 
-These rows come from Cuttly's pricing page as it stood that day. <a href="https://cutt.ly" target="_blank" rel="noopener noreferrer nofollow">Check Cuttly on its own site</a>. The page did not say whether Cuttly schedules social posts or has a phone app, so those rows are left out.
+These rows come from Cuttly’s pricing page as it stood that day. <a href="https://cutt.ly" target="_blank" rel="noopener noreferrer nofollow">Check Cuttly on its own site</a>. The page did not say whether Cuttly schedules social posts or has a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -49,4 +49,4 @@ These rows come from Cuttly's pricing page as it stood that day. <a href="https:
 | Bulk import from a file | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | UTM builder | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Thirty links a month is Cuttly's free line; Trizlink's is on the [pricing section](https://trizlink.com/#pricing).
+Thirty links a month is Cuttly’s free line; Trizlink’s is on the [pricing section](https://trizlink.com/#pricing).

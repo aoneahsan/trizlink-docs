@@ -8,8 +8,8 @@ last_update:
 keywords: [trizlink white label, white-label link shortener, license trizlink, trizlink source code]
 ---
 
-A white-label licence is Trizlink, run by the Trizlink team under another company's name. We host it, deploy it on
-a domain the buyer owns, and replace Trizlink's name, logo and colours with theirs. The buyer offers it to their
+A white-label licence is Trizlink, run by the Trizlink team under another company’s name. We host it, deploy it on
+a domain the buyer owns, and replace Trizlink’s name, logo and colours with theirs. The buyer offers it to their
 own customers. The source code stays with us.
 
 The other path is the **source buyout**: the buyer receives the code of every repository that builds the web app
@@ -36,6 +36,6 @@ quoted and paid separately. The full wording is on the
 [licence terms](https://trizlink.com/white-label/license-terms) page and in the
 [Terms of Service](https://trizlink.com/terms#white-label).
 
-A deployment inherits Trizlink's limits along with its features. Social publishing is built and switched off,
-sign-in is Google only, and serving short links from a workspace's own domain is not switched on. Each changes in
+A deployment inherits Trizlink’s limits along with its features. Social publishing is built and switched off,
+sign-in is Google only, and serving short links from a workspace’s own domain is not switched on. Each changes in
 a white-label deployment when it changes in Trizlink.

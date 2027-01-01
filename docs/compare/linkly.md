@@ -1,21 +1,21 @@
 ---
 title: "Moving from Linkly to Trizlink"
-description: "Bring Linkly links across and rebuild their country and device rules by hand. Linkly's prices and features, each with its source and the day it was read."
+description: "Bring Linkly links across and rebuild their country and device rules by hand. Linkly’s prices and features, each with its source and the day it was read."
 sidebar_label: "Linkly"
 last_update:
   date: 2026-12-22
 keywords: ["linkly alternative", "move from linkly", trizlink]
 ---
 
-Linkly tracks clicks, sells add-on packs for more clicks and links, and has a flat unlimited tier. Link rotators, geo and device redirect rules and public analytics pages are its strengths, and some people prefer buying a pack to moving up a tier. If 500 tracked clicks a month on a free account runs out fast, Trizlink's free plan tracks 50,000, and the links sit beside a bio page and a social calendar. [Trizlink and Linkly](https://trizlink.com/compare/linkly).
+Linkly tracks clicks, sells add-on packs for more clicks and links, and has a flat unlimited tier. Link rotators, geo and device redirect rules and public analytics pages are its strengths, and some people prefer buying a pack to moving up a tier. If 500 tracked clicks a month on a free account runs out fast, Trizlink’s free plan tracks 50,000, and the links sit beside a bio page and a social calendar. [Trizlink and Linkly](https://trizlink.com/compare/linkly).
 
 ## Rules and all, from Linkly {#steps}
 
 1. **Export your links.** Linkly gives full API access on its free plan, so even without an export button you can read your links in code and write them to a CSV.
-2. **Note each link's rules before you import.** The CSV carries the destination, code, title, password and expiry. Geo and device rules do not travel in the file.
+2. **Note each link’s rules before you import.** The CSV carries the destination, code, title, password and expiry. Geo and device rules do not travel in the file.
 3. **[Sign in](/getting-started/create-account) and [import](/features/link-organization#import)** at `/dashboard/links/bulk-import`.
 4. **Rebuild the rules on each link.** Trizlink has [country rules, device destinations and an A/B split](/features/short-links#targeting), checked in that order with the first match winning. There is no catch-all country default, so leave the main destination as the fallback.
-5. **Check the UTM order.** A tag already in the destination wins over the link's own [default tags](/features/short-links#utm). If Linkly appended tags for you, look at one redirect before trusting the reports.
+5. **Check the UTM order.** A tag already in the destination wins over the link’s own [default tags](/features/short-links#utm). If Linkly appended tags for you, look at one redirect before trusting the reports.
 
 ## What stays on Linkly {#stays}
 
@@ -25,7 +25,7 @@ Linkly tracks clicks, sells add-on packs for more clicks and links, and has a fl
 
 ## The facts, as of 1 January 2027 {#facts}
 
-The rows come from Linkly's pricing page as it read that day. <a href="https://linklyhq.com" target="_blank" rel="noopener noreferrer nofollow">Check Linkly on its own site</a>. That page did not state a bio page, scheduled posts, team roles, bulk import or a phone app, so those rows are dropped.
+The rows come from Linkly’s pricing page as it read that day. <a href="https://linklyhq.com" target="_blank" rel="noopener noreferrer nofollow">Check Linkly on its own site</a>. That page did not state a bio page, scheduled posts, team roles, bulk import or a phone app, so those rows are dropped.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -46,4 +46,4 @@ The rows come from Linkly's pricing page as it read that day. <a href="https://l
 | Public API | Yes | Yes (Full API access on Free) | <a href="https://linklyhq.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | UTM builder | Yes | Yes (From Starter) | <a href="https://linklyhq.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
-Weigh Linkly's add-on packs against the plans on Trizlink's [pricing section](https://trizlink.com/#pricing).
+Weigh Linkly’s add-on packs against the plans on Trizlink’s [pricing section](https://trizlink.com/#pricing).
