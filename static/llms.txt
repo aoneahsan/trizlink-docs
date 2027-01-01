@@ -99,7 +99,7 @@ This file follows [llmstxt.org](https://llmstxt.org). It changes together with t
 
 ## More from the same team
 
-- [Products from Zaions](https://docs.trizlink.com/ecosystem/): The other 24 products from Trizlink's team at Zaions, as cards, a list or a table.
+- [Products from Zaions](https://docs.trizlink.com/ecosystem/): The other 25 products from Trizlink's team at Zaions, as cards, a list or a table.
 - [About the developer](https://docs.trizlink.com/about-developer/): Who builds Trizlink and how these docs are checked.
 
 ## Products from Zaions
@@ -127,9 +127,10 @@ Each page says what one of the other products does, from the angle of someone wh
 - [Waylock: what to share while it is tested](https://docs.trizlink.com/ecosystem/waylock/): A route planner for Android, still with internal testers, so there is nothing public to install yet. Its guides can be read today. What to share meanwhile.
 - [Capacitor Auth Manager: sign-in, no Firebase](https://docs.trizlink.com/ecosystem/capacitor-auth-manager/): A Capacitor plugin with one Google sign-in call for the browser, Android and iOS, and no Firebase in the app. In version 4.x, Google is its only provider.
 - [Eat This: for someone watching one nutrient](https://docs.trizlink.com/ecosystem/eatthis/): Look food up by the nutrient you need and see what a single serving supplies; Eat This also says when a question is one for a doctor. Who to send it to.
+- [LearnQuest: for a parent who asks what was learned](https://docs.trizlink.com/ecosystem/learnquest/): Short quests for children aged 1 to 15 and a weekly journal for the parents. Which LearnQuest address to send, and who in a family or a school it suits.
 - [SlackVault: a team's Slack history as files](https://docs.trizlink.com/ecosystem/slackvault/): Turn a Slack workspace's history into files the team keeps, one channel or all of it, while SlackVault only ever reads from Slack. Who to send it to.
 - [SMS App: text a whole list from your phone](https://docs.trizlink.com/ecosystem/smsapp/): Texts one message to a long list of Pakistani mobile numbers, sent by your own Android phone and paced so it never goes out all at once. Who it suits.
-- [Strata Storage: for secrets kept on a phone](https://docs.trizlink.com/ecosystem/strata-storage/): A single API for the browser's storage and the phone's, with secrets kept in the Keychain on iOS and in encrypted preferences on Android. Who to send it to.
+- [Strata Storage: for secrets kept on a phone](https://docs.trizlink.com/ecosystem/strata-storage/): A single API for the browser's storage and the phone's, with secrets kept in the Keychain on iOS and encrypted with a Keystore key on Android. Who to send it to.
 
 ## Guides
 

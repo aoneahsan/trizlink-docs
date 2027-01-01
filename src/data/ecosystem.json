@@ -1,7 +1,7 @@
 {
   "source": "projects-finalization-record ecosystem/products.json",
-  "sourceCommit": "21ad870",
-  "vendored": "2026-12-22",
+  "sourceCommit": "b516cbf",
+  "vendored": "2027-01-01",
   "products": [
     {
       "id": "achat",
@@ -78,7 +78,9 @@
       "category": "mobile-app",
       "url": "https://eatthis.aoneahsan.com/",
       "docsUrl": "https://eatthis-docs.aoneahsan.com/",
-      "platforms": {},
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.eatthis"
+      },
       "accent": "#a65c0f",
       "mainOrder": null,
       "visitName": null
@@ -121,6 +123,18 @@
       },
       "accent": "#6e2bf6",
       "mainOrder": 5,
+      "visitName": null
+    },
+    {
+      "id": "learnquest",
+      "name": "LearnQuest",
+      "kind": null,
+      "category": "web-app",
+      "url": "https://learnqai.aoneahsan.com",
+      "docsUrl": "https://learnqai-docs.aoneahsan.com",
+      "platforms": {},
+      "accent": "#006267",
+      "mainOrder": null,
       "visitName": null
     },
     {
@@ -262,7 +276,7 @@
       "platforms": {
         "npm": "https://www.npmjs.com/package/strata-storage"
       },
-      "accent": "#8b5cf6",
+      "accent": "#b63250",
       "mainOrder": null,
       "visitName": null
     },
@@ -272,9 +286,9 @@
       "kind": null,
       "category": "web-app",
       "url": "https://tilawah.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://tilawah-docs.aoneahsan.com",
       "platforms": {},
-      "accent": "#0f766e",
+      "accent": "#735601",
       "mainOrder": 17,
       "visitName": null
     },

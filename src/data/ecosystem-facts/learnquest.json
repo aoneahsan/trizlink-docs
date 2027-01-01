@@ -1,0 +1,31 @@
+{
+  "id": "learnquest",
+  "sourceCommit": "b516cbf",
+  "facts": [
+    {
+      "id": "learnquest-1",
+      "text": "LearnQuest has short quests for children aged 1 to 15.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "learnquest-2",
+      "text": "Parents read a weekly journal of what each child practised.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "learnquest-3",
+      "text": "Students join a class with one code and no email.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "learnquest-4",
+      "text": "A stuck child gets a hint, never the answer.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "learnquest-5",
+      "text": "Children cheer each other with stamps; there is nowhere to type a message.",
+      "checked": "2027-01-01"
+    }
+  ]
+}

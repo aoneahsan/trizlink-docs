@@ -1,0 +1,28 @@
+{
+  "line": "For a parent who asks what the child did all week: short quests, and a weekly journal that answers.",
+  "title": "LearnQuest: for a parent who asks what was learned",
+  "description": "Short quests for children aged 1 to 15 and a weekly journal for the parents. Which LearnQuest address to send, and who in a family or a school it suits.",
+  "updated": "2027-01-01",
+  "intro": "Send LearnQuest to a parent who would like to know what the time on a screen was good for. The child works through short quests, and once a week the parent can read what each child practised.",
+  "sections": [
+    {
+      "heading": "Does it suit a school too?",
+      "body": "Yes. Students join their class with a single code, so nobody has to collect email addresses first."
+    },
+    {
+      "heading": "Will it do the homework for them?",
+      "body": "No. Somebody who is stuck is given a hint, and the answer is never shown."
+    },
+    {
+      "heading": "Which address should you send?",
+      "body": "learnqai.aoneahsan.com, which opens in a browser. The docs at learnqai-docs.aoneahsan.com explain the rest."
+    }
+  ],
+  "facts": [
+    "learnquest-2",
+    "learnquest-1",
+    "learnquest-3",
+    "learnquest-4",
+    "learnquest-5"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "id": "strata-storage",
-  "sourceCommit": "21ad870",
+  "sourceCommit": "b516cbf",
   "facts": [
     {
       "id": "strata-storage-1",
@@ -19,8 +19,8 @@
     },
     {
       "id": "strata-storage-4",
-      "text": "The iOS Keychain and Android's encrypted preferences for secure values",
-      "checked": "2026-12-16"
+      "text": "The iOS Keychain and an Android Keystore key (AES-256-GCM) for secure values",
+      "checked": "2026-12-24"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "line": "For someone chasing one nutrient: pick it, and every food shows what a single serving supplies.",
   "title": "Eat This: for someone watching one nutrient",
   "description": "Look food up by the nutrient you need and see what a single serving supplies; Eat This also says when a question is one for a doctor. Who to send it to.",
-  "updated": "2026-12-23",
+  "updated": "2027-01-01",
   "intro": "Send Eat This to someone trying to get more of one nutrient into their meals. They pick the nutrient, and each food shows what one serving contributes.",
   "sections": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "heading": "Is there anything to install?",
-      "body": "No. eatthis.aoneahsan.com runs in the browser, and the docs explain each kind of search."
+      "body": "Not unless they want to. eatthis.aoneahsan.com runs in the browser, and an Android phone can have it from Google Play."
     }
   ],
   "facts": [
