@@ -37,7 +37,7 @@ These rows come from Bio Link’s home page as read that day; the price was the 
 |---|---|---|---|
 | A link-in-bio page | Yes | Yes | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Partly (Built; not taking submissions yet) | Yes | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Yes | Yes | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes (Built-in analytics) | <a href="https://bio.link/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 One plan on Bio Link; Trizlink’s free and paid plans are on its [pricing section](https://trizlink.com/#pricing).

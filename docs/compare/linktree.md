@@ -14,7 +14,7 @@ Linktree is the link-in-bio page most people have already tapped through, with p
 1. **Screenshot your Linktree, top to bottom.** No importer reads a page from another product, so the screenshot is your plan: every link, every heading, the order they sit in.
 2. **[Sign in to Trizlink with Google](/getting-started/create-account).**
 3. **Pick a layout.** Minimal, Portfolio or Spotlight are [arrangements, not colour schemes](/features/link-in-bio#layouts). Your logo and two colours of yours come from the workspace.
-4. **Add one block per item on the screenshot.** Links become Link blocks. Leave the email sign-up and any contact form on Linktree and link to it: Trizlink has both as blocks, and they are not taking submissions yet. The [fifteen blocks](/features/link-in-bio#blocks) are listed by group.
+4. **Add one block per item on the screenshot.** Links become Link blocks. The email sign-up and a contact form are blocks too. The addresses you already have stay with Linktree: there is no import for them. The [fifteen blocks](/features/link-in-bio#blocks) are listed by group.
 5. **Publish and swap the profile link.** Choose the [address](/features/link-in-bio#publishing) at `trizlink.com/<slug>`, check it on your phone, then change the link in your bio. Leave Linktree up for a few weeks, since older posts still point there.
 
 ## What stays on Linktree {#stays}
@@ -41,8 +41,8 @@ The prices were read on Linktree’s pricing page that day; the page notes that 
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes (Premium) | <a href="https://linktr.ee/s/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Team members with roles | Yes | Yes (Team roles and permissions on the Growth, Scale and Enterprise team plans) | <a href="https://linktr.ee/s/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://linktr.ee/s/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Partly (Built; not taking submissions yet) | Yes | <a href="https://linktr.ee/s/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Partly (Built; not taking submissions yet) | Yes | <a href="https://linktr.ee/help/en/articles/5434130-getting-started-with-linktree" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Yes | Yes | <a href="https://linktr.ee/s/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Yes | Yes | <a href="https://linktr.ee/help/en/articles/5434130-getting-started-with-linktree" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes (Basic on Starter, all-time on Premium) | <a href="https://linktr.ee/s/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes (On Google Play and the App Store) | <a href="https://play.google.com/store/apps/details?id=ee.linktr.admin" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 

@@ -39,8 +39,8 @@ Each row is from Milkshake’s pricing page as it read that day. <a href="https:
 | A link-in-bio page | Yes | Yes | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (Pro+) | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Partly (Built; not taking submissions yet) | Yes (Mailing list to Sheets or Mailchimp on Pro) | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Partly (Built; not taking submissions yet) | Yes (Pro) | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Yes | Yes (Mailing list to Sheets or Mailchimp on Pro) | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Yes | Yes (Pro) | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes (30 days on Free) | <a href="https://milkshake.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes (App Store and Google Play links on its home page) | <a href="https://milkshake.app/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 

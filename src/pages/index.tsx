@@ -59,7 +59,7 @@ const FEATURES: Feature[] = [
   },
   {
     title: 'Click analytics',
-    body: 'One append-only row per visit: country, device, browser, referrer host, and whether it was refused. The database writes the totals from those rows. No caller can set one, including you. Real click counts are best-effort everywhere — bots, prefetching and privacy blockers all distort them.',
+    body: 'Every visit leaves one record: country, device, browser, the site it came from, and whether it was refused. The totals are counted from those records, and nobody can set one by hand, you included. No click count anywhere is exact: bots, prefetching and privacy blockers all distort it.',
   },
   {
     /* The approved line was written before the download (2026-09-05) and the scan switch existed; it names both now. */

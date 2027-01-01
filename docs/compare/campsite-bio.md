@@ -39,8 +39,8 @@ Campsite.bio’s pricing page, read that day, is behind each row. <a href="https
 | Team members with roles | Yes | Yes (Members on Organization plans) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (Paid plans) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Partly (Built; not taking submissions yet) | Yes (Opt-in forms on paid plans) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Partly (Built; not taking submissions yet) | Partly (Embeds Jotform or Typeform rather than its own form) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Yes | Yes (Opt-in forms on paid plans) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Yes | Partly (Embeds Jotform or Typeform rather than its own form) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Set the $1.50-a-profile maths against Trizlink’s [pricing section](https://trizlink.com/#pricing).

@@ -14,7 +14,7 @@ Beacons is a creator page builder: a link in bio plus a store, email tools, a me
 1. **Split the page into what sells and what links.** The store, media kit and invoices stay on Beacons, and so do the email sign-up and the contact form for now. The plain links can move.
 2. **[Create your Trizlink account](/getting-started/create-account)** and start a page; it stays a draft until you publish, and drafts never count against your plan.
 3. **Link to the shop instead of rebuilding it.** A Link block pointing at your Beacons store keeps sales where the checkout is.
-4. **Send people back for the forms.** Trizlink has an email sign-up and a contact form [as blocks](/features/link-in-bio#blocks), built and not taking submissions yet. Until they do, a Link block can open the ones on your Beacons page.
+4. **Rebuild the forms as blocks.** Trizlink has an email sign-up and a contact form [as blocks](/features/link-in-bio#blocks). The addresses you already have stay with Beacons: there is no import for them.
 5. **[Publish](/features/link-in-bio#publishing), then invite your manager or editor** to the workspace with a [role](/features/workspaces-and-teams#roles). Roles come with every plan.
 
 ## What stays on Beacons {#stays}
@@ -40,8 +40,8 @@ Rows below are from Beacons’ pricing page as read that day. It lists email col
 | A link-in-bio page | Yes | Yes | <a href="https://beacons.ai/i/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://beacons.ai/i/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (A free custom domain from Creator) | <a href="https://beacons.ai/i/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Partly (Built; not taking submissions yet) | Yes (Listed; the plan it starts on is not marked) | <a href="https://beacons.ai/i/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Partly (Built; not taking submissions yet) | Yes (Listed; the plan it starts on is not marked) | <a href="https://beacons.ai/i/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Yes | Yes (Listed; the plan it starts on is not marked) | <a href="https://beacons.ai/i/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Yes | Yes (Listed; the plan it starts on is not marked) | <a href="https://beacons.ai/i/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes | <a href="https://beacons.ai/i/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Compare against Trizlink’s [pricing section](https://trizlink.com/#pricing).

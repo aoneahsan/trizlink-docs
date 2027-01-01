@@ -104,7 +104,6 @@ There are three. Free costs nothing and asks for no card.
   and switched off.
 - **It does not serve links from your own domain.** You can add the domain and prove that it is yours. Every link is on
   `trizlink.com`.
-- **It does not collect messages or addresses on a bio page.** Both forms are built and switched off.
 - **There is no browser extension, no iPhone app and no download for a computer.** You can
   [install Trizlink from the browser](./getting-started/install-trizlink.md) instead. The
   [extension](./features/browser-extension.md) is deferred, and it is not cancelled.

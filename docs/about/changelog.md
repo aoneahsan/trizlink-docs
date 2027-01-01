@@ -52,6 +52,8 @@ Changes to this site are [at the end](#docs-2026-12).
 - **A link can’t lead back to itself.** The form, an import and the API refuse an address that would.
 - **Pictures, videos and music show on [a bio page](../features/link-in-bio.md#blocks).** Until now a visitor saw an empty
   frame in their place. You upload the picture, and a player loads when somebody presses it.
+- **The contact form and the email sign-up on a bio page take submissions.** What visitors send waits in the
+  [Bio inbox](../features/link-in-bio.md#inbox), which is new too.
 - **The X and the Instagram block** are cards that open your profile there. They never showed any posts.
 - **A block that is not finished stays hidden from visitors,** and **Publish** takes you to what is missing.
 - **A bio page you share shows its own title and description.** Until now it showed ours.

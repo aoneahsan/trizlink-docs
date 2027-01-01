@@ -39,7 +39,7 @@ Taplink’s pricing page, read that day, is the source for each row. Its prices 
 | Team members with roles | Yes | Partly (Shared access is listed on Basic; roles are not described) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (Business) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Partly (Built; not taking submissions yet) | Yes (Application forms on Business) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Yes | Yes (Application forms on Business) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes (Clicks analytics on Pro) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Taplink bills yearly; Trizlink’s plans are on its [pricing section](https://trizlink.com/#pricing).

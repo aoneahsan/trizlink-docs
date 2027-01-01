@@ -90,7 +90,7 @@ export const TROUBLE: readonly HomeItem[] = [
   { title: 'It says that no answer came back', to: '/guides/faq#no-answer', body: 'The connection broke off, so nobody knows yet whether it worked. Look whether the change is there before you try again.' },
   { title: 'A post did not go out', to: '/features/social-media', body: 'Publishing is built and switched off, so nothing goes out yet. What you wrote stays as a draft.' },
   { title: 'Your own domain answers nothing', to: '/features/custom-domains', body: 'Adding and verifying a domain works. Serving links from it is not switched on.' },
-  { title: 'The bio contact form takes nothing', to: '/features/link-in-bio', body: 'Contact forms and email signups are not taking submissions yet, and they tell visitors so.' },
+  { title: 'An address is missing from the list', to: '/features/link-in-bio#inbox', body: 'An email signup joins the list once the visitor has confirmed it. The link in their email works for seven days.' },
   { title: 'The audit log is locked', to: '/features/workspaces-and-teams', body: 'It needs the Team plan and a role that may change settings. The message says which of the two is missing.' },
   { title: 'An invitation does not let you in', to: '/features/workspaces-and-teams#inviting', body: 'It works for seven days, and only for the address it was sent to. The page says which of the two it is, and has a button to sign in with the other address.' },
   { title: 'AI says it is resting', to: '/features/ai-levels-and-voice', body: 'Our AI credit ran low for a while, and nothing is counted while it rests. A paid plan falls back to a paid key and carries on; Free waits for the time shown.' },
