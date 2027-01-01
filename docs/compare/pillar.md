@@ -14,7 +14,7 @@ Pillar is a creator storefront and media kit with a free tier and three monthly 
 1. **Keep selling on Pillar.** Courses, bookings and invoices have no counterpart here. A Link block can send visitors to your Pillar store.
 2. **[Sign in to Trizlink](/getting-started/create-account)** and start a draft page.
 3. **Choose Spotlight if one thing comes first.** The [Spotlight layout](/features/link-in-bio#layouts) puts a single item at the top, such as the course you are launching.
-4. **Send enquiries back to Pillar** with another Link block. Trizlink’s Contact form [block](/features/link-in-bio#blocks) is built and not taking messages yet.
+4. **Decide where enquiries go.** A [Contact form block](/features/link-in-bio#blocks) keeps them in your [Bio inbox](/features/link-in-bio#inbox). To have them beside your bookings, send people back to Pillar with another Link block.
 5. **[Publish](/features/link-in-bio#publishing)**, and watch the per-block tap counts for a week before deciding what else to move.
 
 ## What stays on Pillar {#stays}

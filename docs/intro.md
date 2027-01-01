@@ -46,7 +46,7 @@ Trizlink tells you which one people came from.
 | Part | What you do with it | Where it stands |
 |---|---|---|
 | [Short links](./features/short-links.md) | Choose the code, set a password or an end date, send phones or countries somewhere else | Works |
-| [Bio pages](./features/link-in-bio.md) | Build a page from fifteen kinds of block, in three layouts | Works, except the two forms |
+| [Bio pages](./features/link-in-bio.md) | Build a page from fifteen kinds of block, in three layouts | Works |
 | [QR codes](./features/qr-codes.md) | Download a code as PNG or SVG, and count its scans | Works |
 | [Analytics](./features/analytics.md) | See clicks by day, country, device, browser and site | Works |
 | [Traffic alerts](./features/traffic-alerts.md) | Get told when clicks jump, drop or stop | Works |

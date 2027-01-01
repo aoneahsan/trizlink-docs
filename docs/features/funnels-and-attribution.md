@@ -1,7 +1,7 @@
 ---
 title: Funnels and attribution
 title_meta: "Attribution, funnels and segments"
-description: "See which channel brought the people who bought or signed up, where people stop on the way, and how many of them have something in common."
+description: "See which channel brought the people who bought or signed up, at which step the others stopped, and how many visitors have something in common."
 sidebar_position: 24
 last_update:
   date: 2027-01-01

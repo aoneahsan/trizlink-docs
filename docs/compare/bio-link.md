@@ -13,7 +13,7 @@ Bio Link is a bio page with one paid plan, and that plan adds an AI chat for vis
 
 1. **Write down every link and its label.** Nothing imports between bio products.
 2. **[Sign in with Google](/getting-started/create-account).** Free covers 30 published pages; the [limits](/features/link-in-bio#limits) list Pro and Team.
-3. **Build the page.** Link, Heading and Text blocks cover most Bio Link pages. Leave email collection where it is: Trizlink’s [block for it](/features/link-in-bio#blocks) is built and not taking addresses yet.
+3. **Build the page.** Link, Heading and Text blocks cover most Bio Link pages. To collect new addresses, add an [Email capture block](/features/link-in-bio#blocks): each one waits in your [Bio inbox](/features/link-in-bio#inbox) once its owner has confirmed it.
 4. **Put a password on a page that should not be public.** A [password](/features/link-in-bio#privacy) is stored only as a hash and checked on the server.
 5. **[Publish](/features/link-in-bio#publishing)** and update your profile.
 
@@ -22,7 +22,7 @@ Bio Link’s view counts don’t come across. Write down last month’s number b
 ## What stays on Bio Link {#stays}
 
 - **The AI visitor chat.** There is no equivalent on a Trizlink page.
-- **Emails it collected, and the form that collects them.** They stay in Bio Link.
+- **Emails it collected.** They stay in Bio Link. Nothing can be brought into the Bio inbox, because every address there was confirmed by its owner.
 - **Your custom domain.** Custom domains [do not serve here yet](/features/custom-domains#not-live).
 
 ## The facts, as of 1 January 2027 {#facts}

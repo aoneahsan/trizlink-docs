@@ -14,7 +14,7 @@ Milkshake is a phone-first bio site builder with a free plan and three small mon
 1. **Go through your Milkshake site and note each part of it.** A Trizlink bio page is one scrolling page, so decide the order everything should sit in from top to bottom.
 2. **[Sign in to Trizlink](/getting-started/create-account).** You can build on a phone in the browser, or in the [Android app](/getting-started/create-account).
 3. **Turn each part into a few blocks.** A section with a photo and three links becomes an Image block, a Heading and three Link blocks.
-4. **Leave the mailing list on Milkshake.** On Pro, its sign-ups go to Sheets or Mailchimp. Trizlink’s Email collection [block](/features/link-in-bio#blocks) is built and not taking addresses yet.
+4. **Decide about the mailing list.** On Pro, Milkshake hands sign-ups to Sheets or Mailchimp. Trizlink’s [Email capture block](/features/link-in-bio#blocks) keeps them in your [Bio inbox](/features/link-in-bio#inbox) and hands them to nobody. If you write to your list from Mailchimp, open its sign-up page from a Link block.
 5. **[Publish](/features/link-in-bio#publishing)** and replace the link in your bio.
 
 ## What stays on Milkshake {#stays}
