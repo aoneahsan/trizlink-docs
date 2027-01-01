@@ -7,7 +7,7 @@ last_update:
 keywords: ["milkshake alternative", "move from milkshake", trizlink]
 ---
 
-Milkshake is a phone-first bio site builder with a free plan and three small monthly tiers. If you build everything from your phone and want the cheapest paid tier in this group, or a Mailchimp or Google Sheets sync is all the email tooling you need, it is a good choice. Thirty days of page history on the free plan is short, though; Trizlink's free plan keeps 90, and it puts short links and a social calendar in the same place. Read [Trizlink and Milkshake](https://trizlink.com/compare/milkshake).
+Milkshake is a phone-first bio site builder with a free plan and three small monthly tiers. If you build everything from your phone and three dollars a month is what it may cost, or a Mailchimp or Google Sheets sync is all the email tooling you need, it is a good choice. Thirty days of page history on the free plan is short, though; Trizlink's free plan keeps 90, and it puts short links and a social calendar in the same place. Read [Trizlink and Milkshake](https://trizlink.com/compare/milkshake).
 
 ## From the Milkshake app {#steps}
 
@@ -23,7 +23,7 @@ Milkshake is a phone-first bio site builder with a free plan and three small mon
 - **Your Milkshake address, and a Pro+ custom domain.** Trizlink pages are on `trizlink.com`, and custom domains [do not serve yet](/features/custom-domains#not-live).
 - **The 30 days of history on Free.** Trizlink starts counting from the first view.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
 Each row is from Milkshake's pricing page as it read that day. <a href="https://milkshake.app" target="_blank" rel="noopener noreferrer nofollow">Check Milkshake on its own site</a>. The page did not state short links, scheduled posts or team roles, so those rows are dropped.
 

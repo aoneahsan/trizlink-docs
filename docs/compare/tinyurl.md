@@ -23,7 +23,7 @@ TinyURL is one of the oldest shorteners on the web, with paid tiers for branded 
 - **Branded domains.** Trizlink [verifies a domain](/features/custom-domains#not-live) and does not yet serve links from one.
 - **Old click counts.** New links count from their first click.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
 TinyURL's pricing page, read that day, is the source for each row; its prices had not moved since 7 November. <a href="https://tinyurl.com" target="_blank" rel="noopener noreferrer nofollow">Check TinyURL on its own site</a>. The page said nothing about a bio page, scheduled posts, team roles, passwords on links, a UTM builder or a phone app. Those rows are left out rather than filled with guesses.
 

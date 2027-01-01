@@ -23,9 +23,9 @@ Cuttly is a shortener with link-in-bio pages, team plans and a detailed feature 
 - **TRAI headers and the team chat.** Neither exists here.
 - **Click history.** It stays in Cuttly's reports.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-These rows come from Cuttly's pricing page as it stood that day. <a href="https://cutt.ly" target="_blank" rel="noopener noreferrer nofollow">Check Cuttly on its own site</a>. The page did not say whether Cuttly schedules social posts, puts passwords on links, expires links or has a phone app, so those rows are left out.
+These rows come from Cuttly's pricing page as it stood that day. <a href="https://cutt.ly" target="_blank" rel="noopener noreferrer nofollow">Check Cuttly on its own site</a>. The page did not say whether Cuttly schedules social posts or has a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -43,6 +43,8 @@ These rows come from Cuttly's pricing page as it stood that day. <a href="https:
 | A free plan | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | QR codes | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Password on a link | Yes | Yes (From Single) | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Links that expire | Yes | Yes (From Single) | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Public API | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Bulk import from a file | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | UTM builder | Yes | Yes | <a href="https://cutt.ly/pro-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |

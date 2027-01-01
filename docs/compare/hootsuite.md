@@ -7,7 +7,7 @@ last_update:
 keywords: ["hootsuite alternative", "move from hootsuite", trizlink]
 ---
 
-Hootsuite is the large enterprise suite, priced per user, with inbox automation, listening and an AI assistant. A team running customer care from the inbox with automated routing, or tracking conversations across social, news and AI answers, needs what Hootsuite sells. If sixty-nine dollars a user a month is more than the work needs, and the bio page and short links should be first-class rather than a sub-feature, Trizlink is the smaller tool. [Trizlink and Hootsuite](https://trizlink.com/compare/hootsuite).
+Hootsuite is the large enterprise suite, priced per user, with inbox automation, listening and an AI assistant. A team running customer care from the inbox with automated routing, or tracking conversations across social, news and AI answers, needs what Hootsuite sells. If sixty-nine dollars a user a month is more than the work needs, or a short link needs a password, an end date and a report of its own, Trizlink is the smaller tool. [Trizlink and Hootsuite](https://trizlink.com/compare/hootsuite).
 
 ## Taking the links out of Hootsuite {#steps}
 
@@ -25,9 +25,9 @@ Hootsuite is the large enterprise suite, priced per user, with inbox automation,
 - **Approvals.** Trizlink has none.
 - **TikTok, YouTube and Pinterest.** Not connectable here.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-Each row comes from Hootsuite's plans page as read that day. <a href="https://www.hootsuite.com" target="_blank" rel="noopener noreferrer nofollow">Check Hootsuite on its own site</a>. It did not state a bio page, a free plan, an API, best-time suggestions or a phone app, so those rows are left out.
+Each row comes from Hootsuite's plans page as read that day. <a href="https://www.hootsuite.com" target="_blank" rel="noopener noreferrer nofollow">Check Hootsuite on its own site</a>. It did not state a free plan, an API or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -39,11 +39,13 @@ Each row comes from Hootsuite's plans page as read that day. <a href="https://ww
 
 | Feature | Trizlink | Hootsuite | Source |
 |---|---|---|---|
-| Short links with click reports | Yes | Yes (Automatic shortening on Professional) | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Short links with click reports | Yes | Yes (Ow.ly link shortening on every plan; automated tracking and shortening from Professional) | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A link-in-bio page | Yes | Yes (Hootbio, on every plan) | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Team members with roles | Yes | Yes (Seats bought per user) | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Post approval before publishing | No | Yes (Advanced) | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A content calendar | Yes | Yes | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | AI drafts and captions | Yes | Yes | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Best time to post | Yes | Yes (Recommended times to publish, on every plan) | <a href="https://www.hootsuite.com/plans" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 What Trizlink costs instead is on its [pricing section](https://trizlink.com/#pricing).

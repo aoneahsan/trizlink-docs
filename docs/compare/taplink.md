@@ -23,9 +23,9 @@ Taplink builds link-in-bio pages with a free tier and two yearly plans that add 
 - **Your Taplink address and custom domain.** Pages here live on `trizlink.com`; a domain can be [verified](/features/custom-domains#not-live) but not served yet.
 - **Click analytics so far.**
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-Taplink's pricing page, read that day, is the source for each row. The features were read again on 31 December and had not changed. Its prices depend on the country it is opened from: from Pakistan it showed a quarter of what a reader outside Pakistan was shown on 7 November, and the notes give both figures. <a href="https://taplink.at" target="_blank" rel="noopener noreferrer nofollow">Check Taplink on its own site</a> for the price where you are. It did not mention short links, scheduled posts, team roles, email collection or a phone app, so those rows are not shown.
+Taplink's pricing page, read that day, is the source for each row. Its prices depend on the country it is opened from: from Pakistan it showed a quarter of what a reader outside Pakistan was shown on 7 November, and the notes give both figures. <a href="https://taplink.at" target="_blank" rel="noopener noreferrer nofollow">Check Taplink on its own site</a> for the price where you are. It did not mention short links, scheduled posts, email collection or a phone app, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -36,6 +36,7 @@ Taplink's pricing page, read that day, is the source for each row. The features 
 | Feature | Trizlink | Taplink | Source |
 |---|---|---|---|
 | A link-in-bio page | Yes | Yes | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Team members with roles | Yes | Partly (Shared access is listed on Basic; roles are not described) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (Business) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Contact form on the page | Partly (Built; not taking submissions yet) | Yes (Application forms on Business) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |

@@ -23,7 +23,7 @@ Pillar is a creator storefront and media kit with a free tier and three monthly 
 - **The branded subscriber app.** Trizlink's [Android app](/getting-started/create-account) is for you, not for your audience.
 - **Your Entrepreneur custom domain.** Trizlink [cannot serve one yet](/features/custom-domains#not-live).
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
 These rows are from Pillar's pricing page as read that day. <a href="https://pillar.io" target="_blank" rel="noopener noreferrer nofollow">Check Pillar on its own site</a>. It did not state short links, scheduled posts, team roles, email collection, a contact form or page analytics, so most of our usual rows are left out.
 

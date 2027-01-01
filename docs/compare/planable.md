@@ -24,15 +24,15 @@ Planable is a collaboration-first planner priced per workspace and built around 
 - **Scheduled posts, accounts and history.** Nothing carries over.
 - **The analytics add-on and its best-time data.**
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-Rows come from Planable's pricing page as read that day. <a href="https://planable.io" target="_blank" rel="noopener noreferrer nofollow">Check Planable on its own site</a>. It did not state short links, a bio page, AI captions or a phone app, so those rows are not shown.
+Rows come from Planable's pricing page as read that day. <a href="https://planable.io" target="_blank" rel="noopener noreferrer nofollow">Check Planable on its own site</a>. It did not state short links or a bio page, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
 | Free start | $0 a month | The first 50 posts are free, no time limit | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Basic | $33 a month | Per workspace; 60 posts a month, 4 social pages, unlimited users | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Pro | $49 a month | Per workspace; 150 posts a month, 10 social pages, required approvals, public API | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Basic | $33 a month | Per workspace, billed yearly; $39 on monthly billing; 60 posts a month, 4 social pages, unlimited users | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pro | $49 a month | Per workspace, billed yearly; $59 on monthly billing; 150 posts a month, 10 social pages, required approvals, public API | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Planable | Source |
 |---|---|---|---|
@@ -42,6 +42,8 @@ Rows come from Planable's pricing page as read that day. <a href="https://planab
 | Public API | Yes | Yes (Pro) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Post approval before publishing | No | Yes (None, optional and required) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A content calendar | Yes | Yes | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Best time to post | Yes | Yes (Analytics add-on, $12 a workspace a month) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| AI drafts and captions | Yes | Yes (AI post rewrite and AI post generate in its plan table) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Best time to post | Yes | Yes (Analytics add-on, $12 a workspace a month on yearly billing, $14 on monthly) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A phone app | Partly (Android only; no iOS app) | Yes (Offered to visitors on a phone, with App Store and Google Play links) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Planable charges per workspace; Trizlink's plans are on the [pricing section](https://trizlink.com/#pricing).

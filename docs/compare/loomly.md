@@ -26,9 +26,9 @@ Leave the links you've already posted as they are. Swapping them would split one
 - **Every scheduled post and its past performance.**
 - **Links its shorteners already made.**
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-The rows come from Loomly's pricing page as read that day. <a href="https://www.loomly.com" target="_blank" rel="noopener noreferrer nofollow">Check Loomly on its own site</a>. It did not state a bio page, a free plan, an API or a phone app, so those rows are dropped.
+The rows come from Loomly's pricing page as read that day. <a href="https://www.loomly.com" target="_blank" rel="noopener noreferrer nofollow">Check Loomly on its own site</a>. It did not state a bio page, a free plan or an API, so those rows are dropped.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -45,5 +45,6 @@ The rows come from Loomly's pricing page as read that day. <a href="https://www.
 | A content calendar | Yes | Yes (Unlimited calendars) | <a href="https://www.loomly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | AI drafts and captions | Yes | Yes | <a href="https://www.loomly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Best time to post | Yes | Yes | <a href="https://www.loomly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A phone app | Partly (Android only; no iOS app) | Yes (iOS and Android apps on both plans) | <a href="https://www.loomly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Loomly starts at forty-nine dollars; Trizlink's plans are on the [pricing section](https://trizlink.com/#pricing).

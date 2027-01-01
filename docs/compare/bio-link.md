@@ -25,7 +25,7 @@ Bio Link's view counts don't come across. Write down last month's number before 
 - **Emails it collected, and the form that collects them.** They stay in Bio Link.
 - **Your custom domain.** Custom domains [do not serve here yet](/features/custom-domains#not-live).
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
 These rows come from Bio Link's home page as read that day; the price was the same as on 7 November. <a href="https://bio.link" target="_blank" rel="noopener noreferrer nofollow">Check Bio Link on its own site</a>. It did not state short links, scheduled posts, team roles, a free plan, a contact form or a phone app, so more than half of our usual rows are missing here.
 

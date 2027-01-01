@@ -26,9 +26,9 @@ Try it with one client first. A workspace holds its own links, domains, members 
 - **Approvals on Plus.** Trizlink has no approval step.
 - **TikTok, YouTube and Pinterest.** Not connectable in Trizlink.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-Rows come from Sendible's pricing page as read that day. <a href="https://www.sendible.com" target="_blank" rel="noopener noreferrer nofollow">Check Sendible on its own site</a>. It did not state short links, a bio page, a free plan, an API, a calendar, best-time suggestions or a phone app, so more than half of our usual rows are not shown.
+Rows come from Sendible's pricing page as read that day. <a href="https://www.sendible.com" target="_blank" rel="noopener noreferrer nofollow">Check Sendible on its own site</a>. It did not state a bio page, a free plan or a phone app, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -38,9 +38,13 @@ Rows come from Sendible's pricing page as read that day. <a href="https://www.se
 
 | Feature | Trizlink | Sendible | Source |
 |---|---|---|---|
+| Short links with click reports | Yes | Partly (Through your own paid Bitly account) | <a href="https://www.sendible.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://www.sendible.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Team members with roles | Yes | Yes (Unlimited users on all plans) | <a href="https://www.sendible.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Public API | Yes | No (The page says a Sendible API is in the works) | <a href="https://www.sendible.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Post approval before publishing | No | Yes (Plus) | <a href="https://www.sendible.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A content calendar | Yes | Yes (Each workspace has its own content calendar) | <a href="https://www.sendible.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | AI drafts and captions | Yes | Yes | <a href="https://www.sendible.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Best time to post | Yes | Yes (Optimal posting times in its reports) | <a href="https://www.sendible.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Sendible prices by profile; Trizlink by plan, on its [pricing section](https://trizlink.com/#pricing).

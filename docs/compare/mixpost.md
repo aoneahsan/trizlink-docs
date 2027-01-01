@@ -16,17 +16,17 @@ Mixpost is a scheduler you can host yourself, free in its open-source Lite editi
 1. **Decide what you no longer want to host.** If Mixpost is only half of a self-hosted stack, the link shortener or bio page beside it may be the part worth handing over.
 2. **[Sign in](/getting-started/create-account)** and [import your links](/features/link-organization#import) from a CSV with a `target_url` column.
 3. **Invite your team.** Mixpost allows unlimited members; Trizlink has [four roles](/features/workspaces-and-teams#roles) on every plan.
-4. **Reach Trizlink from your own tools through the [API](/features/api-access)** on Pro or Team, if Mixpost or another service needs to create links.
+4. **Reach Trizlink from your own tools through the [API](/features/api-access),** which comes with every plan, if Mixpost or another service needs to create links.
 
 ## What stays on Mixpost {#stays}
 
 - **Your server, its data and your licence.**
-- **White-label setups.** Trizlink offers none.
+- **White-label setups.** Mixpost's run on your server. [Trizlink's](/white-label) is hosted and run by us.
 - **Scheduled posts and connected accounts.**
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-Rows come from Mixpost's pricing page as read that day. <a href="https://mixpost.app" target="_blank" rel="noopener noreferrer nofollow">Check Mixpost on its own site</a>. It did not state short links, a bio page, best-time suggestions or a phone app, so those rows are left out.
+Rows come from Mixpost's pricing page as read that day. <a href="https://mixpost.app" target="_blank" rel="noopener noreferrer nofollow">Check Mixpost on its own site</a>. It did not state short links, a bio page or a phone app, so those rows are left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -44,5 +44,6 @@ Rows come from Mixpost's pricing page as read that day. <a href="https://mixpost
 | Post approval before publishing | No | Yes (Pro) | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A content calendar | Yes | Yes | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | AI drafts and captions | Yes | Yes (Pro) | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Best time to post | Yes | Yes (On every Cloud plan) | <a href="https://mixpost.app/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Trizlink is hosted only, with a free plan; its prices are on the [pricing section](https://trizlink.com/#pricing).

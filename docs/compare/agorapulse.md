@@ -22,11 +22,11 @@ Agorapulse is a per-user inbox and publishing suite with a free plan and a link-
 
 - **The unified inbox, ad-comment moderation and team reports.**
 - **Scheduled posts and connected profiles.**
-- **Multi-step approvals on Custom.**
+- **Approvals,** in one step or, on Custom, in several.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-Rows come from Agorapulse's pricing page as read that day. <a href="https://www.agorapulse.com" target="_blank" rel="noopener noreferrer nofollow">Check Agorapulse on its own site</a>. It did not state short links, an API, best-time suggestions or a phone app, so those rows are left out.
+Rows come from Agorapulse's pricing page as read that day. <a href="https://www.agorapulse.com" target="_blank" rel="noopener noreferrer nofollow">Check Agorapulse on its own site</a>. It had an answer to every row we compare.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -38,12 +38,16 @@ Rows come from Agorapulse's pricing page as read that day. <a href="https://www.
 
 | Feature | Trizlink | Agorapulse | Source |
 |---|---|---|---|
+| Short links with click reports | Yes | Yes (Link shortening and tracking) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A link-in-bio page | Yes | Yes (Professional) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Team members with roles | Yes | Yes (Priced per user) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Post approval before publishing | No | Yes (Multi-step on Custom) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Public API | Yes | Partly (A reports API on Custom; no publishing API is described) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Post approval before publishing | No | Yes (Simple one-step approvals are listed; multi-step on Custom) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A content calendar | Yes | Yes (Shared calendars on Advanced) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| AI drafts and captions | Yes | Partly (AI reply suggestions on Custom; captions not stated) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| AI drafts and captions | Yes | Yes (AI Writing Assistant for captions and post text) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Best time to post | Yes | Yes (Recommended publishing times in the composer) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A phone app | Partly (Android only; no iOS app) | Yes (iOS and Android) | <a href="https://www.agorapulse.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Per-user maths on one side; Trizlink's [pricing section](https://trizlink.com/#pricing) on the other.

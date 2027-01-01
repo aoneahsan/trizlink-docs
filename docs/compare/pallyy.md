@@ -26,9 +26,9 @@ Tell the client the day you change the address in their bio. Their new report st
 - **Social sets, scheduled posts and history.**
 - **Views on the old bio pages.**
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-Rows come from Pallyy's pricing page as read that day. <a href="https://pallyy.com" target="_blank" rel="noopener noreferrer nofollow">Check Pallyy on its own site</a>. It did not state short links, an API, AI captions, best-time suggestions or a phone app, so those rows are not shown.
+Rows come from Pallyy's pricing page as read that day. <a href="https://pallyy.com" target="_blank" rel="noopener noreferrer nofollow">Check Pallyy on its own site</a>. It did not state short links, best-time suggestions or a phone app, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -43,7 +43,9 @@ Rows come from Pallyy's pricing page as read that day. <a href="https://pallyy.c
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://pallyy.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Team members with roles | Yes | Yes (3 users on Agency) | <a href="https://pallyy.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://pallyy.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Public API | Yes | Yes (API access on paid plans) | <a href="https://pallyy.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Post approval before publishing | No | Yes (Client and team approvals) | <a href="https://pallyy.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A content calendar | Yes | Yes | <a href="https://pallyy.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| AI drafts and captions | Yes | Yes (Paid plans) | <a href="https://pallyy.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Ten dollars a set on Pallyy; Trizlink's plans are on the [pricing section](https://trizlink.com/#pricing).

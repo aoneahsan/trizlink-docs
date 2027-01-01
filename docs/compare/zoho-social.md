@@ -15,7 +15,7 @@ Zoho Social is Zoho's scheduler, with a free tier, low annual prices and add-on 
 
 1. **[Sign in to Trizlink](/getting-started/create-account)** with the Google account your team uses.
 2. **Add your teammates to the workspace.** [Roles](/features/workspaces-and-teams#roles) are owner, admin, member and viewer, on every plan.
-3. **Rebuild any bio page you made in Zoho Social** as a [Trizlink bio page](/features/link-in-bio#blocks), so it is measured beside your links.
+3. **Rebuild the page you made with Linkthread,** Zoho's free link-in-bio tool, as a [Trizlink bio page](/features/link-in-bio#blocks), so it is measured beside your links.
 4. **Tag links the way your CRM expects.** Save the tags as [UTM templates](/features/tracking-and-utm#utm), so campaign tags reach your CRM spelled the same way every time.
 
 ## What stays on Zoho Social {#stays}
@@ -24,9 +24,9 @@ Zoho Social is Zoho's scheduler, with a free tier, low annual prices and add-on 
 - **Scheduled posts, brands and history.**
 - **Approvals, if you use them.** Trizlink has no approval step.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-Each row comes from Zoho Social's pricing page as read that day, the Agency figure from its For Agencies tab; no price had moved since 7 November. <a href="https://www.zoho.com/social/" target="_blank" rel="noopener noreferrer nofollow">Check Zoho Social on its own site</a>. It did not state short links, an API, approvals, AI captions or best-time suggestions, so those rows are dropped. Its pages named a link-in-bio page on 7 November and no longer do, so that row is gone too.
+Each row comes from Zoho Social's pricing page as read that day, the Agency figure from its For Agencies tab; no price had moved since 7 November. <a href="https://www.zoho.com/social/" target="_blank" rel="noopener noreferrer nofollow">Check Zoho Social on its own site</a>. It did not state best-time suggestions, so that row is dropped. The link-in-bio page is a free tool of its own, Linkthread, outside the plans.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -38,10 +38,15 @@ Each row comes from Zoho Social's pricing page as read that day, the Agency figu
 
 | Feature | Trizlink | Zoho Social | Source |
 |---|---|---|---|
+| Short links with click reports | Yes | Yes (zurl link shortener from Standard) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A link-in-bio page | Yes | Yes (Linkthread by Zoho Social, named on the page as a free tool, outside the plan tables) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Team members with roles | Yes | Yes (Members added at US$10 each) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Public API | Yes | Yes (Listed under Developer Tools) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Post approval before publishing | No | Yes (Premium) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A content calendar | Yes | Yes (Publishing calendar) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| AI drafts and captions | Yes | Partly (Zia AI assistant and AI credits on every plan; drafting captions is not described on this page) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Zoho adds members at ten dollars each; Trizlink's plans are on its [pricing section](https://trizlink.com/#pricing).

@@ -23,7 +23,7 @@ BL.INK is now sold by Loftware as Loftware Digital Link: its old address forward
 - **Your contract and onboarding.** Trizlink is self-serve with roles on every plan, and there is no account manager.
 - **History and domains.** Click history does not import, and a custom domain can be [verified](/features/custom-domains#not-live) here but not served.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
 These rows come from Loftware's page for Loftware Digital Link, where BL.INK's address now forwards, read that day. It publishes no price, so the price row says quote only. <a href="https://www.loftware.com/products/connected-packaging" target="_blank" rel="noopener noreferrer nofollow">Check Loftware Digital Link on its own site</a>. It describes short links on a branded domain, QR codes, an API and link permissions. It did not state a bio page, scheduled posts, a free plan, passwords, expiry, bulk import, a UTM builder or a phone app, and its custom domains appear only in customer stories, so those rows are not shown.
 

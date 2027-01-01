@@ -23,7 +23,7 @@ Campsite.bio is a bio-link profile tool with a free plan, a seven-dollar Pro tie
 - **Custom domains on paid plans.** Trizlink cannot [serve a domain](/features/custom-domains#not-live) yet.
 - **The click history so far.**
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
 Campsite.bio's pricing page, read that day, is behind each row. <a href="https://campsite.bio" target="_blank" rel="noopener noreferrer nofollow">Check Campsite.bio on its own site</a>. It did not mention short links, scheduled posts or a phone app, so those rows are not shown.
 

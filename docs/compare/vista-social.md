@@ -26,9 +26,9 @@ Check the new page on a phone before you change the address in your bio. Most pe
 - **Approvals on Advanced.**
 - **Scheduled posts and history.**
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-Each row is from Vista Social's pricing page as read that day. <a href="https://vistasocial.com" target="_blank" rel="noopener noreferrer nofollow">Check Vista Social on its own site</a>. It did not state short links, a free plan, an API, best-time suggestions or a phone app, so those rows are left out.
+Each row is from Vista Social's pricing page as read that day. <a href="https://vistasocial.com" target="_blank" rel="noopener noreferrer nofollow">Check Vista Social on its own site</a>. It did not state a free plan, so that row is left out.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -39,11 +39,15 @@ Each row is from Vista Social's pricing page as read that day. <a href="https://
 
 | Feature | Trizlink | Vista Social | Source |
 |---|---|---|---|
+| Short links with click reports | Yes | Yes (Link shortener in its plan table) | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A link-in-bio page | Yes | Yes (Vista Page) | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Team members with roles | Yes | Yes (2 to 8 or more users by plan) | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Public API | Yes | Yes (Vista Social API in its plan table) | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Post approval before publishing | No | Yes (Advanced) | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A content calendar | Yes | Yes | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | AI drafts and captions | Yes | Yes (Ask Vista) | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Best time to post | Yes | Yes (Optimal time recommendation) | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A phone app | Partly (Android only; no iOS app) | Yes (iOS and Android listed under Apps) | <a href="https://vistasocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 For a two-person team, read Trizlink's [pricing section](https://trizlink.com/#pricing) before Vista's Advanced tier.

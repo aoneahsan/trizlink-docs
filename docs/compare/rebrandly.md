@@ -23,9 +23,9 @@ Rebrandly is a branded-link platform. It prices by links and QR codes a month, a
 - **QR codes already printed.** They encode Rebrandly addresses and keep working only while those do.
 - **Click history.** It does not import. Counting starts again on each new link.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-The rows come from Rebrandly's pricing page as it read that day, each with its link. Its prices rose after 7 November: on yearly billing Essentials went from $8 to $11 a month, Professional from $22 to $32 and Growth from $104 to $149, and the site now says Rebrandly and IntelligenceBank merge to form Radiate. <a href="https://www.rebrandly.com" target="_blank" rel="noopener noreferrer nofollow">Check Rebrandly on its own site</a>. The features were read again on 31 December, when the page also listed bulk import. It said nothing about scheduled posts, a UTM builder or a phone app, so those rows are not shown.
+The rows come from Rebrandly's pricing page as it read that day, each with its link. Its prices rose after 7 November: on yearly billing Essentials went from $8 to $11 a month, Professional from $22 to $32 and Growth from $104 to $149, and the site now says Rebrandly and IntelligenceBank merge to form Radiate. <a href="https://www.rebrandly.com" target="_blank" rel="noopener noreferrer nofollow">Check Rebrandly on its own site</a>. Its table also lists bulk import, a UTM builder and phone apps now. It said nothing about scheduled posts, so that row is not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -47,5 +47,7 @@ The rows come from Rebrandly's pricing page as it read that day, each with its l
 | Links that expire | Yes | Yes | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Public API | Yes | Yes | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Bulk import from a file | Yes | Yes (Bulk link edit and import, from Professional) | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| UTM builder | Yes | Yes | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A phone app | Partly (Android only; no iOS app) | Yes (Apps for iOS and Android are listed) | <a href="https://www.rebrandly.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 For what Trizlink costs, see the [pricing section](https://trizlink.com/#pricing).

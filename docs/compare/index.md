@@ -10,7 +10,7 @@ keywords: [move to trizlink, bitly alternative, linktree alternative, buffer alt
 
 One guide per product you might be leaving: the steps, what does not come with you, and the prices and features from that product's own pages, dated. To decide first, start with [the comparisons on trizlink.com](https://trizlink.com/compare).
 
-We read all 37 again on 22 December 2026, each on its own pages, and eight of them once more on 31 December. Each guide has its own date above its tables. Two have moved: BL.INK is now sold as Loftware Digital Link, and Hopp lives at hopp.co. Rebrandly raised its prices, and Taplink shows different prices in different countries; both guides say so above their tables.
+We read each of the 37 on its own pages: 27 on 1 January 2027 and eight the day before. Komi and SocialBee were down for maintenance that day, so their facts are from 22 December 2026. Each guide has its own date above its tables. Two have moved: BL.INK is now sold as Loftware Digital Link, and Hopp lives at hopp.co. Rebrandly raised its prices, and Taplink shows different prices in different countries; both guides say so above their tables.
 
 The steps differ by line, because the work differs. Links can be imported from a CSV. A bio page has no importer, so you rebuild it from blocks. Social publishing is built and switched off, so those guides cover what you can set up beside the tool you keep using.
 

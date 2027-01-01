@@ -23,7 +23,7 @@ Hopp is Wix's link-in-bio page, free to start, with forms, email marketing and a
 - **Subscribers and form entries.** No import brings them across.
 - **Short links on Hopp's domain, and your own domain.** Old links keep resolving there; Trizlink cannot [serve a custom domain](/features/custom-domains#not-live) yet.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
 Hopp's old address, hopp.bio, now forwards to hopp.co, and the pricing page there asks for a password, so the paid price is still not public. The rows come from Hopp's home page as read that day. <a href="https://www.hopp.co" target="_blank" rel="noopener noreferrer nofollow">Check Hopp by Wix on its own site</a>. It did not state scheduled posts, team roles or a phone app, so those rows are omitted.
 

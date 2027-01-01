@@ -23,7 +23,7 @@ Switchy customises links for social sharing and prices by tracked clicks, with r
 - **Audiences already built from Switchy clicks.** They live in your ad accounts, not in either product.
 - **Click history.** New links start at zero.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
 Switchy's pricing page that day gave the prices and three of the features below, each linked; the prices were the same as on 7 November. <a href="https://www.switchy.io" target="_blank" rel="noopener noreferrer nofollow">Check Switchy on its own site</a>. It said nothing about a bio page, scheduled posts, a free plan, QR codes, passwords, expiry, an API, bulk import, a UTM builder or a phone app, so those rows are not shown.
 

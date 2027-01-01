@@ -23,7 +23,7 @@ Linktree is the link-in-bio page most people have already tapped through, with p
 - **Products and sales.** Selling from the page is Linktree's; Trizlink's bio page has no store.
 - **Views and taps so far.** Your new page counts from its first view.
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
 The prices were read on Linktree's pricing page that day; the page notes that the price shown varies by region. The features were read again on 31 December, on its own pages and on its app's page at Google Play. <a href="https://linktr.ee" target="_blank" rel="noopener noreferrer nofollow">Check Linktree on its own site</a>. None of them stated custom domains, so that row is left out.
 

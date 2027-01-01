@@ -26,9 +26,9 @@ Start with one campaign that ends on a fixed date. You'll have a finished click 
 - **Scheduled posts, profiles and history.** No import exists.
 - **Employee advocacy.**
 
-## The facts, as of 22 December 2026 {#facts}
+## The facts, as of 1 January 2027 {#facts}
 
-The rows are from Sprout Social's pricing page as read that day. <a href="https://sproutsocial.com" target="_blank" rel="noopener noreferrer nofollow">Check Sprout Social on its own site</a>. It did not state short links, a bio page, a free plan, an API, approvals or a calendar, so those rows are not shown.
+The rows are from Sprout Social's pricing page as read that day. <a href="https://sproutsocial.com" target="_blank" rel="noopener noreferrer nofollow">Check Sprout Social on its own site</a>. It did not state short links, a bio page or a free plan, so those rows are not shown.
 
 | Plan | Price | Note | Source |
 |---|---|---|---|
@@ -41,6 +41,9 @@ The rows are from Sprout Social's pricing page as read that day. <a href="https:
 |---|---|---|---|
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes | <a href="https://sproutsocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Team members with roles | Yes | Yes (Priced per seat) | <a href="https://sproutsocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Public API | Yes | Yes (Advanced) | <a href="https://sproutsocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Post approval before publishing | No | Yes (Message approval workflow from Professional) | <a href="https://sproutsocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| A content calendar | Yes | Yes (Collaborative content calendar on every plan) | <a href="https://sproutsocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | AI drafts and captions | Yes | Yes (Trellis, with AI Assist features) | <a href="https://sproutsocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Best time to post | Yes | Yes | <a href="https://sproutsocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes | <a href="https://sproutsocial.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
