@@ -45,7 +45,7 @@ You need the superadmin role.
 4. Enter the **Version** as three numbers, such as `2.21.0`.
 5. Choose the **Severity**.
 6. Write the **Reason people will see**, in up to 280 characters. It is on the screen that asks them to update.
-7. Press **Publish a release**. The button works once the version and the reason are right.
+7. Press **Publish a release**. Nothing goes out until the version and the reason are right: a field that isn’t says so.
 
 The form starts on Web, **Test** and Normal, so look at the channel before you press it. A message then says which version
 is published, for which platform and on which channel. The form is empty again after that, and keeps the platform and the
