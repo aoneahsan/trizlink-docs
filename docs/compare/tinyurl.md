@@ -3,7 +3,7 @@ title: "Moving from TinyURL to Trizlink"
 description: "Move the TinyURL links you still edit into Trizlink and leave the forgotten ones be. TinyURL’s prices, and what its page did not say, dated."
 sidebar_label: "TinyURL"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["tinyurl alternative", "move from tinyurl", trizlink]
 ---
 

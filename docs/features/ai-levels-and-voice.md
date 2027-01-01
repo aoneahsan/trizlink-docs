@@ -3,7 +3,7 @@ title: AI levels and voice
 description: "Every Trizlink plan has one of three AI levels, Spark, Pulse or Surge, with a monthly allowance for AI and for voice. Your own AI key lifts both of them."
 sidebar_position: 11.5
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [spark pulse surge, ai level, ai requests, voice requests, own ai key, voice recording, recording retention]
 ---
 
@@ -20,7 +20,7 @@ import Head from '@docusaurus/Head';
       url: 'https://docs.trizlink.com/features/ai-levels-and-voice/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-12-31',
+      dateModified: '2027-01-01',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>

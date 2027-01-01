@@ -3,7 +3,7 @@ title: "Moving from BL.INK to Trizlink"
 description: "BL.INK is now Loftware Digital Link. Product labels stay there; marketing links can move to Trizlink. Which is which, how to import them, and its pricing."
 sidebar_label: "BL.INK"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["bl.ink alternative", "move from bl.ink", "loftware digital link alternative", trizlink]
 ---
 

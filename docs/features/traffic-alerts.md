@@ -4,7 +4,7 @@ title_meta: "Traffic alerts for links and pages"
 description: "Set a rule on clicks, bio page views or QR scans, and Trizlink tells you in the app, by email or at a webhook when the number jumps, drops or stops."
 sidebar_position: 23
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [traffic alerts, click alert, link monitoring, link stopped working, alert email, alert webhook]
 ---
 

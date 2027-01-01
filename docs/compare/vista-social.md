@@ -3,7 +3,7 @@ title: "Moving from Vista Social to Trizlink"
 description: "Vista Social keeps publishing; the Vista Page becomes a Trizlink bio page. Vista Social’s prices and features, with sources and the day read."
 sidebar_label: "Vista Social"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["vista social alternative", "move from vista social", trizlink]
 ---
 

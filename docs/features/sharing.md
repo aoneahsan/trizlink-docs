@@ -4,7 +4,7 @@ title_meta: "Share a link and set its preview"
 description: "Copy a Trizlink short link, choose the title and picture a social app shows with it, and find your own referral link. Three kinds of sharing on one page."
 sidebar_position: 16
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [share a short link, copy short link, social card, link preview, share referral link]
 ---
 
@@ -21,7 +21,7 @@ import Head from '@docusaurus/Head';
       url: 'https://docs.trizlink.com/features/sharing/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-12-31',
+      dateModified: '2027-01-01',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>

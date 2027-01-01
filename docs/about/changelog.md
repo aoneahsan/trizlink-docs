@@ -17,7 +17,7 @@ Changes to this site are [at the end](#docs-2026-12).
 
 ## On this page
 
-- [2.21.0, 31 December 2026](#v2-21-0)
+- [2.21.0, 1 January 2027](#v2-21-0)
 - [2.20.0, 22 December 2026](#v2-20-0)
 - [2.19.1, 21 November 2026](#v2-19-1)
 - [2.19.0, 19 November 2026](#v2-19-0)
@@ -28,7 +28,7 @@ Changes to this site are [at the end](#docs-2026-12).
 - [2.13.0, the rebuild](#v2-13-0)
 - [These docs](#docs-2026-12)
 
-## 2.21.0, 31 December 2026 {#v2-21-0}
+## 2.21.0, 1 January 2027 {#v2-21-0}
 
 - **Speak is on every page.** Press it in [the bar at the foot](../getting-started/the-dashboard.md#toolbar) and say the
   link or the post you want.
@@ -208,7 +208,7 @@ This has not changed since:
 
 ## These docs {#docs-2026-12}
 
-**31 December 2026.** Every page was read against version 2.21.0 and corrected. The pages about links, importing, figures,
+**1 January 2027.** Every page was read against version 2.21.0 and corrected. The pages about links, importing, figures,
 AI, posts and your account changed most.
 
 **23 December 2026.** Every page was read against the app again and corrected. New pages: finding your way around,

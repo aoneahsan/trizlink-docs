@@ -5,7 +5,7 @@ description: "What Trizlink’s AI suggests and what it costs: a monthly allowan
 sidebar_position: 11
 keywords: [ai requests, bring your own key, byok, openai key, anthropic key, ai allowance, ai settings]
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 ---
 
 Trizlink can write a first version for you in four places. You change it, use it or throw it away. It runs on our credit,

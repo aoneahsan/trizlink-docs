@@ -4,7 +4,7 @@ description: "What happens after you pay for a Trizlink white-label licence: the
 sidebar_label: Setup
 sidebar_position: 3
 last_update:
-  date: 2026-11-13
+  date: 2027-01-01
 keywords: [white label setup, trizlink deployment, custom domain white label]
 ---
 

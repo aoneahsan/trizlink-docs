@@ -3,7 +3,7 @@ title: "Moving from Switchy to Trizlink"
 description: "Moving from Switchy starts with your pixels, and the redirect trade-off a pixel brings on Trizlink. Switchy’s prices and features, with the date read."
 sidebar_label: "Switchy"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["switchy alternative", "move from switchy", trizlink]
 ---
 

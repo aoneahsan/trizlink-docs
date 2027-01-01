@@ -4,7 +4,7 @@ title_meta: "Install Trizlink on any device"
 description: "Put Trizlink on your phone or computer: install it from the browser in one step, add it to an iPhone’s home screen, or get the Android app from Google Play."
 sidebar_position: 4
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [install trizlink, trizlink app, trizlink android, add to home screen, web app, trizlink iphone]
 ---
 

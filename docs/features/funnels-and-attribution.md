@@ -4,7 +4,7 @@ title_meta: "Attribution, funnels and segments"
 description: "See which channel brought the people who bought or signed up, where people stop on the way, and how many of them have something in common."
 sidebar_position: 24
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [attribution model, first touch, last touch, conversion attribution, marketing funnel, visitor segments]
 ---
 

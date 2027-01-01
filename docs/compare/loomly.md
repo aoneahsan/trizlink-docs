@@ -3,7 +3,7 @@ title: "Moving from Loomly to Trizlink"
 description: "Loomly keeps calendars and approvals; new links come from Trizlink, with expiry for time-limited posts. Loomly’s prices, with the date read."
 sidebar_label: "Loomly"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["loomly alternative", "move from loomly", trizlink]
 ---
 
