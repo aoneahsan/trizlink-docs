@@ -10,6 +10,8 @@ keywords:
   - trizlink rebuild
   - data reset
   - release notes
+last_update:
+  date: 2027-01-01
 ---
 
 What changed in Trizlink, newest first. Changes to the API and webhooks have [a list of their own](../developers/changelog.md).

@@ -4,6 +4,8 @@ title_meta: "48 free tools for small jobs"
 description: "The 48 free tools listed inside Trizlink, from joining PDFs to checking a page title, what each group holds, and why they open on ZTools, our other site."
 sidebar_position: 13
 keywords: [free online tools, ztools, pdf tools, image tools, json formatter, qr code generator, tools directory]
+last_update:
+  date: 2026-12-31
 ---
 
 The **Tools** page lists 48 free tools for the small jobs that come up while you work: make an image smaller, join two PDFs,

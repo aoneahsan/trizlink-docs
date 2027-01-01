@@ -9,6 +9,8 @@ keywords:
   - no ip stored
   - account deletion
   - session recording
+last_update:
+  date: 2027-01-01
 ---
 
 import Counted from '@site/src/components/Counted';

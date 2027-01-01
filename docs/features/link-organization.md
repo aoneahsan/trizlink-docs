@@ -3,6 +3,8 @@ title: Link organisation
 description: "Folders, labels and collections do three different jobs in Trizlink. When to use each, how to change many links at once, and how to bring in 5,000 from a CSV."
 sidebar_position: 6
 keywords: [link folders, link labels, link collections, csv import, bulk import links, export links csv, filter links]
+last_update:
+  date: 2026-12-31
 ---
 
 Trizlink keeps a workspace’s links findable with folders, labels and collections, which do three different jobs.

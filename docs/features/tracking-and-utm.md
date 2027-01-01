@@ -3,6 +3,8 @@ title: Tracking and UTM
 description: "Add your ad platforms’ pixels to short links, save UTM templates for campaign tags, and let your own site tell Trizlink when a visit led to something."
 sidebar_position: 7
 keywords: [tracking pixel, utm template, campaign tags, conversion tag, meta pixel, google analytics 4]
+last_update:
+  date: 2026-12-31
 ---
 
 Tracking in Trizlink is three things you set up once: **pixels** fire your ad platforms’ own tags when somebody

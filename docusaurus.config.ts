@@ -12,7 +12,9 @@ import { OTHER_PLATFORMS, platformHref } from './src/data/platforms.ts';
 import type site from './src/data/words/site.json';
 import type platformFile from './src/data/words/platforms.json';
 import type { AnalyticsIds } from './src/lib/analytics-ids.ts';
+import { NOT_PAGES } from './src/lib/doc-pages.ts';
 import { LANGUAGES, ONLINE, prefixOf, SOURCE } from './src/lib/languages.ts';
+import { linkWhileWriting } from './src/lib/translation/half-written.ts';
 import { buildLanguage, wordsIn } from './src/lib/words.ts';
 import noGlobalHighlighter from './src/plugins/no-global-highlighter.ts';
 import reactApart from './src/plugins/react-apart.ts';
@@ -73,6 +75,18 @@ const HOME_URL = `${SITE_URL}${prefixOf(LANGUAGE.code)}`;
    Organization "The Trizlink team" as publisher and author; the owner stays its `founder`. */
 const ORG_ID = `${SITE_URL}/#organization`;
 const ORG_REF = { '@type': 'Organization', '@id': ORG_ID, name: SITE.team, url: APP_URL };
+
+/* Five pages made of code, and the day their words last changed. Their text moved on 1 January 2027 to where every
+   language can have its own, so git names that day for a page on which a reader finds nothing new. From the next change
+   on, git's day counts again. */
+const WORDS_MOVED = '2027-01-01';
+const WORDS_DAY: Readonly<Record<string, string>> = {
+  '/about-developer/': '2026-12-31',
+  '/apps/': '2026-12-31',
+  '/ecosystem/': '2026-12-31',
+  '/feed/': '2026-12-22',
+  '/sitemap/': '2026-12-22',
+};
 
 const config: Config = {
   title: SITE.title,
@@ -200,13 +214,15 @@ const config: Config = {
   // Which languages are ready is decided in src/lib/languages.ts and nowhere else. The rows of the others are here for
   // `docusaurus start --locale <code>`, which shows a language while it is being written.
   i18n: {
+    // The language check asks Docusaurus for the English texts in a folder of its own (src/lib/translation/files.ts).
+    path: process.env.LANGUAGES_FOLDER ?? 'i18n',
     defaultLocale: SOURCE,
     locales: ONLINE.map(({ code }) => code),
     localeConfigs: Object.fromEntries(LANGUAGES.map(({ code, name, dir }) => [code, { label: name, direction: dir, htmlLang: code, calendar: 'gregory', path: code }])),
   },
 
-  // What the docs count, and when each tool starts: src/clientModules/analytics.ts.
-  customFields: { analytics },
+  // What the docs count, and when each tool starts: src/clientModules/analytics.ts. The year: src/theme/Footer/Copyright.
+  customFields: { analytics, year: new Date().getFullYear() },
   clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/layOutInTurns.ts', './src/clientModules/analytics.ts'],
 
   // Every page is `<route>/index.html`: GitHub Pages then 301s `/x` to `/x/`. With `false` it served `x.html` and
@@ -215,7 +231,7 @@ const config: Config = {
 
   markdown: {
     mermaid: true,
-    hooks: { onBrokenMarkdownLinks: 'throw' },
+    hooks: { onBrokenMarkdownLinks: ONLINE.includes(LANGUAGE) ? 'throw' : linkWhileWriting },
   },
   themes: ['@docusaurus/theme-mermaid'],
 
@@ -225,28 +241,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          // `docs/` is BOTH the published content dir and the home of the
-          // fixed-path internal files docs/MANUAL-TASKS.md and docs/DONE-TASKS.md.
-          // Keep the paths (the global rules fix them) but never publish them —
-          // this repo is public.
-          // 🔴 EVERY fixed-path internal file added to docs/ must be listed here.
-          // DONE-TASKS.md was created on 2026-09-04 and shipped as a public page
-          // (build/DONE-TASKS.html, and one entry in sitemap.xml) until it was
-          // caught by grepping the BUILD OUTPUT rather than reading this list.
-          // NOTE: `exclude` REPLACES the plugin defaults, so they are restated.
-          exclude: [
-            '**/_*.{js,jsx,ts,tsx,md,mdx}',
-            '**/_*/**',
-            '**/*.test.{js,jsx,ts,tsx}',
-            '**/__tests__/**',
-            'MANUAL-TASKS.md',
-            'DONE-TASKS.md',
-            'PACKAGES.md',
-            // Internal feature plans are task records, not public documentation.
-            'features/**/00-*.md',
-            // docs/search-consoles/ is the fleet's fixed-path record of search-console work, never a page.
-            'search-consoles/**',
-          ],
+          exclude: NOT_PAGES,
           routeBasePath: '/',
           editUrl: 'https://github.com/aoneahsan/trizlink-docs/edit/main/',
           // "Edit this page" on a translated page opens the translation.
@@ -304,7 +299,11 @@ const config: Config = {
               if (page) page.lastmod = items.filter((item) => item.url.startsWith(index) && item.lastmod).map((item) => item.lastmod as string).sort().at(-1);
             }
             const isBlogIndex = (url: string): boolean => url === blogUrl || url === `${blogUrl}/`;
-            return items.map((item) => (isBlogIndex(item.url) && !item.lastmod && newest ? { ...item, lastmod: newest } : item));
+            return items.map((item) => {
+              if (isBlogIndex(item.url) && !item.lastmod && newest) return { ...item, lastmod: newest };
+              const day = item.lastmod === WORDS_MOVED ? WORDS_DAY[item.url.slice(SITE_URL.length)] : undefined;
+              return day === undefined ? item : { ...item, lastmod: day };
+            });
           },
         },
       } satisfies Preset.Options,
@@ -420,7 +419,7 @@ const config: Config = {
       ],
       /* The fleet's footer credit (owner, 2026-11-25), as trizlink.com prints it: the product, then who makes it;
          the copyright stays the product's own. */
-      copyright: `<span>Trizlink — developed with love by the Zaions team</span><br />© ${new Date().getFullYear()} Trizlink`,
+      copyright: '<span>Trizlink — developed with love by the Zaions team</span><br />© {year} Trizlink',
     },
     prism: {
       theme: lightCode,

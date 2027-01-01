@@ -4,6 +4,8 @@ title_meta: "Invite friends and earn points"
 description: "Share your Trizlink referral link: what counts as a referral, the points, badges and month of Pro you earn for it, and why one sometimes does not count."
 sidebar_position: 18
 keywords: [referral programme, invite a friend, referral link, referral rewards, free month of pro]
+last_update:
+  date: 2027-01-01
 ---
 
 Share your referral link. When somebody new creates a Trizlink account through it, the referral counts: you get points

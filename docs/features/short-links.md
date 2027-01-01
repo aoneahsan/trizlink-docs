@@ -4,6 +4,8 @@ title_meta: "Short links you can edit later"
 description: "A Trizlink short link keeps its address while you change where it goes. Passwords, expiry dates, click limits, country and device rules and A/B splits."
 sidebar_position: 1
 keywords: [short links, url shortener, custom short code, password protected link, link expiry, link targeting, ab split, link preview]
+last_update:
+  date: 2027-01-01
 ---
 
 A Trizlink short link is a short address at `https://trizlink.com/<code>` that sends people to a destination

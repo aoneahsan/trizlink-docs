@@ -8,6 +8,8 @@ keywords:
   - create trizlink account
   - trizlink workspace
   - account deletion
+last_update:
+  date: 2026-12-31
 ---
 
 You create a Trizlink account by signing in with Google. There is no form to fill in, no password to choose and no email

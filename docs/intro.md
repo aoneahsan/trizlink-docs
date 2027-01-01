@@ -10,6 +10,8 @@ keywords:
   - bio page
   - qr code
   - click analytics
+last_update:
+  date: 2027-01-01
 ---
 
 Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages and click

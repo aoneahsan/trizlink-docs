@@ -4,6 +4,8 @@ description: "What changed for developers, newest first: Trizlink’s API, the M
 slug: /developers/changelog
 sidebar_position: 8
 keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]
+last_update:
+  date: 2027-01-01
 ---
 
 # Developer changelog

@@ -3,6 +3,8 @@ title: Social publishing
 description: "Write one post, see how it looks on seven networks and keep it as a draft. Sending posts is built and switched off in Trizlink, and this page says why."
 sidebar_position: 9
 keywords: [social publishing, schedule posts, social composer, connected accounts, post preview, platform limits]
+last_update:
+  date: 2026-12-31
 ---
 
 Trizlink has a composer for social posts. You write the text once, see what seven networks would make of it, and keep

@@ -3,6 +3,8 @@ title: Custom domains
 description: "Add a domain you own to Trizlink and prove it is yours with a DNS record. That works today. Serving short links on your own domain is not switched on."
 sidebar_position: 5
 keywords: [custom domain, branded short link, dns verification, cname record, txt record, domain ownership]
+last_update:
+  date: 2026-12-31
 ---
 
 A custom domain is a host you own, such as `links.example.com`, registered with Trizlink so that short links can

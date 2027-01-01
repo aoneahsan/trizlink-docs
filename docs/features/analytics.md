@@ -4,6 +4,8 @@ title_meta: "Click analytics without visitor IPs"
 description: "Trizlink records one row per click with country, device, referrer and browser. It stores no visitor IP address, and refused visits get a row of their own."
 sidebar_position: 4
 keywords: [click analytics, link analytics, referrer breakdown, country breakdown, unique clicks, analytics privacy]
+last_update:
+  date: 2027-01-01
 ---
 
 Analytics shows how often your short links are opened, when, and from where: the country, the device, the browser and the

@@ -9,6 +9,8 @@ keywords:
   - first bio page
   - shorten url
   - read click analytics
+last_update:
+  date: 2027-01-01
 ---
 
 In about five minutes you will have a short link that works, a QR code for it, a bio page, and your first look at the

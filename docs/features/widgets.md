@@ -4,6 +4,8 @@ title_meta: "Put a link or bio page on a site"
 description: "Put a Trizlink short link or bio page on any website as a button, a list, a corner popup or a QR code. Copy one snippet, paste it, and count its clicks."
 sidebar_position: 10
 keywords: [embed widget, embed short link, embed bio page, iframe embed, popup widget, qr widget, embed snippet]
+last_update:
+  date: 2026-12-31
 ---
 
 A widget puts one of your links or bio pages on a website: your own, a partner’s, a help page. You choose what it

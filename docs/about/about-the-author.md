@@ -6,6 +6,8 @@ keywords:
   - trizlink team
   - trizlink support
   - trizlink contact
+last_update:
+  date: 2026-12-22
 ---
 
 Trizlink is made and looked after by **the Trizlink team**. We also write these docs, so if a page is wrong, it is ours to

@@ -21,6 +21,7 @@ small teams, with short links, bio pages and click reports in one workspace.
 | `docs/white-label/` | Licensing Trizlink under another name |
 | `docs/guides/`, `docs/about/` | The FAQ, privacy, the changelog and the team |
 | `src/data/ecosystem-pages/` | The pages about the other products from Zaions |
+| `i18n/` | The docs in other languages. How to write one: [TRANSLATING.md](./TRANSLATING.md) |
 
 Every page is checked against the product's own source, and says what Trizlink does not do as plainly as what it does.
 
@@ -34,11 +35,13 @@ yarn start        # local dev server on http://localhost:5962
 yarn build        # production build in ./build, with its checks
 yarn serve        # preview the built site on http://localhost:5963
 yarn typecheck    # tsc --noEmit
+yarn lang:check   # what a translation still lacks, see TRANSLATING.md
 ```
 
 `yarn build` stops when something is wrong with the site: a link that leads nowhere, a product page that is missing or whose
-title does not fit, a link with the wrong `rel`, or a 404 page that names an address of its own. The last two are in
-`src/plugins/seo-contract.mts`.
+title does not fit, a link with the wrong `rel`, or a 404 page that names an address of its own. Those two are in
+`src/plugins/seo-contract.mts`. It also stops at a heading without its id, and at a page or a text that is missing in a
+language that is online.
 
 ## Visit counting
 

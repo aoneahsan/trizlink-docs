@@ -3,6 +3,8 @@ title: Browser extension
 description: Trizlink does not offer a browser extension. Here is why, what to use instead to shorten a link quickly, and what would have to be true for one to ship.
 sidebar_position: 14
 keywords: [trizlink browser extension, chrome extension, shorten url quickly, no extension, public api alternative]
+last_update:
+  date: 2026-12-22
 ---
 
 **Trizlink has no browser extension.** There is nothing to install for Chrome, Firefox, Edge or Safari. If you find an

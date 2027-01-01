@@ -9,6 +9,8 @@ keywords:
   - trizlink google sign in
   - trizlink browser extension
   - trizlink data reset
+last_update:
+  date: 2027-01-01
 ---
 
 Short answers, each with the page that has the rest. Several of them are *no*, and those are worth reading before you plan

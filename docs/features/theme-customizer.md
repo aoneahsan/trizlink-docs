@@ -4,6 +4,8 @@ title_meta: "Change the theme and text size"
 description: "Light or dark, three colours, text size, corners, typeface, motion and sound: what each setting in Trizlink’s appearance panel does, and where it is kept."
 sidebar_position: 15
 keywords: [dark mode, light mode, appearance settings, text size, colour theme, reduced motion]
+last_update:
+  date: 2026-12-31
 ---
 
 Trizlink’s appearance panel has nine settings, from light or dark to text size and motion. Open it with the appearance

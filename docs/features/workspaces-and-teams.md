@@ -3,6 +3,8 @@ title: Workspaces and teams
 description: "A Trizlink workspace holds its own links, bio pages, domains and people. Four roles decide who may do what, on every plan. Teams and the audit log need Team."
 sidebar_position: 8
 keywords: [workspace, workspace roles, team members, permissions matrix, invite member, audit log, workspace settings]
+last_update:
+  date: 2027-01-01
 ---
 
 A workspace holds its own links, bio pages, domains, people and click history, and everything you see in Trizlink

@@ -1,6 +1,6 @@
 # AGENTS.md — trizlink-docs
 
-**Last Updated:** 2026-12-31
+**Last Updated:** 2027-01-01
 **Mirror of `CLAUDE.md`** — identical except this header. Update one, update the other.
 
 | Context Budget Last Verified | 2026-10-21 — root and docs ancestor chain is under 32 KiB. Re-check due 2026-11-20. This maintenance pass changed no approved page copy. |
@@ -55,6 +55,10 @@ file carries only what is true of *this* repo.
 yarn typecheck       # tsc --noEmit (single-config layout — correct here)
 yarn build           # docusaurus build → ./build, incl. feed.xml from the discovery-feed plugin
 ```
+
+Every heading in `docs/` and `blog/` carries its id; `yarn write-heading-ids . <file>` writes it. `yarn build` runs
+`yarn lang:check` first. Once a language is in `COMPLETE` (`src/lib/languages.ts`), an English page changes together with
+its translations, in one commit. How a translation is written: `TRANSLATING.md`.
 
 ## Structure
 

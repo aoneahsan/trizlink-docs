@@ -4,6 +4,8 @@ title_meta: "QR codes for your short links"
 description: "Every Trizlink short link has a QR code you can download as PNG or SVG. How to pick an error-correction level, test a print and count scans on their own."
 sidebar_position: 3
 keywords: [qr code, short link qr, error correction level, scan tracking, printed qr code]
+last_update:
+  date: 2026-12-31
 ---
 
 A Trizlink QR code is a scannable image of a short link, drawn from the address itself every time you open it.
