@@ -203,9 +203,9 @@
         "title": "Your own domain answers nothing",
         "body": "Adding and verifying a domain works. Serving links from it is not switched on."
       },
-      "contact-form": {
-        "title": "The bio contact form takes nothing",
-        "body": "Contact forms and email signups are not taking submissions yet, and they tell visitors so."
+      "missing-address": {
+        "title": "An address is missing from the list",
+        "body": "An email signup joins the list once the visitor has confirmed it. The link in their email works for seven days."
       },
       "audit-log": {
         "title": "The audit log is locked",

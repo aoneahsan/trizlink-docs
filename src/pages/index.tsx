@@ -128,7 +128,7 @@ const FEATURES: readonly { readonly id: string; readonly title: string; readonly
   {
     id: 'click-analytics',
     title: translate({ id: 'home.parts.analytics', message: 'Click analytics', description: 'Home, What each part does: a card’s title' }),
-    body: translate({ id: 'home.parts.analytics.body', message: 'One append-only row per visit: country, device, browser, referrer host, and whether it was refused. The database writes the totals from those rows. No caller can set one, including you. Real click counts are best-effort everywhere — bots, prefetching and privacy blockers all distort them.', description: 'Home, What each part does: the card "Click analytics"' }),
+    body: translate({ id: 'home.parts.analytics.body', message: 'Every visit leaves one record: country, device, browser, the site it came from, and whether it was refused. The totals are counted from those records, and nobody can set one by hand, you included. No click count anywhere is exact: bots, prefetching and privacy blockers all distort it.', description: 'Home, What each part does: the card "Click analytics"' }),
   },
   {
     /* The approved line was written before the download (2026-09-05) and the scan switch existed; it names both now. */

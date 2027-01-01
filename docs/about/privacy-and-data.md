@@ -85,7 +85,11 @@ the field stays empty.
 
 **Only the name of the site is kept,** because a full address can hold private details.
 
-There is no city, no coordinates, no name, and no profile that follows a visitor to other websites.
+A visit leaves no city, no coordinates and no name, and no profile that follows a visitor to other websites.
+
+**What a visitor sends through a form on a bio page is kept as it was sent:** the fields they filled in, the page and the time.
+An address for a list waits up to seven days for its confirmation, and is kept once it is confirmed. Both stay in that
+workspace’s [Bio inbox](../features/link-in-bio.md#inbox) until somebody there deletes them.
 
 **A try at a password is counted,** by the same kind of hash, so that nobody can go on guessing. The count is gone after a week.
 

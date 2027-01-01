@@ -40,8 +40,8 @@ Rows come from Lnk.Bio’s home page as read that day. <a href="https://lnk.bio"
 | Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is switched off) | Yes (Social media scheduler on Unique) | <a href="https://lnk.bio/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://lnk.bio/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (Connect a domain you own on Ultra, or as a $29.99-a-year add-on) | <a href="https://lnk.bio/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Partly (Built; not taking submissions yet) | Yes (Newsletter on Unique) | <a href="https://lnk.bio/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Partly (Built; not taking submissions yet) | Yes (Unique) | <a href="https://lnk.bio/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Yes | Yes (Newsletter on Unique) | <a href="https://lnk.bio/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Yes | Yes (Unique) | <a href="https://lnk.bio/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes | <a href="https://lnk.bio/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes (The page says it is on the Apple App Store and Google Play) | <a href="https://lnk.bio/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 

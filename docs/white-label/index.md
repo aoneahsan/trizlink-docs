@@ -4,7 +4,7 @@ description: "How a Trizlink white-label licence works, what the source buyout h
 sidebar_label: Overview
 slug: /white-label
 last_update:
-  date: 2026-11-13
+  date: 2027-01-01
 keywords: [trizlink white label, white-label link shortener, license trizlink, trizlink source code]
 ---
 

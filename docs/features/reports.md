@@ -4,7 +4,7 @@ title_meta: "Click reports as PDF, CSV or JSON"
 description: "Put a workspace’s clicks and bio page views in a PDF, CSV or JSON file, once or on a schedule. Every file stays as it was made, and you can download it later."
 sidebar_position: 25
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [click report, link report, scheduled report, export analytics, csv report, pdf report]
 ---
 

@@ -19,6 +19,7 @@ is opened, and how often each button is pressed.
 - [Who can see it](#privacy)
 - [What people see when you share it](#sharing)
 - [Views and clicks](#counting)
+- [The Bio inbox](#inbox)
 - [Limits](#limits)
 - [FAQ](#faq)
 
@@ -67,8 +68,11 @@ Trizlink. Your logo and two colours of your own come from the workspace, under
 | Profiles | X profile, Instagram profile |
 | Advanced | Custom HTML |
 
-**The two Collect blocks are built and switched off.** You can place them, and a visitor then reads *“This form isn’t
-taking submissions yet.”* No message and no address is collected.
+**The two Collect blocks are forms a visitor fills in.** What they send waits in your [Bio inbox](#inbox).
+
+- **Contact form:** you tick what it asks for: name, email, phone and message. Every field it shows has to be filled in.
+- **Email capture:** one field and one button. The visitor gets an email with a link, and the address joins your list once
+  they have opened it and pressed **Confirm address**. A link nobody uses stops working after seven days.
 
 What the others need from you:
 
@@ -151,6 +155,18 @@ To see how often a button was pressed, choose it in the editor. Its clicks of th
 settings. A social row, a profile card and a picture that leads somewhere have them too. Switch off **Count clicks on this
 button**, and that button is left out.
 
+## The Bio inbox {#inbox}
+
+What visitors send through the two forms waits under **Bio pages → Bio inbox**, for all pages of the workspace together.
+
+- **Messages** holds what came through the contact forms, with the page each one came from. **Subscribers** holds the
+  addresses that were confirmed.
+- **Everybody in the workspace can read it.** Only owners and admins delete from it.
+- **Nothing goes by itself.** A message stays until somebody deletes it, even when its page is gone.
+- **An email can tell the owner that something arrived.** It is off until somebody switches it on in the inbox. It names the
+  page, and what the visitor wrote stays in Trizlink.
+- **There is no export,** and Trizlink sends no newsletter to the list.
+
 ## Limits {#limits}
 
 - **Published pages:** 30 on Free, 100 on Pro and 500 on Team, over all the workspaces you own. You can have as many
@@ -182,7 +198,7 @@ It says what it needs.
 
 ### Can I collect email addresses or messages on it? {#can-i-collect-email-addresses-or-messages-on-it}
 
-No. Both forms are built and switched off, and a visitor who finds one is told so.
+Yes, with the two Collect blocks. Messages and confirmed addresses wait in the [Bio inbox](#inbox).
 
 ### Does a bio page show up in search results? {#does-a-bio-page-show-up-in-search-results}
 

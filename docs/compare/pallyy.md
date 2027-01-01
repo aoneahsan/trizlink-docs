@@ -3,7 +3,7 @@ title: "Moving from Pallyy to Trizlink"
 description: "Pallyy keeps posting and client approvals; each client’s bio page moves to its own Trizlink workspace. Pallyy’s prices, dated, with sources."
 sidebar_label: "Pallyy"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["pallyy alternative", "move from pallyy", trizlink]
 ---
 

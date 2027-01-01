@@ -3,7 +3,7 @@ title: "Moving from SocialBee to Trizlink"
 description: "Keep SocialBee’s recycling categories and give each evergreen post a Trizlink short link. SocialBee’s prices, with sources and the day read."
 sidebar_label: "SocialBee"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["socialbee alternative", "move from socialbee", trizlink]
 ---
 

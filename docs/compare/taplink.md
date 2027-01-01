@@ -14,7 +14,7 @@ Taplink builds link-in-bio pages with a free tier and two yearly plans that add 
 1. **List every block and where it sits.** Taplink pages do not import, so this list is what you rebuild from.
 2. **[Sign in with Google](/getting-started/create-account)** and open a new page as a draft.
 3. **Swap timed blocks for a Countdown.** Trizlink has no scheduled display of blocks. A Countdown block, with its timezone set to yours, the visitor’s or UTC, covers the “it starts on Friday” case.
-4. **Leave the forms on Taplink.** Trizlink’s Contact form [block](/features/link-in-bio#blocks) is built and not taking messages yet. A Link block can open your Taplink form.
+4. **Rebuild the form, or link to it.** A [Contact form block](/features/link-in-bio#blocks) can ask for a name, an email, a phone number and a message, and keeps the answers in your [Bio inbox](/features/link-in-bio#inbox). If yours asks for more, a Link block can open it on Taplink.
 5. **Bring your pixels.** Add each pixel under [tracking](/features/tracking-and-utm#pixels) and tick `bio_view`. That attaches it to every bio page in the workspace, because pages have no pixel panel of their own.
 
 ## What stays on Taplink {#stays}
@@ -39,7 +39,7 @@ Taplink’s pricing page, read that day, is the source for each row. Its prices 
 | Team members with roles | Yes | Partly (Shared access is listed on Basic; roles are not described) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (Business) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Partly (Built; not taking submissions yet) | Yes (Application forms on Business) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Yes | Yes (Application forms on Business) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes (Clicks analytics on Pro) | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Taplink bills yearly; Trizlink’s plans are on its [pricing section](https://trizlink.com/#pricing).

@@ -3,7 +3,7 @@ title: "Moving from Hootsuite to Trizlink"
 description: "Hootsuite keeps the inbox, listening and publishing; the link work and the seats that only made links can move. Prices, dated, with sources."
 sidebar_label: "Hootsuite"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["hootsuite alternative", "move from hootsuite", trizlink]
 ---
 

@@ -14,7 +14,7 @@ Carrd is a one-page site builder that many people use as a bio page, priced per 
 1. **Decide if it is really a bio page.** A Carrd site with several sections and a payment embed is closer to a website. A Carrd that is a stack of buttons is a bio page, and that is what moves well.
 2. **[Sign in](/getting-started/create-account)** and pick the [layout](/features/link-in-bio#layouts) closest to your Carrd: Minimal for a column of links, Spotlight for one thing first.
 3. **Rebuild with blocks, not code.** Buttons become Link blocks; text sections become Text and Heading blocks. A Custom HTML block exists, so test any embed in a draft before you rely on it.
-4. **Keep the form with its provider.** Trizlink’s Email collection and Contact form [blocks](/features/link-in-bio#blocks) are built and not taking submissions yet. If your mailing list has a sign-up page of its own, open it from a Link block.
+4. **Decide where the form goes.** Trizlink’s Email capture and Contact form [blocks](/features/link-in-bio#blocks) keep what visitors send in your Bio inbox, and pass nothing on to a mailing-list provider. To stay with yours, open its sign-up page from a Link block.
 5. **[Publish](/features/link-in-bio#publishing)** at `trizlink.com/<slug>` and change the link in your profiles.
 
 ## What stays on Carrd {#stays}
@@ -37,8 +37,8 @@ These rows come from Carrd’s Pro page as read that day. Carrd calls itself a o
 |---|---|---|---|
 | A link-in-bio page | Yes | Yes (A one-page site, not a bio product by name) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (From Pro Standard) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Partly (Built; not taking submissions yet) | Yes (Signup forms through a mailing-list provider) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Partly (Built; not taking submissions yet) | Yes (From Pro Standard) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Yes | Yes (Signup forms through a mailing-list provider) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Yes | Yes (From Pro Standard) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes (Optional, cookie-free, from Pro Standard) | <a href="https://carrd.com/pro" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Carrd bills by the year and by site count; Trizlink’s plans are on its [pricing section](https://trizlink.com/#pricing).

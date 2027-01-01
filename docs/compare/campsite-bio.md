@@ -14,7 +14,7 @@ Campsite.bio is a bio-link profile tool with a free plan, a seven-dollar Pro tie
 1. **Count your profiles.** Each Campsite profile becomes one Trizlink bio page. Free covers 30 published pages, Pro 100 and Team 500, and drafts are unlimited.
 2. **[Sign in](/getting-started/create-account)** and make a [workspace](/features/workspaces-and-teams#what-it-owns) per client if the profiles belong to different people, so their pages and numbers never mix.
 3. **Build the first page, then duplicate it.** [Duplicating](/features/link-in-bio#publishing) copies a page as a draft with all its blocks, which is quicker than starting each profile from nothing.
-4. **Keep the form with its own service.** Campsite embeds Jotform or Typeform. Open the same form from a Link block: Trizlink’s own Contact form [block](/features/link-in-bio#blocks) is built and not taking messages yet.
+4. **Decide about the form.** Campsite embeds Jotform or Typeform. If yours asks for a name, an email, a phone number or a message, a [Contact form block](/features/link-in-bio#blocks) does the same, and what people write waits in your [Bio inbox](/features/link-in-bio#inbox). A longer form stays with its service: open it from a Link block.
 5. **Invite your organisation’s members** with a [role](/features/workspaces-and-teams#inviting) each. They need a Google account to accept.
 
 ## What stays on Campsite.bio {#stays}
@@ -39,8 +39,8 @@ Campsite.bio’s pricing page, read that day, is behind each row. <a href="https
 | Team members with roles | Yes | Yes (Members on Organization plans) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Yes | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Your own domain | Partly (You can prove you own it; serving links from it is not switched on) | Yes (Paid plans) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Collect emails on the page | Partly (Built; not taking submissions yet) | Yes (Opt-in forms on paid plans) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Contact form on the page | Partly (Built; not taking submissions yet) | Partly (Embeds Jotform or Typeform rather than its own form) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Collect emails on the page | Yes | Yes (Opt-in forms on paid plans) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Contact form on the page | Yes | Partly (Embeds Jotform or Typeform rather than its own form) | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Page views and tap counts | Yes | Yes | <a href="https://campsite.bio/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Set the $1.50-a-profile maths against Trizlink’s [pricing section](https://trizlink.com/#pricing).

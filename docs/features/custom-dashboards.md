@@ -4,7 +4,7 @@ title_meta: "Build your own link dashboard"
 description: "Arrange your workspace’s clicks, bio page views and busiest links on a board of your own. Eight kinds of widget, moved by hand or by keyboard, saved at once."
 sidebar_position: 26
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [custom dashboard, analytics dashboard, dashboard builder, click dashboard, dashboard widgets]
 ---
 

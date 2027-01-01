@@ -3,7 +3,7 @@ title: Use Trizlink on your phone
 description: "Use Trizlink on a phone: what the bar at the foot opens, how to say a link instead of typing it, where the full menu is, and how to fold the bar away."
 sidebar_position: 0.5
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [phone app view, bottom tabs, mobile navigation, new link, Trizlink phone]
 ---
 
@@ -20,7 +20,7 @@ import Head from '@docusaurus/Head';
       url: 'https://docs.trizlink.com/features/phone-app-view/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-12-31',
+      dateModified: '2027-01-01',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>

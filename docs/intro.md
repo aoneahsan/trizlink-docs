@@ -46,7 +46,7 @@ Trizlink tells you which one people came from.
 | Part | What you do with it | Where it stands |
 |---|---|---|
 | [Short links](./features/short-links.md) | Choose the code, set a password or an end date, send phones or countries somewhere else | Works |
-| [Bio pages](./features/link-in-bio.md) | Build a page from fifteen kinds of block, in three layouts | Works, except the two forms |
+| [Bio pages](./features/link-in-bio.md) | Build a page from fifteen kinds of block, in three layouts | Works |
 | [QR codes](./features/qr-codes.md) | Download a code as PNG or SVG, and count its scans | Works |
 | [Analytics](./features/analytics.md) | See clicks by day, country, device, browser and site | Works |
 | [Traffic alerts](./features/traffic-alerts.md) | Get told when clicks jump, drop or stop | Works |
@@ -104,7 +104,6 @@ There are three. Free costs nothing and asks for no card.
   and switched off.
 - **It does not serve links from your own domain.** You can add the domain and prove that it is yours. Every link is on
   `trizlink.com`.
-- **It does not collect messages or addresses on a bio page.** Both forms are built and switched off.
 - **There is no browser extension, no iPhone app and no download for a computer.** You can
   [install Trizlink from the browser](./getting-started/install-trizlink.md) instead. The
   [extension](./features/browser-extension.md) is deferred, and it is not cancelled.

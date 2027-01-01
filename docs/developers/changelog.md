@@ -8,7 +8,7 @@ keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]
 
 # Developer changelog
 
-## 31 December 2026 {#31-december-2026}
+## 1 January 2027 {#1-january-2027}
 
 - **Webhooks:** the [delivery log](./webhooks.md#retries) says how many deliveries have failed and sends all of them again
   with one press. An address on one of Trizlink’s own domains is refused. A paused or turned-off address counts against the

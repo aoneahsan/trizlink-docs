@@ -123,8 +123,8 @@ only then try again. Otherwise you can end up with two of the same link.
 
 ### Can visitors leave me a message on a bio page? {#can-visitors-leave-me-a-message-on-a-bio-page}
 
-Not today. The contact form and the email form are built and switched off. See
-[the fifteen blocks](../features/link-in-bio.md#blocks).
+Yes. Add a **Contact form** block, and what they write waits in your [Bio inbox](../features/link-in-bio.md#inbox). With an
+**Email capture** block they can join a list, once they have confirmed their address.
 
 ## Custom domains {#domains}
 

@@ -108,7 +108,7 @@ export const TROUBLE = section(words.trouble, {
   'no-answer': { to: '/guides/faq#no-answer' },
   'post-not-sent': { to: '/features/social-media' },
   'own-domain': { to: '/features/custom-domains' },
-  'contact-form': { to: '/features/link-in-bio' },
+  'missing-address': { to: '/features/link-in-bio#inbox' },
   'audit-log': { to: '/features/workspaces-and-teams' },
   invitation: { to: '/features/workspaces-and-teams#inviting' },
   'ai-resting': { to: '/features/ai-levels-and-voice' },

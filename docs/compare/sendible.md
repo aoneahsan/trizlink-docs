@@ -3,7 +3,7 @@ title: "Moving from Sendible to Trizlink"
 description: "Sendible keeps scheduling; each client gets a Trizlink workspace for links and bio pages. Sendible’s prices and features, with the date read."
 sidebar_label: "Sendible"
 last_update:
-  date: 2026-12-22
+  date: 2027-01-01
 keywords: ["sendible alternative", "move from sendible", trizlink]
 ---
 

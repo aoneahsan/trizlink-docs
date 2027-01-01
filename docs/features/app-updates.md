@@ -2,7 +2,7 @@
 title: Update Trizlink when a release is ready
 description: "What to do when Trizlink says a new version is out: the normal notice you can put off, the urgent one that blocks the app, and what the Update button does."
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [Trizlink updates, release notice, urgent release, update Trizlink on Android]
 ---
 
@@ -19,7 +19,7 @@ import Head from '@docusaurus/Head';
       url: 'https://docs.trizlink.com/features/app-updates/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-12-31',
+      dateModified: '2027-01-01',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>

@@ -4,7 +4,7 @@ description: "The two Trizlink platform groups a white-label licence can cover, 
 sidebar_label: Platform groups
 sidebar_position: 2
 last_update:
-  date: 2026-11-13
+  date: 2027-01-01
 keywords: [trizlink web app licence, trizlink android white label, platform groups]
 ---
 
