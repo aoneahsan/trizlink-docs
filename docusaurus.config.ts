@@ -1,18 +1,18 @@
 import { existsSync, readdirSync } from 'node:fs';
-import faqSchema from './src/plugins/faq-schema';
+import faqSchema from './src/plugins/faq-schema.ts';
 import { fileURLToPath } from 'node:url';
 import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-import discoveryFeed from './src/plugins/discoveryFeed';
-import ecosystemPages from './src/plugins/ecosystem-pages';
-import { personLd } from './src/data/owner';
-import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
-import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
-import type { AnalyticsIds } from './src/lib/analytics-ids';
-import noGlobalHighlighter from './src/plugins/no-global-highlighter';
-import reactApart from './src/plugins/react-apart';
-import {lightCode} from './src/plugins/light-code';
+import discoveryFeed from './src/plugins/discoveryFeed.ts';
+import ecosystemPages from './src/plugins/ecosystem-pages.ts';
+import { personLd } from './src/data/owner.ts';
+import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog.ts';
+import { OTHER_PLATFORMS, platformHref } from './src/data/platforms.ts';
+import type { AnalyticsIds } from './src/lib/analytics-ids.ts';
+import noGlobalHighlighter from './src/plugins/no-global-highlighter.ts';
+import reactApart from './src/plugins/react-apart.ts';
+import {lightCode} from './src/plugins/light-code.ts';
 
 /**
  * Whether blog/ holds a post yet. Until it does, the blog stays off: an empty blog page would sit in sitemap.xml with

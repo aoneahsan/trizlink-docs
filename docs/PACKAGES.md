@@ -1,6 +1,6 @@
 # Packages — trizlink-docs
 
-**Last Updated:** 2026-12-22. Internal record: excluded from the site by `exclude` in
+**Last Updated:** 2027-01-01. Internal record: excluded from the site by `exclude` in
 `docusaurus.config.ts`.
 
 | Package | Range | Kind |
@@ -8,7 +8,7 @@
 | `@docusaurus/core` | ^3.10.2 | dependencies |
 | `@docusaurus/preset-classic` | ^3.10.2 | dependencies |
 | `@docusaurus/theme-mermaid` | ^3.10.2 | dependencies |
-| `@mdx-js/react` | ^3.1.1 | dependencies |
+| `@mdx-js/react` | ^3.2.0 | dependencies |
 | `clsx` | ^2.1.1 | dependencies |
 | `prism-react-renderer` | ^2.4.1 | dependencies |
 | `react` | ^19.3.1 | dependencies |
@@ -16,9 +16,17 @@
 | `react-aria-components` | ^1.23.0 | dependencies |
 | `@docusaurus/module-type-aliases` | ^3.10.2 | devDependencies |
 | `@docusaurus/types` | ^3.10.2 | devDependencies |
-| `@types/node` | ^26.6.11 | devDependencies |
-| `@types/react` | ^19.3.3 | devDependencies |
+| `@types/node` | ^26.6.12 | devDependencies |
+| `@types/react` | ^19.3.4 | devDependencies |
 | `typescript` | ~7.1.2 | devDependencies |
+
+## 2027-01-01: every package at its latest
+
+- **`package.json`:** 1 updated; no majors.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- `resolutions`, six of them: `rtlcss` stays on 4.5, because Docusaurus 3.10 skips 4.6 without a word and an Arabic or Urdu page would lose its mirroring; the other five take fixed versions of packages that run in the build only. Take `rtlcss` out when Docusaurus or rtlcss releases and a page in Urdu still mirrors.
+- Left open in the audit: `parse5`, `css-what`, `domutils` and `whatwg-encoding` under `cheerio`, and `html-minifier-terser`. No safe version exists; they read only our own pages, in the build.
+- This section replaces older notes below that say otherwise.
 
 ## 2026-12-22 — React Aria for the product list
 
