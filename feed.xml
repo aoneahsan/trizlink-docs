@@ -5,8 +5,16 @@
     <link>https://docs.trizlink.com/</link>
     <description><![CDATA[How Trizlink works, from the code: short links, bio pages, QR codes, click analytics that store no visitor IP address, and what is not switched on.]]></description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:45:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:07:54 GMT</lastBuildDate>
     <atom:link href="https://docs.trizlink.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Introduction to Trizlink</title>
+      <link>https://docs.trizlink.com/intro</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/intro</guid>
+      <pubDate>Fri, 01 Jan 2027 16:07:54 GMT</pubDate>
+      <category>Overview</category>
+      <description><![CDATA[What Trizlink does and where it stops: short links, bio pages and post drafts in one workspace, one set of click reports, and the parts not switched on.]]></description>
+    </item>
     <item>
       <title>Changelog</title>
       <link>https://docs.trizlink.com/about/changelog</link>
@@ -46,14 +54,6 @@
       <pubDate>Fri, 01 Jan 2027 11:07:48 GMT</pubDate>
       <category>Guides</category>
       <description><![CDATA[Short answers about Trizlink: what Free includes, signing in, custom domains, the missing browser extension, AI limits, the API and where old links went.]]></description>
-    </item>
-    <item>
-      <title>Introduction to Trizlink</title>
-      <link>https://docs.trizlink.com/intro</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/intro</guid>
-      <pubDate>Fri, 01 Jan 2027 11:07:48 GMT</pubDate>
-      <category>Overview</category>
-      <description><![CDATA[What Trizlink does and where it stops: short links, bio pages and post drafts in one workspace, one set of click reports, and the parts not switched on.]]></description>
     </item>
     <item>
       <title>Connect Claude, ChatGPT, Claude Code or Cursor to Trizlink</title>
@@ -477,7 +477,7 @@
       <guid isPermaLink="true">https://docs.trizlink.com/features/funnels-and-attribution</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <category>Features</category>
-      <description><![CDATA[See which channel brought the people who bought or signed up, where people stop on the way, and how many of them have something in common.]]></description>
+      <description><![CDATA[See which channel brought the people who bought or signed up, at which step the others stopped, and how many visitors have something in common.]]></description>
     </item>
     <item>
       <title>Page tours and the product walkthrough</title>

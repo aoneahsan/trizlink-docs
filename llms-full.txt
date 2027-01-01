@@ -1675,7 +1675,7 @@ Bio Link is a bio page with one paid plan, and that plan adds an AI chat for vis
 
 - Sign in with Google . Free covers 30 published pages; the limits list Pro and Team.
 
-- Build the page. Link, Heading and Text blocks cover most Bio Link pages. Leave email collection where it is: Trizlink’s block for it is built and not taking addresses yet.
+- Build the page. Link, Heading and Text blocks cover most Bio Link pages. To collect new addresses, add an Email capture block : each one waits in your Bio inbox once its owner has confirmed it.
 
 - Put a password on a page that should not be public. A password is stored only as a hash and checked on the server.
 
@@ -1687,7 +1687,7 @@ Bio Link’s view counts don’t come across. Write down last month’s number b
 
 - The AI visitor chat. There is no equivalent on a Trizlink page.
 
-- Emails it collected, and the form that collects them. They stay in Bio Link.
+- Emails it collected. They stay in Bio Link. Nothing can be brought into the Bio inbox, because every address there was confirmed by its owner.
 
 - Your custom domain. Custom domains do not serve here yet .
 
@@ -1882,7 +1882,7 @@ Campsite.bio is a bio-link profile tool with a free plan, a seven-dollar Pro tie
 
 - Build the first page, then duplicate it. Duplicating copies a page as a draft with all its blocks, which is quicker than starting each profile from nothing.
 
-- Keep the form with its own service. Campsite embeds Jotform or Typeform. Open the same form from a Link block: Trizlink’s own Contact form block is built and not taking messages yet.
+- Decide about the form. Campsite embeds Jotform or Typeform. If yours asks for a name, an email, a phone number or a message, a Contact form block does the same, and what people write waits in your Bio inbox . A longer form stays with its service: open it from a Link block.
 
 - Invite your organisation’s members with a role each. They need a Google account to accept.
 
@@ -2570,7 +2570,7 @@ Milkshake is a phone-first bio site builder with a free plan and three small mon
 
 - Turn each part into a few blocks. A section with a photo and three links becomes an Image block, a Heading and three Link blocks.
 
-- Leave the mailing list on Milkshake. On Pro, its sign-ups go to Sheets or Mailchimp. Trizlink’s Email collection block is built and not taking addresses yet.
+- Decide about the mailing list. On Pro, Milkshake hands sign-ups to Sheets or Mailchimp. Trizlink’s Email capture block keeps them in your Bio inbox and hands them to nobody. If you write to your list from Mailchimp, open its sign-up page from a Link block.
 
 - Publish and replace the link in your bio.
 
@@ -2730,7 +2730,7 @@ Pillar is a creator storefront and media kit with a free tier and three monthly 
 
 - Choose Spotlight if one thing comes first. The Spotlight layout puts a single item at the top, such as the course you are launching.
 
-- Send enquiries back to Pillar with another Link block. Trizlink’s Contact form block is built and not taking messages yet.
+- Decide where enquiries go. A Contact form block keeps them in your Bio inbox . To have them beside your bookings, send people back to Pillar with another Link block.
 
 - Publish , and watch the per-block tap counts for a week before deciding what else to move.
 
@@ -3265,7 +3265,7 @@ Taplink builds link-in-bio pages with a free tier and two yearly plans that add 
 
 - Swap timed blocks for a Countdown. Trizlink has no scheduled display of blocks. A Countdown block, with its timezone set to yours, the visitor’s or UTC, covers the “it starts on Friday” case.
 
-- Leave the forms on Taplink. Trizlink’s Contact form block is built and not taking messages yet. A Link block can open your Taplink form.
+- Rebuild the form, or link to it. A Contact form block can ask for a name, an email, a phone number and a message, and keeps the answers in your Bio inbox . If yours asks for more, a Link block can open it on Taplink.
 
 - Bring your pixels. Add each pixel under tracking and tick bio_view . That attaches it to every bio page in the workspace, because pages have no pixel panel of their own.
 
@@ -5260,7 +5260,7 @@ Set a rule on clicks, bio page views or QR scans, and Trizlink tells you in the 
 
 ## 📄️Funnels and attribution
 
-See which channel brought the people who bought or signed up, where people stop on the way, and how many of them have something in common.
+See which channel brought the people who bought or signed up, at which step the others stopped, and how many visitors have something in common.
 
 ## 📄️Reports
 
@@ -9943,7 +9943,7 @@ for the one line a social profile gives you.
 
 Part | What you do with it | Where it stands |
 Short links | Choose the code, set a password or an end date, send phones or countries somewhere else | Works |
-Bio pages | Build a page from fifteen kinds of block, in three layouts | Works, except the two forms |
+Bio pages | Build a page from fifteen kinds of block, in three layouts | Works |
 QR codes | Download a code as PNG or SVG, and count its scans | Works |
 Analytics | See clicks by day, country, device, browser and site | Works |
 Traffic alerts | Get told when clicks jump, drop or stop | Works |
