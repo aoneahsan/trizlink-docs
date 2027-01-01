@@ -33,6 +33,9 @@ The app, the address it returns to (shown large), the workspace, and what it may
 [access key](./authentication.md#scopes). *Read* is ticked to start with. Members can only approve *Read*. If the
 address is not where you started, choose **Deny**. A request runs out after ten minutes.
 
+An assistant always works inside a workspace. If you have none, the page says so and offers **Create your first
+workspace**. Connect the assistant again after that.
+
 ## What an assistant can do {#what-an-assistant-can-do}
 
 It sees only the tools your approval allows. Each kind of record has the same set:

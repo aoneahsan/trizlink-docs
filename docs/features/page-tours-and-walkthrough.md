@@ -3,7 +3,7 @@ title: Page tours and the product walkthrough
 description: Press Tour this page for a short guided tour of the page you are on. The product walkthrough shows how Trizlink works, one real screen per step.
 sidebar_position: 17
 last_update:
-  date: 2026-12-23
+  date: 2027-01-01
 keywords: [page tour, tour this page, product walkthrough, how trizlink works, guided tour, onboarding]
 ---
 
@@ -20,7 +20,7 @@ import Head from '@docusaurus/Head';
       url: 'https://docs.trizlink.com/features/page-tours-and-walkthrough/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-12-23',
+      dateModified: '2027-01-01',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>
@@ -39,8 +39,6 @@ it before you have an account.
 - the post composer
 - analytics
 - settings and plans
-
-The admin page has one as well, for whoever runs Trizlink.
 
 ## How do I start a page tour? {#how-do-i-start-a-page-tour}
 
@@ -73,7 +71,8 @@ signed in.
 [trizlink.com/walkthrough](https://trizlink.com/walkthrough) has six steps: short links, bio pages, posts, analytics, AI and
 plans. Each one shows a real screen, as it looks on a computer and on a phone. The workspace in the pictures is an example.
 
-Go on with **Next step**, the arrow keys or a swipe. The address remembers where you are, so you can send somebody
+Go on with **Next step**. It is beside the title and again under the step, and **Back** is next to it. The arrow keys and a
+swipe do the same. The address remembers where you are, so you can send somebody
 `trizlink.com/walkthrough?step=4` and they start at analytics. The last step takes you to a new account, or to your
 dashboard if you are signed in.
 

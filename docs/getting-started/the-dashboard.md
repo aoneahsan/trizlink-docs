@@ -4,7 +4,7 @@ title_meta: "The dashboard and its menu"
 description: "Where everything is in Trizlink: what the dashboard shows, what each group in the sidebar opens, how to switch workspaces and what the bell is telling you."
 sidebar_position: 3
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [trizlink dashboard, sidebar, workspace switcher, notifications inbox, busiest links, navigation]
 ---
 
@@ -34,7 +34,7 @@ It sums up the workspace you are in:
   If it only asks you to [invite a friend](../features/referrals.md), nothing is waiting for you.
 - **Recent activity.** What was made, published and sent out lately.
 
-**New link** is at the top of the page.
+**New link** is at the top of the page, for everybody who may make one.
 
 A new account has no chart. It appears with the first click on one of your links.
 
@@ -48,17 +48,22 @@ A new account has no chart. It appears with the first click on one of your links
 | **Analytics** | [Analytics](../features/analytics.md), [custom dashboards](../features/custom-dashboards.md), [funnels and attribution](../features/funnels-and-attribution.md), [reports](../features/reports.md), [traffic alerts](../features/traffic-alerts.md) |
 | **Social** | The [composer and calendar](../features/social-media.md), and connected accounts |
 | **Developers** | [Other apps](../developers/index.md), [pixels and UTM](../features/tracking-and-utm.md), [widgets](../features/widgets.md), [tools](../features/utility-tools.md) |
-| **Workspace** | Your [workspaces](../features/workspaces-and-teams.md), with their settings, members and audit log |
+| **Workspace** | Your [workspaces](../features/workspaces-and-teams.md) with their settings and audit log, and [members and teams](../features/workspaces-and-teams.md#inviting) |
 | **Account** | [Achievements](../account/public-profile-and-achievements.md), [referrals](../features/referrals.md), [plans](../account/plans-and-payment.md), [settings](../account/settings.md) |
 
-Some pages show under their group only while you are in it. **New link** and **Bulk import** stand under **Links**, and
-[**Background tasks**](../features/link-organization.md#background) under **Settings**.
+Some pages show under their group only while you are in it. **New link** and **Bulk import** stand under **Links**,
+**Workspace settings** and **Workspace audit log** under **Workspaces**, and
+[**Background tasks**](../features/link-organization.md#background) under **Settings**. What your role doesn’t let you do in
+this workspace is left out.
+
+The number beside a row says how many there are: links, labels, domains, bio pages, alerts, connected accounts and
+workspaces. Beside **Members & teams** it is the invitations that nobody has answered yet.
 
 At the foot are the [product walkthrough](../features/page-tours-and-walkthrough.md), which shows Trizlink in six
 pictures, and your plan. The line there changes when you get close to a limit.
 
 On a computer you can fold the sidebar down to its icons, with the button at the start of the top bar. Trizlink remembers
-it.
+that. A row with a number has a dot then.
 
 ## Which workspace you are in {#workspace}
 
@@ -80,7 +85,7 @@ On important pages you also see **Tour this page**, which points at the parts on
 
 ## The bar at the foot {#toolbar}
 
-It stays where it is on every page while you are signed in:
+It stays where it is on every page while you are signed in. Only the bio editor has the screen for itself.
 
 | Where | What is in it |
 |---|---|
@@ -94,7 +99,8 @@ The small arrow on the edge of the bar folds it away (**Hide the toolbar**), and
 toolbar**). Trizlink remembers that on this device. While you type, or while a dialog is open, the bar steps aside by
 itself.
 
-You only see what you may use. A viewer cannot make a link or a post, so on a computer a viewer has no bar at the foot.
+You only see what you may use. On a computer there is no bar for a viewer, who can’t make a link or a post. There is none
+either in a browser that can’t record, or while your [AI suggestions](../account/settings.md#ai) are switched off.
 
 ## On a phone {#phone}
 

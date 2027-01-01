@@ -6,41 +6,55 @@ sidebar_position: 2
 keywords: [bio page, link in bio page, landing page builder, page blocks, bio templates, custom slug, published pages]
 ---
 
-A bio page is one public address that holds every link you would otherwise have to choose between: the single
-address a social profile gives you room for. You build it from blocks and publish it at
-`trizlink.com/<name>`. It counts its own views, and the presses on each button, the way a short link counts its
-clicks.
+A bio page is one public address for all the links you would otherwise have to choose between. A social profile has room
+for exactly one. You build the page from blocks and publish it at `trizlink.com/your-name`. Trizlink counts how often it
+is opened, and how often each button is pressed.
 
 ## On this page
 
-- [Layouts, not colour schemes](#layouts)
+- [Make one](#make)
+- [The three templates](#layouts)
 - [The fifteen blocks](#blocks)
 - [Drafts, publishing and the address](#publishing)
-- [Who can read it](#privacy)
+- [Who can see it](#privacy)
+- [What people see when you share it](#sharing)
+- [Views and clicks](#counting)
 - [Limits](#limits)
 - [FAQ](#faq)
 
-## Layouts, not colour schemes {#layouts}
+## Make one {#make}
 
-There are three, and each arranges the page differently:
+1. Open **Bio pages** in the sidebar and choose **New bio page**.
+2. Type a **Page name**. You find the page under it in your list, and visitors read it at the top until you write
+   another **Display name**.
+3. Look at the **Address**. It is made from the name, and you can type another one.
+4. Pick a **Template** and choose **Create page**, then **Open the editor** in the message that follows. Later you get
+   there with **Edit**, on the card of the page.
+5. On the **Page** tab, see whether the **Display name** is right. Add a **Tagline** and a **Location** if you like. All
+   three stand at the top of the page.
+6. On the **Blocks** tab, add what belongs on it. Two or three link buttons are enough to begin with.
+7. Choose **Publish**.
 
-- **Minimal** is centred, with generous space and full-width buttons.
-- **Portfolio** is left-aligned, with a wider column and boxed blocks. It reads well with images.
-- **Spotlight** puts a tinted band behind the header and uses high-contrast buttons.
+The editor shows the page as visitors will see it, on a phone, a tablet or a computer. There is no save button. It saves
+as you go, and the bar at the top says **Saved**. If it says **Not saved**, choose **Retry** beside it.
 
-None of them has colours of its own. A page is dark, unless the person reading has chosen another appearance on
-Trizlink. Your logo and two colours of yours come from the workspace, under
+No idea for the tagline? **Suggest three** writes three, from your display name and the line you have now. That is one of
+your [AI requests](./ai-features-byok.md). Or [say who you are](./ai-levels-and-voice.md#how-does-voice-work) and get a
+tagline and two short texts back.
+
+**Show a verified mark** puts a tick beside your name. It is decoration, because Trizlink does not verify anybody.
+
+## The three templates {#layouts}
+
+A template decides how the page is arranged. You can change it whenever you like, and no block is lost.
+
+- **Minimal** has your name in the middle and the blocks below it.
+- **Portfolio** starts at the left and leaves more room between the blocks.
+- **Spotlight** puts a tinted band behind your name and fills the buttons with colour.
+
+None of them has colours of its own. The page is dark, unless the person reading has chosen another appearance on
+Trizlink. Your logo and two colours of your own come from the workspace, under
 [**Branding**](./workspaces-and-teams.md#settings), and they are on all of its bio pages.
-
-You can try a layout from the preview and change it whenever you like. No block is lost.
-
-The header belongs to the page and not to a block, so it survives deleting every block on it. It holds the
-display name, the tagline, a location, and a verified mark you can switch on. The mark is decoration: Trizlink
-does not verify anybody.
-
-Stuck on the tagline? **Suggest three** writes three lines of at most 160 characters from the name you typed,
-and uses one of your [AI requests](./ai-features-byok.md). You can also
-[say it out loud](./ai-levels-and-voice.md).
 
 ## The fifteen blocks {#blocks}
 
@@ -50,93 +64,108 @@ and uses one of your [AI requests](./ai-features-byok.md). You can also
 | Media | Image, Video, Spotify, YouTube |
 | Collect | Contact form, Email capture |
 | Attention | Countdown |
-| Feeds | X feed, Instagram feed |
+| Profiles | X profile, Instagram profile |
 | Advanced | Custom HTML |
 
-**The two Collect blocks are built and switched off.** You can place them on a page, and a visitor then reads
-*“This form isn’t taking submissions yet.”* No message and no address is collected.
+**The two Collect blocks are built and switched off.** You can place them, and a visitor then reads *“This form isn’t
+taking submissions yet.”* No message and no address is collected.
 
-Each block has its own settings. A few that people ask about:
+What the others need from you:
 
-- **Link button:** the text, a second line, the destination, an emoji, a corner radius, a shadow, a hover
-  effect, whether it opens in a new tab and whether its clicks are counted.
-- **Countdown:** whose time it counts in. That is the visitor’s, yours or UTC.
-- **Image:** needs alt text before the page can go live, because a screen reader reads it instead of the
-  picture.
-- **Custom HTML:** always runs in a closed frame that cannot reach the rest of the page. Scripts inside it are
+- **Link button:** a text and a destination. A second line, an emoji, round corners, a shadow and a hover effect are
+  extra.
+- **Social row:** an address for each account. One without an address is left out.
+- **Image:** a picture of up to 10 MB (PNG, JPEG, WebP or GIF), and a few words that say what it shows. A screen reader
+  reads them out. A photo leaves your phone without the place and the time it was taken, and a large one is made smaller
+  first.
+- **Video** and **YouTube:** the address of the video. **Video** also takes one from Vimeo, or a video file you host.
+- **Spotify:** the address of a track, an album, a playlist, an artist or a podcast.
+- **X profile** and **Instagram profile:** your handle. Visitors get a card with it that opens your posts there. The posts
+  themselves are not on the page.
+- **Countdown:** a day. It ends at midnight, as that day begins, in your visitor’s time, in yours or in UTC. After that
+  the text you wrote stands in its place.
+- **Custom HTML:** your own code. It runs in a closed frame that cannot reach the rest of the page, and scripts in it are
   off until you allow them.
 
-Drag a block to move it, or use the arrows beside it. A block can be hidden without being deleted, and it can
-be duplicated.
+**A block that is not finished is not shown to visitors,** such as a button without a destination. In the editor it says
+what is missing.
+
+**A player loads when somebody presses it,** so YouTube, Vimeo and Spotify learn nothing about people who only read the
+page. The exception is a video you let start by itself. That one plays without sound.
+
+Drag a block by its handle to move it, or use the arrows beside it. The eye hides a block and keeps its settings.
+**Duplicate** and **Delete** are in its menu, and **Delete** has an **Undo** for eight seconds.
 
 ## Drafts, publishing and the address {#publishing}
 
-A page is a draft until you publish it. A draft’s address answers nobody, and drafts do not count against your
-plan, so you can build several and publish the one that works.
+A page is a draft until you publish it. Only your workspace can see a draft. Anybody else who opens its address reads
+that there is nothing there yet. Drafts do not count against your plan.
 
-**Publish** reads the page first and names what is missing: a display name, a button with no destination, an
-image with no alt text, a countdown with no date, a feed with no handle, or a page where every block is hidden.
+**Publish**, in the editor, first looks for what is missing, such as a display name, the destination of a button or the
+words for a picture. It lists what it finds, and a press on a line takes you there. From the list or the preview a page
+goes out as it is, without the blocks that are not finished.
 
-**Unpublish** turns the page back into a draft. Its address then leads to nothing, and the page no longer counts
-against your plan.
+**Unpublish** turns the page back into a draft. Its address then leads to nothing, and the page no longer counts against
+your plan.
 
-**Preview** shows the page at desktop, tablet and phone width. The address is there to copy, with a QR code of
-it below.
+**Preview** shows the page on a phone, a tablet and a computer. You can look at it in another template there, and nothing
+changes until you choose **Apply this template**. The address is there to copy, with a QR code of it.
 
-The address is 2 to 32 lower-case letters, numbers and hyphens. Leave it blank and Trizlink
-builds one from the page’s name. Bio pages and short links share one set of addresses, so a name can be one or
-the other, and a name already in use is refused.
+An address has 2 to 32 lower-case letters, numbers and hyphens. Bio pages and short links share one set of them, so an
+address can be one or the other, and one that is in use is refused. A few words are kept for Trizlink itself.
 
-Changing the address stops the old one at once, for everybody who has it. Settle it before you print it.
+**Changing the address stops the old one at once,** for everybody who has it. Settle it before you print it.
 
-Duplicating a page makes a draft with all its blocks. If every address built from the name is taken, the copy
-is refused and asks you to rename the page first.
+**Duplicate**, in the menu of a page, makes a draft with all its blocks. **Delete** takes a draft away with an **Undo** for
+eight seconds. For a published page you type its address first, because it stops working for everybody who has it, and its
+views go with it.
 
-## Who can read it {#privacy}
+## Who can see it {#privacy}
 
-Anybody with the address, without an account. The page has no sign-in and none of the app around it. At the
-foot it carries two quiet lines, **Made with Trizlink** and **Report this**.
+Anybody with the address, without an account. At the foot of the page are two quiet lines, **Made with Trizlink** and
+**Report this**. If somebody reports the page and it breaks our terms, [we take it down](../guides/faq.md#taken-down) and
+tell you.
 
-You can put a **password** on it. The visitor is asked for it before the page shows anything, even its name, and
-after ten tries in an hour they have to wait. Only a hash of the password is stored, and it is checked on the
-server.
+**A password** keeps other people out. Switch on **Ask for a password** on the **Page** tab, type one and choose **Save
+the password**. Visitors are asked for it before they see anything of the page, even its name, and after ten tries in an
+hour they have to wait. We store a hash of the password and not the password.
 
-Views are counted one row at a time and added up by the database, so a browser cannot raise them. In the
-editor, each button shows its clicks for the last 14 days.
+## What people see when you share it {#sharing}
 
-### What people see when you share it {#sharing}
+Paste the address into a chat, and it shows the page’s own title and text. They are the **Title** and **Description** you
+typed under **Search and sharing**, or the display name and the tagline if you left those blank. There is no picture with
+them, and a page with a password shows neither.
 
-Paste the address into a chat, and it shows the page’s own title and text: the **Title** and **Description** you
-typed under **Search and sharing**, or the display name and the tagline if you left those blank. There is no
-picture with them, and a page with a password shows neither.
-
-If you want a picture, share a short link that leads to the page and give that link its own
+If you want a picture, share a short link that leads to the page and give that link a
 [social card](./short-links.md#social-card).
 
-Search engines get the same title and text. The blocks are put together in the visitor’s browser, so a search
-engine that runs no scripts does not see those.
+Search engines get the same title and text. The blocks are put together in the visitor’s browser, so a search engine that
+runs no scripts does not see those.
+
+## Views and clicks {#counting}
+
+Each time somebody opens the published page, that is a view. The total is in your list of pages, and
+[Analytics](./analytics.md) sets bio pages beside short links.
+
+To see how often a button was pressed, choose it in the editor. Its clicks of the last 14 days are at the foot of its
+settings. A social row, a profile card and a picture that leads somewhere have them too. Switch off **Count clicks on this
+button**, and that button is left out.
 
 ## Limits {#limits}
 
-- Published pages: **30** on Free, **100** on Pro, **500** on Team, counted across every workspace you own.
-  Drafts are unlimited.
-- Blocks: **200** on a page.
-- Bio pages follow the same roles as links: owners, admins and members can create and edit them, and only
-  owners and admins can delete them.
-- Bio pages are always on `trizlink.com`.
-  [Serving from your own domain is not switched on](./custom-domains.md#not-live).
-- Blocks that show another service, such as Spotify, YouTube or a social feed, need that service to be
-  reachable from the visitor’s network. Trizlink cannot make a blocked embed appear.
+- **Published pages:** 30 on Free, 100 on Pro and 500 on Team, over all the workspaces you own. You can have as many
+  drafts as you like.
+- **Blocks:** 200 on a page.
+- **Roles:** owners, admins and members make and change bio pages. Only owners and admins delete them.
+- **The address is always on `trizlink.com`.** Your own domain is
+  [not switched on](./custom-domains.md#not-live).
+- **A player needs its own service.** Where YouTube or Spotify is blocked, nothing plays.
 
 ## FAQ {#faq}
 
 ### What is the difference between a bio page and a short link?
 
-A short link is one address leading to one destination. A bio page is one address showing many of them.
-
-### How many templates are there?
-
-Three: Minimal, Portfolio and Spotlight. They arrange the page and do not choose its colours.
+A short link leads to one place. A bio page shows many links at one address.
 
 ### Can I change the address after publishing?
 
@@ -144,11 +173,12 @@ Yes, on the **Page** tab of the editor. The old address stops working at once.
 
 ### Do drafts count against my plan?
 
-No. The allowance counts published pages only.
+No. Only published pages do.
 
-### Can I password-protect a bio page?
+### Why do visitors not see one of my blocks?
 
-Yes. The visitor is asked for it before anything on the page is shown.
+It is hidden, or something is missing from it, such as a destination or a picture. Open the editor and look at the block.
+It says what it needs.
 
 ### Can I collect email addresses or messages on it?
 
@@ -156,13 +186,12 @@ No. Both forms are built and switched off, and a visitor who finds one is told s
 
 ### Does a bio page show up in search results?
 
-It can, once it is published and has no password. A search engine gets its title and text at once, and its blocks
-only if it runs scripts. Do not count on it as the only way to be found.
+It can, once it is published and has no password. A search engine gets its title and text at once, and its blocks only if
+it runs scripts. Do not count on it as the only way to be found.
 
-### Can I see which button a visitor pressed?
+### Can I see which button somebody pressed?
 
-Yes. The editor shows each button’s clicks for the last 14 days. Turn off **Count clicks on this button** and
-that button is left out of the count; nothing else about it changes.
+You see how often each button was pressed in the last 14 days, and never by whom.
 
 ## Related
 

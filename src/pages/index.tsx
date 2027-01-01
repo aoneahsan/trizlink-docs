@@ -22,7 +22,7 @@ const DEFINITION =
   'Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages and click reports in one workspace.';
 
 /** The day the words on this page last changed. */
-const UPDATED = { day: '2026-12-31', shown: '31 December 2026' } as const;
+const UPDATED = { day: '2027-01-01', shown: '1 January 2027' } as const;
 
 const START: readonly { title: string; to: string; body: string }[] = [
   { title: 'Create your account', to: '/getting-started/create-account', body: 'Sign in with Google. A workspace is made for you, and no card is asked for.' },

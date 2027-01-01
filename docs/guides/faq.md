@@ -48,6 +48,12 @@ With Google, and only with Google. There is no password to choose or forget. See
 Yes, on every plan. After Google, Trizlink asks for a code from an app on your phone. See
 [Two-step sign-in](../developers/two-step-sign-in.md).
 
+### Why does it say that my account is suspended?
+
+We have suspended it, so nobody can sign in to it. Its links and bio pages go on working. If you think it is a mistake, choose
+**Write to us** under the message. A suspended workspace is another matter: you can
+[still look at everything in it](../features/workspaces-and-teams.md#suspended).
+
 ### Can I use Trizlink on my phone?
 
 Yes. There is an [Android app](https://play.google.com/store/apps/details?id=com.trizlink.app), and on an iPhone you add
@@ -100,6 +106,20 @@ Yes, as a PNG or as an SVG for any size. See [QR codes](../features/qr-codes.md#
 
 Three: Minimal, Portfolio and Spotlight. They arrange the page and do not choose its colours. See
 [Bio pages](../features/link-in-bio.md).
+
+### Something of mine was “taken down”. What now? {#taken-down}
+
+Somebody reported your link, your bio page or your [public profile](../account/public-profile-and-achievements.md#reported),
+and a person on our team found that it breaks the [Terms of Service](https://trizlink.com/terms). Nobody can open it now.
+Everything else on your account goes on as before.
+
+The email you got says what it was reported as, and never by whom. If it is a mistake, or if you have put it right, reply to
+that email. A person reads it. What we put back is at the same address, with its settings and its numbers.
+
+### It says that no answer came back. Was it saved? {#no-answer}
+
+Maybe. The connection broke off before Trizlink could tell you. Check it first, then look whether the change is there, and
+only then try again. Otherwise you can end up with two of the same link.
 
 ### Can visitors leave me a message on a bio page?
 

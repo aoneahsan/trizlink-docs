@@ -43,8 +43,8 @@ on a poster.
 
 The code holds the short address. If you change where the link leads, a printed code leads there too.
 
-If you want to know later how many people scanned it, open the link’s **QR** section and switch on **Count scans separately**
-**before** you print. [QR codes](../features/qr-codes.md) has more on printing.
+If you want to know later how many people scanned it, do this before you print: open the link’s **QR** section and switch on
+**Count scans separately**. [QR codes](../features/qr-codes.md) has more on printing.
 
 ## 3. Publish a bio page {#step-3}
 
@@ -53,9 +53,10 @@ A bio page is one address with all the links you would otherwise have to choose 
 1. Open **Bio pages** in the sidebar and choose **New bio page**.
 2. Give it a **Page name** and look at the **Address**, which is made from it. Addresses and short codes share one list, so a
    name that is in use as a link cannot be a page.
-3. Pick a **Template**: **Minimal**, **Portfolio** or **Spotlight**. You can change it later. Then choose **Create page**.
-4. In the editor, add blocks: **Link button** first, two or three times. There are fifteen kinds, with pictures, video and a
-   countdown among them.
+3. Pick a **Template**: **Minimal**, **Portfolio** or **Spotlight**. You can change it later. Then choose **Create page**, and
+   **Open the editor** in the message that follows.
+4. Add blocks: **Link button** first, two or three times. There are fifteen kinds, with pictures, video and a countdown
+   among them.
 5. Choose **Publish**.
 
 If something is missing, Trizlink says what before the page goes live. Until then it is a draft that only your workspace

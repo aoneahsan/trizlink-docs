@@ -49,6 +49,11 @@ Changes to this site are [at the end](#docs-2026-12).
 - **[Collections](../features/link-organization.md#structures) can be filled.** Before, no link could be put into one.
 - **[Rules for links](../features/workspaces-and-teams.md#link-rules).** A workspace can switch off passwords, end dates or
   codes of your own, and have an owner or an admin look at a link before it opens.
+- **A link can’t lead back to itself.** The form, an import and the API refuse an address that would.
+- **Pictures, videos and music show on [a bio page](../features/link-in-bio.md#blocks).** Until now a visitor saw an empty
+  frame in their place. You upload the picture, and a player loads when somebody presses it.
+- **The X and the Instagram block** are cards that open your profile there. They never showed any posts.
+- **A block that is not finished stays hidden from visitors,** and **Publish** takes you to what is missing.
 - **A bio page you share shows its own title and description.** Until now it showed ours.
 - **Your logo and colours** are on your bio pages, on the pages in front of a link and in the invitations you send.
 - **A visit through a link with a password** keeps its campaign tags and the mark of a scanned QR code.
@@ -71,6 +76,7 @@ Changes to this site are [at the end](#docs-2026-12).
 - **[Dashboards](../features/custom-dashboards.md)** draw areas, bars and doughnuts, and you choose what each widget reads.
 - **[Reports](../features/reports.md)** hold the sections you pick and go to the people you pick.
 - **[Alerts](../features/traffic-alerts.md)** can watch a single link. Each tells you once when it starts.
+- **Charts are whole on a phone.** Touch a day to read its figures.
 - **A visit your link turned away is no longer counted as a click.**
 - **[A workspace can keep less](../features/analytics.md#what-is-recorded)** about each visit, or keep it for fewer days.
 
@@ -81,6 +87,8 @@ Changes to this site are [at the end](#docs-2026-12).
   or removing somebody can be undone.
 - **[Export everything](../account/settings.md#export)** works again, and holds up to 50,000 records of a kind. It used to
   stop at 1,000.
+- **[A public profile can be reported](../account/public-profile-and-achievements.md#reported),** as a link and a bio page
+  already could. Whoever it belongs to is told what it was reported as, and never by whom.
 - **What you have used of [your plan](../account/plans-and-payment.md#counting)** is the same figure on every page.
 - **[Achievements](../account/public-profile-and-achievements.md#achievements)** say how far you are with each one.
 - **[A month of Pro you earned](../features/referrals.md#cap-and-banking)** waits until your own plan is over, then starts.
@@ -88,12 +96,20 @@ Changes to this site are [at the end](#docs-2026-12).
 
 ### Everywhere
 
+- **The sidebar says how many** links, labels, domains, bio pages, alerts and accounts a workspace has, and how many
+  invitations are open.
 - **What you delete is gone, also when you close the tab.** You have eight seconds for **Undo**, and then it happens.
 - **The question before a deletion lists what goes with it.**
 - **Back brings you to the place on the page you came from,** and a form asks before you leave it half filled.
+- **If you have to sign in again in the middle of a new link,** an access key or a webhook address, what you filled in is
+  still there.
+- **What did not load says so,** with **Try again** under it.
+- **A photo you upload leaves without the place it was taken at.**
 - **The contact page says whether your copy was sent.**
 - **Access rules were tightened:** the public can no longer read a profile you switched off, or the name you gave a bio page
   for yourself.
+- **New Privacy Policy and Terms.** [What changed in them](https://trizlink.com/blog/privacy-policy-and-terms-changes-2027).
+  From 1 February 2027 the lowest age for an account is 13. It was 16.
 
 ## 2.20.0, 22 December 2026 {#v2-20-0}
 

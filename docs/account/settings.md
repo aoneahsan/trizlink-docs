@@ -4,7 +4,7 @@ title_meta: "Account settings and your data"
 description: "Every Trizlink account setting: profile, sign-in, notifications, security, appearance and AI. Plus how to export your data, leave a workspace or delete it all."
 sidebar_position: 1
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [account settings, export my data, delete my account, notifications, time zone, signed in devices]
 ---
 
@@ -61,7 +61,8 @@ back, an access key was made or is about to run out, or another app was connecte
 
 ### News about Trizlink {#news}
 
-- **Product updates by email** come about six times a year. The unsubscribe link in one of them turns off the same switch.
+- **Product updates by email** come about six times a year. The unsubscribe link in one of them turns off the same switch,
+  and you don’t have to sign in for it.
 - **Product news on this device** is the same news as a push notification. It is off until you switch it on, and every
   browser and phone has a switch of its own. On an iPhone or iPad, put Trizlink on the home screen first.
 
@@ -147,12 +148,15 @@ Your recordings, AI keys, access keys, webhook addresses and calendar feeds are 
 
 What you made in somebody else’s workspace stays there, and its log keeps what you did, without your name. Posts already on a
 social network stay there, because we cannot reach them. A record that an AI request was made is kept for up to 13 months,
-also without your name.
+also without your name. If a link or a bio page of yours was reported, the report stays, with what we decided.
 
 If you pay by card, renewal stops when you set the date. It does not start again by itself if you cancel the deletion. You
 switch it back on under [Your subscription](./plans-and-payment.md#subscription).
 
 If other people rely on a workspace, transfer it before you start.
+
+**You can’t sign in any more?** Write to [hello@trizlink.com](mailto:hello@trizlink.com) from the email address of the
+account, with “Delete my account” as the subject. We check that the account is yours and delete it for you.
 
 ## FAQ {#faq}
 

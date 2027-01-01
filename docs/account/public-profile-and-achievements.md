@@ -4,7 +4,7 @@ title_meta: "Public profile and achievements"
 description: "Choose a handle and get a public Trizlink page with your name, bio pages and badges. Switch each part off, and earn extra links from nine achievements."
 sidebar_position: 3
 last_update:
-  date: 2026-12-31
+  date: 2027-01-01
 keywords: [public profile, trizlink handle, achievements, badges, bonus capacity, followers]
 ---
 
@@ -17,6 +17,7 @@ handle. Achievements are nine small goals, and each one adds a little to what yo
 - [What people see](#visible)
 - [What is never on it](#never)
 - [Followers and blocking](#followers)
+- [If somebody reports it](#reported)
 - [The nine achievements](#achievements)
 - [The streak and the calendar](#streak)
 - [FAQ](#faq)
@@ -72,6 +73,18 @@ They can still open what you have published. To take a page away from everybody,
 Your blocked accounts are listed under **Settings → Public profile**, with **Unblock** beside each one. Unblocking doesn’t
 bring the follow back.
 
+## If somebody reports it {#reported}
+
+Low on everybody’s page there is **Report this**. A person on our team looks at every report, and we never say who sent one.
+
+If a profile breaks the [Terms of Service](https://trizlink.com/terms), we take it down. Nobody else can see it then, and
+**Publish my profile** can’t be switched on. A message in the bell tells you, and an email says what it was reported as. Your
+links, bio pages and workspaces go on as before.
+
+You can still change what is on the page. When it is right, or if we got it wrong, choose **Write to us** under **Settings →
+Public profile**, or reply to the email. A person reads it. If we put the page back, you get a message again, and everything on
+it is as you left it.
+
 ## The nine achievements {#achievements}
 
 Open **Achievements** in the sidebar. What you earn is added **on top of your plan’s limits**, on every plan. It stays
@@ -91,9 +104,9 @@ Each card shows how far you are, such as 4 of 10. **Still to do** at the top hid
 | **Ready to brand** | Ten short links and a published bio page | 1 custom domain |
 | **Own domain** | Verify a custom domain | 1 custom domain |
 
-Two of them cannot be earned today. **Connected** needs a social account, and connecting one is
-[built and switched off](../features/social-media.md#not-live). **Own domain** needs a DNS record that you should
-[leave out for now](../features/custom-domains.md#not-live).
+One of them cannot be earned today. **Connected** needs a social account, and connecting one is
+[built and switched off](../features/social-media.md#not-live). **Own domain** needs no more than the
+[TXT record](../features/custom-domains.md#records), which you can add now.
 
 Under the badges, **What you have earned** shows each limit with your plan’s number, your bonus and the total.
 

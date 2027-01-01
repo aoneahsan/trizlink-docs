@@ -3,7 +3,7 @@ title: Publish a Trizlink release
 description: "For Trizlink admins: choose the platform, channel, version and severity of a release, and decide when people are told to update and when they have to."
 sidebar_position: 20
 last_update:
-  date: 2026-12-23
+  date: 2027-01-01
 keywords: [Trizlink releases, publish a release, superadmin, app updates]
 ---
 
@@ -20,7 +20,7 @@ import Head from '@docusaurus/Head';
       url: 'https://docs.trizlink.com/features/release-management/',
       inLanguage: 'en',
       author: { '@type': 'Organization', name: 'The Trizlink team', url: 'https://trizlink.com' },
-      dateModified: '2026-12-23',
+      dateModified: '2027-01-01',
       about: { '@type': 'SoftwareApplication', name: 'Trizlink', url: 'https://trizlink.com' },
     })}
   </script>
@@ -42,13 +42,16 @@ You need the superadmin role.
 1. Open **Releases** in the admin area.
 2. Choose the **Platform**, Web or Android.
 3. Choose the **Channel**. **Production** is for everybody. **Test** reaches only test builds.
-4. Enter the **Version** as three numbers, such as `2.20.0`.
+4. Enter the **Version** as three numbers, such as `2.21.0`.
 5. Choose the **Severity**.
 6. Write the **Reason people will see**, in up to 280 characters. It is on the screen that asks them to update.
-7. Press **Publish a release**. The button works once the version and the reason are filled in.
+7. Press **Publish a release**. The button works once the version and the reason are right.
 
-The form starts on Web, **Test** and Normal, so look at the channel before you press it. The last 20 releases are listed
-below the form, the newest first.
+The form starts on Web, **Test** and Normal, so look at the channel before you press it. A message then says which version
+is published, for which platform and on which channel. The form is empty again after that, and keeps the platform and the
+channel you chose.
+
+The last 20 releases are listed below the form, the newest first. Each has its reason, the day and who published it.
 
 ## Should I choose Normal or Urgent? {#should-i-choose-normal-or-urgent}
 

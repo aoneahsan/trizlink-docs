@@ -45,10 +45,10 @@ the referral is normally *Confirmed* as soon as the account exists. In the momen
 
 | For | You get |
 |---|---|
-| Every confirmed referral | 50 points, and a *Word of mouth* badge with its date |
+| Every confirmed referral | 50 points, and a badge with its date |
 | Every fifth one | A month of Pro |
 
-The Referrals page always shows the rule that applies today.
+The Referrals page always shows the rule that applies today, and what the badge is called.
 
 - **Points are a score.** Every 500 of them is a level, and they buy nothing.
 - **Badges add up.** Three referrals are three badges. They are kept apart from your

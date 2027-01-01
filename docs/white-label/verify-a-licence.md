@@ -4,16 +4,19 @@ description: "How to check whether a deployment of Trizlink is licensed, by its 
 sidebar_label: Verify a licence
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2027-01-01
 keywords: [verify trizlink licence, white label licence check, well-known licence file]
 ---
 
-Anyone can check a licence on the [verify page](https://trizlink.com/verify-license). Verification is run by
-our licensing service, from its own records.
+Anyone can check a licence on the [verify page](https://trizlink.com/verify-license). Choose **Licence key** or **Domain**,
+fill it in and press **Check**. The answer comes from our licensing service, from its own records.
+
+If it says “Too many checks from this connection”, wait a minute and try again. If the check does not go through at all, try
+again a little later: that says nothing about the licence.
 
 ## By key
 
-Paste the key from the certificate. The answer is one of:
+Paste the key from the certificate. It starts with `TRIZLINK-WL-`. The answer is one of:
 
 | Answer | Meaning |
 |---|---|
@@ -21,7 +24,7 @@ Paste the key from the certificate. The answer is one of:
 | Issued, not set up yet | The licence exists; its deployment is still being set up. |
 | Revoked | It no longer covers any domain. |
 | No licence with this key | Nothing matches. Keys are never shortened or changed after issue. |
-| Not the shape of a licence key | The text pasted is not a whole key. |
+| That is not the shape of a licence key | The text pasted is not a whole key. |
 
 No answer includes an email address, a phone number or a price.
 

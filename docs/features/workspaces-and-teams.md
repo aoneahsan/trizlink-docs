@@ -26,11 +26,13 @@ Short links, bio pages, folders, labels, collections, custom domains, pixels, UT
 widgets, social accounts, alerts, reports, and the clicks and views behind the analytics.
 
 Your account owns the workspaces. The first one, **My Workspace**, is made when you sign in for the first time.
-Make more under **Workspaces** in the sidebar: each one needs a name, and an address you can leave blank. The
-switcher at the top of the sidebar moves you between them.
+Make more under **Workspaces** in the sidebar: each one needs a name, and an address you can leave blank.
 
-The separation is in the database, not only on the screen. A request for a workspace you are not in comes back
-empty.
+The list on that page says for each one what your role is, and how many people and bio pages are in it. **Switch** opens
+another, and **You are here** marks the one that is open. The switcher at the top of the sidebar does the same from every
+page.
+
+The separation is not only on the screen. A request for a workspace you are not in comes back empty.
 
 ## What each role can do {#roles}
 
@@ -70,12 +72,13 @@ page in a browser.
 
 ## Inviting people {#inviting}
 
-Choose **Members & teams**, then **Invite someone**, type an email address and pick a role. They get an email with
-a link, and nothing changes in your workspace until they accept.
+Choose **Members & teams** in the sidebar, then **Invite someone**, type an email address and pick a role. They get an
+email with a link, and nothing changes in your workspace until they accept.
 
 - **An invitation lasts seven days.** After that it says **Expired**, and its link no longer works.
-- **It works only for the address you wrote to.** Everybody signs in with Google, so that has to be the address of
-  a Google account.
+- **It works only for the address you wrote to.** Everybody signs in with Google, so that has to be the address of a
+  Google account. Whoever is signed in with another one is told which address it was sent to, and **Sign in with another
+  address** takes them there.
 - **They need no Trizlink account first.** Accepting makes one.
 - **It holds a seat** until it is answered or runs out.
 
@@ -121,7 +124,8 @@ look each person chose. **Custom CSS** for bio pages is part of the **Team** pla
 
 **The danger zone is the owner’s.** You can hand the workspace to somebody who is already in it, and you stay in it as an
 admin. Deleting it takes everything in it along: its short links stop working for everybody who has them, and its bio
-pages go offline. That can’t be undone, so you type the workspace’s name first.
+pages go offline. The question before it says how many people lose access, and how many bio pages, open invitations and
+custom domains go with it. That can’t be undone, so you type the workspace’s name first.
 
 ### Rules for links {#link-rules}
 
@@ -144,11 +148,14 @@ Teams are part of the **Team** plan.
 
 ## The audit log {#audit}
 
-**Workspace audit log** shows who was added to what and when: every change to people, teams, invitations and
-settings, and every link approved or declined, as it happens. You can search it, narrow it to one kind of change, and
-look at seven days, thirty days or all of it.
+Choose **Workspaces** in the sidebar, then **Workspace audit log** under it. It shows who was added to what and when:
+every change to people, teams, invitations and settings, and every link approved or declined, as it happens.
 
-- **Nothing is ever taken out.** Nobody can edit or delete a row, the owner included.
+Each row says when, who, what happened and what changed, such as “Role changed, Member → Admin”. You can search it, show
+only **People**, **Teams**, **Invitations**, **Links** or **Settings**, and look at seven days, thirty days or all of it.
+
+- **Nothing is ever taken out.** Nobody can edit or delete a row, the owner included. The rows of somebody who deleted
+  their account stay, without the name.
 - **The name on a row comes from the signed-in session** on the server, so nobody can write under another name.
 - **There is no export.** You read it here.
 
@@ -199,6 +206,11 @@ Nothing. The links belong to the workspace and not to the person who made them.
 
 Its owner or an admin asked everybody here to use it. Nothing is gone. Choose **Set up two-step sign-in**, and the
 workspace opens again. See [Two-step sign-in](../developers/two-step-sign-in.md).
+
+### What does “We have suspended this workspace” mean? {#suspended}
+
+That we stopped every change in it. You can still look at everything, the clicks included, and its links and bio pages go on
+working. If you think it is a mistake, choose **Write to us** in the box at the top of the page.
 
 ### The person I invited says the link has run out
 

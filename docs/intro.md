@@ -96,7 +96,7 @@ There are three. Free costs nothing and asks for no card.
   it.
 - **Clicks are counted by the server** when somebody follows a link. Nobody in a workspace can edit a number, and that
   includes you.
-- **A workspace is closed to everybody outside it.** The database checks who is asking, for every single row.
+- **A workspace is closed to everybody outside it.** The server checks who is asking, every single time.
 
 ## What Trizlink does not do {#what-it-does-not-do}
 

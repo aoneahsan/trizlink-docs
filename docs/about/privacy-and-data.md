@@ -38,7 +38,7 @@ so we keep as little about them as we can.
 
 | What | Detail |
 |---|---|
-| Profile | Your name, email address and picture from Google, and the handle and short bio you add |
+| Profile | Your name, email address and picture from Google, the handle and short bio you add, whom you follow and whom you have blocked |
 | What you make | Short links, folders, labels and collections, bio pages, posts, the images you upload, UTM templates, pixels, widgets, dashboards, funnels, segments, alerts and reports |
 | Voice recordings | What you said, as text, and the proposal made from it. The sound is deleted within 24 hours |
 | Your own AI key | Only if you add one. It is encrypted on our server, and all you see of it later is the last four characters |
@@ -48,9 +48,12 @@ so we keep as little about them as we can.
 | Where you are signed in | Each browser and app, with its IP address, so that you can end one. There is also a log of your sign-ins |
 | Two-step sign-in | Only if you [turn it on](../developers/two-step-sign-in.md): its secret, your recovery codes in a form nobody can read back, and the browsers you asked us to remember. Turning it off deletes all of it |
 | Keys, assistants and webhooks | Your [access keys](../developers/authentication.md) and calendar feed addresses, encrypted, and when a key was last used. Which [assistants](../developers/mcp.md) you connected and what they may do. What a [webhook](../developers/webhooks.md) sent is deleted after 30 days |
+| Messages and reports | What you write on our contact page, with your name and email address. What you report, with the reason and your note. We never say who sent a report |
 | Plan | Which one, how many seats and until when. Card details stay with Polar, our payment partner |
 
 There is **no password**, because you sign in with Google.
+
+**A photo is sent without its place and time.** What the camera wrote into it is taken out in your browser first.
 
 [Appearance](../features/theme-customizer.md) is not in this list. It is kept on the device you set it on.
 
@@ -116,9 +119,10 @@ file storage, email, push notifications, error reports and payments.
 
 These are worth knowing by name:
 
-- **Microsoft Clarity** records how our own public pages are used: the pointer, the clicks, the scrolling. What is typed is
-  masked. It does not run while you are signed in, nor on anybody’s bio page or short link. Microsoft may use the recordings
-  for its own purposes, which makes this the one real case of sharing.
+- **Microsoft Clarity** records how our own public pages are used: the pointer, the clicks, the scrolling. It starts with your
+  first click, tap, key press or turn of the mouse wheel. What is typed is masked. It does not run while you are signed in, nor
+  on anybody’s bio page or short link. Microsoft may use the recordings for its own purposes, which makes this the one real
+  case of sharing.
 - **Google Analytics** and **Amplitude** count which pages and features are used, in the app and on trizlink.com. Bio pages
   are on trizlink.com, so visits to them are counted there too.
 - **Anthropic**, and in some cases **OpenAI**, answer your AI requests. They get what a request needs, and never your email
@@ -126,6 +130,9 @@ These are worth knowing by name:
   [AI features](../features/ai-features-byok.md).
 - **Groq** turns your voice recordings into text. In some browsers you see your words while you speak. That is the browser’s
   own doing, and it may send the sound to the company that makes it.
+- **YouTube**, **Vimeo** and **Spotify** play the videos and the music on somebody’s [bio page](../features/link-in-bio.md).
+  They learn of a visit when the visitor presses play, or at once where the page’s owner lets a video start by itself. From
+  then on their own rules apply.
 
 We do not sell your links or your figures. The promotions you see in Trizlink are for our own other products, and what you
 do is not used to choose them.
@@ -149,11 +156,16 @@ You do it yourself, under **Settings → Danger zone**. It happens **30 days** l
 page shows what will go, counted from your own account.
 
 On that day your profile and your recordings are deleted, and so are the workspaces you own, with their links, bio pages,
-images and click history. Three things stay: what you made in somebody else’s workspace, the record that an AI request was
-made, for up to 13 months and without your name on it, and Polar’s own record of your payments.
+images and click history. Four things stay:
+
+- what you made in somebody else’s workspace, without your name on it
+- the record that an AI request was made, for up to 13 months and no longer linked to you
+- the report, if a link or a bio page of yours was reported, with what we decided
+- Polar’s own record of your payments
 
 [Settings](../account/settings.md#delete) has the steps, and how to [take a copy](../account/settings.md#export) first. If
-you cannot sign in, ask for the deletion at [trizlink.com/data-deletion](https://trizlink.com/data-deletion).
+you can no longer sign in, write to [hello@trizlink.com](mailto:hello@trizlink.com) from the email address of the account,
+with “Delete my account” as the subject.
 
 ## What these docs count {#these-docs}
 
@@ -218,9 +230,16 @@ we answer within 30 days.
 They see your name, handle, picture and role, and what you make in that workspace. They do not see your other workspaces,
 your settings or your recordings.
 
+### Does Trizlink set cookies?
+
+One of its own, and only if you tick **Remember this browser for 30 days** at
+[two-step sign-in](../developers/two-step-sign-in.md). Google Analytics, Amplitude and Microsoft Clarity set theirs. The
+[Cookie Policy](https://trizlink.com/cookie-policy) names each one and how long it stays.
+
 ### Is Trizlink for children?
 
-No. It is not meant for anyone under 16.
+No. You have to be at least 16 to have an account, and from 1 February 2027 at least 13. If the law where you live asks for
+a parent’s agreement at your age, you need it before you sign up.
 
 ## Related
 

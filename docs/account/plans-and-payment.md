@@ -4,7 +4,7 @@ title_meta: "Plans, limits and paying by card"
 description: "What Free, Pro and Team include in Trizlink, how each limit is counted, how to pay by card, change seats or stop renewal, and what happens when a plan ends."
 sidebar_position: 2
 last_update:
-  date: 2026-12-23
+  date: 2027-01-01
 keywords: [trizlink pricing, trizlink plans, team seats, cancel renewal, pay by card, plan limits]
 ---
 
@@ -58,7 +58,7 @@ Two things need a word:
 - **Custom domains.** You can add yours and prove that you own it.
   [Serving links from it](../features/custom-domains.md#not-live) is not switched on.
 - **Social publishing.** Drafts, previews and the calendar are on every plan.
-  [Sending posts](../features/social-media.md#not-live) is built and switched off.
+  [Sending posts](../features/social-media.md#not-live) is built and switched off. Once it is on, it belongs to Pro and Team.
 
 ## How the limits are counted {#counting}
 
@@ -119,6 +119,15 @@ No. Polar’s page takes cards.
 ### Does everybody in my team need to pay?
 
 No. One person pays for all the seats, and the members do not need a plan of their own.
+
+### What happens when a payment does not go through?
+
+Polar tries your card again. Your plan stays as it is until the date under **Your subscription**. You can put in another card
+there, with **Manage payment method**.
+
+### Why is the name of my plan not on this page?
+
+Because we made that plan for your account alone. The **Plans** page shows its name and its limits.
 
 ### Where do I find my receipts?
 

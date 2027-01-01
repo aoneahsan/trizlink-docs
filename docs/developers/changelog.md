@@ -15,6 +15,9 @@ keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]
   plan.
 - **Links** carry `approval`, with a filter for it: whether an owner or an admin has said yes to the link, in a workspace
   that asks for that.
+- **Links** whose address leads back to the link itself are refused, with `409` and the rule in `message`.
+- **Custom domains:** `domain.verified` is sent as soon as the TXT record is found. The check waited for the CNAME record as
+  well, so it never came.
 - **Access keys:** Trizlink tells you a week before one runs out.
 - **Two-step sign-in:** a remembered browser lasts 30 days, since 29 December. It was seven.
 

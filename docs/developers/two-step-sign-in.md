@@ -44,5 +44,3 @@ you sign in.
 - **A new phone:** **Set up a new phone** in the same place, while you can still get in.
 - **Lost your phone and your codes?** [Write to us](mailto:support@trizlink.com). After two independent checks support
   turns two-step sign-in off, quotes a reference, and Trizlink emails you.
-
-Trizlink’s own staff need a code in the same sign-in before any admin page.

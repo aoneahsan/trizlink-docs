@@ -67,6 +67,8 @@ Good to know while you fill it in:
   **Create a second one** if you want to count the two apart.
 - **An end date you didn’t type** comes from **Default expiry** in your preferences. **Take the date off** clears
   it for this link.
+- **A link can’t lead back to itself.** If the address is a short link that comes back to this one, the form says so when you
+  save, and nothing is saved.
 - **When something is in the way of saving,** the form lists it and marks the field. What you typed stays.
 
 **Your workspace may have rules of its own.** An owner or an admin can switch off passwords, end dates or codes you
@@ -170,6 +172,8 @@ Every one of those outcomes is recorded, the refused visits included. See [Analy
 - Short links: **1,000** on Free, **50,000** on Pro, fair use on Team, counted across every workspace you own.
 - Tracked clicks per month: **50,000**, **500,000**, **2,000,000**. Over the allowance nothing new is recorded
   and every link keeps working.
+- An address you send people to has room for 8,192 characters, in a country rule or a split as well. Through the API it is
+  2,048.
 - A link stays in the workspace it was made in. It cannot be moved to another one.
 - There is no bulk edit of destinations. Change them one link at a time, or through
   the [API](./api-access.md).
@@ -211,6 +215,11 @@ No. A code belongs to one link across the whole product, whatever the capital le
 ### Does Trizlink remember that somebody typed the password?
 
 No. It asks on every visit, on the same phone too.
+
+### Why does my link say “Taken down”?
+
+Somebody reported it, and a person on our team found that it breaks the [Terms of Service](https://trizlink.com/terms). It
+opens for nobody. Here is [what you can do](../guides/faq.md#taken-down).
 
 ### Can I turn counting off for one link?
 

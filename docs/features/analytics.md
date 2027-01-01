@@ -36,9 +36,11 @@ unique clicks. The page also counts the visits the link [turned away](#outcomes)
 - **Breakdowns** splits the clicks by country, device, referrer or browser.
 - **Insights** has AI read the same figures and write down what stands out, naming the figure behind each point.
   It uses one of your [AI requests](./ai-features-byok.md) the first time you open a range, and one more each
-  time you press **Look again**. In between you see the saved answer. It can be wrong, so check it against the
-  numbers.
+  time you press **Look again**. In between you see the saved answer. You can leave the page while it reads. It can be
+  wrong, so check it against the numbers.
 - **Alerts** sums up your [traffic alerts](./traffic-alerts.md).
+
+Touch a day on a chart, or point at it, to read its figures. The arrow keys work too.
 
 The view and the range are part of the page’s address, so you can bookmark one or send it to somebody in the
 workspace. All four [workspace roles](./workspaces-and-teams.md#roles) can read analytics.
