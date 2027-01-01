@@ -82,29 +82,9 @@ export function productHost(product: EcosystemProduct): string {
   return product.url.replace(/^https?:\/\//, '').replace(/\/$/, '');
 }
 
-/** "Visit Rent Party", or the site's own name for a person ("Visit aoneahsan.com"). */
-export function visitLabel(product: EcosystemProduct): string {
-  return `Visit ${product.visitName ?? product.name}`;
-}
+const PLATFORM_KEYS: readonly PlatformKey[] = ['web', 'playStore', 'chromeWebStore', 'npm', 'npmReactNative', 'pubDev', 'desktop', 'docs', 'github'];
 
-const PLATFORM_LABEL: Readonly<Record<PlatformKey, string>> = {
-  web: 'Web',
-  playStore: 'Google Play',
-  chromeWebStore: 'Chrome Web Store',
-  npm: 'npm',
-  npmReactNative: 'npm, React Native',
-  pubDev: 'pub.dev',
-  desktop: 'Desktop download',
-  docs: 'Docs',
-  github: 'GitHub',
-};
-
-const isPlatformKey = (key: string): key is PlatformKey => Object.hasOwn(PLATFORM_LABEL, key);
-
-/** A platform's name as a chip or button says it. */
-export function platformLabel(key: PlatformKey): string {
-  return PLATFORM_LABEL[key];
-}
+const isPlatformKey = (key: string): key is PlatformKey => (PLATFORM_KEYS as readonly string[]).includes(key);
 
 /**
  * Where to get a product: its site first, then the roster's stores and packages in its order, then its docs. A product
@@ -120,9 +100,4 @@ export function productPlatforms(product: EcosystemProduct): readonly (readonly 
   }
   const site: (readonly [PlatformKey, string])[] = listed.some(([, href]) => href === product.url) ? [] : [['web', product.url]];
   return [...site, ...listed, ...(product.docsUrl === null ? [] : [['docs', product.docsUrl] as const])];
-}
-
-/** A fact as the page prints it: the roster's words, closed with a full stop when they have none. */
-export function factSentence(text: string): string {
-  return /[.!?]$/.test(text) ? text : `${text}.`;
 }

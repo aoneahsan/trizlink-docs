@@ -13,7 +13,7 @@ for each person and adds teams and the audit log.
 
 You find your plan under **Plans** in the sidebar, with how much of it you have used.
 
-## On this page
+## On this page {#on-this-page}
 
 - [What each plan includes](#included)
 - [How the limits are counted](#counting)
@@ -108,36 +108,36 @@ The app shows the plan you have and works with the same limits. It does not sell
 
 ## FAQ {#faq}
 
-### Do I need a card for the Free plan?
+### Do I need a card for the Free plan? {#do-i-need-a-card-for-the-free-plan}
 
 No.
 
-### Can I pay another way than by card?
+### Can I pay another way than by card? {#can-i-pay-another-way-than-by-card}
 
 No. Polar’s page takes cards.
 
-### Does everybody in my team need to pay?
+### Does everybody in my team need to pay? {#does-everybody-in-my-team-need-to-pay}
 
 No. One person pays for all the seats, and the members do not need a plan of their own.
 
-### What happens when a payment does not go through?
+### What happens when a payment does not go through? {#what-happens-when-a-payment-does-not-go-through}
 
 Polar tries your card again. Your plan stays as it is until the date under **Your subscription**. You can put in another card
 there, with **Manage payment method**.
 
-### Why is the name of my plan not on this page?
+### Why is the name of my plan not on this page? {#why-is-the-name-of-my-plan-not-on-this-page}
 
 Because we made that plan for your account alone. The **Plans** page shows its name and its limits.
 
-### Where do I find my receipts?
+### Where do I find my receipts? {#where-do-i-find-my-receipts}
 
 In your email. Polar sends one for every payment.
 
-### Do unused AI requests move to the next month?
+### Do unused AI requests move to the next month? {#do-unused-ai-requests-move-to-the-next-month}
 
 No. The allowance starts again on the first.
 
-## Related
+## Related {#related}
 
 - [Settings](./settings.md)
 - [AI features and your own key](../features/ai-features-byok.md)

@@ -10,7 +10,7 @@ keywords: [white label updates, trizlink renewal, licence renewal]
 
 Every licence and every buyout includes six months of updates from the day of payment.
 
-## What counts as an update
+## What counts as an update {#what-counts-as-an-update}
 
 - Fixes and security patches.
 - Features shipped to Trizlink in that period.
@@ -19,11 +19,11 @@ Every licence and every buyout includes six months of updates from the day of pa
 A change made only for one buyer is not an update; it is
 [custom work](https://trizlink.com/white-label/custom-work), quoted on its own.
 
-## When the period ends
+## When the period ends {#when-the-period-ends}
 
 The deployment keeps running on the version it has. Nothing is switched off and nothing is removed.
 
-## Renewing
+## Renewing {#renewing}
 
 A renewal adds 3, 6 or 12 months. It is counted from the later of two days: the day you renew, or the day your
 current updates end. So renewing early loses nothing, and renewing late starts from the renewal.

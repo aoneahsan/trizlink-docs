@@ -11,7 +11,7 @@ keywords: [trizlink dashboard, sidebar, workspace switcher, notifications inbox,
 After you sign in you land on the dashboard. The sidebar on the left opens everything else. The bar at the top has what you
 need from every page, and the one at the foot starts what you do most. This page tells you what is where.
 
-## On this page
+## On this page {#on-this-page}
 
 - [The dashboard](#home)
 - [The sidebar](#sidebar)
@@ -74,6 +74,8 @@ If a link seems to be missing, look here first. It is probably in another worksp
 
 ## The bar at the top {#top-bar}
 
+- **Search** finds a short link, a bio page or a post of this workspace by any part of its name, text or address, and the
+  pages of the menu too. On a phone it is in the menu.
 - **Appearance** opens light and dark, text size and seven more settings. See
   [Appearance](../features/theme-customizer.md).
 - **The bell** is your inbox. The number on it counts what you have not read, and what the dashboard lists under **Needs a
@@ -109,16 +111,16 @@ is behind the menu button at the top left. See [Trizlink on your phone](../featu
 
 ## FAQ {#faq}
 
-### Why is a page read-only for me?
+### Why is a page read-only for me? {#why-is-a-page-read-only-for-me}
 
 You are probably a viewer in this workspace. The [table of roles](../features/workspaces-and-teams.md#roles) shows what each
 role can do.
 
-### Does the dashboard update while I look at it?
+### Does the dashboard update while I look at it? {#does-the-dashboard-update-while-i-look-at-it}
 
 The inbox does. The figures are read when you open the page, so reload to see newer ones.
 
-## Next
+## Next {#next}
 
 - [Quick start](./quick-start.md)
 - [Install Trizlink](./install-trizlink.md)

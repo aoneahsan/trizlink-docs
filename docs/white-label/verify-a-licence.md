@@ -14,7 +14,7 @@ fill it in and press **Check**. The answer comes from our licensing service, fro
 If it says “Too many checks from this connection”, wait a minute and try again. If the check does not go through at all, try
 again a little later: that says nothing about the licence.
 
-## By key
+## By key {#by-key}
 
 Paste the key from the certificate. It starts with `TRIZLINK-WL-`. The answer is one of:
 
@@ -28,7 +28,7 @@ Paste the key from the certificate. It starts with `TRIZLINK-WL-`. The answer is
 
 No answer includes an email address, a phone number or a price.
 
-## By domain
+## By domain {#by-domain}
 
 Give the host, such as `links.example.com`. The licensing service fetches
 `https://<host>/.well-known/trizlink-white-label-license.json` over HTTPS and checks the key the file names.

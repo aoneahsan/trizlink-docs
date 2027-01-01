@@ -6,6 +6,7 @@ import { OWN_PRODUCT_ID, PRODUCTS, productPlatforms } from '../data/ecosystem';
 import { PLATFORMS } from '../data/platforms';
 import { analyticsIds, isCounting } from '../lib/analytics-ids';
 import { isPage } from '../lib/known-page';
+import { inReadersLanguage, withoutLanguage } from '../lib/languages';
 
 /**
  * What these docs count, and the only file that talks to an analytics tool.
@@ -142,13 +143,13 @@ function placeOf(link: Element): string {
   if (link.closest('.navbar') !== null) return 'header';
   if (link.closest('footer') !== null) return 'footer';
   if (link.closest('.hero') !== null) return 'hero';
-  return window.location.pathname.startsWith('/apps') ? 'apps-page' : 'page';
+  return withoutLanguage(window.location.pathname).startsWith('/apps') ? 'apps-page' : 'page';
 }
 
 /** Which list or page a link to another product was pressed on. */
 function surfaceOf(link: Element): string {
   if (link.closest('#more-from-zaions') !== null) return 'band';
-  if (/^\/ecosystem\/[^/]/.test(window.location.pathname)) return 'detail';
+  if (/^\/ecosystem\/[^/]/.test(withoutLanguage(window.location.pathname))) return 'detail';
   const view = new URLSearchParams(window.location.search).get('view');
   return view === 'list' || view === 'table' ? view : 'grid';
 }
@@ -158,7 +159,8 @@ function onPress(event: MouseEvent): void {
   const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
   const href = link?.getAttribute('href');
   if (link === null || href === null || href === undefined) return;
-  const platform = PLATFORMS.find((candidate) => candidate.href === href);
+  const language = document.documentElement.lang;
+  const platform = PLATFORMS.find((candidate) => inReadersLanguage(candidate.href, language) === href);
   if (platform !== undefined) track('platform_link_click', { surface: platform.id, location: placeOf(link) });
   const product = PRODUCTS.find((candidate) => productPlatforms(candidate).some(([, address]) => address === href));
   if (product !== undefined) track('ecosystem_visit', { from: OWN_PRODUCT_ID, to: product.id, surface: surfaceOf(link) });

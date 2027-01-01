@@ -15,7 +15,7 @@ on every plan.
 A rule earns its place when the answer would change what you do. A promotion that goes quiet on a Saturday is one. A
 printed code nobody scans any more is another.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Make a rule](#make)
 - [When it fires](#conditions)
@@ -119,20 +119,20 @@ included. Rules belong to the workspace, so the others see yours and can change 
 
 ## FAQ {#faq}
 
-### How do I find out when a link stops working?
+### How do I find out when a link stops working? {#how-do-i-find-out-when-a-link-stops-working}
 
 Trizlink does not visit your destination, so it cannot see that a page is down. A rule on *it stops entirely* or *it
 drops suddenly* tells you when people stop arriving at the link, which is often the first sign.
 
-### Can I send an alert to Slack or Discord?
+### Can I send an alert to Slack or Discord? {#can-i-send-an-alert-to-slack-or-discord}
 
 Not directly. Send it to a webhook address of your own, or to a tool that takes webhooks, and pass it on from there.
 
-### Do alerts use my AI requests?
+### Do alerts use my AI requests? {#do-alerts-use-my-ai-requests}
 
 No. They are plain arithmetic on your own figures.
 
-## Related
+## Related {#related}
 
 - [Analytics](./analytics.md)
 - [Reports](./reports.md)

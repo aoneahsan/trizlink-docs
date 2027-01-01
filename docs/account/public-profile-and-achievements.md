@@ -11,7 +11,7 @@ keywords: [public profile, trizlink handle, achievements, badges, bonus capacity
 Your public profile is a page at `trizlink.com/u/your-handle` that anybody can open. It does not exist until you choose a
 handle. Achievements are nine small goals, and each one adds a little to what your plan allows.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Get your page](#handle)
 - [What people see](#visible)
@@ -118,24 +118,24 @@ these.
 
 ## FAQ {#faq}
 
-### Can I use Trizlink without a public profile?
+### Can I use Trizlink without a public profile? {#can-i-use-trizlink-without-a-public-profile}
 
 Yes. If you never choose a handle, you have no page. Your short links and bio pages work the same.
 
-### Does turning my profile off hide my bio pages?
+### Does turning my profile off hide my bio pages? {#does-turning-my-profile-off-hide-my-bio-pages}
 
 No. Each bio page has an address of its own and stays public until you unpublish it.
 
-### Why is one of my bio pages not on my profile?
+### Why is one of my bio pages not on my profile? {#why-is-one-of-my-bio-pages-not-on-my-profile}
 
 It is a draft, it asks for a password, a colleague made it, or it belongs to a workspace you have left. Those are never
 listed.
 
-### Are referral badges in this list?
+### Are referral badges in this list? {#are-referral-badges-in-this-list}
 
 No. Those are on the [Referrals](../features/referrals.md) page, and you can earn them more than once.
 
-## Related
+## Related {#related}
 
 - [Settings](./settings.md)
 - [Plans and payment](./plans-and-payment.md)

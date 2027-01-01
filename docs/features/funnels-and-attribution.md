@@ -19,7 +19,7 @@ You find it under **Funnels & attribution** in the sidebar. The page has three t
 
 All three read the visits you already have, so there is something to see at once.
 
-## On this page
+## On this page {#on-this-page}
 
 - [What you need first](#before)
 - [The five models](#models)
@@ -157,29 +157,29 @@ use the [breakdowns](./analytics.md#breakdowns).
 
 ## FAQ {#faq}
 
-### Which model should I start with?
+### Which model should I start with? {#which-model-should-i-start-with}
 
 Last touch, because you can check it by hand. Then look at first touch, and ask about the channels that move.
 
-### Why has nobody entered my funnel?
+### Why has nobody entered my funnel? {#why-has-nobody-entered-my-funnel}
 
 Look at its first step. **Saw it** only counts on your bio pages and in your widgets, so a funnel for links in posts or
 emails has to start with **Clicked it**. If the links it followed were deleted, the funnel says so and lets you choose others.
 
-### Why are there fewer conversions here than orders in my shop?
+### Why are there fewer conversions here than orders in my shop? {#why-are-there-fewer-conversions-here-than-orders-in-my-shop}
 
 People who came without a short link are not counted, somebody who orders twice in the 30 days counts once, and some
 browsers block the tag.
 
-### Who can see this page?
+### Who can see this page? {#who-can-see-this-page}
 
 Everybody who can see analytics in the workspace, so all four [roles](./workspaces-and-teams.md#roles).
 
-### Is it on every plan?
+### Is it on every plan? {#is-it-on-every-plan}
 
 Yes.
 
-## Related
+## Related {#related}
 
 - [Tracking and UTM](./tracking-and-utm.md)
 - [Analytics](./analytics.md)

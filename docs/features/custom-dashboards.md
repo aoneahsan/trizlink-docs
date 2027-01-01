@@ -11,7 +11,7 @@ keywords: [custom dashboard, analytics dashboard, dashboard builder, click dashb
 A custom dashboard is a board you fill with the figures you look at most. It shows the same numbers as the
 [Analytics](./analytics.md) page in the order you read them, and collects nothing new. Dashboards are on every plan.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Make one](#make)
 - [The eight kinds of widget](#kinds)
@@ -98,24 +98,24 @@ From the list you can **Duplicate** a dashboard, which is the safe way to try so
 
 ## FAQ {#faq}
 
-### Why does a widget ask me to choose what it reads?
+### Why does a widget ask me to choose what it reads? {#why-does-a-widget-ask-me-to-choose-what-it-reads}
 
 It is an older one whose kind and figures do not go together, such as a table of daily clicks. Press it and pick something
 under **Reads**.
 
-### Is a dashboard widget the same as a website widget?
+### Is a dashboard widget the same as a website widget? {#is-a-dashboard-widget-the-same-as-a-website-widget}
 
 No. These sit on a board that only your workspace sees. A [widget](./widgets.md) goes on a website for everybody.
 
-### Can one dashboard show two workspaces?
+### Can one dashboard show two workspaces? {#can-one-dashboard-show-two-workspaces}
 
 No. It reads the workspace it was made in.
 
-### Does it cost clicks or AI requests?
+### Does it cost clicks or AI requests? {#does-it-cost-clicks-or-ai-requests}
 
 No. It reads figures that are already there.
 
-## Related
+## Related {#related}
 
 - [Analytics](./analytics.md)
 - [Reports](./reports.md)

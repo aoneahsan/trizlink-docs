@@ -10,7 +10,7 @@ A Trizlink QR code is a scannable image of a short link, drawn from the address 
 No image is stored, because a stored one would go stale the moment you changed the code. What you print is the
 short address, so you can change where it leads after the poster is on the wall.
 
-## On this page
+## On this page {#on-this-page}
 
 - [How it is produced](#how-it-works)
 - [Error correction](#error-correction)
@@ -95,35 +95,35 @@ overwrite each other in your downloads folder. It is the code you were looking a
 
 ## FAQ {#faq}
 
-### Does every short link have a QR code?
+### Does every short link have a QR code? {#does-every-short-link-have-a-qr-code}
 
 Yes. It is drawn from the address, so every link has one whether you have looked at it or not.
 
-### Can I download the QR code as a PNG or SVG file?
+### Can I download the QR code as a PNG or SVG file? {#can-i-download-the-qr-code-as-a-png-or-svg-file}
 
 Yes, both. PNG is 1,024 pixels square with a white margin, and SVG scales to any size. See
 [Downloading it](#download).
 
-### Can I change its colours or add my logo?
+### Can I change its colours or add my logo? {#can-i-change-its-colours-or-add-my-logo}
 
 No. The only control is the error-correction level.
 
-### Do scans appear in my analytics?
+### Do scans appear in my analytics? {#do-scans-appear-in-my-analytics}
 
 Yes, as clicks, and the analytics pages do not split them out. With **Count scans separately** on, there are
 [other places](#counting-scans) that do.
 
-### Will I see who scanned it?
+### Will I see who scanned it? {#will-i-see-who-scanned-it}
 
 No. You see what you see for any click: country, device, referrer and browser, and never a person. No visitor’s
 IP address is stored. See [Analytics](./analytics.md#privacy).
 
-### The code stopped scanning after I reprinted it smaller. Why?
+### The code stopped scanning after I reprinted it smaller. Why? {#the-code-stopped-scanning-after-i-reprinted-it-smaller-why}
 
 The squares got too small for the camera. Print it larger, or pick a lower error-correction level, which draws
 fewer squares. Test the printed piece and not the screen.
 
-## Related
+## Related {#related}
 
 - [Short links](./short-links.md)
 - [Analytics](./analytics.md)

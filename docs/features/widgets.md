@@ -10,7 +10,7 @@ A widget puts one of your links or bio pages on a website: your own, a partner�
 points at and what shape it has, copy a piece of code and paste it into that site. Its views and clicks are counted in
 Trizlink.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Make one](#make)
 - [The four shapes](#shapes)
@@ -106,24 +106,24 @@ the link’s clicks like any other, and in [attribution](./funnels-and-attributi
 
 ## FAQ {#faq}
 
-### Do I have to paste the code again after a change?
+### Do I have to paste the code again after a change? {#do-i-have-to-paste-the-code-again-after-a-change}
 
 Only when you change the shape or the text on a button. Another link, a new destination, a QR code or the line at the
 bottom reaches the page by itself.
 
-### Do people have to be signed in to use a widget?
+### Do people have to be signed in to use a widget? {#do-people-have-to-be-signed-in-to-use-a-widget}
 
 No. It is made for strangers on somebody else’s site.
 
-### Is a widget view a click on my link?
+### Is a widget view a click on my link? {#is-a-widget-view-a-click-on-my-link}
 
 No. A view is a view. When somebody follows the link, that is a click, and it counts on the link as well.
 
-### Can I put a widget on a site I do not run?
+### Can I put a widget on a site I do not run? {#can-i-put-a-widget-on-a-site-i-do-not-run}
 
 Send them the code. Whether their site takes a frame or a script is up to them.
 
-## Related
+## Related {#related}
 
 - [Short links](./short-links.md)
 - [Bio pages](./link-in-bio.md)

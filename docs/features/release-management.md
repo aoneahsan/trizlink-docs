@@ -80,7 +80,7 @@ anyway. The page knows only its own version, so for Android compare the number w
 Publish another one for the same platform and channel. A release cannot be changed or deleted, and the app goes by the
 newest. Somebody who has the old notice on the screen keeps it until they open Trizlink again.
 
-## Related
+## Related {#related}
 
 - [Updates](./app-updates.md), as people see them
 - [Changelog](../about/changelog.md)

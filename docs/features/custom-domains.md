@@ -9,7 +9,7 @@ A custom domain is a host you own, such as `links.example.com`, registered with 
 one day use it in place of `trizlink.com`. You can add it and prove it is yours today. Serving links from it is
 not switched on, so read the next section before you plan anything around it.
 
-## On this page
+## On this page {#on-this-page}
 
 - [What is not switched on](#not-live)
 - [Adding a domain](#adding)
@@ -96,33 +96,33 @@ One domain in a workspace can be the primary, once serving is switched on.
 
 ## FAQ {#faq}
 
-### Can I use my own domain for short links right now?
+### Can I use my own domain for short links right now? {#can-i-use-my-own-domain-for-short-links-right-now}
 
 No. You can add it and prove it is yours, and serving is not switched on. Every short link is on `trizlink.com`.
 
-### Why does my domain say “Not found yet”?
+### Why does my domain say “Not found yet”? {#why-does-my-domain-say-not-found-yet}
 
 Because the TXT record was not there when Trizlink looked. A new record can take a few minutes to spread, and
 sometimes longer. If it stays missing, look at its name and its value again.
 
-### Why was my bare domain refused?
+### Why was my bare domain refused? {#why-was-my-bare-domain-refused}
 
 The setup needs a CNAME, and a bare domain such as `example.com` cannot carry one. Use a subdomain, such as
 `links.example.com` or `go.example.com`.
 
-### Can I delete the TXT record later?
+### Can I delete the TXT record later? {#can-i-delete-the-txt-record-later}
 
 Yes, once the domain is **Verified**. It proves ownership once.
 
-### Can two workspaces share a domain?
+### Can two workspaces share a domain? {#can-two-workspaces-share-a-domain}
 
 No. A domain belongs to one workspace in the whole product.
 
-### Does a custom domain cost extra?
+### Does a custom domain cost extra? {#does-a-custom-domain-cost-extra}
 
 No. The number you can add is part of your plan. Buying and renewing the domain is between you and your registrar.
 
-## Related
+## Related {#related}
 
 - [Short links](./short-links.md)
 - [Bio pages](./link-in-bio.md)

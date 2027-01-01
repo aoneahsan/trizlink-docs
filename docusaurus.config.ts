@@ -6,12 +6,17 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import discoveryFeed from './src/plugins/discoveryFeed.ts';
 import ecosystemPages from './src/plugins/ecosystem-pages.ts';
-import { personLd } from './src/data/owner.ts';
-import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog.ts';
+import { personIn } from './src/data/owner.ts';
+import { BLOG_PATH } from './src/data/blog.ts';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms.ts';
+import type site from './src/data/words/site.json';
+import type platformFile from './src/data/words/platforms.json';
 import type { AnalyticsIds } from './src/lib/analytics-ids.ts';
+import { LANGUAGES, ONLINE, prefixOf, SOURCE } from './src/lib/languages.ts';
+import { buildLanguage, wordsIn } from './src/lib/words.ts';
 import noGlobalHighlighter from './src/plugins/no-global-highlighter.ts';
 import reactApart from './src/plugins/react-apart.ts';
+import words from './src/plugins/words.ts';
 import {lightCode} from './src/plugins/light-code.ts';
 
 /**
@@ -56,15 +61,21 @@ if (process.env.NODE_ENV === 'production') {
 const SITE_URL = 'https://docs.trizlink.com';
 const APP_URL = platformHref('web');
 const PLAY_URL = platformHref('android');
-const DISCOVERY_DESCRIPTION =
-  'How Trizlink works, from the code: short links, bio pages, QR codes, click analytics that store no visitor IP address, and what is not switched on.';
+/* Docusaurus reads this file again for every language it builds. What the site says about itself (its name, its
+   descriptions, its structured data) comes in that language from `words/site.json`; the navbar and the footer are
+   written in English here and translated by the theme's own files, `i18n/<code>/docusaurus-theme-classic/`. */
+const LANGUAGE = buildLanguage();
+const SITE = wordsIn<typeof site>('site', LANGUAGE.code);
+const PLATFORM_NAMES = wordsIn<typeof platformFile>('platforms', SOURCE).platforms;
+/** The language's own home: `https://docs.trizlink.com`, and `/es` behind it for Spanish. */
+const HOME_URL = `${SITE_URL}${prefixOf(LANGUAGE.code)}`;
 /* Products speak as a team (owner-approved 2026-10-22): the site-wide JSON-LD names the
    Organization "The Trizlink team" as publisher and author; the owner stays its `founder`. */
 const ORG_ID = `${SITE_URL}/#organization`;
-const ORG_REF = { '@type': 'Organization', '@id': ORG_ID, name: 'The Trizlink team', url: APP_URL };
+const ORG_REF = { '@type': 'Organization', '@id': ORG_ID, name: SITE.team, url: APP_URL };
 
 const config: Config = {
-  title: 'Trizlink Docs',
+  title: SITE.title,
   /* Slot 4 — the approved product tagline (`src/content/site.ts`), adopted at GATE 4 on
      2026-09-05 so the docs hero says what every other surface says.
      🔴 IT NAMES SOCIAL PUBLISHING, WHICH IS BUILT AND SWITCHED OFF, so the landing page's
@@ -72,7 +83,7 @@ const config: Config = {
      true ON THIS PAGE — which is exactly why the site-wide `description` below no longer
      derives from this string. Owner ruling, same gate: point the site-wide description at
      the honest text instead of amending the approved tagline. */
-  tagline: 'Short links, bio pages and social publishing in one workspace, with the analytics that tie them together.',
+  tagline: SITE.tagline,
   favicon: 'img/favicon.svg',
 
   // Production URL — served by GitHub Pages only (custom domain docs.trizlink.com).
@@ -106,17 +117,17 @@ const config: Config = {
       attributes: {
         rel: 'alternate',
         type: 'application/rss+xml',
-        title: 'Trizlink documentation updates',
-        href: `${SITE_URL}/feed.xml`,
+        title: SITE.feed,
+        href: `${HOME_URL}/feed.xml`,
       },
     },
     {
       tagName: 'meta',
-      attributes: { name: 'application-name', content: 'Trizlink Docs' },
+      attributes: { name: 'application-name', content: SITE.title },
     },
     {
       tagName: 'meta',
-      attributes: { name: 'apple-mobile-web-app-title', content: 'Trizlink Docs' },
+      attributes: { name: 'apple-mobile-web-app-title', content: SITE.title },
     },
     {
       tagName: 'meta',
@@ -128,11 +139,10 @@ const config: Config = {
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        name: 'Trizlink Documentation',
-        url: SITE_URL,
-        description:
-          'Documentation for Trizlink, a link-management platform for short links, bio pages, QR codes, and click analytics.',
-        inLanguage: 'en',
+        name: SITE.website.name,
+        url: HOME_URL,
+        description: SITE.website.description,
+        inLanguage: LANGUAGE.code,
         publisher: ORG_REF,
       }),
     },
@@ -163,14 +173,13 @@ const config: Config = {
             { '@type': 'Offer', name: 'Pro', price: '9.99', priceCurrency: 'USD',
               priceSpecification: { '@type': 'UnitPriceSpecification', price: '9.99', priceCurrency: 'USD', unitText: 'MONTH' } },
             { '@type': 'Offer', name: 'Team', price: '8.99', priceCurrency: 'USD',
-              priceSpecification: { '@type': 'UnitPriceSpecification', price: '8.99', priceCurrency: 'USD', unitText: 'seat per month, from 3 seats' } },
+              priceSpecification: { '@type': 'UnitPriceSpecification', price: '8.99', priceCurrency: 'USD', unitText: SITE.app.seat } },
           ],
         },
         url: APP_URL,
         sameAs: PLAY_URL,
         author: ORG_REF,
-        description:
-          'Trizlink is a link-management platform: branded short links, bio pages, QR codes, click analytics and shared workspaces. Sign in with Google. There is no browser extension yet; it is deferred, not cancelled.',
+        description: SITE.app.description,
       }),
     },
     {
@@ -180,15 +189,21 @@ const config: Config = {
         '@context': 'https://schema.org',
         '@type': 'Organization',
         '@id': ORG_ID,
-        name: 'The Trizlink team',
+        name: SITE.team,
         url: APP_URL,
         /* Him as his own profile record names him (`src/data/owner.ts`), the node trizlink.com uses too. */
-        founder: personLd,
+        founder: personIn(SITE.jobTitle),
       }),
     },
   ],
 
-  i18n: { defaultLocale: 'en', locales: ['en'] },
+  // Which languages are ready is decided in src/lib/languages.ts and nowhere else. The rows of the others are here for
+  // `docusaurus start --locale <code>`, which shows a language while it is being written.
+  i18n: {
+    defaultLocale: SOURCE,
+    locales: ONLINE.map(({ code }) => code),
+    localeConfigs: Object.fromEntries(LANGUAGES.map(({ code, name, dir }) => [code, { label: name, direction: dir, htmlLang: code, calendar: 'gregory', path: code }])),
+  },
 
   // What the docs count, and when each tool starts: src/clientModules/analytics.ts.
   customFields: { analytics },
@@ -234,15 +249,17 @@ const config: Config = {
           ],
           routeBasePath: '/',
           editUrl: 'https://github.com/aoneahsan/trizlink-docs/edit/main/',
+          // "Edit this page" on a translated page opens the translation.
+          editLocalizedFiles: true,
           showLastUpdateTime: true,
           breadcrumbs: true,
         },
         blog: HAS_POSTS && {
           path: 'blog',
           routeBasePath: BLOG_PATH.slice(1),
-          blogTitle: BLOG_TITLE,
-          blogDescription: BLOG_DESCRIPTION,
-          blogSidebarTitle: 'Recent posts',
+          blogTitle: SITE.blog.title,
+          blogDescription: SITE.blog.description,
+          blogSidebarTitle: SITE.blog.recent,
           blogSidebarCount: 10,
           postsPerPage: 10,
           showReadingTime: false,
@@ -256,10 +273,10 @@ const config: Config = {
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
-            title: BLOG_TITLE,
-            description: BLOG_DESCRIPTION,
-            copyright: 'Made by the Trizlink team.',
-            language: 'en-GB',
+            title: SITE.blog.title,
+            description: SITE.blog.description,
+            copyright: SITE.blog.credit,
+            language: LANGUAGE.code === SOURCE ? LANGUAGE.tag : LANGUAGE.code,
           },
         },
         theme: { customCss: './src/css/custom.css' },
@@ -297,7 +314,8 @@ const config: Config = {
   plugins: [
     reactApart,
     noGlobalHighlighter,
-    [discoveryFeed, { description: DISCOVERY_DESCRIPTION }],
+    words,
+    [discoveryFeed, { description: SITE.description, sections: SITE.sections }],
     // FAQPage JSON-LD read off the built FAQ pages, so the markup is the page (trizlink-docs#1, SA-P30).
     faqSchema,
     // /ecosystem/<product>/: one page per product from Zaions, from src/data/ecosystem-pages (2026-12-22).
@@ -315,17 +333,17 @@ const config: Config = {
          who never reach the page that would have corrected them. Owner ruling 2026-09-05:
          repoint the description rather than amend an approved string. This is slot 2's text,
          which was written to be true on its own. */
-      { name: 'description', content: DISCOVERY_DESCRIPTION },
-      { name: 'keywords', content: 'trizlink, url shortener, short links, link in bio, bio link, qr code generator, link analytics, branded links, custom domains, utm builder, link management, link shortener docs' },
-      { name: 'author', content: 'The Trizlink team' },
+      { name: 'description', content: SITE.description },
+      { name: 'keywords', content: SITE.keywords },
+      { name: 'author', content: SITE.team },
       { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { property: 'og:type', content: 'website' },
-      { property: 'og:site_name', content: 'Trizlink Docs' },
-      { property: 'og:locale', content: 'en_US' },
+      { property: 'og:site_name', content: SITE.title },
+      { property: 'og:locale', content: LANGUAGE.og },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
-      { property: 'article:author', content: 'The Trizlink team' },
+      { property: 'article:author', content: SITE.team },
     ],
     colorMode: {
       defaultMode: 'light',
@@ -353,7 +371,7 @@ const config: Config = {
           label: 'Get Trizlink',
           position: 'right',
           items: [
-            ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
+            ...OTHER_PLATFORMS.map((platform) => ({ label: PLATFORM_NAMES[platform.id].name, href: platform.href })),
             { label: 'All apps', to: '/apps' },
           ],
         },
@@ -366,7 +384,7 @@ const config: Config = {
         {
           title: 'Get Trizlink',
           items: [
-            ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
+            ...OTHER_PLATFORMS.map((platform) => ({ label: PLATFORM_NAMES[platform.id].name, href: platform.href })),
             { label: 'All apps', to: '/apps' },
           ],
         },

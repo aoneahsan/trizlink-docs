@@ -98,7 +98,7 @@ when the workspace or your account is deleted. Only you can see them, and they a
 
 **[Open Settings → AI](https://trizlink.com/dashboard/settings?tab=ai)**
 
-## Related
+## Related {#related}
 
 - [AI features and your own key](./ai-features-byok.md)
 - [Plans and payment](../account/plans-and-payment.md)

@@ -10,7 +10,7 @@ A bio page is one public address for all the links you would otherwise have to c
 for exactly one. You build the page from blocks and publish it at `trizlink.com/your-name`. Trizlink counts how often it
 is opened, and how often each button is pressed.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Make one](#make)
 - [The three templates](#layouts)
@@ -163,37 +163,37 @@ button**, and that button is left out.
 
 ## FAQ {#faq}
 
-### What is the difference between a bio page and a short link?
+### What is the difference between a bio page and a short link? {#what-is-the-difference-between-a-bio-page-and-a-short-link}
 
 A short link leads to one place. A bio page shows many links at one address.
 
-### Can I change the address after publishing?
+### Can I change the address after publishing? {#can-i-change-the-address-after-publishing}
 
 Yes, on the **Page** tab of the editor. The old address stops working at once.
 
-### Do drafts count against my plan?
+### Do drafts count against my plan? {#do-drafts-count-against-my-plan}
 
 No. Only published pages do.
 
-### Why do visitors not see one of my blocks?
+### Why do visitors not see one of my blocks? {#why-do-visitors-not-see-one-of-my-blocks}
 
 It is hidden, or something is missing from it, such as a destination or a picture. Open the editor and look at the block.
 It says what it needs.
 
-### Can I collect email addresses or messages on it?
+### Can I collect email addresses or messages on it? {#can-i-collect-email-addresses-or-messages-on-it}
 
 No. Both forms are built and switched off, and a visitor who finds one is told so.
 
-### Does a bio page show up in search results?
+### Does a bio page show up in search results? {#does-a-bio-page-show-up-in-search-results}
 
 It can, once it is published and has no password. A search engine gets its title and text at once, and its blocks only if
 it runs scripts. Do not count on it as the only way to be found.
 
-### Can I see which button somebody pressed?
+### Can I see which button somebody pressed? {#can-i-see-which-button-somebody-pressed}
 
 You see how often each button was pressed in the last 14 days, and never by whom.
 
-## Related
+## Related {#related}
 
 - [Short links](./short-links.md)
 - [Analytics](./analytics.md)

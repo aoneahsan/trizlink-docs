@@ -11,7 +11,7 @@ on your own site and tells Trizlink that a visit led to something.
 
 You find all three under **Pixels & UTM** in the sidebar.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Tracking pixels](#pixels)
 - [What a pixel does to your link](#interstitial)
@@ -117,32 +117,32 @@ The events, the signature and the retries are on the [webhooks page](../develope
 
 ## FAQ {#faq}
 
-### Where are the UTM templates?
+### Where are the UTM templates? {#where-are-the-utm-templates}
 
 On the **Pixels & UTM** page, under **UTM templates**.
 
-### Does a pixel slow my links down?
+### Does a pixel slow my links down? {#does-a-pixel-slow-my-links-down}
 
 By about half a second, for the page it runs on. A link without one is a plain redirect.
 
-### If I delete a UTM template, do my links lose their tags?
+### If I delete a UTM template, do my links lose their tags? {#if-i-delete-a-utm-template-do-my-links-lose-their-tags}
 
 No. The tags are on the link. The template only typed them for you.
 
-### Why is the count beside my template higher than I expected?
+### Why is the count beside my template higher than I expected? {#why-is-the-count-beside-my-template-higher-than-i-expected}
 
 It counts every link with the same source, medium and campaign, including the ones you tagged by hand.
 
-### Can I run my own script on a link?
+### Can I run my own script on a link? {#can-i-run-my-own-script-on-a-link}
 
 No. Custom tags are switched off, and a saved one does not run.
 
-### Does the conversion tag set a cookie?
+### Does the conversion tag set a cookie? {#does-the-conversion-tag-set-a-cookie}
 
 No. It matches on the fingerprint the click already has. See
 [how analytics treats visitors](./analytics.md#privacy).
 
-## Related
+## Related {#related}
 
 - [Analytics](./analytics.md)
 - [Funnels and attribution](./funnels-and-attribution.md)

@@ -12,7 +12,7 @@ keywords: [account settings, export my data, delete my account, notifications, t
 name and its members, is in the
 [workspace’s own settings](../features/workspaces-and-teams.md#settings).
 
-## On this page
+## On this page {#on-this-page}
 
 - [Profile and public profile](#profile)
 - [Account](#account)
@@ -160,19 +160,19 @@ account, with “Delete my account” as the subject. We check that the account 
 
 ## FAQ {#faq}
 
-### Can I change my email address?
+### Can I change my email address? {#can-i-change-my-email-address}
 
 It comes from the Google account you sign in with, and you cannot change it in Trizlink.
 
-### Do my settings follow me to another device?
+### Do my settings follow me to another device? {#do-my-settings-follow-me-to-another-device}
 
 Yes, except the appearance and **Product news on this device**. Each device keeps its own.
 
-### Can I get my account back after the 30 days?
+### Can I get my account back after the 30 days? {#can-i-get-my-account-back-after-the-30-days}
 
 No. After that there is nothing left to bring back, and we cannot recover it either.
 
-## Related
+## Related {#related}
 
 - [Plans and payment](./plans-and-payment.md)
 - [Privacy and data](../about/privacy-and-data.md)

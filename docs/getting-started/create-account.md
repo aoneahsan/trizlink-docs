@@ -14,7 +14,7 @@ You create a Trizlink account by signing in with Google. There is no form to fil
 to confirm. The first time, Trizlink makes your profile and one workspace for your links and bio pages, and opens the
 dashboard.
 
-## On this page
+## On this page {#on-this-page}
 
 - [What you need](#what-you-need)
 - [Sign in](#how-it-works)
@@ -87,28 +87,28 @@ since. Make the link again with the same address, and what you printed works aga
 
 ## FAQ {#faq}
 
-### Can I sign up with an email address and a password?
+### Can I sign up with an email address and a password? {#can-i-sign-up-with-an-email-address-and-a-password}
 
 No. Google is the only way in.
 
-### Does it cost anything?
+### Does it cost anything? {#does-it-cost-anything}
 
 No. The Free plan is $0 for as long as you like. Pro is $9.99 a month and Team is $8.99 a seat a month, from three seats.
 [Plans and payment](../account/plans-and-payment.md) shows them side by side.
 
-### What does Trizlink get from Google?
+### What does Trizlink get from Google? {#what-does-trizlink-get-from-google}
 
 Your name, your email address and your picture. Nothing from your mail, files or calendar.
 
-### Who can see my links?
+### Who can see my links? {#who-can-see-my-links}
 
 The people in the workspace they belong to, and nobody else. The short address itself is public: whoever has it can follow
 it, unless you put a [password](../features/short-links.md#gates) on it.
 
-### Do I need the Android app?
+### Do I need the Android app? {#do-i-need-the-android-app}
 
 No. Everything works in a browser. See [Install Trizlink](./install-trizlink.md) if you would like an icon for it.
 
-## Next step
+## Next step {#next-step}
 
 [Quick start](./quick-start.md): your first short link, its QR code, a bio page and a first look at the figures.

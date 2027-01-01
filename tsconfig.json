@@ -10,7 +10,8 @@
     "module": "esnext",
     "noEmit": true,
     "paths": {
-      "@site/*": ["./*"]
+      "@site/*": ["./*"],
+      "@words/*": ["./src/data/words/*"]
     },
     "skipLibCheck": true
   },

@@ -11,7 +11,7 @@ keywords: [click report, link report, scheduled report, export analytics, csv re
 A report puts your workspace’s figures in a file. It is for the moment when somebody who does not use Trizlink needs the
 numbers, or when you want this month’s to be readable next year. Reports are on every plan.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Make a report](#make)
 - [What goes in](#sections)
@@ -92,25 +92,25 @@ Deleting a report deletes its files too. **Undo** is there for eight seconds.
 
 ## FAQ {#faq}
 
-### Which file should I choose?
+### Which file should I choose? {#which-file-should-i-choose}
 
 PDF for a person, CSV when you want to add the numbers up yourself, JSON when a program reads them.
 
-### Who can make reports?
+### Who can make reports? {#who-can-make-reports}
 
 Everybody who can see analytics in the workspace, viewers included. See
 [the four roles](./workspaces-and-teams.md#roles).
 
-### Can it go to somebody outside my workspace?
+### Can it go to somebody outside my workspace? {#can-it-go-to-somebody-outside-my-workspace}
 
 Not by itself. Download the file and send it to them, or [invite them as a viewer](./workspaces-and-teams.md#inviting) if
 they should have every one.
 
-### Can I get every link with its clicks in one file?
+### Can I get every link with its clicks in one file? {#can-i-get-every-link-with-its-clicks-in-one-file}
 
 Yes, from the Links list. [**Export**](./link-organization.md#export) gives you a CSV with one line for each link.
 
-## Related
+## Related {#related}
 
 - [Analytics](./analytics.md)
 - [Traffic alerts](./traffic-alerts.md)

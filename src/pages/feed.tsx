@@ -1,8 +1,10 @@
 import type { ReactNode } from 'react';
 import Link from '@docusaurus/Link';
+import { translate } from '@docusaurus/Translate';
 import Layout from '@theme/Layout';
 import { usePluginData } from '@docusaurus/useGlobalData';
 
+import Sentence from '../components/Sentence';
 import { attributesFor } from '../lib/link-policy';
 import type { DiscoveryFeedData } from '../plugins/discoveryFeed';
 
@@ -14,13 +16,18 @@ import type { DiscoveryFeedData } from '../plugins/discoveryFeed';
 export default function FeedPage(): ReactNode {
   const { items, posts } = usePluginData('discovery-feed') as DiscoveryFeedData;
   // Once the blog has posts they share this list, each dated by the day it was published.
-  const what = posts > 0 ? 'documentation page and blog post' : 'documentation page';
+  const description = posts > 0
+    ? translate({ id: 'feed.description.posts', message: 'Every Trizlink documentation page and blog post with the day it last changed, newest first. Read the list here, or follow /feed.xml in an RSS reader to see each change.', description: 'Feed: the text under the title in search results, once the blog has posts' })
+    : translate({ id: 'feed.description', message: 'Every Trizlink documentation page with the day it last changed, newest first. Read the list here, or follow /feed.xml in an RSS reader to see each change.', description: 'Feed: the text under the title in search results' });
+  const lede = posts > 0
+    ? translate({ id: 'feed.lede.posts', message: 'Every documentation page and blog post, newest change first. Subscribe with <xml>/feed.xml</xml>.', description: 'Feed: the first line, once the blog has posts. <xml> is a link to the file' })
+    : translate({ id: 'feed.lede', message: 'Every documentation page, newest change first. Subscribe with <xml>/feed.xml</xml>.', description: 'Feed: the first line. <xml> is a link to the file' });
   return (
-    <Layout title="What changed in these docs" description={`Every Trizlink ${what} with the day it last changed, newest first. Read the list here, or follow /feed.xml in an RSS reader to see each change.`}>
+    <Layout title={translate({ id: 'feed.title', message: 'What changed in these docs', description: 'Feed: the title in the browser’s tab and in search results' })} description={description}>
       <main className="container margin-vert--lg">
-        <h1>Feed</h1>
+        <h1>{translate({ id: 'feed.heading', message: 'Feed', description: 'Feed: the page’s heading' })}</h1>
         <p>
-          Every {what}, newest change first. Subscribe with <Link href="pathname:///feed.xml" {...attributesFor('/feed.xml')}>/feed.xml</Link>.
+          <Sentence text={lede} parts={{ xml: (words) => <Link href="pathname:///feed.xml" {...attributesFor('/feed.xml')}>{words}</Link> }} />
         </p>
         <ol>
           {items.map((item) => (

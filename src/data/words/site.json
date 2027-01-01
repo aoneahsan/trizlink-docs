@@ -1,0 +1,35 @@
+{
+  "title": "Trizlink Docs",
+  "tagline": "Short links, bio pages and social publishing in one workspace, with the analytics that tie them together.",
+  "description": "How Trizlink works, from the code: short links, bio pages, QR codes, click analytics that store no visitor IP address, and what is not switched on.",
+  "keywords": "trizlink, url shortener, short links, link in bio, bio link, qr code generator, link analytics, branded links, custom domains, utm builder, link management, link shortener docs",
+  "team": "The Trizlink team",
+  "feed": "Trizlink documentation updates",
+  "website": {
+    "name": "Trizlink Documentation",
+    "description": "Documentation for Trizlink, a link-management platform for short links, bio pages, QR codes, and click analytics."
+  },
+  "app": {
+    "description": "Trizlink is a link-management platform: branded short links, bio pages, QR codes, click analytics and shared workspaces. Sign in with Google. There is no browser extension yet; it is deferred, not cancelled.",
+    "seat": "seat per month, from 3 seats"
+  },
+  "jobTitle": "Founder and developer, Zaions",
+  "sections": {
+    "overview": "Overview",
+    "getting-started": "Getting started",
+    "features": "Features",
+    "account": "Your account",
+    "developers": "Developers",
+    "compare": "Moving to Trizlink",
+    "white-label": "White-label and licensing",
+    "guides": "Guides",
+    "about": "About",
+    "blog": "Blog"
+  },
+  "blog": {
+    "title": "Trizlink posts",
+    "description": "One part of Trizlink per post, from a short link to the analytics behind it.",
+    "recent": "Recent posts",
+    "credit": "Made by the Trizlink team."
+  }
+}

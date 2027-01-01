@@ -1,7 +1,9 @@
 import type { ReactNode } from 'react';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import A from '@theme-original/MDXComponents/A';
 import type { Props } from '@theme/MDXComponents/A';
 
+import { inReadersLanguage } from '../../../lib/languages';
 import { attributesFor } from '../../../lib/link-policy';
 
 /**
@@ -9,5 +11,6 @@ import { attributesFor } from '../../../lib/link-policy';
  * site `nofollow`. The theme's link adds `noopener noreferrer` to any off-site link and decides nothing else.
  */
 export default function MDXA(props: Props): ReactNode {
-  return <A {...props} {...(props.href === undefined ? {} : attributesFor(props.href, props.rel))} />;
+  const { i18n: { currentLocale } } = useDocusaurusContext();
+  return <A {...props} {...(props.href === undefined ? {} : { href: inReadersLanguage(props.href, currentLocale), ...attributesFor(props.href, props.rel) })} />;
 }

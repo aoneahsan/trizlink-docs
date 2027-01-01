@@ -12,7 +12,7 @@ behind Trizlink. Each one opens in a new tab, so your work here stays as it is.
 
 You find the page in the sidebar, under **Developers**.
 
-## On this page
+## On this page {#on-this-page}
 
 - [What is in the list](#categories)
 - [What happens to your files](#files)
@@ -63,20 +63,20 @@ Trizlink*. If the tool is one of the 48, a button there opens it on ZTools.
 
 ## FAQ {#faq}
 
-### Do the tools use up my plan?
+### Do the tools use up my plan? {#do-the-tools-use-up-my-plan}
 
 No. The list is on every plan, and nothing you do on ZTools counts towards a limit here.
 
-### Can I open the tools in the Android app?
+### Can I open the tools in the Android app? {#can-i-open-the-tools-in-the-android-app}
 
 The list is there too. The tool itself opens on ZTools.
 
-### A tool on the list does not open. What now?
+### A tool on the list does not open. What now? {#a-tool-on-the-list-does-not-open-what-now}
 
 Its address may have changed. Look for it on [ZTools](https://ztools.zaions.com), and
 [tell us](https://trizlink.com/contact), so that we can correct the list.
 
-## Related
+## Related {#related}
 
 - [QR codes](./qr-codes.md)
 - [Short links](./short-links.md)

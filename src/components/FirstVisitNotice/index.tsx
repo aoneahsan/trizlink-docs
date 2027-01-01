@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from '@docusaurus/Link';
-import Translate from '@docusaurus/Translate';
+import { translate } from '@docusaurus/Translate';
 import { createStorageSlot } from '@docusaurus/theme-common';
 
 import ExternalLink from '../ecosystem/ExternalLink';
+import Sentence from '../Sentence';
 import styles from './styles.module.css';
 
 /** The day this browser first showed the bar, kept in the theme's own storage, beside its light or dark choice. */
@@ -63,43 +64,23 @@ function Bar({ onClose }: { readonly onClose: () => void }): ReactNode {
       >
         <div className={styles.text}>
           <p>
-            <Translate
-              id="notice.agree"
-              description="The first-visit bar: {privacy} and {terms} are links to the two documents on trizlink.com"
-              values={{
-                privacy: (
-                  <ExternalLink href="https://trizlink.com/privacy-policy">
-                    <Translate id="notice.privacyPolicy" description="The first-visit bar: the first link's text">Privacy Policy</Translate>
-                  </ExternalLink>
-                ),
-                terms: (
-                  <ExternalLink href="https://trizlink.com/terms">
-                    <Translate id="notice.terms" description="The first-visit bar: the second link's text">Terms of Service</Translate>
-                  </ExternalLink>
-                ),
+            <Sentence
+              text={translate({ id: 'notice.agree', message: 'By using Trizlink, you agree to our <privacy>Privacy Policy</privacy> and <terms>Terms of Service</terms>.', description: 'The first-visit bar: the words in <privacy> and <terms> are links to the two documents on trizlink.com' })}
+              parts={{
+                privacy: (words) => <ExternalLink href="https://trizlink.com/privacy-policy">{words}</ExternalLink>,
+                terms: (words) => <ExternalLink href="https://trizlink.com/terms">{words}</ExternalLink>,
               }}
-            >
-              {'By using Trizlink, you agree to our {privacy} and {terms}.'}
-            </Translate>
+            />
           </p>
           <p>
-            <Translate
-              id="notice.counted"
-              description="The first-visit bar's second line: {details} is a link to the privacy page of these docs"
-              values={{
-                details: (
-                  <Link to="/about/privacy-and-data/#these-docs">
-                    <Translate id="notice.details" description="The first-visit bar: the link to the privacy page">What is counted</Translate>
-                  </Link>
-                ),
-              }}
-            >
-              {'We count which of these pages are read, to make them better. {details}'}
-            </Translate>
+            <Sentence
+              text={translate({ id: 'notice.counted', message: 'We count which of these pages are read, to make them better. <details>What is counted</details>', description: 'The first-visit bar’s second line: the words in <details> are a link to the privacy page of these docs' })}
+              parts={{ details: (words) => <Link to="/about/privacy-and-data/#these-docs">{words}</Link> }}
+            />
           </p>
         </div>
         <button type="button" className={`button button--secondary ${styles.okay}`} onClick={onClose}>
-          <Translate id="notice.okay" description="The first-visit bar's one button">Okay</Translate>
+          {translate({ id: 'notice.okay', message: 'Okay', description: 'The first-visit bar’s one button' })}
         </button>
       </div>
     </div>

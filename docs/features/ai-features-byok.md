@@ -12,7 +12,7 @@ Trizlink can write a first version for you in four places. You change it, use it
 within your plan’s monthly allowance, and a key of your own from Anthropic or OpenAI **lifts that allowance on every plan,
 Free included**.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Where you find it](#where)
 - [You don’t have to wait](#background)
@@ -100,19 +100,19 @@ microphone anywhere in Trizlink. It is your own setting, so it changes nothing f
 
 ## FAQ {#faq}
 
-### Do I need my own key?
+### Do I need my own key? {#do-i-need-my-own-key}
 
 No. AI works on every plan without one. A key only lifts the monthly limits.
 
-### Which companies can the key be from?
+### Which companies can the key be from? {#which-companies-can-the-key-be-from}
 
 Anthropic or OpenAI, one at a time. To change over, remove the key you have and save the other one.
 
-### Can other people in my workspace use my key?
+### Can other people in my workspace use my key? {#can-other-people-in-my-workspace-use-my-key}
 
 No. It pays for your requests and for nobody else’s.
 
-### Is what I type kept?
+### Is what I type kept? {#is-what-i-type-kept}
 
 For seven days. A draft stays under **Background tasks** that long, and the start of what you typed is its name there.
 
@@ -120,7 +120,7 @@ After that there is only a record that a request was made, with the time, the fe
 13 months, and the words are not in it. The [privacy policy](https://trizlink.com/privacy-policy) lists what each feature
 sends.
 
-## Related
+## Related {#related}
 
 - [AI levels and voice](./ai-levels-and-voice.md)
 - [Bio pages](./link-in-bio.md)

@@ -10,7 +10,7 @@ Analytics shows how often your short links are opened, when, and from where: the
 site people came from. The views of your bio pages stand beside them. We count each visit on our side as it happens, so
 nobody can type in a number, and that includes you.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Where to read it](#where)
 - [What is recorded](#what-is-recorded)
@@ -167,39 +167,39 @@ workspace leave them out.
 
 ## FAQ {#faq}
 
-### Do you store my visitors’ IP addresses?
+### Do you store my visitors’ IP addresses? {#do-you-store-my-visitors-ip-addresses}
 
 No. A salted hash is stored so that repeat visits can be recognised. The salt stays on the server and is never
 in the database, so the hash cannot be turned back into an address.
 
-### How is the country worked out?
+### How is the country worked out? {#how-is-the-country-worked-out}
 
 From the network the visitor is on, so a VPN can make it wrong. When it cannot be told, it is left empty.
 
-### Why do so many clicks say “Direct”?
+### Why do so many clicks say “Direct”? {#why-do-so-many-clicks-say-direct}
 
 Because most of them arrive without a referrer. It does not mean that somebody typed the address.
 
-### What is a unique click?
+### What is a unique click? {#what-is-a-unique-click}
 
 A click from a visitor this link had not seen before. It goes by the visitor hash, so the same person on a second
 device, or on another network, counts again.
 
-### Do QR scans appear here?
+### Do QR scans appear here? {#do-qr-scans-appear-here}
 
 Yes, as clicks. See [QR codes](./qr-codes.md#counting-scans).
 
-### Why did my numbers stop rising?
+### Why did my numbers stop rising? {#why-did-my-numbers-stop-rising}
 
 Check your plan’s tracked clicks for the month. Past the allowance clicks stop being recorded, while the links
 keep working. Counting starts again on the first of the month.
 
-### Can I export the raw click rows?
+### Can I export the raw click rows? {#can-i-export-the-raw-click-rows}
 
 No. A [report](./reports.md) gives you the totals as PDF, CSV or JSON, and
 [**Export**](./link-organization.md#export) on the Links list gives you every link with its click count.
 
-## Related
+## Related {#related}
 
 - [Short links](./short-links.md)
 - [Tracking and UTM](./tracking-and-utm.md)

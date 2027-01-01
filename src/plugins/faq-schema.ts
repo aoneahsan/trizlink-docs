@@ -41,8 +41,9 @@ function textOf(html: string): string {
 }
 
 /**
- * Every heading at `level` in the page's markdown body that asks a question (ends in `?`) is a question; its answer is
- * everything up to the next `<h2>` or `<h3>`.
+ * Every heading at `level` in the page's markdown body that asks a question (ends in a question mark, which Chinese,
+ * Japanese, Arabic and Urdu write with a sign of their own) is a question; its answer is everything up to the next
+ * `<h2>` or `<h3>`.
  *
  * @param html - the built page
  * @param level - the heading level that holds the questions (2 or 3)
@@ -60,7 +61,7 @@ export function faqPairs(html: string, level: 2 | 3): { name: string; text: stri
       const close = part.indexOf(`</h${level}>`);
       return { name: textOf(part.slice(0, close)), text: textOf(part.slice(close + 5)) };
     })
-    .filter((pair) => pair.name.endsWith('?') && pair.text !== '');
+    .filter((pair) => /[?？؟]$/.test(pair.name) && pair.text !== '');
 }
 
 export default function faqSchema(): Plugin {

@@ -1,0 +1,30 @@
+{
+  "page": {
+    "title": "Get Trizlink",
+    "headTitle": "Get Trizlink on the web and Android",
+    "description": "Where to get Trizlink: the web app in any browser, the Android app on Google Play, and these docs. One Google sign-in opens the same workspace in both apps.",
+    "lead": "Your links and their numbers on the web and on your phone, with these guides a tab away.",
+    "here": "You’re reading it",
+    "install": "How to install Trizlink on a phone or a computer"
+  },
+  "platforms": {
+    "web": {
+      "name": "Trizlink web app",
+      "title": "In your browser",
+      "text": "Shorten links, build your link-in-bio page and read the click analytics from any computer.",
+      "cta": "Open Trizlink"
+    },
+    "android": {
+      "name": "Google Play",
+      "title": "On your Android phone",
+      "text": "Make a short link and check how it is doing on the move.",
+      "cta": "Get it on Google Play"
+    },
+    "docs": {
+      "name": "Documentation",
+      "title": "These docs",
+      "text": "Every feature, the plans, and the answers to the questions people ask first.",
+      "cta": "Read the docs"
+    }
+  }
+}

@@ -20,7 +20,7 @@ revenue Trizlink earns, every quarter, for as long as it earns; the
 Prices are not repeated here. The [pricing page](https://trizlink.com/white-label/pricing) asks the licensing
 service for every number it shows, and that number is the one the payment page asks for.
 
-## The pages in this section
+## The pages in this section {#the-pages-in-this-section}
 
 - [What is delivered for each platform group](/white-label/platform-groups)
 - [From payment to a running deployment](/white-label/setup)
@@ -28,7 +28,7 @@ service for every number it shows, and that number is the one the payment page a
 - [Verifying a licence](/white-label/verify-a-licence)
 - [Questions buyers ask](/white-label/faq)
 
-## What a licence is not
+## What a licence is not {#what-a-licence-is-not}
 
 A licence is not ownership. It carries no source code, it is not exclusive until somebody buys the product
 outright, and changes made only for one buyer are [custom work](https://trizlink.com/white-label/custom-work),

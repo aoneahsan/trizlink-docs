@@ -11,7 +11,7 @@ button at the top of any page, signed in or not. A change shows at once.
 
 You can also get there from **Settings → Preferences → Open appearance settings**.
 
-## On this page
+## On this page {#on-this-page}
 
 - [The nine settings](#axes)
 - [The sidebar and the bar at the foot](#sidebar)
@@ -70,27 +70,27 @@ Clearing the browser’s data for trizlink.com sets everything back.
 
 ## FAQ {#faq}
 
-### Do I need an account to change it?
+### Do I need an account to change it? {#do-i-need-an-account-to-change-it}
 
 No. The button is on every public page too, and your choices stay after you sign in.
 
-### Will my settings follow me to my phone?
+### Will my settings follow me to my phone? {#will-my-settings-follow-me-to-my-phone}
 
 No. They are kept on each device. Set them there once.
 
-### Why is Trizlink dark when I open it?
+### Why is Trizlink dark when I open it? {#why-is-trizlink-dark-when-i-open-it}
 
 Dark is what it starts with. Choose *Light*, or *System* to follow your device.
 
-### Can I pick my own accent colour?
+### Can I pick my own accent colour? {#can-i-pick-my-own-accent-colour}
 
 No. There are three: Signal, Orchid and Citron.
 
-### How do I stop things moving?
+### How do I stop things moving? {#how-do-i-stop-things-moving}
 
 Set *Motion* to *Reduced*. If your device already asks for less motion, *System* does it for you.
 
-## Related
+## Related {#related}
 
 - [Settings](../account/settings.md)
 - [Bio pages](./link-in-bio.md)

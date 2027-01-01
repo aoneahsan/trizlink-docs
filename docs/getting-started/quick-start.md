@@ -14,7 +14,7 @@ keywords:
 In about five minutes you will have a short link that works, a QR code for it, a bio page, and your first look at the
 clicks. You need an account first: [create one](./create-account.md).
 
-## On this page
+## On this page {#on-this-page}
 
 - [1. Make a short link](#step-1)
 - [2. Get its QR code](#step-2)
@@ -90,25 +90,25 @@ More: [Analytics](../features/analytics.md).
 
 ## FAQ {#faq}
 
-### How long do short links last?
+### How long do short links last? {#how-long-do-short-links-last}
 
 As long as you keep them, unless you give one an end date or a number of clicks. After that it shows a page that says so,
 until you move the date or raise the number.
 
-### Can I change where a link leads?
+### Can I change where a link leads? {#can-i-change-where-a-link-leads}
 
 Yes, at any time. The short address stays the same.
 
-### Is there a limit?
+### Is there a limit? {#is-there-a-limit}
 
 Free has room for 1,000 short links and 50,000 tracked clicks a month. Past the clicks nothing new is counted, and the links
 go on working. See [Plans and payment](../account/plans-and-payment.md).
 
-### Why does my new link show no figures?
+### Why does my new link show no figures? {#why-does-my-new-link-show-no-figures}
 
 Because nobody has followed it yet. The page says so, instead of drawing an empty chart.
 
-### I closed the page. Where is my link?
+### I closed the page. Where is my link? {#i-closed-the-page-where-is-my-link}
 
 Under **Links** in the sidebar. If it is not there, check the workspace at the top of the sidebar. See
 [Find your way around](./the-dashboard.md).

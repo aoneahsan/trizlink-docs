@@ -11,7 +11,7 @@ you control and can change later without reprinting anything. Every link records
 locked behind a password or a sign-in, it can stop on a date or after a number of clicks, and it can send
 different visitors to different places by country, by device or in an A/B split.
 
-## On this page
+## On this page {#on-this-page}
 
 - [The address](#the-address)
 - [What the form offers](#the-form)
@@ -182,50 +182,50 @@ Every one of those outcomes is recorded, the refused visits included. See [Analy
 
 ## FAQ {#faq}
 
-### What does a short link look like?
+### What does a short link look like? {#what-does-a-short-link-look-like}
 
 `https://trizlink.com/<code>`, where the code is one you chose or one Trizlink made.
 
-### Can I change the destination after sharing the link?
+### Can I change the destination after sharing the link? {#can-i-change-the-destination-after-sharing-the-link}
 
 Yes, and the short address stays the same for everybody who already has it. That is the main reason to use one.
 
-### Can I change the code later?
+### Can I change the code later? {#can-i-change-the-code-later}
 
 Yes, but anything you already shared with the old code stops working.
 
-### Can I reuse a code somebody deleted?
+### Can I reuse a code somebody deleted? {#can-i-reuse-a-code-somebody-deleted}
 
 Yes, if nobody has taken it since.
 
-### What happens when a link expires?
+### What happens when a link expires? {#what-happens-when-a-link-expires}
 
 Visitors see a page that says so, with your sentence on it if you wrote one. The link is not deleted, and the
 visit is still recorded as a refused one.
 
-### Does a password stop the click being counted?
+### Does a password stop the click being counted? {#does-a-password-stop-the-click-being-counted}
 
 No. The click is counted when the visitor gets through. Somebody who stops at the password page is recorded as a
 refused visit.
 
-### Can two links share a code?
+### Can two links share a code? {#can-two-links-share-a-code}
 
 No. A code belongs to one link across the whole product, whatever the capital letters.
 
-### Does Trizlink remember that somebody typed the password?
+### Does Trizlink remember that somebody typed the password? {#does-trizlink-remember-that-somebody-typed-the-password}
 
 No. It asks on every visit, on the same phone too.
 
-### Why does my link say “Taken down”?
+### Why does my link say “Taken down”? {#why-does-my-link-say-taken-down}
 
 Somebody reported it, and a person on our team found that it breaks the [Terms of Service](https://trizlink.com/terms). It
 opens for nobody. Here is [what you can do](../guides/faq.md#taken-down).
 
-### Can I turn counting off for one link?
+### Can I turn counting off for one link? {#can-i-turn-counting-off-for-one-link}
 
 No. Every visit to a short link is recorded, including the ones it refused.
 
-## Related
+## Related {#related}
 
 - [QR codes](./qr-codes.md)
 - [Analytics](./analytics.md)

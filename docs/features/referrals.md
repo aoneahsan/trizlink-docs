@@ -9,7 +9,7 @@ keywords: [referral programme, invite a friend, referral link, referral rewards,
 Share your referral link. When somebody new creates a Trizlink account through it, the referral counts: you get points
 and a badge, and every five of them give you a month of Pro.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Where your link is](#where)
 - [What counts as a referral](#what-counts)
@@ -73,24 +73,24 @@ Each reward is a line on the page, with its date.
 
 ## FAQ {#faq}
 
-### Does my referral link expire?
+### Does my referral link expire? {#does-my-referral-link-expire}
 
 No. It stays the same for as long as you have your account.
 
-### Somebody joined and I got nothing. Why?
+### Somebody joined and I got nothing. Why? {#somebody-joined-and-i-got-nothing-why}
 
 They probably had an account already, or signed up in another browser than the one they opened your link in. If the
 programme is switched off, the page says so at the top.
 
-### Does my friend get something too?
+### Does my friend get something too? {#does-my-friend-get-something-too}
 
 No. The reward is yours, and they start on the Free plan like everybody else.
 
-### Can I see who used my link?
+### Can I see who used my link? {#can-i-see-who-used-my-link}
 
 No. You see how many people joined, and that is all.
 
-## Related
+## Related {#related}
 
 - [Share a link](./sharing.md)
 - [Public profile and achievements](../account/public-profile-and-achievements.md)

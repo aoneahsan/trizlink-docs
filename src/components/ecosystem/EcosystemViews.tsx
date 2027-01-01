@@ -1,16 +1,12 @@
 import type { ReactNode } from 'react';
 import Link from '@docusaurus/Link';
+import { translate } from '@docusaurus/Translate';
 import Heading from '@theme/Heading';
 import { RadioButton, RadioField, RadioGroup } from 'react-aria-components';
 
-import {
-  platformLabel,
-  productHost,
-  productPlatforms,
-  visitLabel,
-  type EcosystemProduct,
-} from '../../data/ecosystem';
+import { productHost, productPlatforms, type EcosystemProduct } from '../../data/ecosystem';
 import ExternalLink from './ExternalLink';
+import { DETAILS, detailsLabel, DEVELOPER, platformLabel, PRODUCTS_TITLE, visitLabel } from './labels';
 import { useProductLines } from './useProductLines';
 import styles from './ecosystem.module.css';
 
@@ -23,7 +19,11 @@ import styles from './ecosystem.module.css';
 export type EcosystemView = 'grid' | 'list' | 'table';
 
 const VIEWS: readonly EcosystemView[] = ['grid', 'list', 'table'];
-const VIEW_LABEL: Readonly<Record<EcosystemView, string>> = { grid: 'Cards', list: 'List', table: 'Table' };
+const VIEW_LABEL: Readonly<Record<EcosystemView, string>> = {
+  grid: translate({ id: 'ecosystem.view.cards', message: 'Cards', description: 'Products from Zaions: one of three ways to show the list' }),
+  list: translate({ id: 'ecosystem.view.list', message: 'List', description: 'Products from Zaions: one of three ways to show the list' }),
+  table: translate({ id: 'ecosystem.view.table', message: 'Table', description: 'Products from Zaions: one of three ways to show the list' }),
+};
 
 /** Whether a `?view=` value names one of the three views. */
 export const isView = (value: string | null): value is EcosystemView => value !== null && (VIEWS as readonly string[]).includes(value);
@@ -43,8 +43,8 @@ function VisitLink({ product }: { readonly product: EcosystemProduct }): ReactNo
 
 function DetailsLink({ product }: { readonly product: EcosystemProduct }): ReactNode {
   return (
-    <Link to={`/ecosystem/${product.id}/`} className={`button button--link ${styles.tap}`} aria-label={`Details about ${product.name}`}>
-      Details
+    <Link to={`/ecosystem/${product.id}/`} className={`button button--link ${styles.tap}`} aria-label={detailsLabel(product)}>
+      {DETAILS}
     </Link>
   );
 }
@@ -61,7 +61,7 @@ function PlatformChips({ product }: { readonly product: EcosystemProduct }): Rea
 function NameBlock({ product }: { readonly product: EcosystemProduct }): ReactNode {
   return (
     <>
-      {product.kind === 'developer' && <p className={styles.kind}>Developer</p>}
+      {product.kind === 'developer' && <p className={styles.kind}>{DEVELOPER}</p>}
       <Heading as="h2" className={styles.productName}>{product.name}</Heading>
     </>
   );
@@ -114,15 +114,15 @@ function AsList({ products, lineOf }: Shown): ReactNode {
 /* A table wider than a phone scrolls inside its own box; the box is a named region a keyboard can reach. */
 function AsTable({ products, lineOf }: Shown): ReactNode {
   return (
-    <div className={styles.tableWrap} role="region" aria-label="Products from Zaions, as a table" tabIndex={0}>
+    <div className={styles.tableWrap} role="region" aria-label={translate({ id: 'ecosystem.table', message: 'Products from Zaions, as a table', description: 'Read out for the box the table scrolls in' })} tabIndex={0}>
       <table className={styles.table}>
-        <caption className="sr-only">Products from Zaions</caption>
+        <caption className="sr-only">{PRODUCTS_TITLE}</caption>
         <thead>
           <tr>
-            <th scope="col">Product</th>
-            <th scope="col">What it does</th>
-            <th scope="col">Platforms</th>
-            <th scope="col">Links</th>
+            <th scope="col">{translate({ id: 'ecosystem.column.product', message: 'Product', description: 'Products from Zaions, the table: a column’s heading' })}</th>
+            <th scope="col">{translate({ id: 'ecosystem.column.line', message: 'What it does', description: 'Products from Zaions, the table: a column’s heading' })}</th>
+            <th scope="col">{translate({ id: 'ecosystem.column.platforms', message: 'Platforms', description: 'Products from Zaions, the table: a column’s heading' })}</th>
+            <th scope="col">{translate({ id: 'ecosystem.column.links', message: 'Links', description: 'Products from Zaions, the table: a column’s heading, over the two links of each product' })}</th>
           </tr>
         </thead>
         <tbody>
@@ -130,7 +130,7 @@ function AsTable({ products, lineOf }: Shown): ReactNode {
             <tr key={product.id}>
               <th scope="row">
                 {product.name}
-                {product.kind === 'developer' && <span className={styles.kind}>Developer</span>}
+                {product.kind === 'developer' && <span className={styles.kind}>{DEVELOPER}</span>}
               </th>
               <td>{lineOf(product.id)}</td>
               <td><PlatformChips product={product} /></td>
@@ -174,7 +174,7 @@ export default function EcosystemViews({
   return (
     <>
       <RadioGroup
-        aria-label="Show the products as"
+        aria-label={translate({ id: 'ecosystem.view', message: 'Show the products as', description: 'Read out for the choice between Cards, List and Table' })}
         value={view}
         orientation="horizontal"
         onChange={(next) => { if (isView(next)) onView(next); }}

@@ -22,7 +22,7 @@ is issued once the Trizlink team has confirmed the transfer.
 4. **Android, when licensed.** We build the app under the buyer’s name and icon for upload from the buyer’s
    Google Play account.
 
-## The check inside a deployment
+## The check inside a deployment {#the-check-inside-a-deployment}
 
 Every white-label build carries its licence key and checks it with the licensing service once when it starts and
 once each time it comes back into view, never on a timer. If the licence is revoked or does not cover the domain,

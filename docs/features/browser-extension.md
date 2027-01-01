@@ -8,7 +8,7 @@ keywords: [trizlink browser extension, chrome extension, shorten url quickly, no
 **Trizlink has no browser extension.** There is nothing to install for Chrome, Firefox, Edge or Safari. If you find an
 extension that carries our name, it is not from us.
 
-## On this page
+## On this page {#on-this-page}
 
 - [What to use instead](#alternatives)
 - [Why there is none](#why-not)
@@ -48,23 +48,23 @@ It can be done with less: the extension sees only the tab in which you press its
 
 ## FAQ {#faq}
 
-### Is there a Trizlink extension for Chrome or Firefox?
+### Is there a Trizlink extension for Chrome or Firefox? {#is-there-a-trizlink-extension-for-chrome-or-firefox}
 
 No, and there is none for any other browser.
 
-### Will there be one?
+### Will there be one? {#will-there-be-one}
 
 Perhaps. There is no date for it.
 
-### Can I share a page to Trizlink from my phone?
+### Can I share a page to Trizlink from my phone? {#can-i-share-a-page-to-trizlink-from-my-phone}
 
 No. Trizlink is not in the list when you share from another app. Copy the address and paste it into a new link.
 
-### Where can I ask for one?
+### Where can I ask for one? {#where-can-i-ask-for-one}
 
 On our [contact page](https://trizlink.com/contact). Tell us what you would do with it, because that helps us decide.
 
-## Related
+## Related {#related}
 
 - [Install Trizlink](../getting-started/install-trizlink.md)
 - [Short links](./short-links.md)

@@ -71,7 +71,7 @@ the bar back. Trizlink remembers that on your phone.
 Yes. Android has an app, and on an iPhone you can add the website to the home screen.
 [Install Trizlink](../getting-started/install-trizlink.md) has the steps for both.
 
-## Related
+## Related {#related}
 
 - [Find your way around](../getting-started/the-dashboard.md)
 - [Page tours](./page-tours-and-walkthrough.md), which are shorter on a phone

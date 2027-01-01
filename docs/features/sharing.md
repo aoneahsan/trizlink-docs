@@ -86,7 +86,7 @@ Open **Referrals** and press **Share** beside your link.
 No. Trizlink is not in the list when you share from another app. Copy the address there, open Trizlink and paste it
 into a new link.
 
-## Related
+## Related {#related}
 
 - [Short links](./short-links.md)
 - [QR codes](./qr-codes.md)

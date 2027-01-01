@@ -1,27 +1,20 @@
 import type { ReactNode } from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
+import { translate } from '@docusaurus/Translate';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import DocPaginator from '@theme/DocPaginator';
 import Heading from '@theme/Heading';
 import Layout from '@theme/Layout';
 
-import {
-  factSentence,
-  platformLabel,
-  PRODUCTS,
-  productHost,
-  productPlatforms,
-  visitLabel,
-  type EcosystemProduct,
-} from '../../data/ecosystem';
+import { PRODUCTS, productHost, productPlatforms, type EcosystemProduct } from '../../data/ecosystem';
 import { personRef } from '../../data/owner';
+import { dayIn } from '../../lib/languages';
 import type { ProductPageData } from '../../plugins/ecosystem-pages';
 import ExternalLink from './ExternalLink';
+import { platformLabel, PRODUCTS_TITLE, visitLabel } from './labels';
 import styles from './ecosystem.module.css';
-
-/** "22 December 2026": the same on the build machine and in every reader's browser. */
-const DAY = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 /**
  * One product as structured data: software made by the developer, or, for his portfolio, a page about him. A person
@@ -32,7 +25,7 @@ function structuredData(product: EcosystemProduct, page: ProductPageData, url: s
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Products from Zaions', item: listUrl },
+      { '@type': 'ListItem', position: 1, name: PRODUCTS_TITLE, item: listUrl },
       { '@type': 'ListItem', position: 2, name: product.name, item: url },
     ],
   };
@@ -57,12 +50,12 @@ function neighbours(product: EcosystemProduct): Record<'previous' | 'next', { ti
  * these docs write from, the facts the roster checked on that product's own pages, in its words, and where to get it.
  */
 export default function ProductPage({ page }: { readonly page: ProductPageData }): ReactNode {
-  const { siteConfig } = useDocusaurusContext();
+  const { i18n: { currentLocale } } = useDocusaurusContext();
   const product = PRODUCTS.find((candidate) => candidate.id === page.id);
   if (product === undefined) throw new Error(`ecosystem: ${page.id} has a page but no roster row`);
   const person = product.kind === 'developer';
-  const listUrl = `${siteConfig.url}/ecosystem/`;
-  const url = `${siteConfig.url}/ecosystem/${product.id}/`;
+  const listUrl = useBaseUrl('/ecosystem/', { absolute: true });
+  const url = `${listUrl}${product.id}/`;
 
   return (
     <Layout title={page.title} description={page.description}>
@@ -72,9 +65,9 @@ export default function ProductPage({ page }: { readonly page: ProductPageData }
         ))}
       </Head>
       <main className={`container margin-vert--lg ${styles.page}`}>
-        <nav aria-label="Breadcrumb">
+        <nav aria-label={translate({ id: 'ecosystem.breadcrumb', message: 'Breadcrumb', description: 'Read out for the line above a product’s page that leads back to the list' })}>
           <ol className={styles.crumbs}>
-            <li><Link to="/ecosystem/">Products from Zaions</Link></li>
+            <li><Link to="/ecosystem/">{PRODUCTS_TITLE}</Link></li>
             <li aria-hidden="true">/</li>
             <li aria-current="page">{product.name}</li>
           </ol>
@@ -89,7 +82,7 @@ export default function ProductPage({ page }: { readonly page: ProductPageData }
         <p className={styles.lead}>{page.intro}</p>
         <div className={styles.actions}>
           <ExternalLink href={product.url} className="button button--primary button--lg">{visitLabel(product)}</ExternalLink>
-          <Link to="/ecosystem/" className="button button--outline button--primary button--lg">All products from Zaions</Link>
+          <Link to="/ecosystem/" className="button button--outline button--primary button--lg">{translate({ id: 'ecosystem.all', message: 'All products from Zaions', description: 'A product’s page: the button back to the full list' })}</Link>
         </div>
 
         <div className={styles.prose}>
@@ -99,12 +92,14 @@ export default function ProductPage({ page }: { readonly page: ProductPageData }
               <p>{section.body}</p>
             </section>
           ))}
-          <Heading as="h2" id="facts">What {product.name}’s own pages say</Heading>
+          <Heading as="h2" id="facts">{translate({ id: 'ecosystem.facts', message: 'What {name}’s own pages say', description: 'A product’s page: the heading over facts taken from that product’s own site. {name} is the product’s name' }, { name: product.name })}</Heading>
           <ol className={styles.facts}>
-            {page.facts.map((fact) => <li key={fact.id}>{factSentence(fact.text)}</li>)}
+            {page.facts.map((fact) => <li key={fact.id}>{fact.text}</li>)}
           </ol>
-          <p className={styles.checked}>Checked on {DAY.format(new Date(`${page.checked}T12:00:00Z`))}.</p>
-          <Heading as="h2" id="platforms">{person ? 'Where to find him' : 'Where to get it'}</Heading>
+          <p className={styles.checked}>{translate({ id: 'ecosystem.checked', message: 'Checked on {day}.', description: 'A product’s page: the line under its facts. {day} is a date, written the way the language writes one' }, { day: dayIn(currentLocale, page.checked) })}</p>
+          <Heading as="h2" id="platforms">{person
+            ? translate({ id: 'ecosystem.where.person', message: 'Where to find him', description: 'The heading over the links, on the page about the developer’s own site' })
+            : translate({ id: 'ecosystem.where', message: 'Where to get it', description: 'A product’s page: the heading over its stores and sites' })}</Heading>
           <ul className={styles.platformLinks}>
             {productPlatforms(product).map(([key, href]) => (
               <li key={key}>

@@ -22,7 +22,7 @@ counts.
 Two groups of people come up here. **You** have an account and agreed to something. **Your visitors** only followed a link,
 so we keep as little about them as we can.
 
-## On this page
+## On this page {#on-this-page}
 
 - [What is stored about you](#about-you)
 - [What is stored about your visitors](#about-visitors)
@@ -220,28 +220,28 @@ GitHub serves these pages, and it logs the IP address of every visitor for secur
 
 ## FAQ {#faq}
 
-### Who do I ask about my data?
+### Who do I ask about my data? {#who-do-i-ask-about-my-data}
 
 Write to [hello@trizlink.com](mailto:hello@trizlink.com). You can ask what we have, have it corrected or have it deleted, and
 we answer within 30 days.
 
-### Can the people in my workspace see my account?
+### Can the people in my workspace see my account? {#can-the-people-in-my-workspace-see-my-account}
 
 They see your name, handle, picture and role, and what you make in that workspace. They do not see your other workspaces,
 your settings or your recordings.
 
-### Does Trizlink set cookies?
+### Does Trizlink set cookies? {#does-trizlink-set-cookies}
 
 One of its own, and only if you tick **Remember this browser for 30 days** at
 [two-step sign-in](../developers/two-step-sign-in.md). Google Analytics, Amplitude and Microsoft Clarity set theirs. The
 [Cookie Policy](https://trizlink.com/cookie-policy) names each one and how long it stays.
 
-### Is Trizlink for children?
+### Is Trizlink for children? {#is-trizlink-for-children}
 
 No. You have to be at least 16 to have an account, and from 1 February 2027 at least 13. If the law where you live asks for
 a parent’s agreement at your age, you need it before you sign up.
 
-## Related
+## Related {#related}
 
 - [Analytics](../features/analytics.md)
 - [Settings](../account/settings.md)

@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState, useSyncExternalStore, type FocusEvent, type ReactNode } from 'react';
 import Link from '@docusaurus/Link';
+import { translate } from '@docusaurus/Translate';
 
-import { MAIN_PRODUCTS, productHost, visitLabel } from '../../data/ecosystem';
+import { MAIN_PRODUCTS, productHost } from '../../data/ecosystem';
 import ExternalLink from './ExternalLink';
+import { DETAILS, detailsLabel, DEVELOPER, visitLabel } from './labels';
 import { useProductLines } from './useProductLines';
 import styles from './ecosystem.module.css';
 
@@ -30,6 +32,12 @@ function startOf(node: Element, rtl: boolean): number {
   const box = node.getBoundingClientRect();
   return rtl ? box.right : box.left;
 }
+
+/** "3 of 19": which card the row stands at, and each card's own place. */
+const placeIn = (n: number, count: number): string => translate(
+  { id: 'more.place', message: '{n} of {count}', description: 'More from Zaions: which card of how many. Both are numbers' },
+  { n: String(n), count: String(count) },
+);
 
 /** The card nearest the row's start: the one the position names. */
 function cardAtStart(row: HTMLElement): number {
@@ -128,7 +136,7 @@ export default function MoreFromZaions(): ReactNode {
       data-later
       id="more-from-zaions"
       className={styles.band}
-      aria-roledescription="carousel"
+      aria-roledescription={translate({ id: 'more.carousel', message: 'carousel', description: 'Read out as the kind of thing the row of products is' })}
       aria-labelledby="more-from-zaions-title"
       onPointerEnter={() => { setHovering(true); }}
       onPointerLeave={() => { setHovering(false); }}
@@ -139,23 +147,25 @@ export default function MoreFromZaions(): ReactNode {
         <div className={styles.top}>
           <div className={styles.heading}>
             {/* Plain headings: the theme's Heading adds a permalink anchor, which belongs on a guide, not on a carousel. */}
-            <h2 id="more-from-zaions-title">More from Zaions</h2>
-            <p>The people who make Trizlink make these too. Each card opens the product’s own site.</p>
+            <h2 id="more-from-zaions-title">{translate({ id: 'more.title', message: 'More from Zaions', description: 'The heading over the row of other products, above every page’s footer' })}</h2>
+            <p>{translate({ id: 'more.lede', message: 'The people who make Trizlink make these too. Each card opens the product’s own site.', description: 'More from Zaions: the line under the heading' })}</p>
           </div>
           <div className={styles.controls}>
-            <p className={styles.position} aria-live={moving ? 'off' : 'polite'}>{at + 1} of {count}</p>
-            <button type="button" className={styles.control} aria-label="Previous products" onClick={backward}>
+            <p className={styles.position} aria-live={moving ? 'off' : 'polite'}>{placeIn(at + 1, count)}</p>
+            <button type="button" className={styles.control} aria-label={translate({ id: 'more.previous', message: 'Previous products', description: 'More from Zaions: the button that goes back' })} onClick={backward}>
               <span aria-hidden="true">←</span>
             </button>
             <button
               type="button"
               className={styles.control}
-              aria-label={stopped ? 'Let the cards move' : 'Stop the cards moving'}
+              aria-label={stopped
+                ? translate({ id: 'more.start', message: 'Let the cards move', description: 'More from Zaions: the button while the row stands still' })
+                : translate({ id: 'more.stop', message: 'Stop the cards moving', description: 'More from Zaions: the button while the row moves by itself' })}
               onClick={() => { setStopped((was) => !was); }}
             >
               <span aria-hidden="true">{stopped ? '▶\uFE0E' : '❚❚'}</span>
             </button>
-            <button type="button" className={styles.control} aria-label="Next products" onClick={forward}>
+            <button type="button" className={styles.control} aria-label={translate({ id: 'more.next', message: 'Next products', description: 'More from Zaions: the button that goes on' })} onClick={forward}>
               <span aria-hidden="true">→</span>
             </button>
           </div>
@@ -166,8 +176,8 @@ export default function MoreFromZaions(): ReactNode {
               key={product.id}
               className={styles.slide}
               role="group"
-              aria-roledescription="slide"
-              aria-label={`${index + 1} of ${count}`}
+              aria-roledescription={translate({ id: 'more.slide', message: 'slide', description: 'Read out as the kind of thing one card in the row is' })}
+              aria-label={placeIn(index + 1, count)}
             >
               <div className={styles.name}>
                 <span className={styles.mark}>
@@ -181,7 +191,7 @@ export default function MoreFromZaions(): ReactNode {
                   />
                 </span>
                 <div>
-                  {product.kind === 'developer' && <p className={styles.kind}>Developer</p>}
+                  {product.kind === 'developer' && <p className={styles.kind}>{DEVELOPER}</p>}
                   <h3>{product.name}</h3>
                 </div>
               </div>
@@ -190,8 +200,8 @@ export default function MoreFromZaions(): ReactNode {
                 <p className={styles.host}>{productHost(product)}</p>
                 <div className={styles.actions}>
                   <ExternalLink href={product.url} className={styles.visit}>{visitLabel(product)}</ExternalLink>
-                  <Link to={`/ecosystem/${product.id}/`} className={styles.details} aria-label={`Details about ${product.name}`}>
-                    Details
+                  <Link to={`/ecosystem/${product.id}/`} className={styles.details} aria-label={detailsLabel(product)}>
+                    {DETAILS}
                   </Link>
                 </div>
               </div>
@@ -199,8 +209,8 @@ export default function MoreFromZaions(): ReactNode {
           ))}
         </div>
         <div className={styles.all}>
-          <Link to="/ecosystem/" className={styles.allButton}>See all products from Zaions</Link>
-          <Link to="/about-developer/" className={styles.details}>About the developer</Link>
+          <Link to="/ecosystem/" className={styles.allButton}>{translate({ id: 'more.all', message: 'See all products from Zaions', description: 'More from Zaions: the button to the full list' })}</Link>
+          <Link to="/about-developer/" className={styles.details}>{translate({ id: 'about.link', message: 'About the developer', description: 'The link to the page about the developer of Trizlink' })}</Link>
         </div>
       </div>
     </section>

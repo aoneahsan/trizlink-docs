@@ -1,78 +1,150 @@
 import type { ReactNode } from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
+import { translate } from '@docusaurus/Translate';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import platformWords from '@words/platforms.json';
+import siteWords from '@words/site.json';
 
 import ExternalLink from '@site/src/components/ecosystem/ExternalLink';
 import {
   AppMap, Building, Concepts, FirstTask, Glossary, Moving, PrintedLinks, SetUp, Troubleshooting, YourData,
 } from '@site/src/components/HomeGuide';
+import Sentence from '@site/src/components/Sentence';
 import { OTHER_PLATFORMS, PRIMARY_PLATFORM } from '@site/src/data/platforms';
+import { dayIn } from '@site/src/lib/languages';
 import styles from './index.module.css';
 
-type Feature = {
-  title: string;
-  body: string;
-};
-
 /** The one sentence every Trizlink surface uses for what it is. */
-const DEFINITION =
-  'Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages and click reports in one workspace.';
+const DEFINITION = translate({
+  id: 'home.definition',
+  message: 'Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages and click reports in one workspace.',
+  description: 'The one sentence every Trizlink surface uses for what it is',
+});
 
 /** The day the words on this page last changed. */
-const UPDATED = { day: '2027-01-01', shown: '1 January 2027' } as const;
+const UPDATED = '2027-01-01';
 
-const START: readonly { title: string; to: string; body: string }[] = [
-  { title: 'Create your account', to: '/getting-started/create-account', body: 'Sign in with Google. A workspace is made for you, and no card is asked for.' },
-  { title: 'Make your first short link', to: '/getting-started/quick-start', body: 'Paste a long address, pick a short name for it, and copy the result. Allow five minutes.' },
-  { title: 'Build a bio page', to: '/features/link-in-bio', body: 'Put the links people ask you for on one page and give that address to your profiles.' },
-  { title: 'Read the first clicks', to: '/features/analytics', body: 'See the country, device, referrer and browser behind each visit, and what the numbers cannot tell you.' },
-];
+interface Step { readonly to: string; readonly title: string; readonly body: string }
 
-const GUIDES: readonly { title: string; to: string; body: string }[] = [
-  { title: 'Bring your team in', to: '/features/workspaces-and-teams', body: 'Four roles, invitations, and one workspace per client or brand.' },
-  { title: 'Tidy a few hundred links', to: '/features/link-organization', body: 'Folders, labels, and a CSV import of up to 5,000 rows.' },
-  { title: 'Track a campaign', to: '/features/tracking-and-utm', body: 'Saved UTM templates, pixels and conversions.' },
-  { title: 'Use the API or an AI assistant', to: '/developers', body: 'Access keys, signed webhooks, and a connection for Claude, ChatGPT and Cursor.' },
-  { title: 'Move from another tool', to: '/compare', body: 'Steps for Bitly, Linktree, Buffer and 34 others, with what has to stay behind.' },
-  { title: 'See what changed', to: '/about/changelog', body: 'Every release, newest first.' },
-];
-
-const QUESTIONS: readonly { q: string; a: ReactNode }[] = [
-  { q: 'Is Trizlink free?', a: 'Yes. The Free plan has 1,000 short links, 30 bio pages, 50,000 tracked clicks a month and 90 days of click history. It does not ask for a card.' },
-  { q: 'Do I need a password to sign in?', a: 'No. Trizlink signs you in with Google only, so there is no Trizlink password to lose. You can add an authenticator code on top.' },
-  { q: 'Can I change where a short link goes after I share it?', a: 'Yes. Edit the destination and the short address stays the same, so a printed QR code keeps working too.' },
-  { q: 'Can I use my own domain?', a: 'Not for live links yet. You can add a domain and prove it is yours. Visits to it are not answered until that part is switched on.' },
-  { q: 'Does Trizlink store my visitors’ IP addresses?', a: 'No. A click is saved with its country, device, referrer and browser, and without the address it came from.' },
-];
-
-const FEATURES: Feature[] = [
+const START: readonly Step[] = [
   {
-    title: 'Short links',
-    body: 'A slug you choose, a QR code, an expiry date, a password, UTM values in the address. The redirect resolves at the edge, and every visit is recorded — the refused ones included.',
+    to: '/getting-started/create-account',
+    title: translate({ id: 'home.start.account', message: 'Create your account', description: 'Home, Start here: step 1, a link' }),
+    body: translate({ id: 'home.start.account.body', message: 'Sign in with Google. A workspace is made for you, and no card is asked for.', description: 'Home, Start here: step 1' }),
   },
   {
-    title: 'Bio pages',
-    body: 'One page at trizlink.com/your-slug, built from blocks. Reorder them by dragging or with the arrow buttons — a drag-only editor cannot be used by keyboard at all.',
+    to: '/getting-started/quick-start',
+    title: translate({ id: 'home.start.link', message: 'Make your first short link', description: 'Home, Start here: step 2, a link' }),
+    body: translate({ id: 'home.start.link.body', message: 'Paste a long address, pick a short name for it, and copy the result. Allow five minutes.', description: 'Home, Start here: step 2' }),
   },
   {
-    title: 'Click analytics',
-    body: 'One append-only row per visit: country, device, browser, referrer host, and whether it was refused. The database writes the totals from those rows. No caller can set one, including you. Real click counts are best-effort everywhere — bots, prefetching and privacy blockers all distort them.',
+    to: '/features/link-in-bio',
+    title: translate({ id: 'home.start.bio', message: 'Build a bio page', description: 'Home, Start here: step 3, a link' }),
+    body: translate({ id: 'home.start.bio.body', message: 'Put the links people ask you for on one page and give that address to your profiles.', description: 'Home, Start here: step 3' }),
+  },
+  {
+    to: '/features/analytics',
+    title: translate({ id: 'home.start.clicks', message: 'Read the first clicks', description: 'Home, Start here: step 4, a link' }),
+    body: translate({ id: 'home.start.clicks.body', message: 'See the country, device, referrer and browser behind each visit, and what the numbers cannot tell you.', description: 'Home, Start here: step 4' }),
+  },
+];
+
+const GUIDES: readonly Step[] = [
+  {
+    to: '/features/workspaces-and-teams',
+    title: translate({ id: 'home.guides.team', message: 'Bring your team in', description: 'Home, Guides: a link' }),
+    body: translate({ id: 'home.guides.team.body', message: 'Four roles, invitations, and one workspace per client or brand.', description: 'Home, Guides: what "Bring your team in" covers' }),
+  },
+  {
+    to: '/features/link-organization',
+    title: translate({ id: 'home.guides.tidy', message: 'Tidy a few hundred links', description: 'Home, Guides: a link' }),
+    body: translate({ id: 'home.guides.tidy.body', message: 'Folders, labels, and a CSV import of up to 5,000 rows.', description: 'Home, Guides: what "Tidy a few hundred links" covers' }),
+  },
+  {
+    to: '/features/tracking-and-utm',
+    title: translate({ id: 'home.guides.campaign', message: 'Track a campaign', description: 'Home, Guides: a link' }),
+    body: translate({ id: 'home.guides.campaign.body', message: 'Saved UTM templates, pixels and conversions.', description: 'Home, Guides: what "Track a campaign" covers' }),
+  },
+  {
+    to: '/developers',
+    title: translate({ id: 'home.guides.api', message: 'Use the API or an AI assistant', description: 'Home, Guides: a link' }),
+    body: translate({ id: 'home.guides.api.body', message: 'Access keys, signed webhooks, and a connection for Claude, ChatGPT and Cursor.', description: 'Home, Guides: what "Use the API or an AI assistant" covers' }),
+  },
+  {
+    to: '/compare',
+    title: translate({ id: 'home.guides.move', message: 'Move from another tool', description: 'Home, Guides: a link' }),
+    body: translate({ id: 'home.guides.move.body', message: 'Steps for Bitly, Linktree, Buffer and 34 others, with what has to stay behind.', description: 'Home, Guides: what "Move from another tool" covers' }),
+  },
+  {
+    to: '/about/changelog',
+    title: translate({ id: 'home.guides.changes', message: 'See what changed', description: 'Home, Guides: a link' }),
+    body: translate({ id: 'home.guides.changes.body', message: 'Every release, newest first.', description: 'Home, Guides: what "See what changed" covers' }),
+  },
+];
+
+/* `id` is the heading's address (`/#is-trizlink-free`), the same one in every language. */
+const QUESTIONS: readonly { readonly id: string; readonly question: string; readonly answer: string }[] = [
+  {
+    id: 'is-trizlink-free',
+    question: translate({ id: 'home.questions.free', message: 'Is Trizlink free?', description: 'Home: a question people ask first' }),
+    answer: translate({ id: 'home.questions.free.answer', message: 'Yes. The Free plan has 1,000 short links, 30 bio pages, 50,000 tracked clicks a month and 90 days of click history. It does not ask for a card.', description: 'Home: its answer' }),
+  },
+  {
+    id: 'do-i-need-a-password-to-sign-in',
+    question: translate({ id: 'home.questions.password', message: 'Do I need a password to sign in?', description: 'Home: a question people ask first' }),
+    answer: translate({ id: 'home.questions.password.answer', message: 'No. Trizlink signs you in with Google only, so there is no Trizlink password to lose. You can add an authenticator code on top.', description: 'Home: its answer' }),
+  },
+  {
+    id: 'can-i-change-where-a-short-link-goes-after-i-share-it',
+    question: translate({ id: 'home.questions.change', message: 'Can I change where a short link goes after I share it?', description: 'Home: a question people ask first' }),
+    answer: translate({ id: 'home.questions.change.answer', message: 'Yes. Edit the destination and the short address stays the same, so a printed QR code keeps working too.', description: 'Home: its answer' }),
+  },
+  {
+    id: 'can-i-use-my-own-domain',
+    question: translate({ id: 'home.questions.domain', message: 'Can I use my own domain?', description: 'Home: a question people ask first' }),
+    answer: translate({ id: 'home.questions.domain.answer', message: 'Not for live links yet. You can add a domain and prove it is yours. Visits to it are not answered until that part is switched on.', description: 'Home: its answer' }),
+  },
+  {
+    id: 'does-trizlink-store-my-visitors-ip-addresses',
+    question: translate({ id: 'home.questions.ip', message: 'Does Trizlink store my visitors’ IP addresses?', description: 'Home: a question people ask first' }),
+    answer: translate({ id: 'home.questions.ip.answer', message: 'No. A click is saved with its country, device, referrer and browser, and without the address it came from.', description: 'Home: its answer' }),
+  },
+];
+
+const FEATURES: readonly { readonly id: string; readonly title: string; readonly body: string }[] = [
+  {
+    id: 'short-links',
+    title: translate({ id: 'home.parts.links', message: 'Short links', description: 'Home, What each part does: a card’s title' }),
+    body: translate({ id: 'home.parts.links.body', message: 'A slug you choose, a QR code, an expiry date, a password, UTM values in the address. The redirect resolves at the edge, and every visit is recorded — the refused ones included.', description: 'Home, What each part does: the card "Short links"' }),
+  },
+  {
+    id: 'bio-pages',
+    title: translate({ id: 'home.parts.bio', message: 'Bio pages', description: 'Home, What each part does: a card’s title' }),
+    body: translate({ id: 'home.parts.bio.body', message: 'One page at trizlink.com/your-slug, built from blocks. Reorder them by dragging or with the arrow buttons — a drag-only editor cannot be used by keyboard at all.', description: 'Home, What each part does: the card "Bio pages"; your-slug stands for the name a person picks' }),
+  },
+  {
+    id: 'click-analytics',
+    title: translate({ id: 'home.parts.analytics', message: 'Click analytics', description: 'Home, What each part does: a card’s title' }),
+    body: translate({ id: 'home.parts.analytics.body', message: 'One append-only row per visit: country, device, browser, referrer host, and whether it was refused. The database writes the totals from those rows. No caller can set one, including you. Real click counts are best-effort everywhere — bots, prefetching and privacy blockers all distort them.', description: 'Home, What each part does: the card "Click analytics"' }),
   },
   {
     /* The approved line was written before the download (2026-09-05) and the scan switch existed; it names both now. */
-    title: 'QR codes',
-    body: 'Every short link has one, drawn from the link rather than stored. Download it as PNG or SVG, with one of four error-correction levels, and decide whether scans count separately. A printed code cannot be changed, which is why suspending a workspace never stops its short links resolving.',
+    id: 'qr-codes',
+    title: translate({ id: 'home.parts.qr', message: 'QR codes', description: 'Home, What each part does: a card’s title' }),
+    body: translate({ id: 'home.parts.qr.body', message: 'Every short link has one, drawn from the link rather than stored. Download it as PNG or SVG, with one of four error-correction levels, and decide whether scans count separately. A printed code cannot be changed, which is why suspending a workspace never stops its short links resolving.', description: 'Home, What each part does: the card "QR codes"' }),
   },
   {
-    title: 'Workspaces and teams',
-    body: 'Links, bio pages and analytics are scoped to a workspace: 5 on Free, 25 on Pro, 100 on Team. Every plan has roles. Owner, admin, member, viewer. Teams and the workspace audit log need the Team plan.',
+    id: 'workspaces-and-teams',
+    title: translate({ id: 'home.parts.workspaces', message: 'Workspaces and teams', description: 'Home, What each part does: a card’s title' }),
+    body: translate({ id: 'home.parts.workspaces.body', message: 'Links, bio pages and analytics are scoped to a workspace: 5 on Free, 25 on Pro, 100 on Team. Every plan has roles. Owner, admin, member, viewer. Teams and the workspace audit log need the Team plan.', description: 'Home, What each part does: the card "Workspaces and teams"' }),
   },
   {
-    title: 'AI, and your own key',
-    body: 'Three suggestion panels, one a read of the numbers already on your screen. Metered at 50 a month on Free. Your own OpenAI or Anthropic key takes the meter off on every plan, Free included, because a request you pay for costs us nothing.',
+    id: 'ai-and-your-own-key',
+    title: translate({ id: 'home.parts.ai', message: 'AI, and your own key', description: 'Home, What each part does: a card’s title' }),
+    body: translate({ id: 'home.parts.ai.body', message: 'Three suggestion panels, one a read of the numbers already on your screen. Metered at 50 a month on Free. Your own OpenAI or Anthropic key takes the meter off on every plan, Free included, because a request you pay for costs us nothing.', description: 'Home, What each part does: the card "AI, and your own key"' }),
   },
 ];
 
@@ -84,8 +156,7 @@ function HomepageHeader(): ReactNode {
         <h1 className={styles.heroTitle}>{siteConfig.title}</h1>
         <p className={styles.heroTagline}>{DEFINITION}</p>
         <p className={styles.heroLede}>
-          These docs say how each part works and where it stops. Posting to social networks is built and switched off, so
-          the parts you can use today come first.
+          {translate({ id: 'home.hero.lede', message: 'These docs say how each part works and where it stops. Posting to social networks is built and switched off, so the parts you can use today come first.', description: 'Home: the paragraph under the first sentence' })}
         </p>
         <div className={styles.buttons}>
           {/* 🔴 `Read the docs` takes the primary position — it is the content map's CTA. The old
@@ -94,21 +165,21 @@ function HomepageHeader(): ReactNode {
               by arriving. The old primary promised "5 min" while quick-start.md says "about five
               minutes"; rather than pick a number, the button names the page. */}
           <Link className="button button--primary button--lg" to="/intro">
-            Read the docs
+            {translate({ id: 'home.hero.read', message: 'Read the docs', description: 'Home: the first button' })}
           </Link>
           <Link className="button button--secondary button--lg" to="/getting-started/quick-start">
-            Quick start
+            {translate({ id: 'home.hero.quickStart', message: 'Quick start', description: 'Home: the second button, to the page of that name' })}
           </Link>
           <ExternalLink className="button button--outline button--lg" href={PRIMARY_PLATFORM.href}>
-            Open Trizlink
+            {translate({ id: 'home.hero.open', message: 'Open Trizlink', description: 'Home: the third button, to trizlink.com' })}
           </ExternalLink>
         </div>
         <p className={styles.also}>
-          <span>Also on</span>
+          <span>{translate({ id: 'home.hero.alsoOn', message: 'Also on', description: 'Home: the label before the names of the stores Trizlink is in' })}</span>
           {OTHER_PLATFORMS.filter((platform) => !platform.primary).map((platform) => (
-            <ExternalLink key={platform.id} href={platform.href}>{platform.name}</ExternalLink>
+            <ExternalLink key={platform.id} href={platform.href}>{platformWords.platforms[platform.id].name}</ExternalLink>
           ))}
-          <Link to="/apps">All apps →</Link>
+          <Link to="/apps">{translate({ id: 'home.hero.allApps', message: 'All apps →', description: 'Home: the link to every app. The arrow points the way the language is read' })}</Link>
         </p>
       </div>
     </header>
@@ -119,7 +190,7 @@ function StartHere(): ReactNode {
   return (
     <section className={styles.section}>
       <div className="container">
-        <Heading as="h2" id="start-here" className={styles.sectionTitle}>Start here</Heading>
+        <Heading as="h2" id="start-here" className={styles.sectionTitle}>{translate({ id: 'home.start', message: 'Start here', description: 'Home: a section’s heading' })}</Heading>
         <ol className={styles.steps}>
           {START.map((step) => (
             <li key={step.to}>
@@ -137,7 +208,7 @@ function Guides(): ReactNode {
   return (
     <section className={styles.section}>
       <div className="container">
-        <Heading as="h2" id="guides" className={styles.sectionTitle}>Guides</Heading>
+        <Heading as="h2" id="guides" className={styles.sectionTitle}>{translate({ id: 'home.guides', message: 'Guides', description: 'Home: a section’s heading' })}</Heading>
         <ul className={styles.guides}>
           {GUIDES.map((guide) => (
             <li key={guide.to}><Link to={guide.to}>{guide.title}</Link><span>{guide.body}</span></li>
@@ -152,11 +223,12 @@ function Plans(): ReactNode {
   return (
     <section className={styles.section}>
       <div className="container">
-        <Heading as="h2" id="plans" className={styles.sectionTitle}>What it costs</Heading>
+        <Heading as="h2" id="plans" className={styles.sectionTitle}>{translate({ id: 'home.plans', message: 'What it costs', description: 'Home: a section’s heading' })}</Heading>
         <p className={styles.limitBody}>
-          Free costs nothing and has no end date. Pro is $9.99 a month. Team is $8.99 a seat a month, from three seats, and
-          adds teams and the workspace audit log. Paying for a year costs ten months. The full table, with every limit, is on{' '}
-          <ExternalLink href="https://trizlink.com/#pricing">the Trizlink pricing section</ExternalLink>.
+          <Sentence
+            text={translate({ id: 'home.plans.body', message: 'Free costs nothing and has no end date. Pro is $9.99 a month. Team is $8.99 a seat a month, from three seats, and adds teams and the workspace audit log. Paying for a year costs ten months. The full table, with every limit, is on <pricing>the Trizlink pricing section</pricing>.', description: 'Home: what each plan costs. The words in <pricing> are a link' })}
+            parts={{ pricing: (words) => <ExternalLink href="https://trizlink.com/#pricing">{words}</ExternalLink> }}
+          />
         </p>
       </div>
     </section>
@@ -167,13 +239,18 @@ function Questions(): ReactNode {
   return (
     <section className={styles.section}>
       <div className="container">
-        <Heading as="h2" id="questions" className={styles.sectionTitle}>Questions people ask first</Heading>
+        <Heading as="h2" id="questions" className={styles.sectionTitle}>{translate({ id: 'home.questions', message: 'Questions people ask first', description: 'Home: a section’s heading' })}</Heading>
         <div className={styles.questions}>
-          {QUESTIONS.map(({ q, a }) => (
-            <div key={q}><h3>{q}</h3><p>{a}</p></div>
+          {QUESTIONS.map(({ id, question, answer }) => (
+            <div key={id}><h3 id={id}>{question}</h3><p>{answer}</p></div>
           ))}
         </div>
-        <p>More answers are in <Link to="/guides/faq">the FAQ</Link>.</p>
+        <p>
+          <Sentence
+            text={translate({ id: 'home.questions.more', message: 'More answers are in <faq>the FAQ</faq>.', description: 'Home: the line under the questions. The words in <faq> are a link' })}
+            parts={{ faq: (words) => <Link to="/guides/faq">{words}</Link> }}
+          />
+        </p>
       </div>
     </section>
   );
@@ -183,12 +260,12 @@ function HomepageFeatures(): ReactNode {
   return (
     <section className={styles.featuresWrap}>
       <div className="container">
-        <Heading as="h2" id="parts" className={styles.sectionTitle}>What each part does</Heading>
+        <Heading as="h2" id="parts" className={styles.sectionTitle}>{translate({ id: 'home.parts', message: 'What each part does', description: 'Home: a section’s heading' })}</Heading>
         <div className="row">
           {FEATURES.map((f) => (
-            <div key={f.title} className="col col--4" style={{ marginBottom: '1.5rem' }}>
+            <div key={f.id} className="col col--4" style={{ marginBottom: '1.5rem' }}>
               <div className={styles.featureCard}>
-                <h3 className={styles.featureTitle}>{f.title}</h3>
+                <h3 id={f.id} className={styles.featureTitle}>{f.title}</h3>
                 <p className={styles.featureBody}>{f.body}</p>
               </div>
             </div>
@@ -212,13 +289,9 @@ function LimitBand(): ReactNode {
   return (
     <section className={styles.limitBand}>
       <div className="container">
-        <h2 className={styles.limitTitle}>What is not switched on</h2>
+        <h2 id="what-is-not-switched-on" className={styles.limitTitle}>{translate({ id: 'home.limits', message: 'What is not switched on', description: 'Home: a section’s heading. Not "yet": one of the three has no date' })}</h2>
         <p className={styles.limitBody}>
-          Three things are further along in the code than in your hands. There is no browser
-          extension. It is deferred until web and Android are finished, and it is not cancelled.
-          Social publishing is built and switched off, because a wrong post under somebody’s
-          name cannot be taken back. And custom domains verify but do not serve — you can add a
-          host and prove you own it today; requests arriving there go nowhere.
+          {translate({ id: 'home.limits.body', message: 'Three things are further along in the code than in your hands. There is no browser extension. It is deferred until web and Android are finished, and it is not cancelled. Social publishing is built and switched off, because a wrong post under somebody’s name cannot be taken back. And custom domains verify but do not serve — you can add a host and prove you own it today; requests arriving there go nowhere.', description: 'Home: what is built and not on' })}
         </p>
       </div>
     </section>
@@ -226,15 +299,25 @@ function LimitBand(): ReactNode {
 }
 
 function AuthorStrip(): ReactNode {
+  const { i18n: { currentLocale } } = useDocusaurusContext();
   return (
     <section className={styles.authorStrip}>
       <div className="container">
         <p>
-          Built and maintained by the Trizlink team —{' '}
-          <ExternalLink href="https://trizlink.com/contact">Contact</ExternalLink> ·{' '}
-          <a href="mailto:support@trizlink.com">support@trizlink.com</a>
+          <Sentence
+            text={translate({ id: 'home.team', message: 'Built and maintained by the Trizlink team — <contact>Contact</contact> · <mail>support@trizlink.com</mail>', description: 'Home: the last lines. <contact> is a link to the contact page, <mail> the mail address' })}
+            parts={{
+              contact: (words) => <ExternalLink href="https://trizlink.com/contact">{words}</ExternalLink>,
+              mail: (words) => <a href="mailto:support@trizlink.com">{words}</a>,
+            }}
+          />
         </p>
-        <p>This page was last updated on <time dateTime={UPDATED.day}>{UPDATED.shown}</time>.</p>
+        <p>
+          <Sentence
+            text={translate({ id: 'home.updated', message: 'This page was last updated on <day>{day}</day>.', description: 'Home: the last line. {day} is a date, written the way the language writes one' }, { day: dayIn(currentLocale, UPDATED) })}
+            parts={{ day: (words) => <time dateTime={UPDATED}>{words}</time> }}
+          />
+        </p>
       </div>
     </section>
   );
@@ -247,8 +330,8 @@ export default function Home(): ReactNode {
          ` | ${siteTitle}`, so including it produced `Trizlink Docs — … | Trizlink Docs` —
          the brand twice, 76 chars, pushing the unique words past the ~60-char truncation.
          Measured live 2026-09-05. Verify in `build/`, never here. */
-      title="Short links, bio pages and click reports"
-      description="How Trizlink works, from the code: short links, bio pages, QR codes, click analytics that store no visitor IP address, and what is not switched on."
+      title={translate({ id: 'home.title', message: 'Short links, bio pages and click reports', description: 'Home: the title in the browser’s tab and in search results' })}
+      description={siteWords.description}
     >
       <HomepageHeader />
       <main>

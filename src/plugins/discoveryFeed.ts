@@ -5,6 +5,8 @@ import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
 
+import { languageOf } from '../lib/languages.ts';
+
 type FeedItem = {
   title: string;
   description: string;
@@ -19,48 +21,44 @@ export type DiscoveryFeedData = {
   items: { title: string; description: string; permalink: string; updatedAt: string; category: string }[];
   /** How many of the items are blog posts: none until the first post is published. */
   posts: number;
+  /** The sections by name, each with the places of its pages in `items`, by title. Sorted once, here: a browser may order a language's letters differently from the build. */
+  sections: { name: string; isBlog: boolean; items: number[] }[];
 };
-
-/** Section names as the sidebar shows them. A page outside these folders is "Overview". */
-const CATEGORY: Record<string, string> = {
-  'getting-started': 'Getting started',
-  features: 'Features',
-  account: 'Your account',
-  developers: 'Developers',
-  compare: 'Moving to Trizlink',
-  'white-label': 'White-label and licensing',
-  guides: 'Guides',
-  about: 'About',
-  blog: 'Blog',
-};
-
-function categoryOf(permalink: string): string {
-  const first = permalink.split('/').filter(Boolean)[0] ?? '';
-  return CATEGORY[first] ?? 'Overview';
-}
 
 type DiscoveryFeedOptions = {
   description: string;
+  /** A section's name under its folder, as the sidebar shows it. A page outside these folders is in `overview`. */
+  sections: Readonly<Record<string, string>> & { readonly overview: string };
 };
+
+/** Which section a page is in: the first folder of its path, after the language's own. */
+type CategoryOf = (permalink: string) => string;
+
+function categories(baseUrl: string, sections: DiscoveryFeedOptions['sections']): CategoryOf {
+  return (permalink) => sections[permalink.slice(baseUrl.length).split('/')[0] ?? ''] ?? sections.overview;
+}
 
 export default function discoveryFeed(
   context: LoadContext,
   rawOptions: unknown,
 ): Plugin {
   const options = discoveryFeedOptions(rawOptions);
+  const language = languageOf(context.i18n.currentLocale);
+  const categoryOf = categories(context.baseUrl, options.sections);
   let items: FeedItem[] = [];
   return {
     name: 'discovery-feed',
     allContentLoaded({ allContent, actions }) {
-      const docs = docsFeedItems(allContent);
+      const docs = docsFeedItems(allContent, categoryOf);
       if (docs.length === 0) {
         throw new Error('discovery-feed: no dated documentation pages were found');
       }
-      const posts = blogFeedItems(allContent);
+      const posts = blogFeedItems(allContent, categoryOf);
       items = sortNewestFirst([...docs, ...posts]);
       const data: DiscoveryFeedData = {
         items: items.map((item) => ({ ...item, updatedAt: item.updatedAt.toISOString() })),
         posts: posts.length,
+        sections: bySection(items, language.tag).map(({ name, items: places }) => ({ name, isBlog: name === options.sections['blog'], items: places })),
       };
       actions.setGlobalData(data);
     },
@@ -73,11 +71,23 @@ export default function discoveryFeed(
           title: siteConfig.title,
           description: options.description,
           siteUrl,
+          language: language.code,
         }),
         'utf8',
       );
     },
   };
+}
+
+/** The sections in the language's own order, and in each the places of its items by title. */
+function bySection(items: readonly FeedItem[], tag: string): { name: string; items: number[] }[] {
+  const titleAt = (place: number): string => items[place]?.title ?? '';
+  return [...new Set(items.map((item) => item.category))]
+    .sort((a, b) => a.localeCompare(b, tag))
+    .map((name) => ({
+      name,
+      items: items.flatMap((item, place) => (item.category === name ? [place] : [])).sort((a, b) => titleAt(a).localeCompare(titleAt(b), tag)),
+    }));
 }
 
 async function assertNoLocalPaths(outDir: string, siteDir: string): Promise<void> {
@@ -101,10 +111,14 @@ function discoveryFeedOptions(value: unknown): DiscoveryFeedOptions {
   ) {
     throw new Error('discovery-feed: description must be a non-empty string');
   }
-  return { description: value.description };
+  const sections = 'sections' in value ? (value.sections as Record<string, unknown> | null) : null;
+  if (typeof sections?.['overview'] !== 'string' || Object.values(sections).some((name) => typeof name !== 'string' || name.trim() === '')) {
+    throw new Error('discovery-feed: sections must name every section, overview included');
+  }
+  return { description: value.description, sections: sections as DiscoveryFeedOptions['sections'] };
 }
 
-function docsFeedItems(allContent: AllContent): FeedItem[] {
+function docsFeedItems(allContent: AllContent, categoryOf: CategoryOf): FeedItem[] {
   const instances = allContent['docusaurus-plugin-content-docs'] ?? {};
   const items = Object.values(instances).flatMap((raw) => {
     const content = raw as LoadedContent;
@@ -136,9 +150,10 @@ function docsFeedItems(allContent: AllContent): FeedItem[] {
  * production build; an unlisted post stays out, as it does from the blog's own lists. Empty while the blog is off.
  *
  * @param allContent - every plugin's loaded content
+ * @param categoryOf - which section a page is in
  * @returns one item per listed post, in the Blog section
  */
-function blogFeedItems(allContent: AllContent): FeedItem[] {
+function blogFeedItems(allContent: AllContent, categoryOf: CategoryOf): FeedItem[] {
   const instances = (allContent['docusaurus-plugin-content-blog'] ?? {}) as Record<string, BlogContent | undefined>;
   return Object.values(instances)
     .flatMap((content) => content?.blogPosts ?? [])
@@ -167,7 +182,7 @@ function sortNewestFirst(items: FeedItem[]): FeedItem[] {
 
 function renderFeed(
   items: FeedItem[],
-  site: { title: string; description: string; siteUrl: string },
+  site: { title: string; description: string; siteUrl: string; language: string },
 ): string {
   const newest = items[0];
   if (!newest) throw new Error('discovery-feed: refusing to render an empty feed');
@@ -190,7 +205,7 @@ function renderFeed(
     <title>${xml(site.title)}</title>
     <link>${xml(site.siteUrl)}</link>
     <description><![CDATA[${cdata(site.description)}]]></description>
-    <language>en</language>
+    <language>${xml(site.language)}</language>
     <lastBuildDate>${newest.updatedAt.toUTCString()}</lastBuildDate>
     <atom:link href="${xml(new URL('feed.xml', site.siteUrl).toString())}" rel="self" type="application/rss+xml" />
 ${entries}

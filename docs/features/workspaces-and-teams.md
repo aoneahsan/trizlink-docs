@@ -9,7 +9,7 @@ A workspace holds its own links, bio pages, domains, people and click history, a
 belongs to the one you are in. Switch, and the whole dashboard switches with you, so one client’s work and numbers
 never mix with another’s.
 
-## On this page
+## On this page {#on-this-page}
 
 - [What a workspace holds](#what-it-owns)
 - [What each role can do](#roles)
@@ -176,33 +176,33 @@ says that and does not try to sell you a plan.
 
 ## FAQ {#faq}
 
-### Do I need a paid plan to work with other people?
+### Do I need a paid plan to work with other people? {#do-i-need-a-paid-plan-to-work-with-other-people}
 
 No. Inviting people and giving them roles is on every plan. Free has room for 30 people besides you in each
 workspace.
 
-### What is the difference between a workspace and a team?
+### What is the difference between a workspace and a team? {#what-is-the-difference-between-a-workspace-and-a-team}
 
 A workspace holds links, pages and numbers. A team is a group of names inside one, and holds nothing.
 
-### Can a link belong to two workspaces?
+### Can a link belong to two workspaces? {#can-a-link-belong-to-two-workspaces}
 
 No. It stays in the one it was made in, so look at the switcher before you start.
 
-### Who can see the audit log?
+### Who can see the audit log? {#who-can-see-the-audit-log}
 
 Owners and admins of a workspace whose owner is on Team.
 
-### Can I hand a workspace to somebody else?
+### Can I hand a workspace to somebody else? {#can-i-hand-a-workspace-to-somebody-else}
 
 Yes, to somebody who is already in it, under **Workspace settings → Danger zone**. It is refused if they already
 own as many workspaces as their plan allows.
 
-### What happens to the links when I remove somebody?
+### What happens to the links when I remove somebody? {#what-happens-to-the-links-when-i-remove-somebody}
 
 Nothing. The links belong to the workspace and not to the person who made them.
 
-### Why does my workspace ask for two-step sign-in?
+### Why does my workspace ask for two-step sign-in? {#why-does-my-workspace-ask-for-two-step-sign-in}
 
 Its owner or an admin asked everybody here to use it. Nothing is gone. Choose **Set up two-step sign-in**, and the
 workspace opens again. See [Two-step sign-in](../developers/two-step-sign-in.md).
@@ -212,11 +212,11 @@ workspace opens again. See [Two-step sign-in](../developers/two-step-sign-in.md)
 That we stopped every change in it. You can still look at everything, the clicks included, and its links and bio pages go on
 working. If you think it is a mistake, choose **Write to us** in the box at the top of the page.
 
-### The person I invited says the link has run out
+### The person I invited says the link has run out {#the-person-i-invited-says-the-link-has-run-out}
 
 Open **Members & teams → Invitations** and choose **Send again** beside their address. The new link lasts seven days.
 
-## Related
+## Related {#related}
 
 - [Bio pages](./link-in-bio.md)
 - [Analytics](./analytics.md)

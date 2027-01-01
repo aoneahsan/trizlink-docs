@@ -1,0 +1,383 @@
+{
+  "setup": {
+    "title": "Set up your account",
+    "lede": "Six things to do once, in this order. None of them costs anything, and the first two take a minute between them.",
+    "items": {
+      "sign-in": {
+        "title": "Sign in with Google",
+        "body": "Open trizlink.com and press Continue with Google. Trizlink receives your name, email address and avatar from Google. There is no password to make, and the Free plan does not ask for a card."
+      },
+      "workspace": {
+        "title": "Meet My Workspace",
+        "body": "Trizlink creates My Workspace the moment your account exists. Rename it under Workspaces, then Workspace settings. If you work for more than one brand or client, make a workspace for each now, because a link belongs to one workspace and cannot be moved to another later."
+      },
+      "people": {
+        "title": "Invite people with the lowest role that works",
+        "body": "Owner, admin, member or viewer. A viewer reads links and analytics and can’t change a link: the server refuses it, whatever a page shows. An invitation is a link; whoever accepts it needs a Google account."
+      },
+      "two-step": {
+        "title": "Turn on two-step sign-in",
+        "body": "Settings, then Security. Scan the code with an authenticator app, type the six digits, and keep the ten recovery codes somewhere that is not your phone. Each one signs you in once."
+      },
+      "utm-template": {
+        "title": "Save a UTM template",
+        "body": "If you run campaigns, save your usual source, medium and campaign tags once, and pick the set when you make a link. A tag already written into a destination always wins over the template."
+      },
+      "android": {
+        "title": "Add the Android app, if you want it",
+        "body": "It is optional. It creates and checks links, shows the same numbers, and signs you in with a Google account your phone already has."
+      }
+    }
+  },
+  "firstTask": {
+    "title": "Your first task: a link you can print",
+    "lede": "A short link you can put on a poster is the smallest job that touches every part that matters: the code, the QR, the redirect and the row a visit writes.",
+    "items": {
+      "destination": {
+        "title": "Paste the destination",
+        "body": "Dashboard, Links, New link. The form has ten sections and only the first is required, so a destination alone makes a complete link."
+      },
+      "code": {
+        "title": "Choose a code people can type",
+        "body": "Leave it blank for six characters with 0, O, 1, l and I removed, or write your own. Codes are unique regardless of case, so a code someone reads aloud cannot be confused with a neighbour."
+      },
+      "error-correction": {
+        "title": "Pick the QR error-correction level",
+        "body": "L, M, Q or H. M is the default. H survives more damage on a scuffed poster and makes the code denser. Download a PNG at 1,024 pixels for print, or an SVG for any size."
+      },
+      "scans": {
+        "title": "Decide whether scans count separately",
+        "body": "Switch on Count scans separately before you download the code, and each visit from it is recorded as a scan. Traffic alerts, segments and attribution can tell those from other clicks."
+      },
+      "test": {
+        "title": "Test it from a phone that is not signed in",
+        "body": "Scan the code and follow it. You should land on the destination, or on the password page first if you set one. An expired link shows its expiry page, which is checked before the password."
+      },
+      "first-row": {
+        "title": "Read the row your test wrote",
+        "body": "Open the link’s analytics and reload. Your visit is in the breakdowns by country, device, referrer and browser. Analytics are read when the page opens, so nothing appears until you load it again."
+      }
+    }
+  },
+  "concepts": {
+    "title": "How the pieces fit together",
+    "items": {
+      "account-workspace-team": {
+        "title": "Account, workspace, team",
+        "body": "Your account signs in and holds the plan. Workspaces hold the work: links, bio pages, domains, pixels, webhooks and the click rows behind every report. A team is a named group of members inside one workspace, on the Team plan, and it owns nothing of its own."
+      },
+      "short-codes-and-slugs-share-one-set-of-names": {
+        "title": "Short codes and slugs share one set of names",
+        "body": "trizlink.com/spring26 can be a short link or a bio page, never both. A name held by one is refused to the other, in both directions, because a bio page that quietly shadowed a live link would answer with the wrong page and no error."
+      },
+      "folders-labels-and-collections": {
+        "title": "Folders, labels and collections",
+        "body": "A folder holds a link: one folder per link, one level deep. A label cuts across folders, one per link. A collection is a set you put together by hand, and a link can be in as many as you like."
+      },
+      "tracked-clicks-and-refused-visits": {
+        "title": "Tracked clicks and refused visits",
+        "body": "A visit that redirects moves the link’s total. A visit stopped by a password, an expiry, a ceiling, a switched-off link or a sign-in still writes a row with that outcome. Past your monthly allowance nothing new is recorded, and every link keeps resolving."
+      },
+      "why-a-redirect-is-never-cached": {
+        "title": "Why a redirect is never cached",
+        "body": "An ordinary short link answers with a 302 and tells the browser not to store it. You can change a destination at any time, and a stored permanent redirect would keep sending people to the old one."
+      },
+      "what-the-browser-is-not-trusted-with": {
+        "title": "What the browser is not trusted with",
+        "body": "The buttons you see follow your role. Each change is checked once more on the server when you make it, and a click total is added up from the recorded clicks, so nobody can set one by hand, you included."
+      },
+      "ai-levels-and-your-own-key": {
+        "title": "AI levels and your own key",
+        "body": "Spark, Pulse and Surge are levels, not model names. Each plan has a monthly allowance for AI requests and another for voice. Your own Anthropic or OpenAI key, added under Settings, lifts both on every plan, Free included."
+      }
+    }
+  },
+  "appMap": {
+    "title": "Where things are in the app",
+    "items": {
+      "links": {
+        "title": "Links",
+        "body": "Create, filter, change many at once and export as CSV. The importer at /dashboard/links/bulk-import takes up to 5,000 rows and 2 MB per file, and shows you every link before it makes one."
+      },
+      "bio": {
+        "title": "Bio pages",
+        "body": "Drafts and published pages, each with a preview before you publish."
+      },
+      "analytics": {
+        "title": "Analytics",
+        "body": "The overview with its four breakdowns, plus custom dashboards, funnels, reports and traffic alerts."
+      },
+      "social": {
+        "title": "Social",
+        "body": "The composer, the queue, the calendar and connected accounts. Publishing is switched off."
+      },
+      "developers": {
+        "title": "Developers",
+        "body": "Access keys, assistants, webhooks and calendar feeds. Tracking pixels, widgets and tools are in the same group of the sidebar."
+      },
+      "workspaces": {
+        "title": "Workspaces",
+        "body": "Each workspace’s settings and members, and its audit log on the Team plan."
+      },
+      "settings": {
+        "title": "Settings",
+        "body": "Profile, Public profile, Account, Notifications, Security, Preferences and AI. Your plan and the Danger zone sit beside them."
+      },
+      "background": {
+        "title": "Background tasks",
+        "body": "Imports, exports, reports and AI drafts that go on without you, with what they made, for seven days."
+      },
+      "referrals": {
+        "title": "Referrals",
+        "body": "Your referral link, the points it has earned and any plan months, running or waiting."
+      }
+    }
+  },
+  "building": {
+    "title": "Building on Trizlink",
+    "items": {
+      "an-access-key-and-the-api": {
+        "title": "An access key and the API",
+        "body": "Make a key inside a workspace and give it Read, Change or Delete. Owners and admins may grant all three; any other member may grant Read only, and the rule is checked again on every call."
+      },
+      "an-ai-assistant-over-mcp": {
+        "title": "An AI assistant over MCP",
+        "body": "Claude, ChatGPT, Claude Code or Cursor can work with a workspace after you approve the connection on a consent page. It carries the same Read, Change and Delete choices as a key."
+      },
+      "webhooks": {
+        "title": "Webhooks",
+        "body": "Your server is told when something happens. Each delivery is signed under the Standard Webhooks scheme, so a forged one fails verification."
+      },
+      "a-calendar-feed": {
+        "title": "A calendar feed",
+        "body": "The days your links expire, in the calendar app you already use."
+      }
+    },
+    "limits": "The allowances per plan: Free has 5 access keys, 5,000 API requests a day, 3 webhook addresses, 3 assistant connections and 2 calendar feeds. Pro has 25, 50,000, 20, 10 and 10. Team has 50, 100,000, 40, 25 and 20."
+  },
+  "trouble": {
+    "title": "When something looks wrong",
+    "lede": "Each line names what you see, the usual reason, and the page that explains it in full.",
+    "items": {
+      "empty-analytics": {
+        "title": "A new link’s analytics page is empty",
+        "body": "It has no history yet, and the page says so rather than drawing a row of zeroes. Reload after the first visit."
+      },
+      "numbers-stopped": {
+        "title": "The numbers stopped rising",
+        "body": "Check the month’s tracked-click allowance on your plan. Past it, new clicks are not recorded and every link keeps working."
+      },
+      "direct": {
+        "title": "Most referrers say Direct",
+        "body": "Most clients send no referrer. Direct means none arrived, not that people typed the address."
+      },
+      "range-refused": {
+        "title": "The 365-day range is refused",
+        "body": "Free keeps 90 days of history, Pro 365 and Team 730. Editing the address does not get round it."
+      },
+      "name-refused": {
+        "title": "A slug or a code is refused",
+        "body": "Short links and bio pages share one set of names, and a few words are kept for pages of our own. Pick another, or free the one you want first."
+      },
+      "opens-nothing": {
+        "title": "A new link opens nothing",
+        "body": "Its workspace asks for approval, and an owner or an admin has not looked at it yet."
+      },
+      "expiry-page": {
+        "title": "Visitors see an expiry page",
+        "body": "The date passed or the click ceiling was reached. The link still exists; extend it or remove the ceiling."
+      },
+      "taken-down": {
+        "title": "Something of yours says Taken down",
+        "body": "Somebody reported it, and a person on our team found that it breaks the Terms of Service. You can answer the email about it, and we can put it back."
+      },
+      "no-answer": {
+        "title": "It says that no answer came back",
+        "body": "The connection broke off, so nobody knows yet whether it worked. Look whether the change is there before you try again."
+      },
+      "post-not-sent": {
+        "title": "A post did not go out",
+        "body": "Publishing is built and switched off, so nothing goes out yet. What you wrote stays as a draft."
+      },
+      "own-domain": {
+        "title": "Your own domain answers nothing",
+        "body": "Adding and verifying a domain works. Serving links from it is not switched on."
+      },
+      "contact-form": {
+        "title": "The bio contact form takes nothing",
+        "body": "Contact forms and email signups are not taking submissions yet, and they tell visitors so."
+      },
+      "audit-log": {
+        "title": "The audit log is locked",
+        "body": "It needs the Team plan and a role that may change settings. The message says which of the two is missing."
+      },
+      "invitation": {
+        "title": "An invitation does not let you in",
+        "body": "It works for seven days, and only for the address it was sent to. The page says which of the two it is, and has a button to sign in with the other address."
+      },
+      "ai-resting": {
+        "title": "AI says it is resting",
+        "body": "Our AI credit ran low for a while, and nothing is counted while it rests. A paid plan falls back to a paid key and carries on; Free waits for the time shown."
+      },
+      "import-row": {
+        "title": "An import row was refused",
+        "body": "The check step names the line and the reason. Nothing is repaired by guessing, so correct the row in your file and choose the file again."
+      },
+      "which-account": {
+        "title": "The Android app asks which Google account to use",
+        "body": "That is the sign-in. Choose the account you use on the web. A different one opens a Trizlink of its own, with nothing in it."
+      },
+      "webhook-rejected": {
+        "title": "Your server rejects a webhook",
+        "body": "Verify the signature against the raw body exactly as it arrived, and check your server’s clock: a delivery with an old timestamp fails verification."
+      }
+    }
+  },
+  "glossary": {
+    "title": "Glossary",
+    "items": {
+      "account": {
+        "title": "Account",
+        "body": "You, signed in with Google. The plan belongs to the account, not to a workspace."
+      },
+      "workspace": {
+        "title": "Workspace",
+        "body": "A tenant that owns links, bio pages, domains, pixels, webhooks and click rows. Rows from one never appear in another."
+      },
+      "role": {
+        "title": "Role",
+        "body": "Owner, admin, member or viewer, set per workspace. Roles are on every plan."
+      },
+      "capability": {
+        "title": "Capability",
+        "body": "One of seven permissions the server checks, such as canEditLinks or canManageBilling. A role is a bundle of them."
+      },
+      "team": {
+        "title": "Team",
+        "body": "A named group of members inside a workspace. Part of the Team plan."
+      },
+      "seat": {
+        "title": "Seat",
+        "body": "One person on the Team plan, the owner included. Team starts at three."
+      },
+      "short-code": {
+        "title": "Short code",
+        "body": "The part of a short link after trizlink.com/, generated or chosen."
+      },
+      "destination": {
+        "title": "Destination",
+        "body": "Where a short link sends people. Editable at any time without changing the link."
+      },
+      "slug": {
+        "title": "Slug",
+        "body": "The name in a bio page’s address, from the same pool of names as short codes."
+      },
+      "layout": {
+        "title": "Layout",
+        "body": "Minimal, Portfolio or Spotlight: the arrangement of a bio page, not its colours."
+      },
+      "block": {
+        "title": "Block",
+        "body": "One of fifteen kinds of piece a bio page is built from."
+      },
+      "folder-label-collection": {
+        "title": "Folder, label, collection",
+        "body": "Where a link lives, the tag that cuts across folders, and a set you put together by hand."
+      },
+      "utm-template": {
+        "title": "UTM template",
+        "body": "A saved set of campaign tags that fills in a link for you."
+      },
+      "pixel": {
+        "title": "Pixel",
+        "body": "A built-in provider’s tracking tag, attached per link. A link with one answers with a brief page so the tag can load."
+      },
+      "tracked-click": {
+        "title": "Tracked click",
+        "body": "A visit Trizlink records and reports on. Your plan sets how many a month."
+      },
+      "outcome": {
+        "title": "Outcome",
+        "body": "What happened to a visit: redirected, or stopped by a password, an expiry, a ceiling, a switched-off link or a sign-in."
+      },
+      "variant": {
+        "title": "Variant",
+        "body": "One destination in an A/B split. A returning visitor keeps the one they got."
+      },
+      "widget": {
+        "title": "Widget",
+        "body": "An inline block, button, popup or QR code you paste into a site you own."
+      },
+      "access-key": {
+        "title": "Access key",
+        "body": "The credential a script of yours uses to call api.trizlink.com/v1."
+      },
+      "ai-level": {
+        "title": "AI level",
+        "body": "Spark, Pulse or Surge: how much thinking one AI request gets."
+      }
+    }
+  },
+  "moving": {
+    "title": "Moving your links from another tool",
+    "lede": "Most people arrive with links that already live somewhere else. The importer takes the ones that still matter; the ones already printed stay where they are.",
+    "items": {
+      "export": {
+        "title": "Export from the old tool first",
+        "body": "Check whether your current plan there can export at all. Some only allow it on a higher tier. Without an export, copy out by hand the links that still get clicked and let the dead ones go."
+      },
+      "columns": {
+        "title": "Match your columns to ours",
+        "body": "The importer guesses which of your columns is which, and you correct it. It reads eight in all, and only the one with the long address is required. Split anything over 5,000 rows or 2 MB into several files."
+      },
+      "codes": {
+        "title": "Expect a few codes to bounce",
+        "body": "Codes are unique across all of Trizlink and compared without case, so a code somebody else already holds cannot be yours. The check step lists every refused row by its line number before anything is written."
+      },
+      "printed": {
+        "title": "Leave printed codes where they point",
+        "body": "A QR code on a box or a card still points at the old shortener, and nothing on this side can redirect it. Use Trizlink codes for whatever you print next."
+      }
+    }
+  },
+  "data": {
+    "title": "Your data, and taking it out",
+    "lede": "What leaves with you, what never existed to leave, and how deletion runs.",
+    "items": {
+      "links-as-a-csv-any-time": {
+        "title": "Links as a CSV, any time",
+        "body": "The Links list exports whatever your current filters match, in the importer’s own columns, so a file goes back in exactly as it came out. This works on every plan, Free included."
+      },
+      "everything-on-the-account": {
+        "title": "Everything on the account",
+        "body": "Settings, then Danger zone, exports what your account holds, including the transcripts and proposals from voice recordings. Visits are not in the file."
+      },
+      "no-visitor-ip-addresses-to-hand-over": {
+        "title": "No visitor IP addresses to hand over",
+        "body": "A click row keeps a salted hash to tell a returning visitor from a new one, and the salt is a server secret. There is no address column to export, leak or reverse."
+      },
+      "deletion-is-scheduled-with-30-days-to-change-your-mind": {
+        "title": "Deletion is scheduled, with 30 days to change your mind",
+        "body": "Request it under Danger zone. Nothing is removed during the 30 days, and the page shows what deletion will take, counted from your own data, before you confirm."
+      }
+    }
+  },
+  "printed": {
+    "title": "Keeping printed links alive",
+    "lede": "A printed code cannot be edited once it is on paper, so the link behind it carries the weight. Three habits keep it working.",
+    "items": {
+      "change-the-destination-never-the-link": {
+        "title": "Change the destination, never the link",
+        "body": "When the page a poster points at moves, edit the link’s destination. The code on the poster stays right, because the redirect is asked fresh on every scan."
+      },
+      "end-a-campaign-with-an-expiry-message": {
+        "title": "End a campaign with an expiry message",
+        "body": "Set an expiry date and write the message people see after it: the sale is over, and here is where to go instead. An expired link is kept, so you can extend it if the poster stays up longer than planned."
+      },
+      "do-not-delete-a-link-that-is-still-on-paper": {
+        "title": "Do not delete a link that is still on paper",
+        "body": "A deleted link leaves every printed copy pointing at nothing. Pause it instead. Whoever scans the code then reads that the link is switched off, and Resume brings it back."
+      }
+    }
+  }
+}

@@ -3,8 +3,8 @@ import Link from '@docusaurus/Link';
 import Heading from '@theme/Heading';
 
 import {
-  APP_MAP, BUILDING, BUILDING_LIMITS, CONCEPTS, DATA, DATA_LEDE, FIRST_TASK, FIRST_TASK_LEDE, GLOSSARY, MOVING,
-  MOVING_LEDE, PRINTED, PRINTED_LEDE, SETUP, SETUP_LEDE, TROUBLE, TROUBLE_LEDE, type HomeItem,
+  APP_MAP, BUILDING, BUILDING_LIMITS, CONCEPTS, DATA, FIRST_TASK, GLOSSARY, MOVING, PRINTED, SETUP, TROUBLE,
+  type HomeItem, type HomeSection,
 } from '@site/src/data/home-guide';
 import styles from '@site/src/pages/index.module.css';
 
@@ -17,7 +17,7 @@ import ExternalLink from './ecosystem/ExternalLink';
  */
 
 /** A section wrapper matching Start here and Guides. */
-function Section({ id, title, lede, children }: { id: string; title: string; lede?: string; children: ReactNode }): ReactNode {
+function Section({ id, of: { title, lede }, children }: { id: string; of: HomeSection; children: ReactNode }): ReactNode {
   return (
     <section className={styles.section}>
       <div className="container">
@@ -27,11 +27,6 @@ function Section({ id, title, lede, children }: { id: string; title: string; led
       </div>
     </section>
   );
-}
-
-/** A stable heading id from a title: lowercase words joined by hyphens. */
-function slug(prefix: string, title: string): string {
-  return `${prefix}-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
 }
 
 /** The title as a link when the item names a page, plain text otherwise. */
@@ -46,7 +41,7 @@ function Steps({ items }: { items: readonly HomeItem[] }): ReactNode {
   return (
     <ol className={styles.steps}>
       {items.map((item) => (
-        <li key={item.title}>
+        <li key={item.id}>
           <Title item={item} />
           <p>{item.body}</p>
         </li>
@@ -59,8 +54,8 @@ function Topics({ items, prefix }: { items: readonly HomeItem[]; prefix: string 
   return (
     <div className={styles.questions}>
       {items.map((item) => (
-        <div key={item.title}>
-          <h3 id={slug(prefix, item.title)}>{item.to === undefined ? item.title : <Link to={item.to}>{item.title}</Link>}</h3>
+        <div key={item.id}>
+          <h3 id={`${prefix}-${item.id}`}>{item.to === undefined ? item.title : <Link to={item.to}>{item.title}</Link>}</h3>
           <p>{item.body}</p>
         </div>
       ))}
@@ -72,7 +67,7 @@ function List({ items }: { items: readonly HomeItem[] }): ReactNode {
   return (
     <ul className={styles.guides}>
       {items.map((item) => (
-        <li key={item.title}>
+        <li key={item.id}>
           <Title item={item} />
           {item.where !== undefined && <code>{item.where}</code>}
           <span>{item.body}</span>
@@ -83,46 +78,46 @@ function List({ items }: { items: readonly HomeItem[] }): ReactNode {
 }
 
 export function SetUp(): ReactNode {
-  return <Section id="set-up" title="Set up your account" lede={SETUP_LEDE}><Steps items={SETUP} /></Section>;
+  return <Section id="set-up" of={SETUP}><Steps items={SETUP.items} /></Section>;
 }
 
 export function FirstTask(): ReactNode {
-  return <Section id="first-task" title="Your first task: a link you can print" lede={FIRST_TASK_LEDE}><Steps items={FIRST_TASK} /></Section>;
+  return <Section id="first-task" of={FIRST_TASK}><Steps items={FIRST_TASK.items} /></Section>;
 }
 
 export function Concepts(): ReactNode {
-  return <Section id="concepts" title="How the pieces fit together"><Topics items={CONCEPTS} prefix="concept" /></Section>;
+  return <Section id="concepts" of={CONCEPTS}><Topics items={CONCEPTS.items} prefix="concept" /></Section>;
 }
 
 export function AppMap(): ReactNode {
-  return <Section id="app-map" title="Where things are in the app"><List items={APP_MAP} /></Section>;
+  return <Section id="app-map" of={APP_MAP}><List items={APP_MAP.items} /></Section>;
 }
 
 export function Building(): ReactNode {
   return (
-    <Section id="building" title="Building on Trizlink">
-      <Topics items={BUILDING} prefix="build" />
+    <Section id="building" of={BUILDING}>
+      <Topics items={BUILDING.items} prefix="build" />
       <p className={styles.limitBody}>{BUILDING_LIMITS}</p>
     </Section>
   );
 }
 
 export function Troubleshooting(): ReactNode {
-  return <Section id="troubleshooting" title="When something looks wrong" lede={TROUBLE_LEDE}><List items={TROUBLE} /></Section>;
+  return <Section id="troubleshooting" of={TROUBLE}><List items={TROUBLE.items} /></Section>;
 }
 
 export function Glossary(): ReactNode {
-  return <Section id="glossary" title="Glossary"><List items={GLOSSARY} /></Section>;
+  return <Section id="glossary" of={GLOSSARY}><List items={GLOSSARY.items} /></Section>;
 }
 
 export function Moving(): ReactNode {
-  return <Section id="moving" title="Moving your links from another tool" lede={MOVING_LEDE}><Steps items={MOVING} /></Section>;
+  return <Section id="moving" of={MOVING}><Steps items={MOVING.items} /></Section>;
 }
 
 export function YourData(): ReactNode {
-  return <Section id="your-data" title="Your data, and taking it out" lede={DATA_LEDE}><Topics items={DATA} prefix="data" /></Section>;
+  return <Section id="your-data" of={DATA}><Topics items={DATA.items} prefix="data" /></Section>;
 }
 
 export function PrintedLinks(): ReactNode {
-  return <Section id="printed-links" title="Keeping printed links alive" lede={PRINTED_LEDE}><Topics items={PRINTED} prefix="printed" /></Section>;
+  return <Section id="printed-links" of={PRINTED}><Topics items={PRINTED.items} prefix="printed" /></Section>;
 }

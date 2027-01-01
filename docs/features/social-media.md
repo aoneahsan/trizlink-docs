@@ -11,7 +11,7 @@ it as a draft.
 **Nothing is sent to a network today.** Sending is built and switched off, and no account can be connected. Read
 the next section before you plan around it.
 
-## On this page
+## On this page {#on-this-page}
 
 - [What is switched off, and why](#not-live)
 - [What you can do today](#composer)
@@ -112,28 +112,28 @@ This is built and waiting:
 
 ## FAQ {#faq}
 
-### Can I schedule a post right now?
+### Can I schedule a post right now? {#can-i-schedule-a-post-right-now}
 
 No. A scheduled post needs a connected account, and none can be connected today. You can write it, give it a day and keep
 the draft. On that day nothing goes out by itself, so post it by hand.
 
-### Which networks will Trizlink post to?
+### Which networks will Trizlink post to? {#which-networks-will-trizlink-post-to}
 
 Facebook Pages, Instagram and LinkedIn. X can be connected, and posting there stays off.
 
-### Is Threads supported?
+### Is Threads supported? {#is-threads-supported}
 
 No. The seven are X, Facebook Page, Instagram, LinkedIn, TikTok, YouTube and Pinterest.
 
-### Do I need a paid plan for drafts?
+### Do I need a paid plan for drafts? {#do-i-need-a-paid-plan-for-drafts}
 
 No. Drafts and previews are on every plan. An AI draft uses one of your plan’s AI requests.
 
-### How do I measure a post I publish myself?
+### How do I measure a post I publish myself? {#how-do-i-measure-a-post-i-publish-myself}
 
 Put a short link in it, one for each network. The [analytics page](./analytics.md) then tells them apart.
 
-## Related
+## Related {#related}
 
 - [Short links](./short-links.md)
 - [AI levels and voice](./ai-levels-and-voice.md)

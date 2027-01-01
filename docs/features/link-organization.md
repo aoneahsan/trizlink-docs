@@ -8,7 +8,7 @@ keywords: [link folders, link labels, link collections, csv import, bulk import 
 Trizlink keeps a workspace’s links findable with folders, labels and collections, which do three different jobs.
 Search, filters, a CSV import and a CSV export work on top.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Three ways to group links](#structures)
 - [Search and filters](#search)
@@ -159,54 +159,54 @@ Deleting one is for owners and admins, like deleting a link. A viewer can search
 
 ## FAQ {#faq}
 
-### What is the difference between a folder and a label?
+### What is the difference between a folder and a label? {#what-is-the-difference-between-a-folder-and-a-label}
 
 A folder is where a link lives. A label says what it is, whichever folder it is in. A link has one of each at most.
 
-### Can a link have several labels?
+### Can a link have several labels? {#can-a-link-have-several-labels}
 
 No. One label for each link.
 
-### If I delete a folder, do I lose its links?
+### If I delete a folder, do I lose its links? {#if-i-delete-a-folder-do-i-lose-its-links}
 
 No. They stay, without a folder. The same goes for a label.
 
-### How do I put a link into a collection?
+### How do I put a link into a collection? {#how-do-i-put-a-link-into-a-collection}
 
 Choose **Organise** in the link’s menu and pick the collection. For many links, tick them first and choose **Organise** in
 the bar.
 
-### Is my CSV uploaded anywhere?
+### Is my CSV uploaded anywhere? {#is-my-csv-uploaded-anywhere}
 
 Not until the last step. Trizlink reads it in your browser, and sends the rows when you choose to import them. Passwords are
 hashed before that.
 
-### What happens to a row my file gets wrong?
+### What happens to a row my file gets wrong? {#what-happens-to-a-row-my-file-gets-wrong}
 
 It is left out, and the others come in. You see its number, and the reason, before you import and in the result afterwards.
 
-### Can I undo an import?
+### Can I undo an import? {#can-i-undo-an-import}
 
 Yes, for seven days, under **Background tasks**. Links that somebody has followed since stay.
 
-### I closed the page during an import. Is it lost?
+### I closed the page during an import. Is it lost? {#i-closed-the-page-during-an-import-is-it-lost}
 
 No. It goes on by itself. Look under **Background tasks**.
 
-### Can I import a file from another shortener?
+### Can I import a file from another shortener? {#can-i-import-a-file-from-another-shortener}
 
 Yes, if it is a CSV with a header row. You match its columns to ours on the second step.
 
-### Can I import a file exported from the old version of Trizlink?
+### Can I import a file exported from the old version of Trizlink? {#can-i-import-a-file-exported-from-the-old-version-of-trizlink}
 
 Yes. The column names are the same. The links of the old version were not carried over, so this is the way to bring
 yours back.
 
-### How big a file can I import?
+### How big a file can I import? {#how-big-a-file-can-i-import}
 
 5,000 rows and 2 MB.
 
-## Related
+## Related {#related}
 
 - [Short links](./short-links.md)
 - [Workspaces and teams](./workspaces-and-teams.md)

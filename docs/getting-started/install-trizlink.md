@@ -11,7 +11,7 @@ keywords: [install trizlink, trizlink app, trizlink android, add to home screen,
 Trizlink runs in any browser, so you do not have to install anything. If you use it every day, an icon of its own saves you
 the search for the tab. There are two ways to get one: install the website, or get the Android app.
 
-## On this page
+## On this page {#on-this-page}
 
 - [Which one to choose](#which)
 - [On a computer](#computer)
@@ -115,21 +115,21 @@ Take it off like any other app. Your account and everything in it stay. To delet
 
 ## FAQ {#faq}
 
-### Does the installed version cost anything?
+### Does the installed version cost anything? {#does-the-installed-version-cost-anything}
 
 No. It works with the plan you have, Free included.
 
-### Do I have to update it?
+### Do I have to update it? {#do-i-have-to-update-it}
 
 Rarely. The website you installed is the current one each time you open it, and the Android app updates itself. Now and then
 a notice asks you to press **Update now**. See [Updates](../features/app-updates.md).
 
-### Can I be signed in on several devices?
+### Can I be signed in on several devices? {#can-i-be-signed-in-on-several-devices}
 
 Yes. You can see them all, and sign any of them out, under
 [Settings → Security](../account/settings.md#security).
 
-## Next
+## Next {#next}
 
 - [Find your way around](./the-dashboard.md)
 - [Quick start](./quick-start.md)

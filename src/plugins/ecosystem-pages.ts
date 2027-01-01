@@ -6,8 +6,10 @@ import type { LoadContext, Plugin } from '@docusaurus/types';
 /* The extension is named: Docusaurus loads plugins in Node, where a bare '../data/ecosystem' finds the vendored
    ecosystem.json beside the module first and every export reads undefined. */
 import { OWN_PRODUCT_ID, PRODUCTS } from '../data/ecosystem.ts';
+import { SOURCE } from '../lib/languages.ts';
+import { productIn, wordsIn, wordsPath } from '../lib/words.ts';
 
-/** One product's page as these docs write it (`src/data/ecosystem-pages/en/<id>.json`), from their own angle. */
+/** One product's page as these docs write it in English (`src/data/ecosystem-pages/en/<id>.json`), from their own angle. */
 interface PageCopy {
   /** The card line the band and `/ecosystem` print. */
   readonly line: string;
@@ -70,7 +72,7 @@ const latest = (dates: readonly string[]): string => [...dates].sort().at(-1) ??
  * characters in search with the site's name behind it, a description of 140 to 160, a card line of 120 at most), three
  * question headings, and facts the roster holds.
  *
- * @param suffix - what the site puts behind every page's title, ` | Trizlink Docs`
+ * @param suffix - what the site puts behind every English page's title, ` | Trizlink Docs`
  */
 function problemsWith(id: string, copy: PageCopy, facts: readonly Fact[], suffix: string): string[] {
   const problems: string[] = [];
@@ -107,21 +109,35 @@ async function readJson<T>(file: string): Promise<T> {
  * 🔴 THE BUILD STOPS ON ANY GAP: a product with no page or no facts, a page for a product the roster does not list
  * (Trizlink's own included), a fact id the roster lacks, or words past the limits they were written to. A page that
  * is missing is never filled with a stand-in.
+ *
+ * In another language a page has the same facts, checked on the same days, and the words of
+ * `i18n/<code>/words/ecosystem/<id>.json`; `yarn lang:check` says which are missing.
  */
 export default function ecosystemPages(context: LoadContext): Plugin {
+  const code = context.i18n.currentLocale;
+  const vcs = context.siteConfig.future.experimental_vcs;
   const pagesDir = join(context.siteDir, 'src', 'data', 'ecosystem-pages', 'en');
   const factsDir = join(context.siteDir, 'src', 'data', 'ecosystem-facts');
   /* A generated file as the bundle names it, under the `@generated` alias as Docusaurus's own plugins name theirs:
      its path on the build machine would ship in main.js, and the discovery-feed build check refuses that. */
   const generated = (file: string): string => `@generated/${relative(context.generatedFilesDir, file).split(sep).join('/')}`;
+  /** The file a product's words stand in, in the language being built, from the site's root. */
+  const wordsFile = (id: string): string => (code === SOURCE ? `src/data/ecosystem-pages/en/${id}.json` : wordsPath(`ecosystem/${id}`, code));
+  /** The day a product's words last changed: the English page states it; a translation's is the day git has for its file. */
+  const wordsChanged = async (id: string, english: string): Promise<string> => {
+    if (code === SOURCE) return english;
+    const change = await vcs.getFileLastUpdateInfo(join(context.siteDir, wordsFile(id)));
+    return change === null ? english : new Date(change.timestamp).toISOString().slice(0, 10);
+  };
   return {
     name: 'ecosystem-pages',
     getPathsToWatch() {
-      return [join(pagesDir, '*.json'), join(factsDir, '*.json')];
+      return [join(pagesDir, '*.json'), join(factsDir, '*.json'), join(context.siteDir, wordsPath('ecosystem/*', code))];
     },
     async loadContent() {
       const written = (await readdir(pagesDir)).filter((name) => name.endsWith('.json')).map((name) => name.slice(0, -5));
       const listed = new Set(PRODUCTS.map((product) => product.id));
+      const suffix = ` | ${wordsIn<{ title: string }>('site', SOURCE).title}`;
       const problems: string[] = written
         .filter((id) => !listed.has(id))
         .map((id) => (id === OWN_PRODUCT_ID ? `${id}: Trizlink never has a page about itself` : `${id}: a page for a product the roster does not list`));
@@ -133,22 +149,13 @@ export default function ecosystemPages(context: LoadContext): Plugin {
         }
         const copy = await readJson<PageCopy>(join(pagesDir, `${product.id}.json`));
         const { facts: all } = await readJson<{ facts: Fact[] }>(join(factsDir, `${product.id}.json`));
-        const found = problemsWith(product.id, copy, all, ` | ${context.siteConfig.title}`);
+        const found = problemsWith(product.id, copy, all, suffix);
         problems.push(...found);
         if (found.length > 0) continue;
-        const facts = copy.facts.map((id) => all.find((fact) => fact.id === id) as Fact);
+        const words = productIn(product.id, code);
+        const facts = copy.facts.map((id): Fact => ({ id, text: words.facts[id] ?? '', checked: all.find((fact) => fact.id === id)?.checked ?? '' }));
         const checked = latest(facts.map((fact) => fact.checked));
-        pages.push({
-          id: product.id,
-          line: copy.line,
-          title: copy.title,
-          description: copy.description,
-          intro: copy.intro,
-          sections: copy.sections,
-          facts,
-          checked,
-          modified: latest([copy.updated, checked]),
-        });
+        pages.push({ id: product.id, ...words, facts, checked, modified: latest([await wordsChanged(product.id, copy.updated), checked]) });
       }
       if (problems.length > 0) throw new Error(`ecosystem-pages:\n${problems.join('\n')}`);
       return { pages };
@@ -162,12 +169,12 @@ export default function ecosystemPages(context: LoadContext): Plugin {
       for (const { line: _line, modified, ...page } of content.pages) {
         const module = await actions.createData(`${page.id}.json`, JSON.stringify(page satisfies ProductPageData));
         actions.addRoute({
-          path: productPath(page.id),
+          path: `${context.baseUrl}${productPath(page.id).slice(1)}`,
           component: '@site/src/components/ecosystem/ProductPage.tsx',
           exact: true,
           modules: { page: generated(module) },
           /* The sitemap's lastmod: the day the words or the newest fact changed, never the build's. */
-          metadata: { sourceFilePath: `src/data/ecosystem-pages/en/${page.id}.json`, lastUpdatedAt: Date.parse(`${modified}T12:00:00Z`) },
+          metadata: { sourceFilePath: wordsFile(page.id), lastUpdatedAt: Date.parse(`${modified}T12:00:00Z`) },
         });
       }
     },

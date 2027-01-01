@@ -29,17 +29,23 @@ export const OWNER = {
 /** His one node id: the same on every site that describes him. */
 export const PERSON_ID = `${person.url}/#person`;
 
-/** Him in full: the node `/about-developer` carries. */
-export const personLd = {
+/**
+ * Him in full: the node `/about-developer` carries.
+ *
+ * @param jobTitle - what he does, in the page's language: the one word in it that is no name (`jobTitle` in
+ *   `src/data/words/site.json`; `yarn lang:check` holds the English one to his profile record)
+ * @returns the Person node
+ */
+export const personIn = (jobTitle: string): object => ({
   '@type': 'Person',
   '@id': PERSON_ID,
   name: person.name,
   alternateName: person.alternateName,
   url: person.url,
-  jobTitle: person.jobTitle,
+  jobTitle,
   worksFor: { '@type': 'Organization', name: organization.name, url: organization.url },
   sameAs: person.sameAs,
-} as const;
+});
 
 /** A pointer to him, for a creator or an about field. */
 export const personRef = { '@type': 'Person', '@id': PERSON_ID, name: person.name, url: person.url } as const;

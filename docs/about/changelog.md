@@ -15,7 +15,7 @@ keywords:
 What changed in Trizlink, newest first. Changes to the API and webhooks have [a list of their own](../developers/changelog.md).
 Changes to this site are [at the end](#docs-2026-12).
 
-## On this page
+## On this page {#on-this-page}
 
 - [2.21.0, 31 December 2026](#v2-21-0)
 - [2.20.0, 22 December 2026](#v2-20-0)
@@ -42,7 +42,7 @@ Changes to this site are [at the end](#docs-2026-12).
   what is open first, notifications arrive, and you stay signed in until you sign out. The app goes from 2.18.0 straight to
   this version, so what 2.19.0 and 2.20.0 say about Android is in it as well.
 
-### Links and bio pages
+### Links and bio pages {#links-and-bio-pages}
 
 - **The Links list** has a small line for the last 14 days of each link, and says how many links stand behind each filter.
 - **[The form](../features/short-links.md#the-form) shows what stops a save,** right at the field, and keeps what you typed.
@@ -60,12 +60,12 @@ Changes to this site are [at the end](#docs-2026-12).
 - **[A domain of your own](../features/custom-domains.md#verification) can be verified with the TXT record alone.** The check asked for
   the CNAME as well, which you should leave out for now, so it never passed.
 
-### Posts
+### Posts {#posts}
 
 - **[A saved post](../features/social-media.md#posts) opens with everything it held:** the text for each network, the
   pictures, the link, the accounts and the time. The search and the calendar find the old ones.
 
-### Figures
+### Figures {#figures}
 
 - **[Team can look at two years](../features/analytics.md#ranges).** The clicks were kept that long, and no page went back
   further than one.
@@ -80,7 +80,7 @@ Changes to this site are [at the end](#docs-2026-12).
 - **A visit your link turned away is no longer counted as a click.**
 - **[A workspace can keep less](../features/analytics.md#what-is-recorded)** about each visit, or keep it for fewer days.
 
-### Your account and your team
+### Your account and your team {#your-account-and-your-team}
 
 - **[Notifications](../account/settings.md#notifications) do what their switches say.** Most of them did nothing before.
 - **[Members & teams](../features/workspaces-and-teams.md#people)** has a search. An invitation can be sent again, and leaving
@@ -94,7 +94,7 @@ Changes to this site are [at the end](#docs-2026-12).
 - **[A month of Pro you earned](../features/referrals.md#cap-and-banking)** waits until your own plan is over, then starts.
 - **[Two-step sign-in](../developers/two-step-sign-in.md)** remembers a browser for 30 days. It was seven.
 
-### Everywhere
+### Everywhere {#everywhere}
 
 - **The sidebar says how many** links, labels, domains, bio pages, alerts and accounts a workspace has, and how many
   invitations are open.
@@ -171,7 +171,7 @@ Two days later the comparison pages opened, on [trizlink.com](https://trizlink.c
 
 18 August 2026. Trizlink was built anew from the first line. This site describes the new one.
 
-### Your Trizlink data was reset
+### Your Trizlink data was reset {#your-trizlink-data-was-reset}
 
 **The new Trizlink has a new database. Links, bio pages, figures and settings from the versions before it did not come along,
 and signing in makes a new account.**
@@ -185,7 +185,7 @@ owners no longer have an account.
 **What you can do.** The old addresses are free, unless somebody else has taken one since. Make the link again with the same
 address, and what you printed works.
 
-### New in it
+### New in it {#new-in-it}
 
 - **A click count for each button on a bio page**, and not only for the page.
 - **Pages for [reports](../features/reports.md), and for [funnels and segments](../features/funnels-and-attribution.md).** The
@@ -194,7 +194,7 @@ address, and what you printed works.
 - **Everything works on a phone and with a keyboard.**
 - **A Free plan** with 1,000 short links, 30 bio pages and 50,000 tracked clicks a month, and no card.
 
-### What it does not have
+### What it does not have {#what-it-does-not-have}
 
 This has not changed since:
 

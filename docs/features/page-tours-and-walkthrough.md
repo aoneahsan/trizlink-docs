@@ -80,7 +80,7 @@ You find it again as **Product walkthrough** at the foot of the sidebar and in y
 
 **[Open the walkthrough](https://trizlink.com/walkthrough)**
 
-## Related
+## Related {#related}
 
 - [Find your way around](../getting-started/the-dashboard.md)
 - [Quick start](../getting-started/quick-start.md)
