@@ -125,6 +125,11 @@ the days the plan keeps, and says so. Typing a longer range into the address doe
 
 Older days are hidden and not deleted. Move to a plan that keeps more, and you see them again.
 
+### The same numbers by email {#by-email}
+
+Don’t want to come here for them? [A summary by email](../account/settings.md#summary) brings them every 30 days, or as often as you
+choose. The line at the end of the overview leads to its switch, and is gone once it is on.
+
 ## Refused visits are data too {#outcomes}
 
 A visit that did not reach the destination is kept as well, with the reason:

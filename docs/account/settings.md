@@ -4,8 +4,8 @@ title_meta: "Account settings and your data"
 description: "Every Trizlink account setting: profile, sign-in, notifications, security, appearance and AI. Plus how to export your data, leave a workspace or delete it all."
 sidebar_position: 1
 last_update:
-  date: 2027-01-01
-keywords: [account settings, export my data, delete my account, notifications, time zone, signed in devices]
+  date: 2027-01-02
+keywords: [account settings, export my data, delete my account, notifications, summary by email, time zone, signed in devices]
 ---
 
 **Settings**, under Account in the sidebar, holds everything about you as a person. What belongs to a workspace, such as its
@@ -42,12 +42,28 @@ Both are explained on [their own page](./public-profile-and-achievements.md).
 
 ## Notifications {#notifications}
 
+### A summary by email {#summary}
+
+One email with what your links and pages did: clicks and page views, your busiest links, the busiest day and the country most
+clicks came from, each only when there is something to say. It covers every workspace whose analytics you can see, and it
+is off until you switch it on.
+
+- **How often** starts at every 30 days. You can change it to 7, 14, 21 or 40 days, or to 2, 3, 4, 6 or 12 months.
+- **The next one** is the morning after you switch it on. Pick another day if you like, up to a year ahead. It leaves from
+  8 o’clock in the morning in your time zone.
+- **What it counts** is the time since the summary before, in the same days [Analytics](../features/analytics.md#ranges) has.
+  When there was nothing to count, none is sent.
+- **Your plan’s history counts here too.** On a plan that keeps 90 days, a summary every six months covers the last 90. The
+  email names the days that are in it, and compares with the time before only when all of it could be counted.
+- **To stop it,** press the link in any of them, without signing in, or switch it off here.
+
+### What we tell you about {#events}
+
 Each row has two switches, and both are on until you switch them off. **In-app** is the inbox behind
 [the bell](../getting-started/the-dashboard.md#top-bar). **Email** goes to the address of your Google account.
 
 | What happens | When you hear about it |
 |---|---|
-| **Weekly summary** | We have not started sending it. What you choose here counts from the first one |
 | **A link is about to expire** | In the morning, up to three days before. Once for each link you made |
 | **A link needs approval** | If you are an owner or an admin: one is waiting, with at most one email a day for each workspace. If you made it: the answer |
 | **Someone accepts an invitation** | As soon as they join a workspace you own |
