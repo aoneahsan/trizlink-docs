@@ -28,7 +28,8 @@ GitHub Pages serves the `gh-pages` branch at `/` in legacy branch mode. A push t
 After `yarn typecheck` and `yarn build`, inspect the built page at phone and desktop widths. Then fetch
 `gh-pages`, add a temporary detached worktree at `o/gh-pages`, and copy `build/` into it with
 `rsync -a --delete --exclude=.git build/ <worktree>/`. Confirm `CNAME` and `.nojekyll`, commit the generated
-tree, and push `HEAD:gh-pages` normally. Do not use Docusaurus deploy or force-push. Request a Pages build with
+tree, and push `HEAD:gh-pages` normally. Do not use Docusaurus deploy or force-push. With other languages
+online, commit their files before the build: a page's day is the day git knows. Request a Pages build with
 `gh api -X POST repos/aoneahsan/trizlink-docs/pages/builds`, then verify the live page and served assets.
 The domain remains `docs.trizlink.com`, with **Enforce HTTPS** on.
 

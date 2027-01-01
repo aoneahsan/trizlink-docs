@@ -1,9 +1,9 @@
 # AGENTS.md — trizlink-docs
 
-**Last Updated:** 2027-01-01
+**Last Updated:** 2027-01-02
 **Mirror of `CLAUDE.md`** — identical except this header. Update one, update the other.
 
-| Context Budget Last Verified | 2026-10-21 — root and docs ancestor chain is under 32 KiB. Re-check due 2026-11-20. This maintenance pass changed no approved page copy. |
+| Context Budget Last Verified | 2027-01-02 — this guide and the kit guide above it are 18 KB together. Re-check due 2027-02-01. |
 |---|---|
 
 Public Docusaurus documentation site for **Trizlink** (https://trizlink.com), a link-management platform.
@@ -26,7 +26,7 @@ file carries only what is true of *this* repo.
 | Author | Ahsan Mahmood ([aoneahsan@gmail.com](mailto:aoneahsan@gmail.com)) |
 | Live URL | https://docs.trizlink.com — **GitHub Pages only** (`server: GitHub.com`; `DONE-002` removed the Firebase offer) |
 | Product (app) | https://trizlink.com · Android: https://play.google.com/store/apps/details?id=com.trizlink.app (Play serves the rebuild since 2.15.0, owner-confirmed 2026-10-28) |
-| Sibling projects | **`../trizlink/`** — the LIVE rebuilt app (PRIVATE, branch `main` since the 2026-10-27 cutover): the ONLY source of truth for product facts · `../trizlink-old/` — legacy, read-only, never a source · the kit records one level up (`../docs/PROJECT-CONTEXT.md`, `../remaining-work.md`, `../what-this-project-consists-of.md`) |
+| Sibling projects | **`../trizlink/`** — the LIVE rebuilt app (PRIVATE, branch `main` since the 2026-10-27 cutover): the ONLY source of truth for product facts · `../trizlink-old/` — legacy, read-only, never a source · the kit records one level up (`../docs/PROJECT-STATUS.md` first, `../docs/PROJECT-CONTEXT.md`) |
 | Dev ports | start 5962 · serve 5963 |
 | Content tracker | `docs/tracking/trizlink-docs-content-tracker.json` |
 | Search discovery | enrolled as surface `docs` of project `aoneahsan/trizlink`; findings land in `../trizlink/SEARCH-DISCOVERY-ISSUES.md`; the IndexNow key file is `static/5ec21df431ff3d1dbf8dd7052aad9671.txt` |
@@ -43,7 +43,7 @@ file carries only what is true of *this* repo.
 | Yarn only | Never `npm install`/`pnpm add`. Only `yarn.lock`. |
 | No dev server in agent runs | Verify with `yarn typecheck` + `yarn build`; `yarn start`/`yarn serve` are the owner's. |
 | Single source of truth | Every product fact reflects the rebuilt app's source. No invented features, endpoints or limits. Read `../trizlink/src` before documenting. |
-| Honest framing | Say what Trizlink does NOT do as plainly as what it does: Google-only sign-in, no browser extension (deferred), custom-domain **serving** deferred, social publishing built-and-inert, AI metered with BYOK. No fabricated stats, no hype. |
+| Honest framing | Say what Trizlink does NOT do as plainly as what it does: Google-only sign-in, no browser extension (deferred), custom-domain **serving** deferred, posting to X, Facebook and Instagram waiting for their developer apps, AI metered with BYOK. No fabricated stats, no hype. |
 | The spelling is **Trizlink** | Never `TrizLink` — the Story Bible (`../trizlink/docs/story/story-bible.md` §7) bans the camel-cased form. |
 | Copy is a story surface | The landing prose is GATE-4 approved (2026-09-05). A change to it is a **proposal** under `D-STORY-PROPOSES`, never a silent edit. |
 | onBrokenLinks: throw | Internal doc links must resolve or the build fails. |
@@ -80,6 +80,9 @@ docs/
 blog/   authors.yml + posts (one .md each; the blog stays off until the first post)
 src/css/custom.css · src/pages/{index,feed,sitemap,ecosystem,about-developer,apps}.tsx · src/plugins/{discoveryFeed,ecosystem-pages,faq-schema}.ts
 src/plugins/seo-contract.mts (stops a build whose links, 404, titles or languages break the contract)
+src/lib/languages.ts (the ten languages; COMPLETE = online here, APP_COMPLETE = online on trizlink.com) · src/lib/translation/ + src/plugins/language-contract.mts (yarn lang:check)
+src/components/LanguageSwitcher/ + src/plugins/language-switcher.ts (globe, footer button, one list; only in a build with a second language)
+src/plugins/{sitemap,typesetting}.ts · src/lib/direction.ts (each page's day, a script's letters and sizes, the direction of code and addresses)
 src/clientModules/analytics.ts · src/lib/analytics-ids.ts · src/components/{FirstVisitNotice,Counted}   (visit counting, off without its ids)
 src/theme/ (Root, SiteMetadata, NavbarItem, Footer/LinkItem, EditThisPage: the link law and the notice)
 src/components/ecosystem/ (More from Zaions band, /ecosystem views, product page) · src/data/{blog,ecosystem,owner}.ts + vendored ecosystem.json, owner-profile.json
