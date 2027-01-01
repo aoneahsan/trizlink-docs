@@ -6,8 +6,9 @@ import type { LoadContext, Plugin } from '@docusaurus/types';
 /* The extension is named: Docusaurus loads plugins in Node, where a bare '../data/ecosystem' finds the vendored
    ecosystem.json beside the module first and every export reads undefined. */
 import { OWN_PRODUCT_ID, PRODUCTS } from '../data/ecosystem.ts';
+import { lastChanges, newest } from '../lib/history.ts';
 import { SOURCE } from '../lib/languages.ts';
-import { productIn, wordsIn, wordsPath } from '../lib/words.ts';
+import { factsChecked, productIn, wordsIn, wordsPath } from '../lib/words.ts';
 
 /** One product's page as these docs write it in English (`src/data/ecosystem-pages/en/<id>.json`), from their own angle. */
 interface PageCopy {
@@ -65,8 +66,6 @@ const isLoaded = (content: unknown): content is Loaded =>
 /** Where a product's page lives. */
 export const productPath = (id: string): string => `/ecosystem/${id}/`;
 
-const latest = (dates: readonly string[]): string => [...dates].sort().at(-1) ?? '';
-
 /**
  * The problems with one product's page, if any: the limits its words were written to (a title that is 30 to 60
  * characters in search with the site's name behind it, a description of 140 to 160, a card line of 120 at most), three
@@ -115,7 +114,6 @@ async function readJson<T>(file: string): Promise<T> {
  */
 export default function ecosystemPages(context: LoadContext): Plugin {
   const code = context.i18n.currentLocale;
-  const vcs = context.siteConfig.future.experimental_vcs;
   const pagesDir = join(context.siteDir, 'src', 'data', 'ecosystem-pages', 'en');
   const factsDir = join(context.siteDir, 'src', 'data', 'ecosystem-facts');
   /* A generated file as the bundle names it, under the `@generated` alias as Docusaurus's own plugins name theirs:
@@ -123,12 +121,6 @@ export default function ecosystemPages(context: LoadContext): Plugin {
   const generated = (file: string): string => `@generated/${relative(context.generatedFilesDir, file).split(sep).join('/')}`;
   /** The file a product's words stand in, in the language being built, from the site's root. */
   const wordsFile = (id: string): string => (code === SOURCE ? `src/data/ecosystem-pages/en/${id}.json` : wordsPath(`ecosystem/${id}`, code));
-  /** The day a product's words last changed: the English page states it; a translation's is the day git has for its file. */
-  const wordsChanged = async (id: string, english: string): Promise<string> => {
-    if (code === SOURCE) return english;
-    const change = await vcs.getFileLastUpdateInfo(join(context.siteDir, wordsFile(id)));
-    return change === null ? english : new Date(change.timestamp).toISOString().slice(0, 10);
-  };
   return {
     name: 'ecosystem-pages',
     getPathsToWatch() {
@@ -142,6 +134,8 @@ export default function ecosystemPages(context: LoadContext): Plugin {
         .filter((id) => !listed.has(id))
         .map((id) => (id === OWN_PRODUCT_ID ? `${id}: Trizlink never has a page about itself` : `${id}: a page for a product the roster does not list`));
       const pages: Loaded['pages'][number][] = [];
+      /* The day a product's words last changed: the English page states it, a translation's is the day git has for its file. */
+      const translated = code === SOURCE ? undefined : lastChanges(`i18n/${code}/words/ecosystem`);
       for (const product of PRODUCTS) {
         if (!written.includes(product.id)) {
           problems.push(`${product.id}: no page written`);
@@ -154,8 +148,9 @@ export default function ecosystemPages(context: LoadContext): Plugin {
         if (found.length > 0) continue;
         const words = productIn(product.id, code);
         const facts = copy.facts.map((id): Fact => ({ id, text: words.facts[id] ?? '', checked: all.find((fact) => fact.id === id)?.checked ?? '' }));
-        const checked = latest(facts.map((fact) => fact.checked));
-        pages.push({ id: product.id, ...words, facts, checked, modified: latest([await wordsChanged(product.id, copy.updated), checked]) });
+        const checked = factsChecked(product.id);
+        const changed = translated?.get(wordsFile(product.id))?.day ?? copy.updated;
+        pages.push({ id: product.id, ...words, facts, checked, modified: newest([changed, checked]) ?? changed });
       }
       if (problems.length > 0) throw new Error(`ecosystem-pages:\n${problems.join('\n')}`);
       return { pages };

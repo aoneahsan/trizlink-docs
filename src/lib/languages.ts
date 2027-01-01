@@ -53,6 +53,9 @@ export const APP_COMPLETE: readonly LanguageCode[] = ['en'];
 /** The ready languages in the order every list shows them. */
 export const ONLINE: readonly Language[] = LANGUAGES.filter(({ code }) => COMPLETE.includes(code));
 
+/** Where a browser keeps the language its reader chose in the list. A script in the head reads it before the page is painted. */
+export const CHOICE_KEY = 'trizlink-docs.language';
+
 /**
  * One language's row.
  *

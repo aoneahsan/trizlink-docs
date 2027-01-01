@@ -5,7 +5,7 @@ import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
 
-import { languageOf } from '../lib/languages.ts';
+import { languageOf, SOURCE } from '../lib/languages.ts';
 
 type FeedItem = {
   title: string;
@@ -45,11 +45,13 @@ export default function discoveryFeed(
   const options = discoveryFeedOptions(rawOptions);
   const language = languageOf(context.i18n.currentLocale);
   const categoryOf = categories(context.baseUrl, options.sections);
+  /* A translation is built once before it is committed. Until then git has no day for its pages, and they count as changed today. */
+  const undated = language.code === SOURCE ? null : new Date();
   let items: FeedItem[] = [];
   return {
     name: 'discovery-feed',
     allContentLoaded({ allContent, actions }) {
-      const docs = docsFeedItems(allContent, categoryOf);
+      const docs = docsFeedItems(allContent, categoryOf, undated);
       if (docs.length === 0) {
         throw new Error('discovery-feed: no dated documentation pages were found');
       }
@@ -118,7 +120,7 @@ function discoveryFeedOptions(value: unknown): DiscoveryFeedOptions {
   return { description: value.description, sections: sections as DiscoveryFeedOptions['sections'] };
 }
 
-function docsFeedItems(allContent: AllContent, categoryOf: CategoryOf): FeedItem[] {
+function docsFeedItems(allContent: AllContent, categoryOf: CategoryOf, undated: Date | null): FeedItem[] {
   const instances = allContent['docusaurus-plugin-content-docs'] ?? {};
   const items = Object.values(instances).flatMap((raw) => {
     const content = raw as LoadedContent;
@@ -129,7 +131,7 @@ function docsFeedItems(allContent: AllContent, categoryOf: CategoryOf): FeedItem
         const frontMatter = doc.frontMatter as {
           last_update?: { date?: Date | string };
         };
-        const updatedAt = parseDate(frontMatter.last_update?.date ?? doc.lastUpdatedAt);
+        const updatedAt = parseDate(frontMatter.last_update?.date ?? doc.lastUpdatedAt) ?? undated;
         return updatedAt
           ? [{
               title: doc.title,

@@ -1,10 +1,12 @@
 import type { ReactNode } from 'react';
 import Link from '@docusaurus/Link';
 import { translate } from '@docusaurus/Translate';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Heading from '@theme/Heading';
-import { RadioButton, RadioField, RadioGroup } from 'react-aria-components';
+import { I18nProvider, RadioButton, RadioField, RadioGroup } from 'react-aria-components';
 
 import { productHost, productPlatforms, type EcosystemProduct } from '../../data/ecosystem';
+import { languageOf } from '../../lib/languages';
 import ExternalLink from './ExternalLink';
 import { DETAILS, detailsLabel, DEVELOPER, platformLabel, PRODUCTS_TITLE, visitLabel } from './labels';
 import { useProductLines } from './useProductLines';
@@ -155,7 +157,8 @@ interface Shown {
 
 /**
  * The view picker and the view. React Aria's radio group: one tab stop, arrows move and choose, and the choice lives
- * in the address (`?view=`), so a refresh or a shared link opens the same view.
+ * in the address (`?view=`), so a refresh or a shared link opens the same view. The arrows go the way the page is read;
+ * without its language, React Aria would go by the browser's.
  *
  * @param props.products - the products to show, in page order
  * @param props.view - the view the address names
@@ -171,21 +174,24 @@ export default function EcosystemViews({
   readonly onView: (next: EcosystemView) => void;
 }): ReactNode {
   const lineOf = useProductLines();
+  const { i18n: { currentLocale } } = useDocusaurusContext();
   return (
     <>
-      <RadioGroup
-        aria-label={translate({ id: 'ecosystem.view', message: 'Show the products as', description: 'Read out for the choice between Cards, List and Table' })}
-        value={view}
-        orientation="horizontal"
-        onChange={(next) => { if (isView(next)) onView(next); }}
-        className={styles.views}
-      >
-        {VIEWS.map((option) => (
-          <RadioField key={option} value={option} className={styles.viewField}>
-            <RadioButton className={styles.view}>{VIEW_LABEL[option]}</RadioButton>
-          </RadioField>
-        ))}
-      </RadioGroup>
+      <I18nProvider locale={languageOf(currentLocale).tag}>
+        <RadioGroup
+          aria-label={translate({ id: 'ecosystem.view', message: 'Show the products as', description: 'Read out for the choice between Cards, List and Table' })}
+          value={view}
+          orientation="horizontal"
+          onChange={(next) => { if (isView(next)) onView(next); }}
+          className={styles.views}
+        >
+          {VIEWS.map((option) => (
+            <RadioField key={option} value={option} className={styles.viewField}>
+              <RadioButton className={styles.view}>{VIEW_LABEL[option]}</RadioButton>
+            </RadioField>
+          ))}
+        </RadioGroup>
+      </I18nProvider>
       <div className={styles.shown}>
         {view === 'list'
           ? <AsList products={products} lineOf={lineOf} />

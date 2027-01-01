@@ -14,33 +14,20 @@
  * - The 404 page claims no address: no canonical, no `og:url`, no `hreflang`, and it stays `noindex`.
  * - Every product from Zaions has its built page under the title its words give, and a line in `llms.txt` under that
  *   title; Trizlink has neither; `/about-developer` names him as his profile record does (`ecosystemProblems`).
+ * - The pages of the online languages fit together (`built-languages.ts`).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
+import {attributes, htmlFiles, isRedirectPage, jsonLd} from '../lib/built-html.ts';
+import {languageProblems} from '../lib/built-languages.ts';
+import {ONLINE, prefixOf, SOURCE} from '../lib/languages.ts';
 import {anchorProblem, classifyHref} from '../lib/link-policy.ts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
 
-function htmlFiles(dir: string, base = dir): string[] {
-  return readdirSync(dir, {withFileTypes: true}).flatMap((entry) => {
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) return htmlFiles(full, base);
-    return entry.name.endsWith('.html') ? [path.relative(base, full)] : [];
-  });
-}
-
 const count = (html: string, pattern: RegExp): number => html.match(pattern)?.length ?? 0;
-
-/** One tag's attributes, quoted or not: minified output writes `rel=noopener` without quotes. */
-function attributes(tag: string): Map<string, string> {
-  const found = new Map<string, string>();
-  for (const [, name = '', double, single, bare] of tag.matchAll(/([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))?/g)) {
-    found.set(name.toLowerCase(), (double ?? single ?? bare ?? '').replace(/&amp;/g, '&'));
-  }
-  return found;
-}
 
 const SCRIPT = /<script\b[^>]*>([\s\S]*?)<\/script>/gi;
 
@@ -86,17 +73,6 @@ export function notFoundProblems(html: string): string[] {
   const robots = [...html.matchAll(/<meta\b[^>]*name=["']?robots["'\s][^>]*>/gi)].map(([tag]) => attributes(tag).get('content') ?? '');
   if (robots.length !== 1 || !/noindex/i.test(robots[0] ?? '')) problems.push(`robots is "${robots.join('" and "')}", it has to be noindex, once`);
   return problems.map((problem) => `404.html: ${problem}`);
-}
-
-/** The JSON-LD blocks of one built page, parsed; a block that does not parse is left to `pageProblems`. */
-function jsonLd(html: string): Record<string, unknown>[] {
-  return [...html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)].flatMap(([, json]) => {
-    try {
-      return [JSON.parse(json ?? '') as Record<string, unknown>];
-    } catch {
-      return [];
-    }
-  });
 }
 
 /** A built page's `<title>` text, its character references turned back into characters. */
@@ -166,8 +142,6 @@ export function ecosystemProblems(siteDir: string, buildDir: string, siteUrl: st
   return problems;
 }
 
-const isRedirectPage = (html: string): boolean => /http-equiv=["']?refresh/i.test(html);
-
 /**
  * Checks one built page against the contract.
  *
@@ -226,12 +200,11 @@ export function checkLocale({outDir, prefix, siteUrl, skip}: {
     return entry.name.endsWith('.html') ? [entry.name] : [];
   });
   for (const file of files) {
-    const relative = file.split(path.sep).join('/');
-    if (!relative.endsWith('index.html') && !PAGE_EXCEPTIONS.has(relative)) {
-      problems.push(`${relative}: a page outside <route>/index.html is a 404 for its slashed address`);
+    if (!file.endsWith('index.html') && !PAGE_EXCEPTIONS.has(file)) {
+      problems.push(`${file}: a page outside <route>/index.html is a 404 for its slashed address`);
     }
     const html = readFileSync(path.join(outDir, file), 'utf8');
-    problems.push(...pageProblems(html, relative, siteUrl), ...linkProblems(html, relative), ...(relative === '404.html' ? notFoundProblems(html) : []));
+    problems.push(...pageProblems(html, file, siteUrl), ...linkProblems(html, file), ...(file === '404.html' ? notFoundProblems(html) : []));
   }
   const sitemap = path.join(outDir, 'sitemap.xml');
   if (existsSync(sitemap)) {
@@ -246,14 +219,17 @@ export function checkLocale({outDir, prefix, siteUrl, skip}: {
   return problems.map((problem) => `${prefix || '/'} ${problem}`);
 }
 
-/** One line per fault, with the first place it was found and how many more have it: a navbar link is wrong on every page at once. */
+/**
+ * One line per fault, with the first place it was found and how many more have it: a navbar link is wrong on every page at
+ * once. What is wrong in the most places comes first.
+ */
 function grouped(problems: readonly string[]): string[] {
   const places = new Map<string, string[]>();
   for (const problem of problems) {
     const [, where = '', what = problem] = /^(.*?): ([\s\S]*)$/.exec(problem) ?? [];
     places.set(what, [...(places.get(what) ?? []), where]);
   }
-  return [...places].map(([what, [first = '', ...more]]) => `${first && `${first}: `}${what}${more.length > 0 ? ` (and in ${more.length} more)` : ''}`);
+  return [...places].sort(([, a], [, b]) => b.length - a.length).map(([what, [first = '', ...more]]) => `${first && `${first}: `}${what}${more.length > 0 ? ` (and in ${more.length} more)` : ''}`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -272,17 +248,16 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   }
   const buildDir = path.join(siteDir, 'build');
   problems.push(...ecosystemProblems(siteDir, buildDir, siteUrl));
-  const i18nDir = path.join(siteDir, 'i18n');
-  const locales = existsSync(i18nDir) ? readdirSync(i18nDir).filter((locale) => locale !== 'en') : [];
-  const builtLocales = locales.filter((locale) => existsSync(path.join(buildDir, locale, 'index.html')));
-  const skip = new Set(locales);
-  problems.push(...checkLocale({outDir: buildDir, prefix: '', siteUrl, skip}));
-  for (const locale of builtLocales) {
-    problems.push(...checkLocale({outDir: path.join(buildDir, locale), prefix: `/${locale}`, siteUrl, skip: new Set()}));
+  const translated = ONLINE.map(({code}) => code).filter((code) => code !== SOURCE);
+  const skip = new Set(translated);
+  for (const code of ONLINE.map((language) => language.code)) {
+    const outDir = code === SOURCE ? buildDir : path.join(buildDir, code);
+    if (existsSync(outDir)) problems.push(...checkLocale({outDir, prefix: prefixOf(code), siteUrl, skip: code === SOURCE ? skip : new Set()}));
   }
+  problems.push(...languageProblems(buildDir, siteUrl));
   if (problems.length > 0) {
     process.stderr.write(`seo-contract: ${problems.length} problem(s)\n${grouped(problems).slice(0, 60).join('\n')}\n`);
     process.exit(1);
   }
-  process.stdout.write(`seo-contract: ${1 + builtLocales.length} locale(s) pass\n`);
+  process.stdout.write(`seo-contract: ${ONLINE.length} language${ONLINE.length === 1 ? '' : 's'}, every page passes\n`);
 }

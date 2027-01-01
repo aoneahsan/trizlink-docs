@@ -12,6 +12,7 @@
  * - A text keeps its slots, tags, addresses, numbers and names, has the plural forms of its language, holds no English
  *   left behind, and is written with the language's own signs (`text.ts` and `conventions.ts` there).
  * - The English pages have an id written behind every heading, or a link to it would lead nowhere in a translation.
+ * - A translation whose English has changed since it was last written is named. That is a notice and no fault.
  *
  * A language that is not complete is reported and stops nothing. `TRANSLATING.md` is the guide for whoever writes one.
  */
@@ -19,10 +20,12 @@ import { fileURLToPath } from 'node:url';
 
 import { COMPLETE, languageOf, LANGUAGES, SOURCE, type LanguageCode } from '../lib/languages.ts';
 import { MORE_NAMES, NAMES } from '../lib/translation/conventions.ts';
-import { englishTexts, isThere, jsonFilesOf, layOut, ownTexts, pagesOf, SAME_LIST, sameList, textOf, type Page, type Texts } from '../lib/translation/files.ts';
+import { englishTexts, isThere, jsonFilesOf, layOut, ownTexts, pagesOf, SAME_LIST, sameList, textOf, wordNames, type Page, type Texts } from '../lib/translation/files.ts';
 import { pageReader, type ParsedPage } from '../lib/translation/markdown.ts';
+import { englishFilesOf, olderThanEnglish, type Older } from '../lib/translation/older.ts';
 import { pageFaults } from '../lib/translation/page.ts';
 import { messageFaults, namesPattern, plain, proseOf, stillEnglish, type Judge } from '../lib/translation/text.ts';
+import { wordsPath } from '../lib/words.ts';
 
 type Translation = Exclude<LanguageCode, typeof SOURCE>;
 type Reader = Awaited<ReturnType<typeof pageReader>>;
@@ -34,6 +37,8 @@ interface Report {
   readonly pagesToWrite: readonly string[];
   /** Files with the texts that are missing in them or still say what the English says. */
   readonly textsToWrite: ReadonlyMap<string, readonly string[]>;
+  /** Files whose English has changed since: they may be right as they are, so nothing stops for them. */
+  readonly older: readonly Older[];
   readonly pages: number;
   readonly texts: number;
 }
@@ -152,7 +157,9 @@ async function reportOn(code: Translation, texts: ReadonlyMap<string, Texts>, re
   faults.push(...[...strangers, ...unknown].filter(isMeant).map((file) => `${file}: there is no English file for it`));
   const pagesToWrite = meant.filter(({ own }) => !isThere(own)).map(({ own }) => own);
   if (part === '' && pagesToWrite.length + textsToWrite.size === 0) faults.push(...list.unused());
-  return { code, faults: [...new Set(faults)], pagesToWrite, textsToWrite, pages: meant.length, texts: files.reduce((sum, { english }) => sum + english.size, 0) };
+  const pairs = [...pages.map(({ own, english }) => ({ own, english: [english] })), ...wordNames().map((name) => ({ own: wordsPath(name, code), english: englishFilesOf(name) }))];
+  const older = olderThanEnglish(code, pairs.filter(({ own }) => isMeant(own)));
+  return { code, faults: [...new Set(faults)], pagesToWrite, textsToWrite, older, pages: meant.length, texts: files.reduce((sum, { english }) => sum + english.size, 0) };
 }
 
 /** What is still to write, in full, or in short: how many pages in each folder, and a file's first texts. */
@@ -168,6 +175,15 @@ function toWriteLines({ code, pagesToWrite, textsToWrite }: Report, inFull: bool
   return [...pages, ...[...textsToWrite].flatMap(([file, ids]) => (inFull || ids.length <= 3
     ? ids.map((id) => `${file}: ${id}: to write`)
     : [`${file}: ${ids.length} texts to write: ${ids.slice(0, 3).join(', ')} …`]))];
+}
+
+/** The notice about files whose English has changed since, each with the command that shows what has. */
+function olderLines({ code, older }: Report, inFull: boolean): string[] {
+  if (older.length === 0) return [];
+  const named = inFull || older.length <= 3
+    ? older.map(({ own, english, commit, day }) => `  ${own}, written ${day}: git diff ${commit.slice(0, 9)} -- ${english.join(' ')}`)
+    : [`  ${older.length} files: yarn lang:check ${code} names them`];
+  return [`${code}: the English has changed since these were written (a notice, nothing stops for it):`, ...named];
 }
 
 function summaryOf(report: Report, isPart: boolean): string {
@@ -205,6 +221,7 @@ async function run(args: readonly string[]): Promise<boolean> {
     const open = [...report.faults, ...toWriteLines(report, isOnline || part !== '')];
     if (isOnline || code !== undefined) open.forEach(say);
     if (code !== undefined && open.some((line) => /still in English|to write/.test(line))) say(`A word that is the same in this language and in English goes into i18n/${language}/${SAME_LIST}.`);
+    olderLines(report, code !== undefined).forEach(say);
     say(summaryOf(report, part !== ''));
     isWrong ||= isOnline && open.length > 0;
   }

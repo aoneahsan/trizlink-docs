@@ -12,12 +12,16 @@ import { OTHER_PLATFORMS, platformHref } from './src/data/platforms.ts';
 import type site from './src/data/words/site.json';
 import type platformFile from './src/data/words/platforms.json';
 import type { AnalyticsIds } from './src/lib/analytics-ids.ts';
+import { directionsInMarkdown, directionsOnTop } from './src/lib/direction.ts';
 import { NOT_PAGES } from './src/lib/doc-pages.ts';
 import { LANGUAGES, ONLINE, prefixOf, SOURCE } from './src/lib/languages.ts';
 import { linkWhileWriting } from './src/lib/translation/half-written.ts';
 import { buildLanguage, wordsIn } from './src/lib/words.ts';
+import languageSwitcher from './src/plugins/language-switcher.ts';
 import noGlobalHighlighter from './src/plugins/no-global-highlighter.ts';
 import reactApart from './src/plugins/react-apart.ts';
+import { createSitemapItems } from './src/plugins/sitemap.ts';
+import typesetting from './src/plugins/typesetting.ts';
 import words from './src/plugins/words.ts';
 import {lightCode} from './src/plugins/light-code.ts';
 
@@ -71,22 +75,13 @@ const SITE = wordsIn<typeof site>('site', LANGUAGE.code);
 const PLATFORM_NAMES = wordsIn<typeof platformFile>('platforms', SOURCE).platforms;
 /** The language's own home: `https://docs.trizlink.com`, and `/es` behind it for Spanish. */
 const HOME_URL = `${SITE_URL}${prefixOf(LANGUAGE.code)}`;
+/** What only the pages of Arabic and Urdu go through. */
+const IS_FROM_THE_RIGHT = LANGUAGE.dir === 'rtl';
+const DIRECTIONS = IS_FROM_THE_RIGHT ? { beforeDefaultRemarkPlugins: [directionsInMarkdown] } : {};
 /* Products speak as a team (owner-approved 2026-10-22): the site-wide JSON-LD names the
    Organization "The Trizlink team" as publisher and author; the owner stays its `founder`. */
 const ORG_ID = `${SITE_URL}/#organization`;
 const ORG_REF = { '@type': 'Organization', '@id': ORG_ID, name: SITE.team, url: APP_URL };
-
-/* Five pages made of code, and the day their words last changed. Their text moved on 1 January 2027 to where every
-   language can have its own, so git names that day for a page on which a reader finds nothing new. From the next change
-   on, git's day counts again. */
-const WORDS_MOVED = '2027-01-01';
-const WORDS_DAY: Readonly<Record<string, string>> = {
-  '/about-developer/': '2026-12-31',
-  '/apps/': '2026-12-31',
-  '/ecosystem/': '2026-12-31',
-  '/feed/': '2026-12-22',
-  '/sitemap/': '2026-12-22',
-};
 
 const config: Config = {
   title: SITE.title,
@@ -232,6 +227,7 @@ const config: Config = {
   markdown: {
     mermaid: true,
     hooks: { onBrokenMarkdownLinks: ONLINE.includes(LANGUAGE) ? 'throw' : linkWhileWriting },
+    ...(IS_FROM_THE_RIGHT ? { parseFrontMatter: directionsOnTop } : {}),
   },
   themes: ['@docusaurus/theme-mermaid'],
 
@@ -248,6 +244,7 @@ const config: Config = {
           editLocalizedFiles: true,
           showLastUpdateTime: true,
           breadcrumbs: true,
+          ...DIRECTIONS,
         },
         blog: HAS_POSTS && {
           path: 'blog',
@@ -265,6 +262,7 @@ const config: Config = {
           onInlineAuthors: 'throw',
           onInlineTags: 'throw',
           onUntruncatedBlogPosts: 'throw',
+          ...DIRECTIONS,
           feedOptions: {
             type: ['rss', 'atom'],
             xslt: true,
@@ -284,27 +282,8 @@ const config: Config = {
           // The blog's tag, author, archive and later list pages only repeat its posts; each post is listed once.
           // Slashed forms too: under `trailingSlash: true` routes end in `/`.
           ignorePatterns: ['/blog/tags/**', '/blog/authors/**', '/blog/archive', '/blog/archive/', '/blog/page/**'],
-          // The blog's own page has no git date: it takes the newest date among the posts it lists.
-          createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) => {
-            const items = await defaultCreateSitemapItems(params);
-            const blogUrl = `${SITE_URL}${BLOG_PATH}`;
-            const newest = items
-              .filter((item) => item.url.startsWith(`${blogUrl}/`) && item.lastmod)
-              .map((item) => item.lastmod as string)
-              .sort()
-              .at(-1);
-            /* A generated index has no date in git: it changes when a page it lists does. */
-            for (const index of [`${SITE_URL}/features/`, `${SITE_URL}/account/`]) {
-              const page = items.find((item) => item.url === index);
-              if (page) page.lastmod = items.filter((item) => item.url.startsWith(index) && item.lastmod).map((item) => item.lastmod as string).sort().at(-1);
-            }
-            const isBlogIndex = (url: string): boolean => url === blogUrl || url === `${blogUrl}/`;
-            return items.map((item) => {
-              if (isBlogIndex(item.url) && !item.lastmod && newest) return { ...item, lastmod: newest };
-              const day = item.lastmod === WORDS_MOVED ? WORDS_DAY[item.url.slice(SITE_URL.length)] : undefined;
-              return day === undefined ? item : { ...item, lastmod: day };
-            });
-          },
+          // One file at the root for every language, and each page's day in each of them.
+          createSitemapItems,
         },
       } satisfies Preset.Options,
     ],
@@ -319,6 +298,8 @@ const config: Config = {
     faqSchema,
     // /ecosystem/<product>/: one page per product from Zaions, from src/data/ecosystem-pages (2026-12-22).
     ecosystemPages,
+    ...(ONLINE.length > 1 ? [languageSwitcher] : []),
+    ...(LANGUAGE.code === SOURCE ? [] : [typesetting]),
   ],
 
   themeConfig: {

@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { NOT_PAGES } from '../doc-pages.ts';
 import { SOURCE } from '../languages.ts';
 import { englishProduct, englishWords, ownWords, WORD_FILES, wordsPath, type Words } from '../words.ts';
+import { PLACES } from './places.ts';
 
 /**
  * The files a language has under `i18n/<code>/`, and the English ones each of them is written from. Docusaurus names its
@@ -29,8 +30,8 @@ export interface Page {
 }
 
 const PAGE_FOLDERS = [
-  { english: 'docs', own: 'docusaurus-plugin-content-docs/current', leave: NOT_PAGES },
-  { english: 'blog', own: 'docusaurus-plugin-content-blog', leave: ['**/_*.{md,mdx}', '**/_*/**'] },
+  { english: 'docs', leave: NOT_PAGES },
+  { english: 'blog', leave: ['**/_*.{md,mdx}', '**/_*/**'] },
 ] as const;
 
 /** A text file of the repository, from the site's root. */
@@ -50,8 +51,8 @@ async function markdownIn(folder: string, leave: readonly string[]): Promise<str
  * @returns every English page with the file this language has or should have for it, and the files it has for no page
  */
 export async function pagesOf(code: string): Promise<{ pages: Page[]; strangers: string[] }> {
-  const found = await Promise.all(PAGE_FOLDERS.map(async ({ english, own, leave }) => {
-    const folder = `i18n/${code}/${own}`;
+  const found = await Promise.all(PAGE_FOLDERS.map(async ({ english, leave }) => {
+    const folder = `i18n/${code}/${PLACES[english]}`;
     const [source, mine] = await Promise.all([markdownIn(english, leave), markdownIn(folder, [])]);
     return {
       pages: source.map((name) => ({ name, english: `${english}/${name}`, own: `${folder}/${name}` })),
@@ -95,7 +96,7 @@ function textsIn(words: Words | undefined, place = ''): [string, string][] {
 }
 
 /** The names of our own files of words: three, and one for each product's page. */
-const wordNames = (): string[] =>
+export const wordNames = (): string[] =>
   [...WORD_FILES, ...readdirSync(join(SITE_DIR, 'src/data/ecosystem-pages/en')).sort().map((file) => `ecosystem/${file.replace(/\.json$/, '')}`)];
 const englishOf = (name: string): Words =>
   (name.startsWith('ecosystem/') ? englishProduct(name.slice('ecosystem/'.length)) : englishWords(name as (typeof WORD_FILES)[number])) as Words;

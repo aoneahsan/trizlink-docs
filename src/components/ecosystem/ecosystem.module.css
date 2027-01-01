@@ -35,6 +35,8 @@
   font-size: 1rem; cursor: pointer;
 }
 .control:hover { border-color: var(--band-accent); }
+/* Back and on point the other way where the row runs from the right. This line is in the stylesheets of Arabic and Urdu only. */
+/*rtl:raw: .control:not(:nth-of-type(2)) > span { transform: scaleX(-1); } */
 .control:focus-visible, .row:focus-visible, .visit:focus-visible, .details:focus-visible, .allButton:focus-visible {
   outline: 2px solid var(--band-accent); outline-offset: 2px;
 }

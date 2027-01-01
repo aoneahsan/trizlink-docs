@@ -3,7 +3,8 @@ import { join } from 'node:path';
 
 import type { LoadContext, Plugin } from '@docusaurus/types';
 
-import { SOURCE } from '../lib/languages.ts';
+import { withDirections } from '../lib/direction.ts';
+import { languageOf, SOURCE } from '../lib/languages.ts';
 import { WORD_FILES, wordsIn } from '../lib/words.ts';
 
 /**
@@ -15,6 +16,10 @@ import { WORD_FILES, wordsIn } from '../lib/words.ts';
  */
 export default function words(context: LoadContext): Plugin {
   const code = context.i18n.currentLocale;
+  /* The texts of `code.json` Docusaurus reads itself. It shows them to the plugins before it writes them out for the pages. */
+  if (languageOf(code).dir === 'rtl') {
+    for (const [id, text] of Object.entries(context.codeTranslations)) context.codeTranslations[id] = withDirections(text);
+  }
   return {
     name: 'words',
     getPathsToWatch() {

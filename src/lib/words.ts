@@ -2,6 +2,8 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { withDirections } from './direction.ts';
+import { newest } from './history.ts';
 import { languageOf, SOURCE, type Language } from './languages.ts';
 
 /**
@@ -31,7 +33,8 @@ export type ProductWords = {
   readonly facts: Readonly<Record<string, string>>;
 };
 
-const json = <T>(file: string): T => JSON.parse(readFileSync(file, 'utf8')) as T;
+const textOf = (file: string): string => readFileSync(join(SITE_DIR, file), 'utf8');
+const json = <T>(file: string): T => JSON.parse(textOf(file)) as T;
 
 /** Where a language keeps one file of words, from the site's root. */
 export const wordsPath = (name: string, code: string): string => `i18n/${code}/words/${name}.json`;
@@ -42,30 +45,51 @@ export const buildLanguage = (): Language => languageOf(process.env.DOCUSAURUS_C
 /** A roster fact as a page prints it: closed with a full stop when it has no end of its own. */
 const sentence = (text: string): string => (/[.!?]$/.test(text) ? text : `${text}.`);
 
-/** A product page's English words, from the page as these docs wrote it and the roster's facts it shows. */
-export function englishProduct(id: string): ProductWords {
-  const page = json<Omit<ProductWords, 'facts'> & { facts: string[] }>(join(SITE_DIR, 'src/data/ecosystem-pages/en', `${id}.json`));
-  const { facts } = json<{ facts: { id: string; text: string }[] }>(join(SITE_DIR, 'src/data/ecosystem-facts', `${id}.json`));
-  const shown = page.facts.map((factId) => [factId, sentence(facts.find((fact) => fact.id === factId)?.text ?? '')] as const);
-  return { line: page.line, title: page.title, description: page.description, intro: page.intro, sections: page.sections, facts: Object.fromEntries(shown) };
+/** The two files a product's English page is made of: its words as these docs wrote them, and the roster's facts. */
+export const productFiles = (id: string): readonly string[] => [`src/data/ecosystem-pages/en/${id}.json`, `src/data/ecosystem-facts/${id}.json`];
+
+/** The facts a product's page shows, in its order. */
+function shownFacts([page = '', roster = '']: readonly string[]): { readonly id: string; readonly text: string; readonly checked: string }[] {
+  const { facts: ids } = JSON.parse(page) as { facts: string[] };
+  const { facts } = JSON.parse(roster) as { facts: ReturnType<typeof shownFacts> };
+  return ids.flatMap((id) => facts.find((fact) => fact.id === id) ?? []);
 }
 
+/**
+ * A product page's English words.
+ *
+ * @param texts - what stands in its two files
+ */
+export function productWords(texts: readonly string[]): ProductWords {
+  const { line, title, description, intro, sections } = JSON.parse(texts[0] ?? '') as ProductWords;
+  return { line, title, description, intro, sections, facts: Object.fromEntries(shownFacts(texts).map((fact) => [fact.id, sentence(fact.text)])) };
+}
+
+/** A product page's English words as they are now. */
+export const englishProduct = (id: string): ProductWords => productWords(productFiles(id).map(textOf));
+
+/** The newest day on which one of the facts on a product's page was checked: the day that page states, in every language. */
+export const factsChecked = (id: string): string => newest(shownFacts(productFiles(id).map(textOf)).map(({ checked }) => checked)) ?? '';
+
 /** English words with a language's own laid over them. Whatever that language has no text for yet stays English. */
-function over(english: Words, own: Words | undefined): Words {
-  if (typeof english === 'string') return typeof own === 'string' && own.trim() !== '' ? own : english;
-  if (Array.isArray(english)) return english.map((item: Words, i) => over(item, Array.isArray(own) ? (own[i] as Words | undefined) : undefined));
+function over(english: Words, own: Words | undefined, code: string): Words {
+  if (typeof english === 'string') {
+    if (typeof own !== 'string' || own.trim() === '') return english;
+    return languageOf(code).dir === 'rtl' ? withDirections(own) : own;
+  }
+  if (Array.isArray(english)) return english.map((item: Words, i) => over(item, Array.isArray(own) ? (own[i] as Words | undefined) : undefined, code));
   const named = typeof own === 'object' && !Array.isArray(own) ? (own as Record<string, Words>) : {};
-  return Object.fromEntries(Object.entries(english).map(([name, item]) => [name, over(item, named[name])]));
+  return Object.fromEntries(Object.entries(english).map(([name, item]) => [name, over(item, named[name], code)]));
 }
 
 /** What a language has written under a name, or nothing when it has no such file yet. */
 export function ownWords(name: string, code: string): Words | undefined {
-  const file = join(SITE_DIR, wordsPath(name, code));
-  return existsSync(file) ? json<Words>(file) : undefined;
+  const file = wordsPath(name, code);
+  return existsSync(join(SITE_DIR, file)) ? json<Words>(file) : undefined;
 }
 
 /** The English words under a name. */
-export const englishWords = (name: WordFile): Words => json<Words>(join(SITE_DIR, 'src/data/words', `${name}.json`));
+export const englishWords = (name: WordFile): Words => json<Words>(`src/data/words/${name}.json`);
 
 /**
  * One file of words in one language.
@@ -76,11 +100,11 @@ export const englishWords = (name: WordFile): Words => json<Words>(join(SITE_DIR
  */
 export function wordsIn<T>(name: WordFile, code: string): T {
   const english = englishWords(name);
-  return (code === SOURCE ? english : over(english, ownWords(name, code))) as T;
+  return (code === SOURCE ? english : over(english, ownWords(name, code), code)) as T;
 }
 
 /** A product page's words in one language, with English where that language has none yet. */
 export function productIn(id: string, code: string): ProductWords {
   const english = englishProduct(id);
-  return code === SOURCE ? english : (over(english, ownWords(`ecosystem/${id}`, code)) as ProductWords);
+  return code === SOURCE ? english : (over(english, ownWords(`ecosystem/${id}`, code), code) as ProductWords);
 }

@@ -15,7 +15,7 @@ Everything is in `i18n/fr/`.
 | `docusaurus-plugin-content-docs/current/` | The pages, each under the path it has in `docs/` | 90 pages | 62,800 |
 | `docusaurus-plugin-content-docs/current.json` | The groups of the sidebar | 15 | 90 |
 | `docusaurus-theme-classic/navbar.json`, `footer.json` | The header and the footer | 30 | 70 |
-| `code.json` | The pages made of code (home, apps, sitemap and so on) and the small words around every page | 223 | 1,800 |
+| `code.json` | The pages made of code (home, apps, sitemap and so on) and the small words around every page | 225 | 1,800 |
 | `words/home-guide.json` | The home page's account of everything Trizlink does | 179 | 2,570 |
 | `words/site.json`, `words/platforms.json` | What search engines are told about the site, and where Trizlink runs | 43 | 310 |
 | `words/ecosystem/` | The pages about the other products from Zaions, one file each | 366 | 5,920 |
@@ -76,7 +76,7 @@ Most words in bold are buttons and screens of Trizlink. Write them the way trizl
 ## How your language is written here
 
 Everywhere: `Trizlink` with a small l, curly quotation marks or your language's own, the one sign `…` instead of three dots,
-and no invisible signs for direction. The page sets the direction of a code or an address itself.
+and no invisible signs for direction. The build sets the direction of code, addresses and lists of names itself.
 
 | | The reader | Signs and words |
 |---|---|---|
@@ -127,7 +127,10 @@ and a `description` after about 155, in Chinese and Japanese after half of that.
 ## Online
 
 When `yarn lang:check fr` ends with *Ready*, add `'fr'` to `COMPLETE` in `src/lib/languages.ts`. The next build has the docs in
-French under `/fr/`, and from then on `yarn build` stops when a French page or text is missing or broken.
+French under `/fr/`, and from then on `yarn build` stops when a French page or text is missing or broken. Commit the files
+before you publish that build: the day on each page is the day git knows.
 
 An English page then changes together with its translations, in one commit. The check notices a new page, heading, link or
-number, and a new English heading without an id. It does not notice an English sentence that only says something else.
+number, and a new English heading without an id. Where an English sentence only says something else, it names the pages and
+files of words that were committed before that change, as a notice that stops nothing; for `code.json` and the menus it
+can't tell.

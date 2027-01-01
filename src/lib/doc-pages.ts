@@ -21,3 +21,6 @@ export const NOT_PAGES: string[] = [
   // The record of search-console work, at the same path in every docs repository.
   'search-consoles/**',
 ];
+
+/** What is written for a reader between the two `---` lines at the top of a page. The rest there are addresses and settings. */
+export const WORDS_ON_TOP: readonly string[] = ['title', 'title_meta', 'description', 'sidebar_label'];

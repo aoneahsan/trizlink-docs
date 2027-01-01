@@ -1,3 +1,4 @@
+import { WORDS_ON_TOP } from '../doc-pages.ts';
 import { MARK } from './conventions.ts';
 import type { ParsedPage, Piece } from './markdown.ts';
 import { labelFaults, lacking, messageFaults, namesPattern, plain, proseFaults, proseOf, questionFaults, short, stillEnglish, type Judge } from './text.ts';
@@ -219,7 +220,6 @@ function pairSections(english: readonly Section[], own: readonly Section[]): { p
   return { pairs, faults: [...faults, ...strangers.map((section) => ({ line: section.line, says: `the heading ${titleOf(section)} is not in the English page` }))] };
 }
 
-const TRANSLATED = new Set(['title', 'description', 'sidebar_label', 'title_meta']);
 const words = (value: unknown): string => (typeof value === 'string' ? value : JSON.stringify(value));
 
 /** What stands between the two `---` lines. */
@@ -229,7 +229,7 @@ function frontFaults(judge: Judge, english: ParsedPage['front'], own: ParsedPage
   const extra = Object.keys(own).filter((key) => english[key] === undefined || key === 'last_update')
     .map((key) => ({ line: lineAt(key), says: key === 'last_update' ? 'last_update: stays out, the day comes from the file’s history' : `${key}: is not in the English page` }));
   const wrong = keys.filter((key) => own[key] !== undefined).flatMap((key): string[] => {
-    if (TRANSLATED.has(key)) return messageFaults(judge, key, words(english[key]), words(own[key])).map((says) => `${key}: ${says}`);
+    if (WORDS_ON_TOP.includes(key)) return messageFaults(judge, key, words(english[key]), words(own[key])).map((says) => `${key}: ${says}`);
     if (key !== 'keywords') return words(english[key]) === words(own[key]) ? [] : [`${key}: is ${words(own[key])}, in English ${words(english[key])}`];
     return keywordFaults(judge, english[key], own[key]);
   });

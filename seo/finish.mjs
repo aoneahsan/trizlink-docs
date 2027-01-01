@@ -6,7 +6,7 @@
  *
  * It only adds. A tag, JSON-LD type or file the build already makes is left as it is, except that the app node
  * takes its description and missing fields from the facts file. Visible words are never added here: they belong
- * in the product's own pages. The same file in every Zaions site, version 1.1.5.
+ * in the product's own pages. The same file in every Zaions site, version 1.1.6.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -50,6 +50,14 @@ function firstDates() {
   return out;
 }
 
+/* A site with more than one language has each but the first under its name, `/ar/…`: the page's own `lang` says so, or the facts' list (1.1.6). */
+const named = new Set((site.locales ?? facts.locales ?? []).slice(1).map((l) => l.toLowerCase()));
+const languageOf = (html) => (html.match(/<html\b[^>]*\blang=["']?([\w-]+)/i) ?? [])[1] ?? 'en';
+function prefixOf(path, html) {
+  const first = path.split('/')[1]?.toLowerCase();
+  return first && (first === languageOf(html).toLowerCase() || named.has(first)) ? path.slice(0, first.length + 1) : '';
+}
+
 const sitemap = existsSync(join(folder, 'sitemap.xml')) ? readFileSync(join(folder, 'sitemap.xml'), 'utf8') : '';
 const changed = new Map([...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>([\s\S]*?)<\/url>/g)].map((m) => [m[1].trim(), (m[2].match(/<lastmod>([^<]+)/) ?? [])[1]?.slice(0, 10)]));
 const born = firstDates();
@@ -59,8 +67,10 @@ for (const name of readdirSync(folder, { recursive: true }).filter((f) => f.ends
   const canonical = (html.match(/<link\b[^>]*rel=["']?canonical["']?[^>]*>/i)?.[0].match(/href=["']?([^"'\s>]+)/i) ?? [])[1];
   if (!canonical?.startsWith(origin) || /http-equiv=["']?refresh/i.test(html) || /<meta[^>]+name=["']?robots["']?[^>]+noindex/i.test(html) || /(^|\/)404\.html$/.test(name)) continue;
   const path = new URL(canonical).pathname.replace(/\/$/, '') || '/';
-  pages.push({ name, html, canonical, path, heading: words((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) ?? ['', ''])[1]) });
+  const prefix = prefixOf(path, html);
+  pages.push({ name, html, canonical, path, prefix, route: path.slice(prefix.length) || '/', heading: words((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) ?? ['', ''])[1]) });
 }
+pages.sort((a, b) => Number(a.prefix !== '') - Number(b.prefix !== '')); // the first language first: the others take its heading ids
 const byPath = new Map(pages.map((p) => [p.path, p]));
 /** The public home: `/`, or the page the facts name (`pages.home`, e.g. AchatAI's `/about`). 1.1.2 */
 const homePath = kind === 'product' ? (facts.pages?.home ?? '/').replace(/\/$/, '') || '/' : '/';
@@ -92,20 +102,22 @@ function complete(node, page) {
 }
 
 function trail(page) {
-  const steps = page.path.split('/').filter(Boolean);
-  const items = [{ name: facts.name, item: `${origin}/` }];
-  steps.forEach((_, i) => { const p = byPath.get(`/${steps.slice(0, i + 1).join('/')}`); if (p?.heading) items.push({ name: p.heading, item: p.canonical }); });
+  const steps = page.route.split('/').filter(Boolean);
+  const items = [{ name: facts.name, item: byPath.get(page.prefix)?.canonical ?? `${origin}/` }];
+  steps.forEach((_, i) => { const p = byPath.get(`${page.prefix}/${steps.slice(0, i + 1).join('/')}`); if (p?.heading) items.push({ name: p.heading, item: p.canonical }); });
   return items.length > 1 ? { '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, ...it })) } : null;
 }
 
 const FAQ_HEADING = /^(faq|frequently asked questions|questions)\b|questions people ask|common questions/i;
+/* In another language the heading's id is read, which is the same in every language (1.1.6). */
+const opensQuestions = (page, attributes, heading) => FAQ_HEADING.test(page.prefix === '' ? words(heading) : ((attributes.match(/\bid=["']?([^"'\s>]+)/i) ?? [])[1] ?? '').replace(/-/g, ' '));
 
 /** Questions and answers a visible questions section already shows, word for word; null when there are none. */
-function questions(html) {
+function questions(page, html) {
   const flat = html.replace(/<a\b[^>]*hash-link[^>]*>[\s\S]*?<\/a>/gi, '').replace(/<(script|style|svg|nav|footer)\b[\s\S]*?<\/\1>/gi, '');
   /* Every heading that reads like a questions section is tried in order; the first that holds questions wins. A page can
      open a section called "Questions worth asking back." that holds none before its real "Questions." (1.1.1). */
-  for (const open of [...flat.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].filter((m) => FAQ_HEADING.test(words(m[2])))) {
+  for (const open of [...flat.matchAll(/<h([1-4])\b([^>]*)>([\s\S]*?)<\/h\1>/gi)].filter((m) => opensQuestions(page, m[2], m[3]))) {
     const found = sectionQuestions(flat, open);
     if (found.length) return { '@type': 'FAQPage', mainEntity: found.map((q) => ({ '@type': 'Question', name: q.name, acceptedAnswer: { '@type': 'Answer', text: q.text } })) };
   }
@@ -121,8 +133,8 @@ function sectionQuestions(flat, open) {
   const found = [
     ...section.matchAll(/<summary\b[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/gi),
     ...section.matchAll(/<h[2-5]\b[^>]*>([\s\S]*?)<\/h[2-5]>([\s\S]*?)(?=<h[1-5]\b|$)/gi),
-    ...section.matchAll(/<(?:p|dt)\b[^>]*>\s*(?:<strong>)?([^<]*\?)(?:<\/strong>)?\s*(?:<\/p>|<\/dt>|<br\s*\/?>)([\s\S]*?)(?=<(?:p|dt)\b[^>]*>\s*(?:<strong>)?[^<]*\?|$)/gi),
-  ].map((m) => ({ name: words(m[1]), text: words(m[2]).replace(/[ \t\r\n]+([,.?!;:)])/g, '$1') })).filter((q) => q.name.endsWith('?') && q.text);
+    ...section.matchAll(/<(?:p|dt)\b[^>]*>\s*(?:<strong>)?([^<]*[?？؟])(?:<\/strong>)?\s*(?:<\/p>|<\/dt>|<br\s*\/?>)([\s\S]*?)(?=<(?:p|dt)\b[^>]*>\s*(?:<strong>)?[^<]*[?？؟]|$)/gi),
+  ].map((m) => ({ name: words(m[1]), text: words(m[2]).replace(/[ \t\r\n]+([,.?!;:)])/g, '$1') })).filter((q) => /[?？؟]$/.test(q.name) && q.text);
   return found.filter((q, i) => found.findIndex((o) => o.name === q.name) === i);
 }
 
@@ -134,6 +146,8 @@ if (existsSync(lost)) {
   const robots = html.match(/<meta\b[^>]*name=["']?robots["'\s][^>]*>/gi) ?? [];
   if (robots.length !== 1 || !/noindex/i.test(robots[0])) writeFileSync(lost, bare);
 }
+/** The ids given to a route's headings on its first page, in order: the same headings of other languages get the same ones (1.1.6). */
+const headingIds = new Map();
 for (const page of pages) {
   let { html } = page;
   html = html.replace(/(<script\b[^>]*ld\+json[^>]*>)([\s\S]*?)(<\/script>)/gi, (all, open, body, close) => {
@@ -152,11 +166,11 @@ for (const page of pages) {
   if (lacks(/rel=["']?apple-touch-icon/i) && file(site.touchIcon)) add.push(`<link rel="apple-touch-icon" href="${site.touchIcon}">`);
   if (lacks(/rel=["']?manifest/i) && file(site.touchIcon)) add.push('<link rel="manifest" href="/site.webmanifest">');
   if (lacks(/href=["']?\/llms\.txt/i)) add.push('<link rel="alternate" type="text/plain" title="Summary for AI assistants" href="/llms.txt">');
-  if (page.path !== '/' && !has('BreadcrumbList')) { const t = trail(page); if (t) add.push(script(t)); }
-  if (!has('FAQPage')) { const asked = questions(html); if (asked) add.push(script(asked)); }
+  if (page.route !== '/' && !has('BreadcrumbList')) { const t = trail(page); if (t) add.push(script(t)); }
+  if (!has('FAQPage')) { const asked = questions(page, html); if (asked) add.push(script(asked)); }
   if (kind === 'docs' && html.includes('theme-doc-markdown') && !/"@type":\s*"(Tech|News)?Article"|"BlogPosting"|"HowTo"/.test(html)) {
     const modified = changed.get(page.canonical) ?? facts.lastReviewed;
-    add.push(script({ '@type': 'TechArticle', headline: page.heading, url: page.canonical, inLanguage: (html.match(/<html[^>]*\blang=["']?([\w-]+)/i) ?? [])[1] ?? 'en', image, datePublished: born.get(page.path) ?? site.publishedOn ?? modified, dateModified: modified, author, publisher }));
+    add.push(script({ '@type': 'TechArticle', headline: page.heading, url: page.canonical, inLanguage: languageOf(html), image, datePublished: born.get(page.path) ?? site.publishedOn ?? modified, dateModified: modified, author, publisher }));
   }
   /* Tags go in the head; JSON-LD goes before </body>, so a large FAQ never pushes the <h1> past 50 KB. A replacer
      function keeps "$'" or "$&" in an answer as text (1.1.5). */
@@ -166,14 +180,20 @@ for (const page of pages) {
   if (data) html = /<\/body>/i.test(html) ? html.replace(/<\/body>(?![\s\S]*<\/body>)/i, () => `${data}</body>`) : html.replace(/<\/head>/i, () => `${data}</head>`);
   {
     const taken = new Set([...html.matchAll(/\bid=["']?([^"'\s>]+)/g)].map((m) => m[1]));
-    html = html.replace(/<h([23])\b(?![^>]*\sid=)([^>]*)>([\s\S]*?)<\/h\1>/gi, (all, level, rest, inner) => {
-      const base = words(inner).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '').slice(0, 60);
-      if (!base) return all;
+    const NO_ID = /<h([23])\b(?![^>]*\sid=)([^>]*)>([\s\S]*?)<\/h\1>/gi;
+    const first = headingIds.get(page.route) ?? [];
+    const known = first.length === [...html.matchAll(NO_ID)].length ? first : [];
+    const ids = [];
+    html = html.replace(NO_ID, (all, level, rest, inner) => {
+      const base = known[ids.length] ?? words(inner).toLowerCase().replace(/(?:[^\p{L}\p{M}\p{N}]|\p{VS})+/gu, '-').replace(/^-|-$/g, '').slice(0, 60);
       let id = base;
-      for (let n = 2; taken.has(id); n += 1) id = `${base}-${n}`;
+      for (let n = 2; base && taken.has(id); n += 1) id = `${base}-${n}`;
+      ids.push(id);
+      if (!base) return all;
       taken.add(id);
       return `<h${level} id="${id}"${rest}>${inner}</h${level}>`;
     });
+    if (!headingIds.has(page.route)) headingIds.set(page.route, ids);
   }
   if (html !== page.html) { writeFileSync(join(folder, page.name), html); count.pages += 1; }
 }
@@ -200,8 +220,7 @@ function markdown(page) {
     .replace(/<li\b[^>]*>/gi, '\n- ').replace(/<\/t[dh]>/gi, ' | ').replace(/<\/(p|div|tr|ul|ol|table|section|dt|dd|summary|details)>|<br\s*\/?>/gi, '\n');
   return unescape(text.replace(/<(?!!)[^>]+>/g, ' ')).replace(/[ \t\u200b]+/g, ' ').replace(/ ?\n ?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
 }
-const prefix = new Set((site.locales ?? facts.locales ?? ['en']).slice(1).map((l) => l.toLowerCase()));
-const own = pages.filter((p) => !prefix.has(p.path.split('/')[1]?.toLowerCase())).sort((a, b) => Number(b.path === homePath) - Number(a.path === homePath) || a.path.localeCompare(b.path));
+const own = pages.filter((p) => p.prefix === '').sort((a, b) => Number(b.path === homePath) - Number(a.path === homePath) || a.path.localeCompare(b.path));
 const pagesText = (list) => list.map((p) => `# ${p.heading}\n\nSource: ${p.canonical}\n\n${markdown(p)}`).join('\n\n---\n\n').slice(0, 900000);
 const readable = own.filter((p) => !/^\/(tags|search|sitemap|feed)/.test(p.path));
 const full = join(folder, 'llms-full.txt');
