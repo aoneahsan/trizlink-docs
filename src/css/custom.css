@@ -114,6 +114,10 @@ main p > a:not([class*='button'], [class*='card']) {
   text-underline-offset: 0.2em;
 }
 
+/* A button is as wide as its words, and with large text on a phone that is wider than the page: there its words take a second
+   line (ISSUE-068). Infima keeps every button on one. */
+main .button { max-width: 100%; white-space: normal; }
+
 /* The small second button: Infima's near-black on this indigo is 3.7:1. White on the deeper indigo is 6.3:1. */
 .button--secondary:not(.button--lg) {
   --ifm-button-color: #ffffff;

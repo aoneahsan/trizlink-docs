@@ -5,6 +5,7 @@ description: "Every notable change to Trizlink and to these docs, newest first. 
 sidebar_position: 2
 keywords:
   - trizlink changelog
+  - trizlink 2.21.3
   - trizlink 2.21.2
   - trizlink 2.21.1
   - trizlink 2.21.0
@@ -19,6 +20,7 @@ Changes to this site are [at the end](#docs-2026-12).
 
 ## On this page
 
+- [2.21.3, 2 January 2027](#v2-21-3)
 - [2.21.2, 2 January 2027](#v2-21-2)
 - [2.21.1, 2 January 2027](#v2-21-1)
 - [2.21.0, 1 January 2027](#v2-21-0)
@@ -31,6 +33,14 @@ Changes to this site are [at the end](#docs-2026-12).
 - [2.14.0, 5 October 2026](#v2-14-0)
 - [2.13.0, the rebuild](#v2-13-0)
 - [These docs](#docs-2026-12)
+
+## 2.21.3, 2 January 2027 {#v2-21-3}
+
+- **[Two-step sign-in](../developers/two-step-sign-in.md) switched off on one device** lets you in on the others at once.
+  Until now every page there led back to the code page, for up to an hour.
+- **The offline screen stays as long as the connection is gone.** It could go too early when the line dropped twice in a row.
+- **Some sentences say one thing now:** who may delete a message a bio page took in, and that the six months of updates of a
+  licence or a buyout count from the day you buy it.
 
 ## 2.21.2, 2 January 2027 {#v2-21-2}
 
