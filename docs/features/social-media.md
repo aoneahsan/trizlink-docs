@@ -43,6 +43,9 @@ Choose **Social → Composer** in the sidebar.
 - **Add pictures**: PNG, JPEG, WebP or GIF, up to 10 MB each.
 - **Put one of your short links in it.** Pick it under **Short link in this post**, and its address goes to the end of
   the text. Once a post has gone out, [Analytics](./analytics.md) counts that link’s clicks for it.
+- **Keep the hashtags you type again and again.** Under **Hashtag groups**, give a set a name, such as *Product launch*, and
+  add it to a post with one press. Tags the post has already are not added twice. Everybody in the workspace has the same
+  groups: up to forty, with thirty hashtags in each.
 - **Let AI write a first version.** Say in a sentence what the post is about, and pick *Announce something*, *Turn it
   into a thread* or *Make it fit X*. It costs one of your [AI requests](./ai-levels-and-voice.md) for the month, and
   one that fails costs nothing.

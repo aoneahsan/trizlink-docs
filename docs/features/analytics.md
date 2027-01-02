@@ -18,6 +18,7 @@ nobody can type in a number, and that includes you.
 - [The four breakdowns](#breakdowns)
 - [Ranges and history](#ranges)
 - [Refused visits are data too](#outcomes)
+- [Bots are counted apart](#bots)
 - [The other analytics pages](#other-surfaces)
 - [What these numbers are not](#limits)
 - [FAQ](#faq)
@@ -59,7 +60,7 @@ One row per visit, carrying:
 | Variant | Which side of an A/B split the visitor was sent to |
 | Visitor hash | A salted hash that answers “same person again?”, never an address |
 | Unique | Whether this visitor was new to this link |
-| Outcome | Redirected, or the reason it was refused |
+| Outcome | Redirected, sent on after the end, a bot, or the reason it was refused |
 | Source | Direct, a QR scan or a widget |
 | Campaign tags | The `utm_*` values on the short address as it was followed |
 | Domain | Which host the visitor arrived on |
@@ -137,18 +138,36 @@ A visit that did not reach the destination is kept as well, with the reason:
 | Outcome | Meaning |
 |---|---|
 | `redirected` | The visitor reached the destination |
+| `sent_on` | The link had ended, and they went on to the [address you chose for that](./short-links.md#expiry) |
 | `password` | They were asked for a password |
 | `expired` | The link’s date had passed |
 | `capped` | The link’s click limit was reached |
 | `inactive` | The link was paused, waited for approval, or had been declined or taken down |
 | `sign_in` | The link required a Trizlink account |
+| `bot` | Whoever came says that it is a program, see [below](#bots) |
 
 Only `redirected` counts as a click. The others tell you how many people came to your password page, or to a link that
 had stopped.
 
 You find them on the link’s own page, under its figures: how many came after the end date, past the click limit or
-while the link was switched off, and how often the password or the sign-in screen came up. The pages for the whole
-workspace leave them out.
+while the link was switched off, how many went on to your other address, and how often the password or the sign-in screen
+came up. The pages for the whole workspace leave them out.
+
+## Bots are counted apart {#bots}
+
+Search engines, uptime monitors and the previews a chat draws of a pasted link all follow short links. Most of them say
+so in the name they give themselves. Trizlink sends them where the link leads, writes the visit down as `bot`, and leaves
+it out of everything that counts people: clicks, unique clicks, charts, the [four breakdowns](#breakdowns), click limits,
+your plan’s clicks for the month and the `link.clicked` webhook. A bio page and a widget don’t count them either.
+
+Their number stands beside the clicks, under the figures of the overview and of each link.
+
+Three things to know:
+
+- **A bot that passes for a person is counted as one.** It gives the name of an ordinary browser, and nothing tells the
+  two apart for certain.
+- **A mail scanner can look like a click.** Some companies open every link in an email before it is delivered.
+- **Clicks from before 2.21.2 stay as they are.** Nothing was noted about them that would show which were bots.
 
 ## The other analytics pages {#other-surfaces}
 
@@ -161,9 +180,9 @@ workspace leave them out.
 
 - **Not live.** Figures are read when you open the page, change the range or reload. Nothing moves while you
   watch.
-- **Not audited.** Click counts are best-effort here and everywhere: a bot adds one, a link preview adds one, a
-  privacy blocker takes away one you really got. They are good enough to choose a morning over an evening, and
-  not to choose 09:00 over 10:00.
+- **Not audited.** Click counts are best-effort here and everywhere: a bot that passes for a person adds one, a mail
+  scanner adds one, a privacy blocker takes away one you really got. They are good enough to choose a morning over an
+  evening, and not to choose 09:00 over 10:00.
 - **Not unlimited.** Tracked clicks per month are **50,000** on Free, **500,000** on Pro and **2,000,000** on
   Team, counted from the first of the month. Past the allowance nothing new is recorded and every link keeps
   working, because a limit on storage must not break somebody’s live links.

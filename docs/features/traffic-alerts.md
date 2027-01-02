@@ -58,7 +58,7 @@ meant.
 | Visits are being turned away | One visit in ten or more met a link that is paused, has ended or has reached its limit, and that is twice the usual share. It takes ten visits |
 | Visits come from other countries | Half of the visits or more are not from where they usually come from. It takes twenty visits, and twenty before |
 | Visits come from other places | The same, for the sites and apps they arrive from |
-| The traffic looks automated | Half of the visits or more are one visitor ten times over, or a browser that does not say which one it is. It takes twenty visits |
+| The traffic looks automated | Half of the visits or more are bots, one visitor ten times over, or a browser that does not say which one it is. It takes twenty visits |
 
 **The usual** is the average of the six stretches straight before this one. A rule over an hour compares the last hour with
 the six hours before it, and a rule over a day compares with the six days before.
@@ -112,8 +112,8 @@ included. Rules belong to the workspace, so the others see yours and can change 
 - **It is not instant.** A rule over a minute is looked at every minute, and the others every five.
 - **Bio page views are counted for the whole workspace,** not for one page.
 - **There is no push message for an alert.**
-- **It counts what analytics counts.** A bot or a link preview is a click here too. See
-  [what these numbers are not](./analytics.md#limits).
+- **It counts what analytics counts,** so bots that say what they are set nothing off. The one rule that looks at them is
+  *The traffic looks automated*. See [Bots are counted apart](./analytics.md#bots).
 - **Nothing is recorded past your plan’s tracked clicks for the month.** A rule that waits for clicks to stop would then
   fire with every link working.
 

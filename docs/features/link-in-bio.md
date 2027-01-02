@@ -76,8 +76,9 @@ Trizlink. Your logo and two colours of your own come from the workspace, under
 
 What the others need from you:
 
-- **Link button:** a text and a destination. A second line, an emoji, round corners, a shadow and a hover effect are
-  extra.
+- **Link button:** a text and a destination, or one of your [short links](./short-links.md) instead. The button then
+  follows the short link: change where that one leads, and every page that has it changes too. A second line, an emoji,
+  round corners, a shadow and a hover effect are extra.
 - **Social row:** an address for each account. One without an address is left out.
 - **Image:** a picture of up to 10 MB (PNG, JPEG, WebP or GIF), and a few words that say what it shows. A screen reader
   reads them out. A photo leaves your phone without the place and the time it was taken, and a large one is made smaller
@@ -99,6 +100,25 @@ page. The exception is a video you let start by itself. That one plays without s
 
 Drag a block by its handle to move it, or use the arrows beside it. The eye hides a block and keeps its settings.
 **Duplicate** and **Delete** are in its menu, and **Delete** has an **Undo** for eight seconds.
+
+### A block for a while {#for-a-while}
+
+Open **Show it only for a while** at the foot of a block’s settings and say from when and until when it shows. It comes and
+goes by itself, and you don’t have to be there. Leave one of the two blank and only the other counts. The times are in
+your time zone, which stands under the fields.
+
+Until then no visitor can see it, not in the source of the page either, so next week’s offer stays a surprise.
+
+### Put one link on several pages {#put-on-pages}
+
+On the Links list, choose **Put on bio pages** in the menu of a short link. Write what the button says, tick the pages,
+and it becomes the last button of each. There is an **Undo** for eight seconds.
+
+### Campaign tags for the whole page {#page-tags}
+
+On the **Page** tab of the editor, pick a [saved set](./tracking-and-utm.md#utm) under **Campaign tags**. Every button and
+every linked picture on the page then carries those tags, so the analytics of the site you link to can tell who came from
+here. A tag an address already has stays as it is, and the addresses in the editor stay as you typed them.
 
 ## Drafts, publishing and the address {#publishing}
 
@@ -149,7 +169,8 @@ runs no scripts does not see those.
 ## Views and clicks {#counting}
 
 Each time somebody opens the published page, that is a view. The total is in your list of pages, and
-[Analytics](./analytics.md) sets bio pages beside short links.
+[Analytics](./analytics.md) sets bio pages beside short links. [Bots that say what they are](./analytics.md#bots) are left
+out.
 
 To see how often a button was pressed, choose it in the editor. Its clicks of the last 14 days are at the foot of its
 settings. A social row, a profile card and a picture that leads somewhere have them too. Switch off **Count clicks on this
@@ -165,7 +186,9 @@ What visitors send through the two forms waits under **Bio pages → Bio inbox**
 - **Nothing goes by itself.** A message stays until somebody deletes it, even when its page is gone.
 - **An email can tell the owner that something arrived.** It is off until somebody switches it on in the inbox. It names the
   page, and what the visitor wrote stays in Trizlink.
-- **There is no export,** and Trizlink sends no newsletter to the list.
+- **Owners and admins can take the list with them.** **Download as CSV**, above the subscribers, holds each address, the page
+  it was left on and the day it was confirmed.
+- **Trizlink sends no newsletter** to the list.
 
 ## Limits {#limits}
 
@@ -193,8 +216,8 @@ No. Only published pages do.
 
 ### Why do visitors not see one of my blocks?
 
-It is hidden, or something is missing from it, such as a destination or a picture. Open the editor and look at the block.
-It says what it needs.
+It is hidden, its [time](#for-a-while) has not come or is over, or something is missing from it, such as a destination or a
+picture. Open the editor and look at the block. It says what it needs.
 
 ### Can I collect email addresses or messages on it?
 
