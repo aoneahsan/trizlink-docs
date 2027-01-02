@@ -540,15 +540,8 @@
     {
      "id": "SEO-34",
      "severity": "major",
-     "status": "fail",
-     "count": 1,
-     "evidence": [
-      {
-       "url": "https://docs.trizlink.com/",
-       "measured": "TBT 362",
-       "expected": "LCP 2.5 s, TBT 200 ms"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-35",
@@ -565,8 +558,15 @@
     {
      "id": "SEO-37",
      "severity": "major",
-     "status": "pass",
-     "count": 0
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://docs.trizlink.com/developers/changelog/",
+       "measured": "7 of 123 addresses are new or changed since the last submission",
+       "expected": "seo-submit after the deploy"
+      }
+     ]
     },
     {
      "id": "SEO-38",
