@@ -32,7 +32,7 @@ T2M’s pricing page, read that day, is the source for every row. <a href="https
 | Basic | $5 one time | One payment; static QR codes, level 1 stats | <a href="https://t2mio.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Standard | $9.99 a month | $89.91 a year on yearly billing | <a href="https://t2mio.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Pro | $29.99 a month | $269.91 a year on yearly billing | <a href="https://t2mio.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Premium | $89.99 a month | $809.91 a year on yearly billing; the API tiers | <a href="https://t2mio.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Premium | $89.99 a month | $809.91 a year on yearly billing; the plan with an API | <a href="https://t2mio.com/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | T2M | Source |
 |---|---|---|---|
