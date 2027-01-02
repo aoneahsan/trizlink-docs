@@ -30,8 +30,8 @@ Taplink’s pricing page, read that day, is the source for each row. Its prices 
 | Plan | Price | Note | Source |
 |---|---|---|---|
 | Basic | $0 a month | Free forever; unlimited links | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Pro | $12 a year | Shown to a visitor in Pakistan: $24.00 struck through and $12.00 a year. On 7 November a reader outside Pakistan was shown $96.00 and $48.00; Taplink’s prices differ by country | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Business | $24 a year | Shown to a visitor in Pakistan: $48.00 struck through and $24.00 a year. On 7 November a reader outside Pakistan was shown $192.00 and $96.00 | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pro | $12 a year | Shown to a visitor in Pakistan: $24.00 struck through and $12.00 a year. On November 7, 2026, a reader outside Pakistan was shown $96.00 and $48.00; Taplink’s prices differ by country | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Business | $24 a year | Shown to a visitor in Pakistan: $48.00 struck through and $24.00 a year. On November 7, 2026, a reader outside Pakistan was shown $192.00 and $96.00 | <a href="https://taplink.at/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 | Feature | Trizlink | Taplink | Source |
 |---|---|---|---|

@@ -40,7 +40,7 @@ Rows come from Planable’s pricing page as read that day. <a href="https://plan
 | Team members with roles | Yes | Yes (Unlimited users) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A free plan | Yes | Partly (50 free posts rather than a standing free plan) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Public API | Yes | Yes (Pro) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Post approval before publishing | No | Yes (None, optional and required) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Post approval before publishing | No | Yes (No approval, optional or required) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A content calendar | Yes | Yes | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | AI drafts and captions | Yes | Yes (AI post rewrite and AI post generate in its plan table) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Best time to post | Yes | Yes (Analytics add-on, $12 a workspace a month on yearly billing, $14 on monthly) | <a href="https://planable.io/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |

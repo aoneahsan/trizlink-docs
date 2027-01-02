@@ -46,7 +46,7 @@ Each row comes from Zoho Social’s pricing page as read that day, the Agency fi
 | Public API | Yes | Yes (Listed under Developer Tools) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | Post approval before publishing | No | Yes (Premium) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A content calendar | Yes | Yes (Publishing calendar) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| AI drafts and captions | Yes | Partly (Zia AI assistant and AI credits on every plan; drafting captions is not described on this page) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| AI drafts and captions | Yes | Partly (Zia AI assistant and AI credits on every plan; drafting captions is not described on their page) | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 | A phone app | Partly (Android only; no iOS app) | Yes | <a href="https://www.zoho.com/social/pricing.html" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 Zoho adds members at ten dollars each; Trizlink’s plans are on its [pricing section](https://trizlink.com/#pricing).
