@@ -5,6 +5,7 @@ description: "Every notable change to Trizlink and to these docs, newest first. 
 sidebar_position: 2
 keywords:
   - trizlink changelog
+  - trizlink 2.21.1
   - trizlink 2.21.0
   - trizlink 2.13.0
   - trizlink rebuild
@@ -17,6 +18,7 @@ Changes to this site are [at the end](#docs-2026-12).
 
 ## On this page
 
+- [2.21.1, 2 January 2027](#v2-21-1)
 - [2.21.0, 1 January 2027](#v2-21-0)
 - [2.20.0, 22 December 2026](#v2-20-0)
 - [2.19.1, 21 November 2026](#v2-19-1)
@@ -27,6 +29,16 @@ Changes to this site are [at the end](#docs-2026-12).
 - [2.14.0, 5 October 2026](#v2-14-0)
 - [2.13.0, the rebuild](#v2-13-0)
 - [These docs](#docs-2026-12)
+
+## 2.21.1, 2 January 2027 {#v2-21-1}
+
+- **[A summary by email](../account/settings.md#summary), if you want one.** Your clicks, your page views and your busiest links
+  in one email, every 30 days or as often as you choose. You get none until you switch it on in **Settings**,
+  **Notifications**.
+- **Say an address to [Speak](../getting-started/the-dashboard.md#toolbar).** “Trizlink dot com slash offers” is written down as
+  an address. Until now it stayed a sentence, and the link had nowhere to go.
+- **Recent activity names a new link by its address.** It put the name you had given the link behind a slash, as if that were
+  the address.
 
 ## 2.21.0, 1 January 2027 {#v2-21-0}
 
