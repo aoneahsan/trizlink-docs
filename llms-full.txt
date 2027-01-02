@@ -361,6 +361,8 @@ Changes to this site are at the end .
 
 ## On this page
 
+- 2.21.1, 2 January 2027
+
 - 2.21.0, 1 January 2027
 
 - 2.20.0, 22 December 2026
@@ -380,6 +382,18 @@ Changes to this site are at the end .
 - 2.13.0, the rebuild
 
 - These docs
+
+## 2.21.1, 2 January 2027
+
+- A summary by email , if you want one. Your clicks, your page views and your busiest links
+in one email, every 30 days or as often as you choose. You get none until you switch it on in Settings ,
+Notifications .
+
+- Say an address to Speak . “Trizlink dot com slash offers” is written down as
+an address. Until now it stayed a sentence, and the link had nowhere to go.
+
+- Recent activity names a new link by its address. It put the name you had given the link behind a slash, as if that were
+the address.
 
 ## 2.21.0, 1 January 2027
 
@@ -638,7 +652,7 @@ reports, and custom dashboards.
 22 June 2026. The site opened at docs.trizlink.com , with pages about the version before it.
 
 Edit this page
-Last updated on Jan 1, 2027
+Last updated on Jan 2, 2027
 
 ---
 
@@ -1275,11 +1289,31 @@ from midnight to midnight UTC.
 
 ## Notifications
 
+### A summary by email
+
+One email with what your links and pages did: clicks and page views, your busiest links, the busiest day and the country most
+clicks came from, each only when there is something to say. It covers every workspace whose analytics you can see, and it
+is off until you switch it on.
+
+- How often starts at every 30 days. You can change it to 7, 14, 21 or 40 days, or to 2, 3, 4, 6 or 12 months.
+
+- The next one is the morning after you switch it on. Pick another day if you like, up to a year ahead. It leaves from
+8 o’clock in the morning in your time zone.
+
+- What it counts is the time since the summary before, in the same days Analytics has.
+When there was nothing to count, none is sent.
+
+- Your plan’s history counts here too. On a plan that keeps 90 days, a summary every six months covers the last 90. The
+email names the days that are in it, and compares with the time before only when all of it could be counted.
+
+- To stop it, press the link in any of them, without signing in, or switch it off here.
+
+### What we tell you about
+
 Each row has two switches, and both are on until you switch them off. In-app is the inbox behind
 the bell . Email goes to the address of your Google account.
 
 What happens | When you hear about it |
-Weekly summary | We have not started sending it. What you choose here counts from the first one |
 A link is about to expire | In the morning, up to three days before. Once for each link you made |
 A link needs approval | If you are an owner or an admin: one is waiting, with at most one email a day for each workspace. If you made it: the answer |
 Someone accepts an invitation | As soon as they join a workspace you own |
@@ -1429,7 +1463,7 @@ No. After that there is nothing left to bring back, and we cannot recover it eit
 - Workspaces and teams
 
 Edit this page
-Last updated on Jan 1, 2027
+Last updated on Jan 2, 2027
 
 ---
 
@@ -2805,7 +2839,7 @@ Scheduled social posts | Partly (Drafts, calendar and queue work; publishing is 
 Team members with roles | Yes | Yes (Unlimited users) | Source |
 A free plan | Yes | Partly (50 free posts rather than a standing free plan) | Source |
 Public API | Yes | Yes (Pro) | Source |
-Post approval before publishing | No | Yes (None, optional and required) | Source |
+Post approval before publishing | No | Yes (No approval, optional or required) | Source |
 A content calendar | Yes | Yes | Source |
 AI drafts and captions | Yes | Yes (AI post rewrite and AI post generate in its plan table) | Source |
 Best time to post | Yes | Yes (Analytics add-on, $12 a workspace a month on yearly billing, $14 on monthly) | Source |
@@ -3283,8 +3317,8 @@ Taplink’s pricing page, read that day, is the source for each row. Its prices 
 
 Plan | Price | Note | Source |
 Basic | $0 a month | Free forever; unlimited links | Source |
-Pro | $12 a year | Shown to a visitor in Pakistan: $24.00 struck through and $12.00 a year. On 7 November a reader outside Pakistan was shown $96.00 and $48.00; Taplink’s prices differ by country | Source |
-Business | $24 a year | Shown to a visitor in Pakistan: $48.00 struck through and $24.00 a year. On 7 November a reader outside Pakistan was shown $192.00 and $96.00 | Source |
+Pro | $12 a year | Shown to a visitor in Pakistan: $24.00 struck through and $12.00 a year. On November 7, 2026, a reader outside Pakistan was shown $96.00 and $48.00; Taplink’s prices differ by country | Source |
+Business | $24 a year | Shown to a visitor in Pakistan: $48.00 struck through and $24.00 a year. On November 7, 2026, a reader outside Pakistan was shown $192.00 and $96.00 | Source |
 
 Feature | Trizlink | Taplink | Source |
 A link-in-bio page | Yes | Yes | Source |
@@ -3502,7 +3536,7 @@ A free plan | Yes | Yes | Source |
 Public API | Yes | Yes (Listed under Developer Tools) | Source |
 Post approval before publishing | No | Yes (Premium) | Source |
 A content calendar | Yes | Yes (Publishing calendar) | Source |
-AI drafts and captions | Yes | Partly (Zia AI assistant and AI credits on every plan; drafting captions is not described on this page) | Source |
+AI drafts and captions | Yes | Partly (Zia AI assistant and AI credits on every plan; drafting captions is not described on their page) | Source |
 A phone app | Partly (Android only; no iOS app) | Yes | Source |
 
 Zoho adds members at ten dollars each; Trizlink’s plans are on its pricing section .
@@ -5719,6 +5753,11 @@ the days the plan keeps, and says so. Typing a longer range into the address doe
 
 Older days are hidden and not deleted. Move to a plan that keeps more, and you see them again.
 
+### The same numbers by email
+
+Don’t want to come here for them? A summary by email brings them every 30 days, or as often as you
+choose. The line at the end of the overview leads to its switch, and is gone once it is on.
+
 ## Refused visits are data too
 
 A visit that did not reach the destination is kept as well, with the reason:
@@ -7460,7 +7499,7 @@ You need the superadmin role.
 
 - Write the Reason people will see , in up to 280 characters. It is on the screen that asks them to update.
 
-- Press Publish a release . The button works once the version and the reason are right.
+- Press Publish a release . Nothing goes out until the version and the reason are right: a field that isn’t says so.
 
 The form starts on Web, Test and Normal, so look at the channel before you press it. A message then says which version
 is published, for which platform and on which channel. The form is empty again after that, and keeps the platform and the

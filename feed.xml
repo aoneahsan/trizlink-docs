@@ -5,8 +5,32 @@
     <link>https://docs.trizlink.com/</link>
     <description><![CDATA[How Trizlink works, from the code: short links, bio pages, QR codes, click analytics that store no visitor IP address, and what is not switched on.]]></description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:07:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:51:28 GMT</lastBuildDate>
     <atom:link href="https://docs.trizlink.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Changelog</title>
+      <link>https://docs.trizlink.com/about/changelog</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/about/changelog</guid>
+      <pubDate>Sat, 02 Jan 2027 06:51:28 GMT</pubDate>
+      <category>About</category>
+      <description><![CDATA[Every notable change to Trizlink and to these docs, newest first. Version 2.13.0 rebuilt the product on a new database and left the old data behind.]]></description>
+    </item>
+    <item>
+      <title>Settings</title>
+      <link>https://docs.trizlink.com/account/settings</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/account/settings</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Your account</category>
+      <description><![CDATA[Every Trizlink account setting: profile, sign-in, notifications, security, appearance and AI. Plus how to export your data, leave a workspace or delete it all.]]></description>
+    </item>
+    <item>
+      <title>Analytics</title>
+      <link>https://docs.trizlink.com/features/analytics</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/analytics</guid>
+      <pubDate>Fri, 01 Jan 2027 20:54:56 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Trizlink records one row per click with country, device, referrer and browser. It stores no visitor IP address, and refused visits get a row of their own.]]></description>
+    </item>
     <item>
       <title>Introduction to Trizlink</title>
       <link>https://docs.trizlink.com/intro</link>
@@ -14,14 +38,6 @@
       <pubDate>Fri, 01 Jan 2027 16:07:54 GMT</pubDate>
       <category>Overview</category>
       <description><![CDATA[What Trizlink does and where it stops: short links, bio pages and post drafts in one workspace, one set of click reports, and the parts not switched on.]]></description>
-    </item>
-    <item>
-      <title>Changelog</title>
-      <link>https://docs.trizlink.com/about/changelog</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/about/changelog</guid>
-      <pubDate>Fri, 01 Jan 2027 11:45:42 GMT</pubDate>
-      <category>About</category>
-      <description><![CDATA[Every notable change to Trizlink and to these docs, newest first. Version 2.13.0 rebuilt the product on a new database and left the old data behind.]]></description>
     </item>
     <item>
       <title>Trizlink Developer Changelog</title>
@@ -72,14 +88,6 @@
       <description><![CDATA[Turn on two-step sign-in for your Trizlink account: an authenticator code, ten recovery codes, remembering a browser for 30 days, and what support can do.]]></description>
     </item>
     <item>
-      <title>Analytics</title>
-      <link>https://docs.trizlink.com/features/analytics</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/analytics</guid>
-      <pubDate>Fri, 01 Jan 2027 08:48:31 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Trizlink records one row per click with country, device, referrer and browser. It stores no visitor IP address, and refused visits get a row of their own.]]></description>
-    </item>
-    <item>
       <title>Referrals</title>
       <link>https://docs.trizlink.com/features/referrals</link>
       <guid isPermaLink="true">https://docs.trizlink.com/features/referrals</guid>
@@ -126,14 +134,6 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <category>Your account</category>
       <description><![CDATA[Choose a handle and get a public Trizlink page with your name, bio pages and badges. Switch each part off, and earn extra links from nine achievements.]]></description>
-    </item>
-    <item>
-      <title>Settings</title>
-      <link>https://docs.trizlink.com/account/settings</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/account/settings</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <category>Your account</category>
-      <description><![CDATA[Every Trizlink account setting: profile, sign-in, notifications, security, appearance and AI. Plus how to export your data, leave a workspace or delete it all.]]></description>
     </item>
     <item>
       <title>Moving to Trizlink</title>
