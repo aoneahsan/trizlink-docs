@@ -48,6 +48,8 @@ Changes to this site are [at the end](#docs-2026-12).
 - **[Paste an address](../account/settings.md#preferences) anywhere in your workspace**, and the form for a new link opens with it.
 - **On a page that belongs to another, the line above the title leads back** to it, on a phone too.
 - **The first-visit notice no longer covers the button you came for** on a small phone.
+- **Signed in, and your [two-step code](../developers/two-step-sign-in.md) not typed yet?** Public profiles and the blog open all the
+  same. Follow and Block ask for the code first and bring you back.
 
 ## 2.21.1, 2 January 2027 {#v2-21-1}
 
