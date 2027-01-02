@@ -361,6 +361,8 @@ Changes to this site are at the end .
 
 ## On this page
 
+- 2.21.2, 2 January 2027
+
 - 2.21.1, 2 January 2027
 
 - 2.21.0, 1 January 2027
@@ -382,6 +384,36 @@ Changes to this site are at the end .
 - 2.13.0, the rebuild
 
 - These docs
+
+## 2.21.2, 2 January 2027
+
+- Bots are counted apart . Crawlers, monitors and link previews that say what they are
+no longer add to your clicks, your views or your plan’s clicks for the month. Their number stands beside yours.
+
+- A link that has ended can lead somewhere else . Give it a second address, and whoever
+comes later goes on to that one instead of a notice.
+
+- iPhones to one place, Android phones to another . One short link for both app stores.
+
+- A block for a while . Say from when and until when a block of a bio page shows.
+
+- Short links and bio pages know each other. Put a link on several pages from its
+menu, or let a button follow a short link.
+
+- Campaign tags for a whole bio page , from a saved set.
+
+- Hashtag groups in the composer, the same ones for everybody in the workspace.
+
+- Your subscribers as a file . Owners and admins download the confirmed addresses as CSV.
+
+- Paste an address anywhere in your workspace , and the form for a new link opens with it.
+
+- On a page that belongs to another, the line above the title leads back to it, on a phone too.
+
+- The first-visit notice no longer covers the button you came for on a small phone.
+
+- Signed in, and your two-step code not typed yet? Public profiles and the blog open all the
+same. Follow and Block ask for the code first and bring you back.
 
 ## 2.21.1, 2 January 2027
 
@@ -1357,7 +1389,10 @@ Install Trizlink .
 default domain is trizlink.com, because serving links from your own domain is
 not switched on. Choose Save defaults when you are done.
 
-- Dense tables , under Your lists , puts more rows on the screen of a tablet or a computer.
+- Dense tables , under How you work , puts more rows on the screen of a tablet or a computer.
+
+- Paste an address to start a link , under How you work . Paste a web address anywhere in your workspace, outside a
+field, and the form for a new link opens with it. It is on until you switch it off.
 
 - Confirm before deleting a link , also there. With this off, a deleted link goes at once and you have eight seconds for
 Undo . Deleting several at once always asks first.
@@ -3875,6 +3910,17 @@ Last updated on Dec 22, 2026
 
 Source: https://docs.trizlink.com/developers/changelog/
 
+## 2 January 2027
+
+- Links carry after_url : where people go once the link has ended. Without one they read a notice.
+
+- Bio page blocks carry show_from and show_until , the time in which visitors see them. Either can be left out.
+
+- clicks , bio_views and the link.clicked webhook leave out bots that say what they are. Before this date a crawler
+or a link preview was a click like any other.
+
+- The click totals of a link don’t count visits that were sent on after the link had ended.
+
 ## 1 January 2027
 
 - Webhooks: the delivery log says how many deliveries have failed and sends all of them again
@@ -3909,7 +3955,7 @@ one is made. How to send it: Trizlink API .
 - Keys made before today were already revoked. Webhook addresses moved over with a new secret and arrive paused.
 
 Edit this page
-Last updated on Jan 1, 2027
+Last updated on Jan 2, 2027
 
 ---
 
@@ -5638,6 +5684,8 @@ nobody can type in a number, and that includes you.
 
 - Refused visits are data too
 
+- Bots are counted apart
+
 - The other analytics pages
 
 - What these numbers are not
@@ -5683,7 +5731,7 @@ Referrer host | The host only, never the full address |
 Variant | Which side of an A/B split the visitor was sent to |
 Visitor hash | A salted hash that answers “same person again?”, never an address |
 Unique | Whether this visitor was new to this link |
-Outcome | Redirected, or the reason it was refused |
+Outcome | Redirected, sent on after the end, a bot, or the reason it was refused |
 Source | Direct, a QR scan or a widget |
 Campaign tags | The utm_* values on the short address as it was followed |
 Domain | Which host the visitor arrived on |
@@ -5764,18 +5812,38 @@ A visit that did not reach the destination is kept as well, with the reason:
 
 Outcome | Meaning |
 redirected | The visitor reached the destination |
+sent_on | The link had ended, and they went on to the address you chose for that |
 password | They were asked for a password |
 expired | The link’s date had passed |
 capped | The link’s click limit was reached |
 inactive | The link was paused, waited for approval, or had been declined or taken down |
 sign_in | The link required a Trizlink account |
+bot | Whoever came says that it is a program, see below |
 
 Only redirected counts as a click. The others tell you how many people came to your password page, or to a link that
 had stopped.
 
 You find them on the link’s own page, under its figures: how many came after the end date, past the click limit or
-while the link was switched off, and how often the password or the sign-in screen came up. The pages for the whole
-workspace leave them out.
+while the link was switched off, how many went on to your other address, and how often the password or the sign-in screen
+came up. The pages for the whole workspace leave them out.
+
+## Bots are counted apart
+
+Search engines, uptime monitors and the previews a chat draws of a pasted link all follow short links. Most of them say
+so in the name they give themselves. Trizlink sends them where the link leads, writes the visit down as bot , and leaves
+it out of everything that counts people: clicks, unique clicks, charts, the four breakdowns , click limits,
+your plan’s clicks for the month and the link.clicked webhook. A bio page and a widget don’t count them either.
+
+Their number stands beside the clicks, under the figures of the overview and of each link.
+
+Three things to know:
+
+- A bot that passes for a person is counted as one. It gives the name of an ordinary browser, and nothing tells the
+two apart for certain.
+
+- A mail scanner can look like a click. Some companies open every link in an email before it is delivered.
+
+- Clicks from before 2.21.2 stay as they are. Nothing was noted about them that would show which were bots.
 
 ## The other analytics pages
 
@@ -5792,9 +5860,9 @@ workspace leave them out.
 - Not live. Figures are read when you open the page, change the range or reload. Nothing moves while you
 watch.
 
-- Not audited. Click counts are best-effort here and everywhere: a bot adds one, a link preview adds one, a
-privacy blocker takes away one you really got. They are good enough to choose a morning over an evening, and
-not to choose 09:00 over 10:00.
+- Not audited. Click counts are best-effort here and everywhere: a bot that passes for a person adds one, a mail
+scanner adds one, a privacy blocker takes away one you really got. They are good enough to choose a morning over an
+evening, and not to choose 09:00 over 10:00.
 
 - Not unlimited. Tracked clicks per month are 50,000 on Free, 500,000 on Pro and 2,000,000 on
 Team, counted from the first of the month. Past the allowance nothing new is recorded and every link keeps
@@ -5848,7 +5916,7 @@ Export on the Links list gives you every link with its click count.
 - Traffic alerts
 
 Edit this page
-Last updated on Jan 1, 2027
+Last updated on Jan 2, 2027
 
 ---
 
@@ -6653,8 +6721,9 @@ they have opened it and pressed Confirm address . A link nobody uses stops worki
 
 What the others need from you:
 
-- Link button: a text and a destination. A second line, an emoji, round corners, a shadow and a hover effect are
-extra.
+- Link button: a text and a destination, or one of your short links instead. The button then
+follows the short link: change where that one leads, and every page that has it changes too. A second line, an emoji,
+round corners, a shadow and a hover effect are extra.
 
 - Social row: an address for each account. One without an address is left out.
 
@@ -6683,6 +6752,25 @@ page. The exception is a video you let start by itself. That one plays without s
 
 Drag a block by its handle to move it, or use the arrows beside it. The eye hides a block and keeps its settings.
 Duplicate and Delete are in its menu, and Delete has an Undo for eight seconds.
+
+### A block for a while
+
+Open Show it only for a while at the foot of a block’s settings and say from when and until when it shows. It comes and
+goes by itself, and you don’t have to be there. Leave one of the two blank and only the other counts. The times are in
+your time zone, which stands under the fields.
+
+Until then no visitor can see it, not in the source of the page either, so next week’s offer stays a surprise.
+
+### Put one link on several pages
+
+On the Links list, choose Put on bio pages in the menu of a short link. Write what the button says, tick the pages,
+and it becomes the last button of each. There is an Undo for eight seconds.
+
+### Campaign tags for the whole page
+
+On the Page tab of the editor, pick a saved set under Campaign tags . Every button and
+every linked picture on the page then carries those tags, so the analytics of the site you link to can tell who came from
+here. A tag an address already has stays as it is, and the addresses in the editor stay as you typed them.
 
 ## Drafts, publishing and the address
 
@@ -6733,7 +6821,8 @@ runs no scripts does not see those.
 ## Views and clicks
 
 Each time somebody opens the published page, that is a view. The total is in your list of pages, and
-Analytics sets bio pages beside short links.
+Analytics sets bio pages beside short links. Bots that say what they are are left
+out.
 
 To see how often a button was pressed, choose it in the editor. Its clicks of the last 14 days are at the foot of its
 settings. A social row, a profile card and a picture that leads somewhere have them too. Switch off Count clicks on this
@@ -6753,7 +6842,10 @@ addresses that were confirmed.
 - An email can tell the owner that something arrived. It is off until somebody switches it on in the inbox. It names the
 page, and what the visitor wrote stays in Trizlink.
 
-- There is no export, and Trizlink sends no newsletter to the list.
+- Owners and admins can take the list with them. Download as CSV , above the subscribers, holds each address, the page
+it was left on and the day it was confirmed.
+
+- Trizlink sends no newsletter to the list.
 
 ## Limits
 
@@ -6785,8 +6877,8 @@ No. Only published pages do.
 
 ### Why do visitors not see one of my blocks?
 
-It is hidden, or something is missing from it, such as a destination or a picture. Open the editor and look at the block.
-It says what it needs.
+It is hidden, its time has not come or is over, or something is missing from it, such as a destination or a
+picture. Open the editor and look at the block. It says what it needs.
 
 ### Can I collect email addresses or messages on it?
 
@@ -6812,7 +6904,7 @@ You see how often each button was pressed in the last 14 days, and never by whom
 - Social publishing
 
 Edit this page
-Last updated on Jan 1, 2027
+Last updated on Jan 2, 2027
 
 ---
 
@@ -7762,7 +7854,7 @@ Source: https://docs.trizlink.com/features/short-links/
 A Trizlink short link is a short address at https://trizlink.com/<code> that sends people to a destination
 you control and can change later without reprinting anything. Every link records its own clicks. It can be
 locked behind a password or a sign-in, it can stop on a date or after a number of clicks, and it can send
-different visitors to different places by country, by device or in an A/B split.
+different visitors to different places by country, by phone or in an A/B split.
 
 ## On this page
 
@@ -7807,8 +7899,8 @@ Section | Holds |
 Destination | The address people end up at, plus a title, a label, a folder and a private note |
 Short code | Your own code, or blank for a generated one, and the domain |
 Security | A password, and a switch that lets in only people signed in to Trizlink |
-Expiry | A date, a number of clicks, and the sentence shown when either is reached |
-Targeting | Destinations by country, and separate ones for phones and tablets |
+Expiry | A date, a number of clicks, and where people go after that: to another address, or to a sentence of yours |
+Targeting | Destinations by country, and separate ones for iPhones, Android phones and tablets |
 A/B split | Two or more destinations, with weights that add up to 100 |
 UTM | The five campaign tags, typed in or filled from a saved set |
 QR | The code itself, its error correction, and whether scans are counted apart |
@@ -7865,12 +7957,19 @@ are still there, after the password or the sign-in.
 
 ## Expiry and click limits
 
-A link can stop on a date, after a number of clicks, or on whichever of the two comes first. The visitor then
-sees a page that says This link has expired or This link has been used up , with your sentence on it if you
-wrote one. A link you paused says This link is switched off .
+A link can stop on a date, after a number of clicks, or on whichever of the two comes first. You say what happens then:
 
-Neither deletes the link. It keeps showing that page until you move the date, raise the number or delete the
-link yourself.
+- With an address under “Where people go then” , people go straight on to it. The sale is over, and the old link
+leads to the shop. Your campaign tags go along, and nobody is asked for the password or a sign-in, because those
+belong to what the link led to before.
+
+- Without one , they see a page that says This link has expired or This link has been used up , with your
+sentence on it if you wrote one.
+
+A link you paused says This link is switched off , whatever stands there.
+
+Neither deletes the link. It goes on like this until you move the date, raise the number or delete the link yourself.
+Visits after the end are counted by themselves , not as clicks.
 
 Both are checked before the gates, because asking somebody for the password to a link that has stopped is a
 worse answer than telling them it stopped. The click limit is approximate, the way every click count is.
@@ -7879,6 +7978,9 @@ worse answer than telling them it stopped. The click limit is approximate, the w
 
 Rules are checked in order and the first match wins: country rules, then the phone and tablet destinations,
 then the A/B split. Whoever matches nothing goes to the destination in the first section.
+
+iPhones and Android phones can each have an address of their own, which is how one link leads to two app stores.
+Mobile goes to is for any phone that has none there. Which phone it is comes from what the browser says about itself.
 
 A country rule says where this visitor should go. A split chooses between destinations that would both do.
 Splitting first would send part of the traffic away from the country it was meant for.
@@ -7975,8 +8077,8 @@ Yes, if nobody has taken it since.
 
 ### What happens when a link expires?
 
-Visitors see a page that says so, with your sentence on it if you wrote one. The link is not deleted, and the
-visit is still recorded as a refused one.
+Visitors go on to the address you chose for that, or see a page that says so, with your sentence on it if you wrote one.
+The link is not deleted, and the visit is still recorded, but not as a click.
 
 ### Does a password stop the click being counted?
 
@@ -8011,7 +8113,7 @@ No. Every visit to a short link is recorded, including the ones it refused.
 - Link organisation : finding, grouping, importing and exporting them
 
 Edit this page
-Last updated on Jan 1, 2027
+Last updated on Jan 2, 2027
 
 ---
 
@@ -8068,6 +8170,10 @@ and says when it would refuse it.
 
 - Put one of your short links in it. Pick it under Short link in this post , and its address goes to the end of
 the text. Once a post has gone out, Analytics counts that link’s clicks for it.
+
+- Keep the hashtags you type again and again. Under Hashtag groups , give a set a name, such as Product launch , and
+add it to a post with one press. Tags the post has already are not added twice. Everybody in the workspace has the same
+groups: up to forty, with thirty hashtags in each.
 
 - Let AI write a first version. Say in a sentence what the post is about, and pick Announce something , Turn it
 into a thread or Make it fit X . It costs one of your AI requests for the month, and
@@ -8182,7 +8288,7 @@ Put a short link in it, one for each network. The analytics page then tells them
 - Tracking and UTM
 
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 2, 2027
 
 ---
 
@@ -8381,6 +8487,9 @@ A template is a shortcut for typing. The link keeps the tags and not the templat
 later does nothing to the links you already made. The number beside each template is how many links carry the same
 source, medium and campaign, the ones you typed by hand included.
 
+A bio page follows its template. Pick one for a whole page , and its buttons carry what the
+template says today. Change the template, and the page changes with it.
+
 ## Which campaign tag wins
 
 The same tag can be set in three places. The first of these that has it wins:
@@ -8464,7 +8573,7 @@ how analytics treats visitors .
 - Webhooks for developers
 
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 2, 2027
 
 ---
 
@@ -8536,7 +8645,7 @@ It stops looking like itself | Three times the usual or a third of it, once one 
 Visits are being turned away | One visit in ten or more met a link that is paused, has ended or has reached its limit, and that is twice the usual share. It takes ten visits |
 Visits come from other countries | Half of the visits or more are not from where they usually come from. It takes twenty visits, and twenty before |
 Visits come from other places | The same, for the sites and apps they arrive from |
-The traffic looks automated | Half of the visits or more are one visitor ten times over, or a browser that does not say which one it is. It takes twenty visits |
+The traffic looks automated | Half of the visits or more are bots, one visitor ten times over, or a browser that does not say which one it is. It takes twenty visits |
 
 The usual is the average of the six stretches straight before this one. A rule over an hour compares the last hour with
 the six hours before it, and a rule over a day compares with the six days before.
@@ -8597,8 +8706,8 @@ included. Rules belong to the workspace, so the others see yours and can change 
 
 - There is no push message for an alert.
 
-- It counts what analytics counts. A bot or a link preview is a click here too. See
-what these numbers are not .
+- It counts what analytics counts, so bots that say what they are set nothing off. The one rule that looks at them is
+The traffic looks automated . See Bots are counted apart .
 
 - Nothing is recorded past your plan’s tracked clicks for the month. A rule that waits for clicks to stop would then
 fire with every link working.

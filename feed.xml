@@ -5,15 +5,63 @@
     <link>https://docs.trizlink.com/</link>
     <description><![CDATA[How Trizlink works, from the code: short links, bio pages, QR codes, click analytics that store no visitor IP address, and what is not switched on.]]></description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:51:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:01:05 GMT</lastBuildDate>
     <atom:link href="https://docs.trizlink.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Changelog</title>
       <link>https://docs.trizlink.com/about/changelog</link>
       <guid isPermaLink="true">https://docs.trizlink.com/about/changelog</guid>
-      <pubDate>Sat, 02 Jan 2027 06:51:28 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:01:05 GMT</pubDate>
       <category>About</category>
       <description><![CDATA[Every notable change to Trizlink and to these docs, newest first. Version 2.13.0 rebuilt the product on a new database and left the old data behind.]]></description>
+    </item>
+    <item>
+      <title>Trizlink Developer Changelog</title>
+      <link>https://docs.trizlink.com/developers/changelog</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/developers/changelog</guid>
+      <pubDate>Sat, 02 Jan 2027 08:42:17 GMT</pubDate>
+      <category>Developers</category>
+      <description><![CDATA[What changed for developers, newest first: Trizlink’s API, the MCP connection, webhooks, calendar feeds and two-step sign-in, each with its own date.]]></description>
+    </item>
+    <item>
+      <title>Analytics</title>
+      <link>https://docs.trizlink.com/features/analytics</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/analytics</guid>
+      <pubDate>Sat, 02 Jan 2027 08:42:17 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Trizlink records one row per click with country, device, referrer and browser. It stores no visitor IP address, and refused visits get a row of their own.]]></description>
+    </item>
+    <item>
+      <title>Bio pages</title>
+      <link>https://docs.trizlink.com/features/link-in-bio</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/link-in-bio</guid>
+      <pubDate>Sat, 02 Jan 2027 08:42:17 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[A Trizlink bio page holds all your links at one public address. Fifteen block types, three layouts, drafts, passwords and view counts, explained in order.]]></description>
+    </item>
+    <item>
+      <title>Short links</title>
+      <link>https://docs.trizlink.com/features/short-links</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/short-links</guid>
+      <pubDate>Sat, 02 Jan 2027 08:42:17 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[A Trizlink short link keeps its address while you change where it goes. Passwords, expiry dates, click limits, country and device rules and A/B splits.]]></description>
+    </item>
+    <item>
+      <title>Social publishing</title>
+      <link>https://docs.trizlink.com/features/social-media</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/social-media</guid>
+      <pubDate>Sat, 02 Jan 2027 08:42:17 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Write one post, see how it looks on seven networks and keep it as a draft. Sending posts is built and switched off in Trizlink, and this page says why.]]></description>
+    </item>
+    <item>
+      <title>Tracking and UTM</title>
+      <link>https://docs.trizlink.com/features/tracking-and-utm</link>
+      <guid isPermaLink="true">https://docs.trizlink.com/features/tracking-and-utm</guid>
+      <pubDate>Sat, 02 Jan 2027 08:42:17 GMT</pubDate>
+      <category>Features</category>
+      <description><![CDATA[Add your ad platforms’ pixels to short links, save UTM templates for campaign tags, and let your own site tell Trizlink when a visit led to something.]]></description>
     </item>
     <item>
       <title>Settings</title>
@@ -24,14 +72,6 @@
       <description><![CDATA[Every Trizlink account setting: profile, sign-in, notifications, security, appearance and AI. Plus how to export your data, leave a workspace or delete it all.]]></description>
     </item>
     <item>
-      <title>Analytics</title>
-      <link>https://docs.trizlink.com/features/analytics</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/analytics</guid>
-      <pubDate>Fri, 01 Jan 2027 20:54:56 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Trizlink records one row per click with country, device, referrer and browser. It stores no visitor IP address, and refused visits get a row of their own.]]></description>
-    </item>
-    <item>
       <title>Introduction to Trizlink</title>
       <link>https://docs.trizlink.com/intro</link>
       <guid isPermaLink="true">https://docs.trizlink.com/intro</guid>
@@ -40,28 +80,12 @@
       <description><![CDATA[What Trizlink does and where it stops: short links, bio pages and post drafts in one workspace, one set of click reports, and the parts not switched on.]]></description>
     </item>
     <item>
-      <title>Trizlink Developer Changelog</title>
-      <link>https://docs.trizlink.com/developers/changelog</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/developers/changelog</guid>
-      <pubDate>Fri, 01 Jan 2027 11:45:42 GMT</pubDate>
-      <category>Developers</category>
-      <description><![CDATA[What changed for developers, newest first: Trizlink’s API, the MCP connection, webhooks, calendar feeds and two-step sign-in, each with its own date.]]></description>
-    </item>
-    <item>
       <title>Privacy and data</title>
       <link>https://docs.trizlink.com/about/privacy-and-data</link>
       <guid isPermaLink="true">https://docs.trizlink.com/about/privacy-and-data</guid>
       <pubDate>Fri, 01 Jan 2027 11:07:48 GMT</pubDate>
       <category>About</category>
       <description><![CDATA[What Trizlink stores, what it deliberately does not store, and why no visitor IP address exists in the database. A plain summary alongside the legal text.]]></description>
-    </item>
-    <item>
-      <title>Bio pages</title>
-      <link>https://docs.trizlink.com/features/link-in-bio</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/link-in-bio</guid>
-      <pubDate>Fri, 01 Jan 2027 11:07:48 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[A Trizlink bio page holds all your links at one public address. Fifteen block types, three layouts, drafts, passwords and view counts, explained in order.]]></description>
     </item>
     <item>
       <title>Frequently asked questions</title>
@@ -94,14 +118,6 @@
       <pubDate>Fri, 01 Jan 2027 08:48:31 GMT</pubDate>
       <category>Features</category>
       <description><![CDATA[Share your Trizlink referral link: what counts as a referral, the points, badges and month of Pro you earn for it, and why one sometimes does not count.]]></description>
-    </item>
-    <item>
-      <title>Short links</title>
-      <link>https://docs.trizlink.com/features/short-links</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/short-links</guid>
-      <pubDate>Fri, 01 Jan 2027 08:48:31 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[A Trizlink short link keeps its address while you change where it goes. Passwords, expiry dates, click limits, country and device rules and A/B splits.]]></description>
     </item>
     <item>
       <title>Workspaces and teams</title>
@@ -648,28 +664,12 @@
       <description><![CDATA[Every Trizlink short link has a QR code you can download as PNG or SVG. How to pick an error-correction level, test a print and count scans on their own.]]></description>
     </item>
     <item>
-      <title>Social publishing</title>
-      <link>https://docs.trizlink.com/features/social-media</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/social-media</guid>
-      <pubDate>Thu, 31 Dec 2026 21:45:54 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Write one post, see how it looks on seven networks and keep it as a draft. Sending posts is built and switched off in Trizlink, and this page says why.]]></description>
-    </item>
-    <item>
       <title>Appearance</title>
       <link>https://docs.trizlink.com/features/theme-customizer</link>
       <guid isPermaLink="true">https://docs.trizlink.com/features/theme-customizer</guid>
       <pubDate>Thu, 31 Dec 2026 21:45:54 GMT</pubDate>
       <category>Features</category>
       <description><![CDATA[Light or dark, three colours, text size, corners, typeface, motion and sound: what each setting in Trizlink’s appearance panel does, and where it is kept.]]></description>
-    </item>
-    <item>
-      <title>Tracking and UTM</title>
-      <link>https://docs.trizlink.com/features/tracking-and-utm</link>
-      <guid isPermaLink="true">https://docs.trizlink.com/features/tracking-and-utm</guid>
-      <pubDate>Thu, 31 Dec 2026 21:45:54 GMT</pubDate>
-      <category>Features</category>
-      <description><![CDATA[Add your ad platforms’ pixels to short links, save UTM templates for campaign tags, and let your own site tell Trizlink when a visit led to something.]]></description>
     </item>
     <item>
       <title>Utility tools</title>
