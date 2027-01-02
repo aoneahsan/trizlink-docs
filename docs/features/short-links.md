@@ -9,7 +9,7 @@ keywords: [short links, url shortener, custom short code, password protected lin
 A Trizlink short link is a short address at `https://trizlink.com/<code>` that sends people to a destination
 you control and can change later without reprinting anything. Every link records its own clicks. It can be
 locked behind a password or a sign-in, it can stop on a date or after a number of clicks, and it can send
-different visitors to different places by country, by device or in an A/B split.
+different visitors to different places by country, by phone or in an A/B split.
 
 ## On this page
 
@@ -46,8 +46,8 @@ own pages are reserved.
 | Destination | The address people end up at, plus a title, a label, a folder and a private note |
 | Short code | Your own code, or blank for a generated one, and the domain |
 | Security | A password, and a switch that lets in only people signed in to Trizlink |
-| Expiry | A date, a number of clicks, and the sentence shown when either is reached |
-| Targeting | Destinations by country, and separate ones for phones and tablets |
+| Expiry | A date, a number of clicks, and where people go after that: to another address, or to a sentence of yours |
+| Targeting | Destinations by country, and separate ones for iPhones, Android phones and tablets |
 | A/B split | Two or more destinations, with weights that add up to 100 |
 | UTM | The five campaign tags, typed in or filled from a saved set |
 | QR | The code itself, its error correction, and whether scans are counted apart |
@@ -97,12 +97,18 @@ are still there, after the password or the sign-in.
 
 ## Expiry and click limits {#expiry}
 
-A link can stop on a date, after a number of clicks, or on whichever of the two comes first. The visitor then
-sees a page that says **This link has expired** or **This link has been used up**, with your sentence on it if you
-wrote one. A link you paused says **This link is switched off**.
+A link can stop on a date, after a number of clicks, or on whichever of the two comes first. You say what happens then:
 
-Neither deletes the link. It keeps showing that page until you move the date, raise the number or delete the
-link yourself.
+- **With an address under “Where people go then”**, people go straight on to it. The sale is over, and the old link
+  leads to the shop. Your campaign tags go along, and nobody is asked for the password or a sign-in, because those
+  belong to what the link led to before.
+- **Without one**, they see a page that says **This link has expired** or **This link has been used up**, with your
+  sentence on it if you wrote one.
+
+A link you paused says **This link is switched off**, whatever stands there.
+
+Neither deletes the link. It goes on like this until you move the date, raise the number or delete the link yourself.
+Visits after the end are [counted by themselves](./analytics.md#outcomes), not as clicks.
 
 Both are checked **before** the gates, because asking somebody for the password to a link that has stopped is a
 worse answer than telling them it stopped. The click limit is approximate, the way every click count is.
@@ -111,6 +117,9 @@ worse answer than telling them it stopped. The click limit is approximate, the w
 
 Rules are checked in order and the first match wins: country rules, then the phone and tablet destinations,
 then the A/B split. Whoever matches nothing goes to the destination in the first section.
+
+**iPhones and Android phones can each have an address of their own,** which is how one link leads to two app stores.
+**Mobile goes to** is for any phone that has none there. Which phone it is comes from what the browser says about itself.
 
 A country rule says where *this visitor* should go. A split chooses between destinations that would both do.
 Splitting first would send part of the traffic away from the country it was meant for.
@@ -200,8 +209,8 @@ Yes, if nobody has taken it since.
 
 ### What happens when a link expires?
 
-Visitors see a page that says so, with your sentence on it if you wrote one. The link is not deleted, and the
-visit is still recorded as a refused one.
+Visitors go on to the address you chose for that, or see a page that says so, with your sentence on it if you wrote one.
+The link is not deleted, and the visit is still recorded, but not as a click.
 
 ### Does a password stop the click being counted?
 

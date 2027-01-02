@@ -8,6 +8,14 @@ keywords: [trizlink api, trizlink mcp, trizlink webhooks, access key]
 
 # Developer changelog
 
+## 2 January 2027
+
+- **Links** carry `after_url`: where people go once the link has ended. Without one they read a notice.
+- **Bio page blocks** carry `show_from` and `show_until`, the time in which visitors see them. Either can be left out.
+- **`clicks`, `bio_views` and the `link.clicked` webhook** leave out bots that say what they are. Before this date a crawler
+  or a link preview was a click like any other.
+- **The click totals of a link** don’t count visits that were sent on after the link had ended.
+
 ## 1 January 2027
 
 - **Webhooks:** the [delivery log](./webhooks.md#retries) says how many deliveries have failed and sends all of them again

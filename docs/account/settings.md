@@ -102,7 +102,9 @@ Look here first if you left yourself signed in on somebody else’s computer.
 - **Defaults for new links.** A default expiry of 7, 30 or 90 days, or never. You can still change it on each link. The
   default domain is trizlink.com, because [serving links from your own domain](../features/custom-domains.md#not-live) is
   not switched on. Choose **Save defaults** when you are done.
-- **Dense tables**, under **Your lists**, puts more rows on the screen of a tablet or a computer.
+- **Dense tables**, under **How you work**, puts more rows on the screen of a tablet or a computer.
+- **Paste an address to start a link**, under **How you work**. Paste a web address anywhere in your workspace, outside a
+  field, and the form for a new link opens with it. It is on until you switch it off.
 - **Confirm before deleting a link**, also there. With this off, a deleted link goes at once and you have eight seconds for
   **Undo**. Deleting several at once always asks first.
 

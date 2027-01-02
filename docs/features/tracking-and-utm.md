@@ -77,6 +77,9 @@ sources to every analytics tool there is.
 later does nothing to the links you already made. The number beside each template is how many links carry the same
 source, medium and campaign, the ones you typed by hand included.
 
+**A bio page follows its template.** Pick one for [a whole page](./link-in-bio.md#page-tags), and its buttons carry what the
+template says today. Change the template, and the page changes with it.
+
 ## Which campaign tag wins {#precedence}
 
 The same tag can be set in three places. The first of these that has it wins:

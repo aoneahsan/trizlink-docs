@@ -5,6 +5,7 @@ description: "Every notable change to Trizlink and to these docs, newest first. 
 sidebar_position: 2
 keywords:
   - trizlink changelog
+  - trizlink 2.21.2
   - trizlink 2.21.1
   - trizlink 2.21.0
   - trizlink 2.13.0
@@ -18,6 +19,7 @@ Changes to this site are [at the end](#docs-2026-12).
 
 ## On this page
 
+- [2.21.2, 2 January 2027](#v2-21-2)
 - [2.21.1, 2 January 2027](#v2-21-1)
 - [2.21.0, 1 January 2027](#v2-21-0)
 - [2.20.0, 22 December 2026](#v2-20-0)
@@ -29,6 +31,25 @@ Changes to this site are [at the end](#docs-2026-12).
 - [2.14.0, 5 October 2026](#v2-14-0)
 - [2.13.0, the rebuild](#v2-13-0)
 - [These docs](#docs-2026-12)
+
+## 2.21.2, 2 January 2027 {#v2-21-2}
+
+- **[Bots are counted apart](../features/analytics.md#bots).** Crawlers, monitors and link previews that say what they are
+  no longer add to your clicks, your views or your plan’s clicks for the month. Their number stands beside yours.
+- **[A link that has ended can lead somewhere else](../features/short-links.md#expiry).** Give it a second address, and whoever
+  comes later goes on to that one instead of a notice.
+- **[iPhones to one place, Android phones to another](../features/short-links.md#targeting).** One short link for both app stores.
+- **[A block for a while](../features/link-in-bio.md#for-a-while).** Say from when and until when a block of a bio page shows.
+- **Short links and bio pages know each other.** [Put a link on several pages](../features/link-in-bio.md#put-on-pages) from its
+  menu, or let a button follow a short link.
+- **[Campaign tags for a whole bio page](../features/link-in-bio.md#page-tags)**, from a saved set.
+- **[Hashtag groups](../features/social-media.md#composer)** in the composer, the same ones for everybody in the workspace.
+- **Your [subscribers as a file](../features/link-in-bio.md#inbox).** Owners and admins download the confirmed addresses as CSV.
+- **[Paste an address](../account/settings.md#preferences) anywhere in your workspace**, and the form for a new link opens with it.
+- **On a page that belongs to another, the line above the title leads back** to it, on a phone too.
+- **The first-visit notice no longer covers the button you came for** on a small phone.
+- **Signed in, and your [two-step code](../developers/two-step-sign-in.md) not typed yet?** Public profiles and the blog open all the
+  same. Follow and Block ask for the code first and bring you back.
 
 ## 2.21.1, 2 January 2027 {#v2-21-1}
 
